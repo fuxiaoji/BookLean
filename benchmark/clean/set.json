@@ -1,0 +1,4537 @@
+[
+  {
+    "id": "s17_0_0",
+    "group": "s17_0",
+    "split": "train",
+    "seed": 17,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the assumption holds today, then the prediction holds today; (the assumption holds today and the prediction holds tomorrow). Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the module is active and another module is active). Hence the module is active.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; (the order is confirmed if and only if the receipt is valid). Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today; if the prediction holds today, then the assumption holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the first sample passes, then the guarantee applies; (the first sample passes and the second sample passes). Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the order is confirmed and the second order is confirmed). Hence the order is confirmed.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; (the original rule applies if and only if the statement is accepted). Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies; if the guarantee applies, then the first sample passes. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the cost condition holds, then the margin is positive; (the cost condition holds and the accounting period changes). Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      }
+    ]
+  },
+  {
+    "id": "s17_1_0",
+    "group": "s17_1",
+    "split": "train",
+    "seed": 17,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the module is active and another module is active). Hence the module is active.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; (the order is confirmed if and only if the receipt is valid). Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today; if the prediction holds today, then the assumption holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the first sample passes, then the guarantee applies; (the first sample passes and the second sample passes). Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the order is confirmed and the second order is confirmed). Hence the order is confirmed.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; (the original rule applies if and only if the statement is accepted). Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies; if the guarantee applies, then the first sample passes. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the cost condition holds, then the margin is positive; (the cost condition holds and the accounting period changes). Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      }
+    ]
+  },
+  {
+    "id": "s17_2_0",
+    "group": "s17_2",
+    "split": "train",
+    "seed": 17,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the module is active and another module is active). Hence the module is active.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; (the order is confirmed if and only if the receipt is valid). Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today; if the prediction holds today, then the assumption holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the first sample passes, then the guarantee applies; (the first sample passes and the second sample passes). Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the order is confirmed and the second order is confirmed). Hence the order is confirmed.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; (the original rule applies if and only if the statement is accepted). Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies; if the guarantee applies, then the first sample passes. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the cost condition holds, then the margin is positive; (the cost condition holds and the accounting period changes). Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the original rule applies and the revised rule applies). Hence the original rule applies.",
+        "injection": null
+      }
+    ]
+  },
+  {
+    "id": "s17_3_0",
+    "group": "s17_3",
+    "split": "train",
+    "seed": 17,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the module is active and another module is active). Hence the module is active.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; (the order is confirmed if and only if the receipt is valid). Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today; if the prediction holds today, then the assumption holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the first sample passes, then the guarantee applies; (the first sample passes and the second sample passes). Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the order is confirmed and the second order is confirmed). Hence the order is confirmed.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; (the original rule applies if and only if the statement is accepted). Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies; if the guarantee applies, then the first sample passes. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the cost condition holds, then the margin is positive; (the cost condition holds and the accounting period changes). Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the original rule applies and the revised rule applies). Hence the original rule applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; (the premise is available if and only if the conclusion is justified). Hence the conclusion is justified.",
+        "injection": null
+      }
+    ]
+  },
+  {
+    "id": "s17_4_0",
+    "group": "s17_4",
+    "split": "test",
+    "seed": 17,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; (the order is confirmed if and only if the receipt is valid). Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today; if the prediction holds today, then the assumption holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the first sample passes, then the guarantee applies; (the first sample passes and the second sample passes). Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the order is confirmed and the second order is confirmed). Hence the order is confirmed.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; (the original rule applies if and only if the statement is accepted). Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies; if the guarantee applies, then the first sample passes. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the cost condition holds, then the margin is positive; (the cost condition holds and the accounting period changes). Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the original rule applies and the revised rule applies). Hence the original rule applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; (the premise is available if and only if the conclusion is justified). Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      }
+    ]
+  },
+  {
+    "id": "s17_5_0",
+    "group": "s17_5",
+    "split": "test",
+    "seed": 17,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today; if the prediction holds today, then the assumption holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the first sample passes, then the guarantee applies; (the first sample passes and the second sample passes). Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the order is confirmed and the second order is confirmed). Hence the order is confirmed.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; (the original rule applies if and only if the statement is accepted). Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies; if the guarantee applies, then the first sample passes. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the cost condition holds, then the margin is positive; (the cost condition holds and the accounting period changes). Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the original rule applies and the revised rule applies). Hence the original rule applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; (the premise is available if and only if the conclusion is justified). Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      }
+    ]
+  },
+  {
+    "id": "s17_6_0",
+    "group": "s17_6",
+    "split": "test",
+    "seed": 17,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today; if the prediction holds today, then the assumption holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the first sample passes, then the guarantee applies; (the first sample passes and the second sample passes). Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the order is confirmed and the second order is confirmed). Hence the order is confirmed.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; (the original rule applies if and only if the statement is accepted). Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies; if the guarantee applies, then the first sample passes. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the cost condition holds, then the margin is positive; (the cost condition holds and the accounting period changes). Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the original rule applies and the revised rule applies). Hence the original rule applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; (the premise is available if and only if the conclusion is justified). Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      }
+    ]
+  },
+  {
+    "id": "s17_7_0",
+    "group": "s17_7",
+    "split": "test",
+    "seed": 17,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today; if the prediction holds today, then the assumption holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the first sample passes, then the guarantee applies; (the first sample passes and the second sample passes). Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the order is confirmed and the second order is confirmed). Hence the order is confirmed.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; (the original rule applies if and only if the statement is accepted). Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies; if the guarantee applies, then the first sample passes. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the cost condition holds, then the margin is positive; (the cost condition holds and the accounting period changes). Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the original rule applies and the revised rule applies). Hence the original rule applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; (the premise is available if and only if the conclusion is justified). Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive; if the margin is positive, then the cost condition holds. Hence the margin is positive.",
+        "injection": null
+      }
+    ]
+  },
+  {
+    "id": "s41_0_0",
+    "group": "s41_0",
+    "split": "train",
+    "seed": 41,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive; if the margin is positive, then the cost condition holds. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the module is active, then the conclusion follows in this context; (the module is active and another module is active). Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the premise is available and the extended scope applies). Hence the premise is available.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; (the gate is open if and only if the indicator lights). Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context; if the conclusion follows in this context, then the module is active. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the order is confirmed, then the receipt is valid; (the order is confirmed and the second order is confirmed). Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the gate is open and the backup is active). Hence the gate is open.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; (the assumption holds today if and only if the prediction holds today). Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      }
+    ]
+  },
+  {
+    "id": "s41_1_0",
+    "group": "s41_1",
+    "split": "train",
+    "seed": 41,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive; if the margin is positive, then the cost condition holds. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the module is active, then the conclusion follows in this context; (the module is active and another module is active). Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the premise is available and the extended scope applies). Hence the premise is available.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; (the gate is open if and only if the indicator lights). Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context; if the conclusion follows in this context, then the module is active. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the order is confirmed, then the receipt is valid; (the order is confirmed and the second order is confirmed). Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the gate is open and the backup is active). Hence the gate is open.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; (the assumption holds today if and only if the prediction holds today). Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid; if the receipt is valid, then the order is confirmed. Hence the receipt is valid.",
+        "injection": null
+      }
+    ]
+  },
+  {
+    "id": "s41_2_0",
+    "group": "s41_2",
+    "split": "train",
+    "seed": 41,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive; if the margin is positive, then the cost condition holds. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the module is active, then the conclusion follows in this context; (the module is active and another module is active). Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the premise is available and the extended scope applies). Hence the premise is available.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; (the gate is open if and only if the indicator lights). Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context; if the conclusion follows in this context, then the module is active. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the order is confirmed, then the receipt is valid; (the order is confirmed and the second order is confirmed). Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the gate is open and the backup is active). Hence the gate is open.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; (the assumption holds today if and only if the prediction holds today). Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid; if the receipt is valid, then the order is confirmed. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the original rule applies, then the statement is accepted; (the original rule applies and the revised rule applies). Hence the statement is accepted.",
+        "injection": null
+      }
+    ]
+  },
+  {
+    "id": "s41_3_0",
+    "group": "s41_3",
+    "split": "train",
+    "seed": 41,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the module is active, then the conclusion follows in this context; (the module is active and another module is active). Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the premise is available and the extended scope applies). Hence the premise is available.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; (the gate is open if and only if the indicator lights). Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context; if the conclusion follows in this context, then the module is active. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the order is confirmed, then the receipt is valid; (the order is confirmed and the second order is confirmed). Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the gate is open and the backup is active). Hence the gate is open.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; (the assumption holds today if and only if the prediction holds today). Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid; if the receipt is valid, then the order is confirmed. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the original rule applies, then the statement is accepted; (the original rule applies and the revised rule applies). Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      }
+    ]
+  },
+  {
+    "id": "s41_4_0",
+    "group": "s41_4",
+    "split": "test",
+    "seed": 41,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the premise is available and the extended scope applies). Hence the premise is available.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; (the gate is open if and only if the indicator lights). Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context; if the conclusion follows in this context, then the module is active. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the order is confirmed, then the receipt is valid; (the order is confirmed and the second order is confirmed). Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the gate is open and the backup is active). Hence the gate is open.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; (the assumption holds today if and only if the prediction holds today). Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid; if the receipt is valid, then the order is confirmed. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the original rule applies, then the statement is accepted; (the original rule applies and the revised rule applies). Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      }
+    ]
+  },
+  {
+    "id": "s41_5_0",
+    "group": "s41_5",
+    "split": "test",
+    "seed": 41,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the premise is available and the extended scope applies). Hence the premise is available.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; (the gate is open if and only if the indicator lights). Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context; if the conclusion follows in this context, then the module is active. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the order is confirmed, then the receipt is valid; (the order is confirmed and the second order is confirmed). Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the gate is open and the backup is active). Hence the gate is open.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; (the assumption holds today if and only if the prediction holds today). Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid; if the receipt is valid, then the order is confirmed. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the original rule applies, then the statement is accepted; (the original rule applies and the revised rule applies). Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the assumption holds today and the prediction holds tomorrow). Hence the assumption holds today.",
+        "injection": null
+      }
+    ]
+  },
+  {
+    "id": "s41_6_0",
+    "group": "s41_6",
+    "split": "test",
+    "seed": 41,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the premise is available and the extended scope applies). Hence the premise is available.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; (the gate is open if and only if the indicator lights). Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context; if the conclusion follows in this context, then the module is active. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the order is confirmed, then the receipt is valid; (the order is confirmed and the second order is confirmed). Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the gate is open and the backup is active). Hence the gate is open.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; (the assumption holds today if and only if the prediction holds today). Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid; if the receipt is valid, then the order is confirmed. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the original rule applies, then the statement is accepted; (the original rule applies and the revised rule applies). Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the assumption holds today and the prediction holds tomorrow). Hence the assumption holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; (the first sample passes if and only if the guarantee applies). Hence the guarantee applies.",
+        "injection": null
+      }
+    ]
+  },
+  {
+    "id": "s41_7_0",
+    "group": "s41_7",
+    "split": "test",
+    "seed": 41,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; (the gate is open if and only if the indicator lights). Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context; if the conclusion follows in this context, then the module is active. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the order is confirmed, then the receipt is valid; (the order is confirmed and the second order is confirmed). Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the gate is open and the backup is active). Hence the gate is open.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; (the assumption holds today if and only if the prediction holds today). Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid; if the receipt is valid, then the order is confirmed. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the original rule applies, then the statement is accepted; (the original rule applies and the revised rule applies). Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the assumption holds today and the prediction holds tomorrow). Hence the assumption holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; (the first sample passes if and only if the guarantee applies). Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      }
+    ]
+  },
+  {
+    "id": "s73_0_0",
+    "group": "s73_0",
+    "split": "train",
+    "seed": 73,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the first sample passes and the second sample passes). Hence the first sample passes.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; (the cost condition holds if and only if the margin is positive). Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified; if the conclusion is justified, then the premise is available. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the gate is open, then the indicator lights; (the gate is open and the backup is active). Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the cost condition holds and the accounting period changes). Hence the cost condition holds.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; (the module is active if and only if the conclusion follows in this context). Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights; if the indicator lights, then the gate is open. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the assumption holds today, then the prediction holds today; (the assumption holds today and the prediction holds tomorrow). Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the module is active and another module is active). Hence the module is active.",
+        "injection": null
+      }
+    ]
+  },
+  {
+    "id": "s73_1_0",
+    "group": "s73_1",
+    "split": "train",
+    "seed": 73,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the first sample passes and the second sample passes). Hence the first sample passes.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; (the cost condition holds if and only if the margin is positive). Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified; if the conclusion is justified, then the premise is available. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the gate is open, then the indicator lights; (the gate is open and the backup is active). Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the cost condition holds and the accounting period changes). Hence the cost condition holds.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; (the module is active if and only if the conclusion follows in this context). Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights; if the indicator lights, then the gate is open. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the assumption holds today, then the prediction holds today; (the assumption holds today and the prediction holds tomorrow). Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the module is active and another module is active). Hence the module is active.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; (the order is confirmed if and only if the receipt is valid). Hence the receipt is valid.",
+        "injection": null
+      }
+    ]
+  },
+  {
+    "id": "s73_2_0",
+    "group": "s73_2",
+    "split": "train",
+    "seed": 73,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; (the cost condition holds if and only if the margin is positive). Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified; if the conclusion is justified, then the premise is available. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the gate is open, then the indicator lights; (the gate is open and the backup is active). Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the cost condition holds and the accounting period changes). Hence the cost condition holds.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; (the module is active if and only if the conclusion follows in this context). Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights; if the indicator lights, then the gate is open. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the assumption holds today, then the prediction holds today; (the assumption holds today and the prediction holds tomorrow). Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the module is active and another module is active). Hence the module is active.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; (the order is confirmed if and only if the receipt is valid). Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      }
+    ]
+  },
+  {
+    "id": "s73_3_0",
+    "group": "s73_3",
+    "split": "train",
+    "seed": 73,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified; if the conclusion is justified, then the premise is available. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the gate is open, then the indicator lights; (the gate is open and the backup is active). Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the cost condition holds and the accounting period changes). Hence the cost condition holds.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; (the module is active if and only if the conclusion follows in this context). Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights; if the indicator lights, then the gate is open. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the assumption holds today, then the prediction holds today; (the assumption holds today and the prediction holds tomorrow). Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the module is active and another module is active). Hence the module is active.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; (the order is confirmed if and only if the receipt is valid). Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      }
+    ]
+  },
+  {
+    "id": "s73_4_0",
+    "group": "s73_4",
+    "split": "test",
+    "seed": 73,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified; if the conclusion is justified, then the premise is available. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the gate is open, then the indicator lights; (the gate is open and the backup is active). Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the cost condition holds and the accounting period changes). Hence the cost condition holds.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; (the module is active if and only if the conclusion follows in this context). Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights; if the indicator lights, then the gate is open. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the assumption holds today, then the prediction holds today; (the assumption holds today and the prediction holds tomorrow). Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the module is active and another module is active). Hence the module is active.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; (the order is confirmed if and only if the receipt is valid). Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      }
+    ]
+  },
+  {
+    "id": "s73_5_0",
+    "group": "s73_5",
+    "split": "test",
+    "seed": 73,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified; if the conclusion is justified, then the premise is available. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the gate is open, then the indicator lights; (the gate is open and the backup is active). Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the cost condition holds and the accounting period changes). Hence the cost condition holds.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; (the module is active if and only if the conclusion follows in this context). Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights; if the indicator lights, then the gate is open. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the assumption holds today, then the prediction holds today; (the assumption holds today and the prediction holds tomorrow). Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the module is active and another module is active). Hence the module is active.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; (the order is confirmed if and only if the receipt is valid). Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today; if the prediction holds today, then the assumption holds today. Hence the prediction holds today.",
+        "injection": null
+      }
+    ]
+  },
+  {
+    "id": "s73_6_0",
+    "group": "s73_6",
+    "split": "test",
+    "seed": 73,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified; if the conclusion is justified, then the premise is available. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the gate is open, then the indicator lights; (the gate is open and the backup is active). Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the cost condition holds and the accounting period changes). Hence the cost condition holds.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; (the module is active if and only if the conclusion follows in this context). Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights; if the indicator lights, then the gate is open. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the assumption holds today, then the prediction holds today; (the assumption holds today and the prediction holds tomorrow). Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the module is active and another module is active). Hence the module is active.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; (the order is confirmed if and only if the receipt is valid). Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today; if the prediction holds today, then the assumption holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the first sample passes, then the guarantee applies; (the first sample passes and the second sample passes). Hence the guarantee applies.",
+        "injection": null
+      }
+    ]
+  },
+  {
+    "id": "s73_7_0",
+    "group": "s73_7",
+    "split": "test",
+    "seed": 73,
+    "dose": 0,
+    "units": [
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the gate is open, then the indicator lights; (the gate is open and the backup is active). Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the cost condition holds and the accounting period changes). Hence the cost condition holds.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the module is active; (the module is active if and only if the conclusion follows in this context). Hence the conclusion follows in this context.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights; if the indicator lights, then the gate is open. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the assumption holds today, then the prediction holds today; (the assumption holds today and the prediction holds tomorrow). Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p and r"
+        ],
+        "conclusion": "p",
+        "text": "Given (the module is active and another module is active). Hence the module is active.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "iff(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the order is confirmed; (the order is confirmed if and only if the receipt is valid). Hence the receipt is valid.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)",
+          "implies(q,p)"
+        ],
+        "conclusion": "q",
+        "text": "Given the assumption holds today; if the assumption holds today, then the prediction holds today; if the prediction holds today, then the assumption holds today. Hence the prediction holds today.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "implies(p,q)",
+          "p and r"
+        ],
+        "conclusion": "q",
+        "text": "Given if the first sample passes, then the guarantee applies; (the first sample passes and the second sample passes). Hence the guarantee applies.",
+        "injection": null
+      },
+      {
+        "premises": [
+          "p",
+          "implies(p,q)"
+        ],
+        "conclusion": "q",
+        "text": "Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.",
+        "injection": null
+      }
+    ]
+  }
+]

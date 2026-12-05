@@ -1,6 +1,6 @@
 name = "BookLeanMathlib"
 version = "1.0.0"
-defaultTargets = ["BookLeanMathlib"]
+defaultTargets = ["BookLeanMathlib", "BookLeanV2Real"]
 
 [[require]]
 name = "mathlib"
@@ -9,3 +9,6 @@ rev = "8a178386ffc0f5fef0b77738bb5449d50efeea95"
 
 [[lean_lib]]
 name = "BookLeanMathlib"
+
+[[lean_lib]]
+name = "BookLeanV2Real"

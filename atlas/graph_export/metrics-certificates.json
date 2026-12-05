@@ -1,0 +1,700 @@
+[
+  {
+    "name": "capital_0_repair",
+    "book": "capital",
+    "scope": "Two sectors, annual closed accounts",
+    "case": "aggregation",
+    "constraint_ids": [
+      "redistributed",
+      "valuation_fixed",
+      "stable_cost"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "c1": 0,
+      "c2": 0,
+      "delta1": 0,
+      "delta2": 0,
+      "p1": 0,
+      "p2": 0,
+      "s1": 0,
+      "s2": 0
+    }
+  },
+  {
+    "name": "capital_1_core_0",
+    "book": "capital",
+    "scope": "Used capital and capital advanced, accounting period",
+    "case": "capital_bases",
+    "constraint_ids": [
+      "cost_base",
+      "profit_base",
+      "fixed_positive"
+    ],
+    "outcome": "unsat",
+    "witness": null
+  },
+  {
+    "name": "capital_1_core_0_minimal_0",
+    "book": "capital",
+    "scope": "Used capital and capital advanced, accounting period",
+    "case": "capital_bases",
+    "constraint_ids": [
+      "profit_base",
+      "fixed_positive"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "advanced": 1,
+      "consumed": 0,
+      "reference": 2,
+      "variable": 1
+    }
+  },
+  {
+    "name": "capital_1_core_0_minimal_1",
+    "book": "capital",
+    "scope": "Used capital and capital advanced, accounting period",
+    "case": "capital_bases",
+    "constraint_ids": [
+      "cost_base",
+      "fixed_positive"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "advanced": 1,
+      "consumed": 0,
+      "reference": 1,
+      "variable": 1
+    }
+  },
+  {
+    "name": "capital_1_core_0_minimal_2",
+    "book": "capital",
+    "scope": "Used capital and capital advanced, accounting period",
+    "case": "capital_bases",
+    "constraint_ids": [
+      "cost_base",
+      "profit_base"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "advanced": 0,
+      "consumed": 0,
+      "reference": 1,
+      "variable": 1
+    }
+  },
+  {
+    "name": "capital_1_repair",
+    "book": "capital",
+    "scope": "Used capital and capital advanced, accounting period",
+    "case": "capital_bases",
+    "constraint_ids": [
+      "profit_base",
+      "fixed_positive"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "advanced": 1,
+      "consumed": 0,
+      "reference": 2,
+      "variable": 1
+    }
+  },
+  {
+    "name": "capital_1_repair_lower_0_0",
+    "book": "capital",
+    "scope": "Used capital and capital advanced, accounting period",
+    "case": "capital_bases",
+    "constraint_ids": [
+      "cost_base",
+      "profit_base",
+      "fixed_positive"
+    ],
+    "outcome": "unsat",
+    "witness": null
+  },
+  {
+    "name": "capital_2_repair",
+    "book": "capital",
+    "scope": "Division of labour and commodity production",
+    "case": "division",
+    "constraint_ids": [
+      "necessary_condition",
+      "local_scope"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "commodities": false,
+      "division": true,
+      "internal_only": true
+    }
+  },
+  {
+    "name": "capital_3_core_0",
+    "book": "capital",
+    "scope": "Profit trend, two periods with positive advances",
+    "case": "profit_trend",
+    "constraint_ids": [
+      "keep_surplus",
+      "rising_surplus"
+    ],
+    "outcome": "unsat",
+    "witness": null
+  },
+  {
+    "name": "capital_3_core_0_minimal_0",
+    "book": "capital",
+    "scope": "Profit trend, two periods with positive advances",
+    "case": "profit_trend",
+    "constraint_ids": [
+      "rising_surplus"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "c0": 0,
+      "c1": 1,
+      "s0": 1,
+      "s1": 3,
+      "v0": 1,
+      "v1": 2
+    }
+  },
+  {
+    "name": "capital_3_core_0_minimal_1",
+    "book": "capital",
+    "scope": "Profit trend, two periods with positive advances",
+    "case": "profit_trend",
+    "constraint_ids": [
+      "keep_surplus"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "c0": 0,
+      "c1": 1,
+      "s0": 1,
+      "s1": 2,
+      "v0": 1,
+      "v1": 2
+    }
+  },
+  {
+    "name": "capital_3_repair",
+    "book": "capital",
+    "scope": "Profit trend, two periods with positive advances",
+    "case": "profit_trend",
+    "constraint_ids": [
+      "chap13_more_const",
+      "rising_surplus"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "c0": 0,
+      "c1": 1,
+      "s0": 1,
+      "s1": 2,
+      "v0": 2,
+      "v1": 2
+    }
+  },
+  {
+    "name": "capital_3_repair_lower_0_0",
+    "book": "capital",
+    "scope": "Profit trend, two periods with positive advances",
+    "case": "profit_trend",
+    "constraint_ids": [
+      "chap13_more_const",
+      "keep_surplus",
+      "rising_surplus"
+    ],
+    "outcome": "unsat",
+    "witness": null
+  },
+  {
+    "name": "capital_4_repair",
+    "book": "capital",
+    "scope": "Two-department annual replacement",
+    "case": "reproduction",
+    "constraint_ids": [
+      "interdept_balance",
+      "realized_amount",
+      "kind_assumption"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "cii": 1,
+      "replacement": 1,
+      "required_kind": true,
+      "si": 0,
+      "vi": 1
+    }
+  },
+  {
+    "name": "capital_5_core_0",
+    "book": "capital",
+    "scope": "Different sector turnover with equal surplus per cycle",
+    "case": "turnover",
+    "constraint_ids": [
+      "annual_rate_proj",
+      "equal_rounds"
+    ],
+    "outcome": "unsat",
+    "witness": null
+  },
+  {
+    "name": "capital_5_core_0_minimal_0",
+    "book": "capital",
+    "scope": "Different sector turnover with equal surplus per cycle",
+    "case": "turnover",
+    "constraint_ids": [
+      "equal_rounds"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "ca": 0,
+      "cb": 1,
+      "na": 1,
+      "nb": 1,
+      "s": 1,
+      "v": 1
+    }
+  },
+  {
+    "name": "capital_5_core_0_minimal_1",
+    "book": "capital",
+    "scope": "Different sector turnover with equal surplus per cycle",
+    "case": "turnover",
+    "constraint_ids": [
+      "annual_rate_proj"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "ca": 0,
+      "cb": 1,
+      "na": 1,
+      "nb": 2,
+      "s": 1,
+      "v": 1
+    }
+  },
+  {
+    "name": "capital_5_repair",
+    "book": "capital",
+    "scope": "Different sector turnover with equal surplus per cycle",
+    "case": "turnover",
+    "constraint_ids": [
+      "one_cycle_order",
+      "equal_rounds"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "ca": 0,
+      "cb": 1,
+      "na": 1,
+      "nb": 1,
+      "s": 1,
+      "v": 1
+    }
+  },
+  {
+    "name": "capital_5_repair_lower_0_0",
+    "book": "capital",
+    "scope": "Different sector turnover with equal surplus per cycle",
+    "case": "turnover",
+    "constraint_ids": [
+      "annual_rate_proj",
+      "one_cycle_order",
+      "equal_rounds"
+    ],
+    "outcome": "unsat",
+    "witness": null
+  },
+  {
+    "name": "capital_6_repair",
+    "book": "capital",
+    "scope": "Relative surplus effort comparison",
+    "case": "workday",
+    "constraint_ids": [
+      "day_split_before",
+      "cheaper_essentials",
+      "fixed_length"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "length0": 2,
+      "length1": 2,
+      "necessary0": 2,
+      "necessary1": 1,
+      "surplus0": 0,
+      "surplus1": 1
+    }
+  },
+  {
+    "name": "mao_0_repair",
+    "book": "mao",
+    "scope": "Two contrasts each having two sides",
+    "case": "aspect_level",
+    "constraint_ids": [
+      "contradiction_order",
+      "aspect_order"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "aspect_left_of_a": true,
+      "aspect_left_of_b": false,
+      "kind_a_principal": true,
+      "kind_b_principal": false
+    }
+  },
+  {
+    "name": "mao_1_repair",
+    "book": "mao",
+    "scope": "Conditional historical prediction from 1938",
+    "case": "historical",
+    "constraint_ids": [
+      "available_alternatives",
+      "conditioned_prediction",
+      "distinct_contexts"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "adverse_path": false,
+      "extra_condition": false,
+      "possibility_a": true,
+      "possibility_b": true,
+      "predicted_a": false
+    }
+  },
+  {
+    "name": "mao_2_repair",
+    "book": "mao",
+    "scope": "Conditioned coexistence and transformation",
+    "case": "identity_conditions",
+    "constraint_ids": [
+      "coexist",
+      "transfer"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "coexist": true,
+      "necessary_conditions": true,
+      "transformation": true
+    }
+  },
+  {
+    "name": "mao_3_repair",
+    "book": "mao",
+    "scope": "Two parts of an abstract system",
+    "case": "local_global",
+    "constraint_ids": [
+      "partial_not_whole",
+      "partial_observation",
+      "global_requires_both"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "complete_scope": false,
+      "minor_bad": true,
+      "observed_one": true,
+      "other_bad": false,
+      "system_bad": false
+    }
+  },
+  {
+    "name": "mao_4_repair",
+    "book": "mao",
+    "scope": "Theory and practice, same study episode",
+    "case": "practice_theory",
+    "constraint_ids": [
+      "formative_practice",
+      "usual_role",
+      "theory_case"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "formative_practice": true,
+      "ordinary_context": false,
+      "practice_primary": false,
+      "theory_decisive": true
+    }
+  },
+  {
+    "name": "mao_5_repair",
+    "book": "mao",
+    "scope": "Knowledge revision across two times",
+    "case": "revision",
+    "constraint_ids": [
+      "perception_first",
+      "review_action",
+      "first_stage"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "application0": true,
+      "changed": true,
+      "reason0": true,
+      "sense0": true,
+      "true0": true,
+      "verified0": true
+    }
+  },
+  {
+    "name": "mao_6_repair",
+    "book": "mao",
+    "scope": "Two contradictions in two stages of one stable process",
+    "case": "stage_principal",
+    "constraint_ids": [
+      "per_stage",
+      "across_stages",
+      "fundamental_stable"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "a0": true,
+      "a1": true,
+      "b0": false,
+      "b1": false,
+      "fundamental0": true,
+      "fundamental1": true
+    }
+  },
+  {
+    "name": "mao_7_repair",
+    "book": "mao",
+    "scope": "Practical test with an expected outcome",
+    "case": "trial",
+    "constraint_ids": [
+      "evidence",
+      "evidence_quality",
+      "explanation_test"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "adequate": true,
+      "expected": false,
+      "independent": true,
+      "validated": false
+    }
+  },
+  {
+    "name": "hayek_0_repair",
+    "book": "hayek",
+    "scope": "institutions",
+    "case": "default",
+    "constraint_ids": [
+      "HAYEK.Power.02.central_control",
+      "HAYEK.Power.03.reachable_exit",
+      "HAYEK.Liberal.02.necessary_market_conditions",
+      "HAYEK.Liberal.04.coordination_modes",
+      "HAYEK.Choice.03.unique_blocks_exit",
+      "HAYEK.Law.01.ideal_general_rules",
+      "HAYEK.Law.02.central_discretion",
+      "HAYEK.Law.03.authorization_scenario",
+      "HAYEK.Security.02.adequacy_scope",
+      "HAYEK.Security.02.floor_rules_probe"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "adequate_resources": true,
+      "basic_floor": true,
+      "central": false,
+      "discretion": true,
+      "exit_option": true,
+      "general_rule": true,
+      "legal_delegation": true,
+      "market": true,
+      "private_choice": false,
+      "reachable_supplier": true,
+      "rule_of_law": false,
+      "unique_control": false
+    }
+  },
+  {
+    "name": "hayek_1_repair",
+    "book": "hayek",
+    "scope": "collective agreement",
+    "case": "default",
+    "constraint_ids": [
+      "HAYEK.Utopia.03.consensus_scope",
+      "HAYEK.Ch06.03.industry_scope"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "agree_ends": true,
+      "industry_agrees": true
+    }
+  },
+  {
+    "name": "hayek_2_repair",
+    "book": "hayek",
+    "scope": "fixed allocation",
+    "case": "default",
+    "constraint_ids": [
+      "HAYEK.Security.04.baseline"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "fixed": 1,
+      "total": 2
+    }
+  },
+  {
+    "name": "micro_0_repair",
+    "book": "micro",
+    "scope": "absolute-vs-comparative",
+    "case": "absolute-vs-comparative",
+    "constraint_ids": [
+      "MICRO.19_1.01.all_absolute_advantages"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "a": 1,
+      "b": 1,
+      "c": 2,
+      "d": 2
+    }
+  },
+  {
+    "name": "micro_1_repair",
+    "book": "micro",
+    "scope": "binding-price-ceiling",
+    "case": "binding-price-ceiling",
+    "constraint_ids": [
+      "MICRO.3_1.03.equilibrium_def",
+      "MICRO.3_2.01.monotone"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "ceiling": 1,
+      "d0": 1,
+      "d1": 2,
+      "eq": 1,
+      "s0": 1,
+      "s1": 0
+    }
+  },
+  {
+    "name": "micro_2_repair",
+    "book": "micro",
+    "scope": "elasticity-sign",
+    "case": "elasticity-sign",
+    "constraint_ids": [
+      "MICRO.5_1.02.positive_price_delta",
+      "MICRO.5_2.01.zero_quantity_change"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "p1": 1,
+      "p2": 2,
+      "q1": 1,
+      "q2": 1
+    }
+  },
+  {
+    "name": "micro_3_repair",
+    "book": "micro",
+    "scope": "first-unit-cost",
+    "case": "first-unit-cost",
+    "constraint_ids": [
+      "MICRO.7_3.01.nonnegative_increment",
+      "MICRO.7_3.03.fixed_plus_variable",
+      "MICRO.7_3.02.zero_base_repair"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "c0": 0,
+      "c1": 0,
+      "variable_cost": 0
+    }
+  },
+  {
+    "name": "micro_4_repair",
+    "book": "micro",
+    "scope": "integer-consumption",
+    "case": "integer-consumption",
+    "constraint_ids": [
+      "MICRO.2_1.01.budget_one",
+      "MICRO.6_1.02.diminishing"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "chosen_a": false,
+      "u_a": 2,
+      "u_a2": 1,
+      "u_b": 2,
+      "u_b2": 1
+    }
+  },
+  {
+    "name": "micro_5_repair",
+    "book": "micro",
+    "scope": "monopoly-marginal-revenue",
+    "case": "monopoly-marginal-revenue",
+    "constraint_ids": [
+      "MICRO.9_2.01.discount"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "price_first": 2,
+      "price_next": 1
+    }
+  },
+  {
+    "name": "micro_6_repair",
+    "book": "micro",
+    "scope": "welfare-externality",
+    "case": "welfare-externality",
+    "constraint_ids": [
+      "MICRO.8_2.01.price_marginal_cost",
+      "MICRO.12_1.01.external_harm"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "external_cost": 1,
+      "mc": 1,
+      "p": 1
+    }
+  },
+  {
+    "name": "capital_revision_0_repair",
+    "book": "capital_revision",
+    "scope": "Two sectors, annual closed accounts",
+    "case": "aggregation",
+    "constraint_ids": [
+      "redistributed",
+      "valuation_fixed",
+      "stable_cost"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "c1": 0,
+      "c2": 0,
+      "delta1": 0,
+      "delta2": 0,
+      "p1": 0,
+      "p2": 0,
+      "s1": 0,
+      "s2": 0
+    }
+  },
+  {
+    "name": "capital_revision_1_repair",
+    "book": "capital_revision",
+    "scope": "Used capital and capital advanced, accounting period",
+    "case": "capital_bases",
+    "constraint_ids": [
+      "cost_base",
+      "profit_base",
+      "fixed_positive"
+    ],
+    "outcome": "sat",
+    "witness": {
+      "advanced": 1,
+      "consumed": 0,
+      "cost_reference": 1,
+      "denominator_reference": 2,
+      "variable": 1
+    }
+  }
+]

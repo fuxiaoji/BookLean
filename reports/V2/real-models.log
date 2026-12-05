@@ -1,0 +1,5 @@
+'BookLean.Atlas.RealModels.maximumCompatibleComplementsMinimumRepair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BookLean.Atlas.RealModels.fixedQuantityDeficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BookLean.Atlas.RealModels.equalShareCoreMass' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,63 @@
+'BookLeanCertificates.q_b4a64c1c39531edf' does not depend on any axioms
+'BookLeanCertificates.q_15f34f2bf796ad45' does not depend on any axioms
+'BookLeanCertificates.q_93d6e1b3c9d9eb6d' does not depend on any axioms
+'BookLeanCertificates.q_46d29dd8eb4d4640' does not depend on any axioms
+'BookLeanCertificates.q_a24519cb2d2cb2b3' depends on axioms: [propext, Quot.sound]
+'BookLeanCertificates.q_a24519cb2d2cb2b3_feasible' does not depend on any axioms
+'BookLeanCertificates.q_63f9b3737e9e707f' does not depend on any axioms
+'BookLeanCertificates.q_19c6ea55f3a21d91' does not depend on any axioms
+'BookLeanCertificates.q_1b995ad40b1a9067' does not depend on any axioms
+'BookLeanCertificates.q_045397c88598f87e' depends on axioms: [propext, Quot.sound]
+'BookLeanCertificates.q_045397c88598f87e_feasible' does not depend on any axioms
+'BookLeanCertificates.q_7a475bf6dce619e4' does not depend on any axioms
+'BookLeanCertificates.q_72d865001942e8cc' does not depend on any axioms
+'BookLeanCertificates.q_88ab8a95ebaf6e36' does not depend on any axioms
+'BookLeanCertificates.q_2dd6cf27d492c904' does not depend on any axioms
+'BookLeanCertificates.q_652142f0512e8812' does not depend on any axioms
+'BookLeanCertificates.q_72b4ed6d1f26e2df' does not depend on any axioms
+'BookLeanCertificates.q_b97c721b401ce77b' does not depend on any axioms
+'BookLeanCertificates.q_3f0fdaed81767d68' does not depend on any axioms
+'BookLeanCertificates.q_8a7299754e0cb521' does not depend on any axioms
+'BookLeanCertificates.q_0f945a0cf15ab1ff' does not depend on any axioms
+'BookLeanCertificates.q_e0f6fd75a2222fd3' does not depend on any axioms
+'BookLeanCertificates.q_3bc4d333a2036544' does not depend on any axioms
+'BookLeanCertificates.q_8b1cdf48df2cf215' does not depend on any axioms
+'BookLeanCertificates.q_c72cb2765ae686ce' does not depend on any axioms
+'BookLeanCertificates.q_b99ed34cf2544c0b' does not depend on any axioms
+'BookLeanCertificates.q_e0522c4d78b2163f' does not depend on any axioms
+'BookLeanCertificates.q_70927bd71a7f7560' does not depend on any axioms
+'BookLeanCertificates.q_d7ca180374739c1e' depends on axioms: [propext, Quot.sound]
+'BookLeanCertificates.q_d7ca180374739c1e_delete_0' does not depend on any axioms
+'BookLeanCertificates.q_d7ca180374739c1e_delete_1' does not depend on any axioms
+'BookLeanCertificates.q_d7ca180374739c1e_delete_2' does not depend on any axioms
+'BookLeanCertificates.q_68d1a0f84b8b21e5' does not depend on any axioms
+'BookLeanCertificates.q_088fd435778db606' does not depend on any axioms
+'BookLeanCertificates.q_6ddaf8c38a7c2dd9' depends on axioms: [propext, Quot.sound]
+'BookLeanCertificates.q_6ddaf8c38a7c2dd9_feasible' does not depend on any axioms
+'BookLeanCertificates.q_60bdd576793c9625' does not depend on any axioms
+'BookLeanCertificates.q_6873e0f402a33090' does not depend on any axioms
+'BookLeanCertificates.q_48ef87e193ee43d5' depends on axioms: [propext, Quot.sound]
+'BookLeanCertificates.q_48ef87e193ee43d5_feasible' does not depend on any axioms
+'BookLeanCertificates.q_a0303b22b467d22f' does not depend on any axioms
+'BookLeanCertificates.q_2f7b625b4ac42432' depends on axioms: [propext, Quot.sound]
+'BookLeanCertificates.q_2f7b625b4ac42432_feasible' does not depend on any axioms
+'BookLeanCertificates.q_b3995f4156dcc827' depends on axioms: [propext, Quot.sound]
+'BookLeanCertificates.q_b3995f4156dcc827_feasible' does not depend on any axioms
+'BookLeanCertificates.q_7cc29ca638b24144' does not depend on any axioms
+'BookLeanCertificates.q_2cff849861c8608d' does not depend on any axioms
+'BookLeanCertificates.q_c14e44f53a299dfe' does not depend on any axioms
+'BookLeanCertificates.q_4c88f8c232f88186' does not depend on any axioms
+'BookLeanCertificates.q_1f079f46160c0691' does not depend on any axioms
+'BookLeanCertificates.q_47e2e957e7b7d9cd' does not depend on any axioms
+'BookLeanCertificates.q_20177249bd161dc2' does not depend on any axioms
+'BookLeanCertificates.q_8022b9a00b9a893a' does not depend on any axioms
+'BookLeanCertificates.q_c714763fceca2273' does not depend on any axioms
+'BookLeanCertificates.q_3e66e8938dc83f21' does not depend on any axioms
+'BookLeanCertificates.q_8fd1f622d8573233' does not depend on any axioms
+'BookLeanCertificates.q_2f7e00c820c2133f' does not depend on any axioms
+'BookLeanCertificates.q_9840fc79fae2cb95' does not depend on any axioms
+'BookLeanCertificates.q_1974de6900f71029' does not depend on any axioms
+'BookLeanCertificates.q_9b5c2437c6da8536' does not depend on any axioms
+'BookLeanCertificates.q_7b21ebe32a9687f8' does not depend on any axioms
+
+InfoTree replay exit=0

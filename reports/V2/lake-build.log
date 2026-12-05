@@ -1,0 +1,122 @@
+ℹ [3/12] Replayed BookLean.CostCalibration
+info: BookLean/CostCalibration.lean:15:0: 'BookLean.OpenStax.firstUnitEquality_iff_zeroFixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BookLean/CostCalibration.lean:16:0: 'BookLean.OpenStax.firstUnitPositiveFixedWitness' does not depend on any axioms
+ℹ [4/12] Replayed BookLean.Metrics.Principles
+info: BookLean/Metrics/Principles.lean:55:0: 'BookLean.Metrics.consistent_has_no_mus' does not depend on any axioms
+info: BookLean/Metrics/Principles.lean:56:0: 'BookLean.Metrics.preserves_existing_mus' does not depend on any axioms
+info: BookLean/Metrics/Principles.lean:57:0: 'BookLean.Metrics.hitting_set_iff_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BookLean/Metrics/Principles.lean:58:0: 'BookLean.Metrics.repair_count_complement' depends on axioms: [propext, Quot.sound]
+info: BookLean/Metrics/Principles.lean:59:0: 'BookLean.Metrics.validity_count_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/12] Replayed BookLean.Metrics.SourceModels
+info: BookLean/Metrics/SourceModels.lean:132:0: 'BookLean.Atlas.Models.Capital.originalBindingIncompatible' depends on axioms: [propext, Quot.sound]
+info: BookLean/Metrics/SourceModels.lean:133:0: 'BookLean.Atlas.Models.Mao.uniqueAtStageAllowsSwitch' does not depend on any axioms
+info: BookLean/Metrics/SourceModels.lean:134:0: 'BookLean.Atlas.Models.Hayek.monopolizedGoodBlocksExit' does not depend on any axioms
+info: BookLean/Metrics/SourceModels.lean:135:0: 'BookLean.Atlas.Models.Micro.firstMarginalEqCostIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BookLean/Metrics/SourceModels.lean:136:0: 'BookLean.Atlas.Models.Capital.annualProfitNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BookLean/Metrics/SourceModels.lean:137:0: 'BookLean.Atlas.Models.Capital.equalAnnualRates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BookLean/Metrics/SourceModels.lean:138:0: 'BookLean.Atlas.Models.Micro.regulatedBatchLoss' does not depend on any axioms
+info: BookLean/Metrics/SourceModels.lean:139:0: 'BookLean.Atlas.Models.Micro.regulatedBreakEven' does not depend on any axioms
+info: BookLean/Metrics/SourceModels.lean:140:0: 'BookLean.Atlas.Models.Micro.majorityCycle' depends on axioms: [propext]
+ℹ [6/12] Replayed BookLean.Metrics.AtlasCertificates
+info: BookLean/Metrics/AtlasCertificates.lean:7:0: 'BookLean.AtlasCertificates.capital_0_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:10:0: 'BookLean.AtlasCertificates.capital_1_core_0' depends on axioms: [propext, Quot.sound]
+info: BookLean/Metrics/AtlasCertificates.lean:14:0: 'BookLean.AtlasCertificates.capital_1_core_0_minimal_0' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:18:0: 'BookLean.AtlasCertificates.capital_1_core_0_minimal_1' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:22:0: 'BookLean.AtlasCertificates.capital_1_core_0_minimal_2' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:26:0: 'BookLean.AtlasCertificates.capital_1_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:29:0: 'BookLean.AtlasCertificates.capital_1_repair_lower_0_0' depends on axioms: [propext, Quot.sound]
+info: BookLean/Metrics/AtlasCertificates.lean:33:0: 'BookLean.AtlasCertificates.capital_2_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:36:0: 'BookLean.AtlasCertificates.capital_3_core_0' depends on axioms: [propext, Quot.sound]
+info: BookLean/Metrics/AtlasCertificates.lean:40:0: 'BookLean.AtlasCertificates.capital_3_core_0_minimal_0' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:44:0: 'BookLean.AtlasCertificates.capital_3_core_0_minimal_1' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:48:0: 'BookLean.AtlasCertificates.capital_3_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:51:0: 'BookLean.AtlasCertificates.capital_3_repair_lower_0_0' depends on axioms: [propext, Quot.sound]
+info: BookLean/Metrics/AtlasCertificates.lean:55:0: 'BookLean.AtlasCertificates.capital_4_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:58:0: 'BookLean.AtlasCertificates.capital_5_core_0' depends on axioms: [propext, Quot.sound]
+info: BookLean/Metrics/AtlasCertificates.lean:62:0: 'BookLean.AtlasCertificates.capital_5_core_0_minimal_0' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:66:0: 'BookLean.AtlasCertificates.capital_5_core_0_minimal_1' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:70:0: 'BookLean.AtlasCertificates.capital_5_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:73:0: 'BookLean.AtlasCertificates.capital_5_repair_lower_0_0' depends on axioms: [propext, Quot.sound]
+info: BookLean/Metrics/AtlasCertificates.lean:77:0: 'BookLean.AtlasCertificates.capital_6_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:81:0: 'BookLean.AtlasCertificates.mao_0_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:85:0: 'BookLean.AtlasCertificates.mao_1_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:89:0: 'BookLean.AtlasCertificates.mao_2_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:93:0: 'BookLean.AtlasCertificates.mao_3_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:97:0: 'BookLean.AtlasCertificates.mao_4_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:101:0: 'BookLean.AtlasCertificates.mao_5_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:105:0: 'BookLean.AtlasCertificates.mao_6_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:109:0: 'BookLean.AtlasCertificates.mao_7_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:113:0: 'BookLean.AtlasCertificates.hayek_0_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:117:0: 'BookLean.AtlasCertificates.hayek_1_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:121:0: 'BookLean.AtlasCertificates.hayek_2_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:125:0: 'BookLean.AtlasCertificates.micro_0_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:129:0: 'BookLean.AtlasCertificates.micro_1_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:133:0: 'BookLean.AtlasCertificates.micro_2_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:137:0: 'BookLean.AtlasCertificates.micro_3_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:141:0: 'BookLean.AtlasCertificates.micro_4_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:145:0: 'BookLean.AtlasCertificates.micro_5_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:149:0: 'BookLean.AtlasCertificates.micro_6_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:153:0: 'BookLean.AtlasCertificates.capital_revision_0_repair' does not depend on any axioms
+info: BookLean/Metrics/AtlasCertificates.lean:157:0: 'BookLean.AtlasCertificates.capital_revision_1_repair' does not depend on any axioms
+ℹ [7/12] Replayed BookLean.Metrics.LogicBench
+info: BookLean/Metrics/LogicBench.lean:7:0: 'BookLean.LogicBench.u_0858fe881d5d_premises' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:10:0: 'BookLean.LogicBench.u_0858fe881d5d_conclusion' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:14:0: 'BookLean.LogicBench.u_cd2de160d3de_premises' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:17:0: 'BookLean.LogicBench.u_cd2de160d3de_conclusion' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:21:0: 'BookLean.LogicBench.u_f2044cc0ebbd_premises' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:24:0: 'BookLean.LogicBench.u_f2044cc0ebbd_conclusion' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:28:0: 'BookLean.LogicBench.u_96444798ae48_premises' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:31:0: 'BookLean.LogicBench.u_96444798ae48_conclusion' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:35:0: 'BookLean.LogicBench.u_a3a44b63e796_premises' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:38:0: 'BookLean.LogicBench.u_a3a44b63e796_conclusion' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:42:0: 'BookLean.LogicBench.u_f0641562f7f8_premises' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:46:0: 'BookLean.LogicBench.u_f0641562f7f8_conclusion' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:50:0: 'BookLean.LogicBench.u_48f44918e3c5_premises' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:54:0: 'BookLean.LogicBench.u_48f44918e3c5_conclusion' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:58:0: 'BookLean.LogicBench.u_e68e1830dda9_premises' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:62:0: 'BookLean.LogicBench.u_e68e1830dda9_conclusion' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:66:0: 'BookLean.LogicBench.u_10c8fc37cef7_premises' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:70:0: 'BookLean.LogicBench.u_10c8fc37cef7_conclusion' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:73:0: 'BookLean.LogicBench.u_d32e3a63bfa0_premises' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:76:0: 'BookLean.LogicBench.u_d32e3a63bfa0_conclusion' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:80:0: 'BookLean.LogicBench.u_65251961a174_premises' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:84:0: 'BookLean.LogicBench.u_65251961a174_conclusion' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:88:0: 'BookLean.LogicBench.u_e4afb8513e9d_premises' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:92:0: 'BookLean.LogicBench.u_e4afb8513e9d_conclusion' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:96:0: 'BookLean.LogicBench.u_eeba8583dd4f_premises' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:100:0: 'BookLean.LogicBench.u_eeba8583dd4f_conclusion' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:104:0: 'BookLean.LogicBench.u_f5e59f7307f0_premises' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:108:0: 'BookLean.LogicBench.u_f5e59f7307f0_conclusion' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:112:0: 'BookLean.LogicBench.u_43cebc514868_premises' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:115:0: 'BookLean.LogicBench.u_43cebc514868_conclusion' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:119:0: 'BookLean.LogicBench.u_164e846a6606_premises' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:122:0: 'BookLean.LogicBench.u_164e846a6606_conclusion' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:126:0: 'BookLean.LogicBench.u_a23f706e6546_premises' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:129:0: 'BookLean.LogicBench.u_a23f706e6546_conclusion' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:133:0: 'BookLean.LogicBench.u_0ec25047c34c_premises' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:136:0: 'BookLean.LogicBench.u_0ec25047c34c_conclusion' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:140:0: 'BookLean.LogicBench.u_b797b2b5bdf6_premises' does not depend on any axioms
+info: BookLean/Metrics/LogicBench.lean:143:0: 'BookLean.LogicBench.u_b797b2b5bdf6_conclusion' does not depend on any axioms
+ℹ [10/12] Built BookLean.Metrics.BenignControls (2.1s)
+info: BookLean/Metrics/BenignControls.lean:6:0: 'BookLean.Benign.u_0fdf5eb2998f_premises' does not depend on any axioms
+info: BookLean/Metrics/BenignControls.lean:9:0: 'BookLean.Benign.u_0fdf5eb2998f_conclusion' does not depend on any axioms
+info: BookLean/Metrics/BenignControls.lean:13:0: 'BookLean.Benign.u_380832457e80_premises' does not depend on any axioms
+info: BookLean/Metrics/BenignControls.lean:16:0: 'BookLean.Benign.u_380832457e80_conclusion' does not depend on any axioms
+info: BookLean/Metrics/BenignControls.lean:20:0: 'BookLean.Benign.u_716c731faa29_premises' does not depend on any axioms
+info: BookLean/Metrics/BenignControls.lean:23:0: 'BookLean.Benign.u_716c731faa29_conclusion' does not depend on any axioms
+info: BookLean/Metrics/BenignControls.lean:27:0: 'BookLean.Benign.u_aa5b7fcd01c9_premises' does not depend on any axioms
+info: BookLean/Metrics/BenignControls.lean:30:0: 'BookLean.Benign.u_aa5b7fcd01c9_conclusion' does not depend on any axioms
+info: BookLean/Metrics/BenignControls.lean:34:0: 'BookLean.Benign.u_e5bb5456932e_premises' does not depend on any axioms
+info: BookLean/Metrics/BenignControls.lean:37:0: 'BookLean.Benign.u_e5bb5456932e_conclusion' does not depend on any axioms
+info: BookLean/Metrics/BenignControls.lean:41:0: 'BookLean.Benign.u_d025f74eaa21_premises' does not depend on any axioms
+info: BookLean/Metrics/BenignControls.lean:44:0: 'BookLean.Benign.u_d025f74eaa21_conclusion' does not depend on any axioms
+info: BookLean/Metrics/BenignControls.lean:48:0: 'BookLean.Benign.u_ee435c887974_premises' does not depend on any axioms
+info: BookLean/Metrics/BenignControls.lean:51:0: 'BookLean.Benign.u_ee435c887974_conclusion' does not depend on any axioms
+info: BookLean/Metrics/BenignControls.lean:55:0: 'BookLean.Benign.u_91226caf6624_premises' does not depend on any axioms
+info: BookLean/Metrics/BenignControls.lean:58:0: 'BookLean.Benign.u_91226caf6624_conclusion' does not depend on any axioms
+info: BookLean/Metrics/BenignControls.lean:62:0: 'BookLean.Benign.u_a06d4a234630_premises' does not depend on any axioms
+info: BookLean/Metrics/BenignControls.lean:65:0: 'BookLean.Benign.u_a06d4a234630_conclusion' does not depend on any axioms
+info: BookLean/Metrics/BenignControls.lean:69:0: 'BookLean.Benign.u_3628f3291119_premises' does not depend on any axioms
+info: BookLean/Metrics/BenignControls.lean:72:0: 'BookLean.Benign.u_3628f3291119_conclusion' does not depend on any axioms
+✔ [11/12] Built BookLean (1.7s)
+Build completed successfully (12 jobs).

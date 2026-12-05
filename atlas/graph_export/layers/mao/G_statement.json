@@ -1,0 +1,1369 @@
+{
+  "BookLeanCertificates.q_0153b38ff221a330": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_06fca41cfc6f085e": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_09d954bf55cc41a3": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not",
+      "True"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not",
+      "True"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_0d62b7c6d976ae56": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_13a53f2aae43d2de": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_16092358dc03c83a": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_16239926b14ea18e": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_29c10904f694fc31": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_2be960128ce7a5bc": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not",
+      "True"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not",
+      "True"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_300c7755481cb7b7": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_36b438d117256062": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_372f216a42478e61": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not",
+      "True"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not",
+      "True"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_37589b0f566d3939": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_486615dbc8b3e22c": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_49f88e61ac599583": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_4a0e5ce64e9527cb": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_4ba69395ecaebdb0": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_4cc76ba218fa192b": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_4d1efceec9690ca7": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_4db18342ed307715": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_5183ec898adc50d2": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_535086e27039403c": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_633ec2fb474e9677": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_6e9a66554c661ac9": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_7026152826309b76": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not",
+      "True"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not",
+      "True"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_723a900f82b0153b": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_72cc0c5701489c1b": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not",
+      "True"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not",
+      "True"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_7748921f6c0ffb70": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_78e1d65b37013b2f": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_7ca18d25748c6293": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_8b8ec7f256622be3": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_8d9b9d09fd9205ac": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not",
+      "True"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not",
+      "True"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_91a3f86e7b84e7af": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_93796fed3aa69fef": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_959509453696dfe3": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_9b9be7e63dab84fd": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_a8ce2b5d31f0cb54": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_b2058f3a2cd9db88": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_b222f0f7d52e617f": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_b741b8e999295099": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_bff73751a6b89b20": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_c5b7c9b2aa554697": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_c761f2f3b51fe141": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_cba0d70cdc7c12e4": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_ce0d78bac057f860": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_d2a065f0ae14df0b": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_d2c58bc19cdeed12": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_d45f270ae3abd2b1": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_d9c683d7cc7225b8": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_df2c1084ea0f8242": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_e5e08916e41f4721": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not",
+      "True"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not",
+      "True"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_ee721662503cd668": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not",
+      "True"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not",
+      "True"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_f2f3d7f834aaf536": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_f32131aa497454c8": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not",
+      "True"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Not",
+      "True"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_f3269d1a9a8f8411": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "transitive": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Iff",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Mao.Process": {
+    "direct": [],
+    "transitive": [],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Mao.Process._sizeOf_1": {
+    "direct": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "Nat",
+      "SizeOf"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "Nat",
+      "SizeOf"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Mao.Process._sizeOf_inst": {
+    "direct": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "SizeOf"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "SizeOf"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Mao.Process.casesOn": {
+    "direct": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "BookLean.Atlas.Models.Mao.Process.mk",
+      "Eq"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "BookLean.Atlas.Models.Mao.Process.mk",
+      "Eq"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Mao.Process.ctorIdx": {
+    "direct": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "Nat"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "Nat"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Mao.Process.fundamental": {
+    "direct": [
+      "BookLean.Atlas.Models.Mao.Process"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Mao.Process"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Mao.Process.mk": {
+    "direct": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "Eq"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "Eq"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Mao.Process.mk._flat_ctor": {
+    "direct": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "Eq"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "Eq"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Mao.Process.mk.inj": {
+    "direct": [
+      "And",
+      "BookLean.Atlas.Models.Mao.Process",
+      "BookLean.Atlas.Models.Mao.Process.mk",
+      "Eq"
+    ],
+    "transitive": [
+      "And",
+      "BookLean.Atlas.Models.Mao.Process",
+      "BookLean.Atlas.Models.Mao.Process.mk",
+      "Eq"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Mao.Process.mk.injEq": {
+    "direct": [
+      "And",
+      "BookLean.Atlas.Models.Mao.Process",
+      "BookLean.Atlas.Models.Mao.Process.mk",
+      "Eq"
+    ],
+    "transitive": [
+      "And",
+      "BookLean.Atlas.Models.Mao.Process",
+      "BookLean.Atlas.Models.Mao.Process.mk",
+      "Eq"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  "BookLean.Atlas.Models.Mao.Process.mk.noConfusion": {
+    "direct": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "BookLean.Atlas.Models.Mao.Process.mk",
+      "Eq",
+      "HEq"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "BookLean.Atlas.Models.Mao.Process.mk",
+      "Eq",
+      "HEq"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Mao.Process.mk.sizeOf_spec": {
+    "direct": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "BookLean.Atlas.Models.Mao.Process._sizeOf_inst",
+      "BookLean.Atlas.Models.Mao.Process.mk",
+      "Eq",
+      "Nat",
+      "OfNat.ofNat",
+      "SizeOf",
+      "SizeOf.sizeOf",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "BookLean.Atlas.Models.Mao.Process._sizeOf_inst",
+      "BookLean.Atlas.Models.Mao.Process.mk",
+      "Eq",
+      "Nat",
+      "OfNat",
+      "OfNat.ofNat",
+      "SizeOf",
+      "SizeOf.sizeOf",
+      "instOfNatNat"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Mao.Process.noConfusion": {
+    "direct": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "BookLean.Atlas.Models.Mao.Process.noConfusionType",
+      "Eq",
+      "HEq"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "BookLean.Atlas.Models.Mao.Process.noConfusionType",
+      "Eq",
+      "HEq"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Mao.Process.noConfusionType": {
+    "direct": [
+      "BookLean.Atlas.Models.Mao.Process"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Mao.Process"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Mao.Process.present": {
+    "direct": [
+      "BookLean.Atlas.Models.Mao.Process"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Mao.Process"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Mao.Process.primary": {
+    "direct": [
+      "BookLean.Atlas.Models.Mao.Process"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Mao.Process"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Mao.Process.primaryPresent": {
+    "direct": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "BookLean.Atlas.Models.Mao.Process.present",
+      "BookLean.Atlas.Models.Mao.Process.primary"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "BookLean.Atlas.Models.Mao.Process.present",
+      "BookLean.Atlas.Models.Mao.Process.primary"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Mao.Process.rec": {
+    "direct": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "BookLean.Atlas.Models.Mao.Process.mk",
+      "Eq"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "BookLean.Atlas.Models.Mao.Process.mk",
+      "Eq"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Mao.Process.recOn": {
+    "direct": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "BookLean.Atlas.Models.Mao.Process.mk",
+      "Eq"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "BookLean.Atlas.Models.Mao.Process.mk",
+      "Eq"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Mao.Process.uniquePrimary": {
+    "direct": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "BookLean.Atlas.Models.Mao.Process.primary",
+      "Eq"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Mao.Process",
+      "BookLean.Atlas.Models.Mao.Process.primary",
+      "Eq"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Mao.practiceAndReturn": {
+    "direct": [],
+    "transitive": [],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Mao.twoStageFeedback": {
+    "direct": [
+      "BookLean.Atlas.Models.Mao.practiceAndReturn"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Mao.practiceAndReturn"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Mao.uniqueAtStageAllowsSwitch": {
+    "direct": [
+      "And",
+      "BookLean.Atlas.Models.Mao.Process",
+      "BookLean.Atlas.Models.Mao.Process.fundamental",
+      "BookLean.Atlas.Models.Mao.Process.present",
+      "BookLean.Atlas.Models.Mao.Process.primary",
+      "Bool",
+      "Bool.false",
+      "Bool.true",
+      "Exists",
+      "Unit",
+      "Unit.unit"
+    ],
+    "transitive": [
+      "And",
+      "BookLean.Atlas.Models.Mao.Process",
+      "BookLean.Atlas.Models.Mao.Process.fundamental",
+      "BookLean.Atlas.Models.Mao.Process.present",
+      "BookLean.Atlas.Models.Mao.Process.primary",
+      "Bool",
+      "Bool.false",
+      "Bool.true",
+      "Exists",
+      "Unit",
+      "Unit.unit"
+    ],
+    "axioms": []
+  }
+}

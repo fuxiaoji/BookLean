@@ -1,0 +1,3366 @@
+{
+  "nodes": {
+    "MICRO.1_2.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.1_2.01",
+      "claim_type": "definition",
+      "concepts": [
+        "aggregation"
+      ],
+      "conclusion": "微观分析通常研究个体、企业与产业；宏观关注整体经济。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "给定术语的模型定义",
+      "paraphrase": "微观分析通常研究个体、企业与产业；宏观关注整体经济。",
+      "quantifiers": [],
+      "scope": "分析层次",
+      "source_id": "MICRO.OS.1-2-microeconomics-and-macroeconomics",
+      "source_span": "§1.2 Microeconomics and Macroeconomics",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "1 Welcome to Economics!"
+    },
+    "MICRO.2_1.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.2_1.01",
+      "claim_type": "definition",
+      "concepts": [
+        "budget",
+        "opportunity"
+      ],
+      "conclusion": "可负担的组合总支出不超过预算。全额支出的边界斜率由相对价格决定。",
+      "dependencies": [],
+      "explicit_premises": [
+        "总预算受限"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "给定术语的模型定义",
+      "paraphrase": "可负担的组合总支出不超过预算。全额支出的边界斜率由相对价格决定。",
+      "quantifiers": [],
+      "scope": "两种商品、固定正价格与支出上限",
+      "source_id": "MICRO.OS.2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+      "source_span": "§2.1，Alphonso 预算约束与图2.2",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "2 Choice in a World of Scarcity"
+    },
+    "MICRO.2_1.02": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.2_1.02",
+      "claim_type": "definition",
+      "concepts": [
+        "opportunity",
+        "budget"
+      ],
+      "conclusion": "机会成本是放弃的最有价值备选方案；在固定预算的两种商品例中，可以另一商品单位表达转换。",
+      "dependencies": [
+        "MICRO.2_1.01"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "给定术语的模型定义",
+      "paraphrase": "机会成本是放弃的最有价值备选方案；在固定预算的两种商品例中，可以另一商品单位表达转换。",
+      "quantifiers": [],
+      "scope": "约束下将资源从一个用途移给另一个用途",
+      "source_id": "MICRO.OS.2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+      "source_span": "§2.1，The Concept of Opportunity Cost",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "2 Choice in a World of Scarcity"
+    },
+    "MICRO.2_2.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.2_2.01",
+      "claim_type": "definition",
+      "concepts": [
+        "efficiency",
+        "technology"
+      ],
+      "conclusion": "生产可能性边界上的点具有生产效率；选择一个社会偏好的边界点另涉及配置效率。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "给定术语的模型定义",
+      "paraphrase": "生产可能性边界上的点具有生产效率；选择一个社会偏好的边界点另涉及配置效率。",
+      "quantifiers": [],
+      "scope": "给定资源和技术的生产集合",
+      "source_id": "MICRO.OS.2-2-the-production-possibilities-frontier-and-social-choices",
+      "source_span": "§2.2，Productive Efficiency and Allocative Efficiency",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "2 Choice in a World of Scarcity"
+    },
+    "MICRO.3_1.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.3_1.01",
+      "claim_type": "tendency",
+      "concepts": [
+        "demand",
+        "price"
+      ],
+      "conclusion": "其他相关因素不变时，多数商品价格提高会降低需求量。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "只覆盖所述条件下的教材模型；经验效果需单独识别"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "经验上常见的方向",
+      "paraphrase": "其他相关因素不变时，多数商品价格提高会降低需求量。",
+      "quantifiers": [],
+      "scope": "同一需求曲线；通常成立",
+      "source_id": "MICRO.OS.3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+      "source_span": "§3.1, Demand for Goods and Services〔HTML #fs-idp162371840〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "3 Demand and Supply"
+    },
+    "MICRO.3_1.02": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.3_1.02",
+      "claim_type": "tendency",
+      "concepts": [
+        "supply",
+        "price"
+      ],
+      "conclusion": "其他相关因素不变时，较高售价通常伴随较高供给量。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "只覆盖所述条件下的教材模型；经验效果需单独识别"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "经验上常见的方向",
+      "paraphrase": "其他相关因素不变时，较高售价通常伴随较高供给量。",
+      "quantifiers": [],
+      "scope": "同一供给曲线；通常成立",
+      "source_id": "MICRO.OS.3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+      "source_span": "§3.1, Supply of Goods and Services〔HTML #fs-idp102318432〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "3 Demand and Supply"
+    },
+    "MICRO.3_1.03": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.3_1.03",
+      "claim_type": "definition",
+      "concepts": [
+        "equilibrium",
+        "demand",
+        "supply"
+      ],
+      "conclusion": "局部市场的均衡价格是供给量和需求量相等的价格，其对应数量为均衡数量。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "给定术语的模型定义",
+      "paraphrase": "局部市场的均衡价格是供给量和需求量相等的价格，其对应数量为均衡数量。",
+      "quantifiers": [
+        "每个出清的价格；结论不预设交点唯一"
+      ],
+      "scope": "单市场且有交点",
+      "source_id": "MICRO.OS.3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+      "source_span": "§3.1，Equilibrium—Where Demand and Supply Intersect",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "3 Demand and Supply"
+    },
+    "MICRO.3_2.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.3_2.01",
+      "claim_type": "definition",
+      "concepts": [
+        "demand",
+        "supply",
+        "price"
+      ],
+      "conclusion": "改变同一曲线中标示的价格产生沿曲线的数量变化；收入等其他决定因素变化可使整条曲线移动。",
+      "dependencies": [
+        "MICRO.3_1.01",
+        "MICRO.3_1.02"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "给定术语的模型定义",
+      "paraphrase": "改变同一曲线中标示的价格产生沿曲线的数量变化；收入等其他决定因素变化可使整条曲线移动。",
+      "quantifiers": [],
+      "scope": "单一市场比较静态",
+      "source_id": "MICRO.OS.3-2-shifts-in-demand-and-supply-for-goods-and-services",
+      "source_span": "§3.2, The Ceteris Paribus Assumption〔HTML #fs-idm144923824〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "3 Demand and Supply"
+    },
+    "MICRO.3_4.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.3_4.01",
+      "claim_type": "conditional",
+      "concepts": [
+        "equilibrium",
+        "demand",
+        "supply",
+        "price"
+      ],
+      "conclusion": "有效价格上限低于出清价格时，在教材需求向下与供给向上的模型中，需求量大于供给量。",
+      "dependencies": [
+        "MICRO.3_1.03"
+      ],
+      "explicit_premises": [
+        "需求量随价格下降不减，供给量随价格下降不增",
+        "至少一个变化为严格变化"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "带适用前提的结论",
+      "paraphrase": "有效价格上限低于出清价格时，在教材需求向下与供给向上的模型中，需求量大于供给量。",
+      "quantifiers": [],
+      "scope": "静态竞争市场、斜率和价格管制具约束力",
+      "source_id": "MICRO.OS.3-4-price-ceilings-and-price-floors",
+      "source_span": "§3.4，Price Ceilings、图3.21〔HTML #fs-idm61612032〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "3 Demand and Supply"
+    },
+    "MICRO.3_4.02": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.3_4.02",
+      "claim_type": "conditional",
+      "concepts": [
+        "equilibrium",
+        "demand",
+        "supply",
+        "price"
+      ],
+      "conclusion": "价格下限高于未管制均衡价格时，典型向上供给和向下需求的市场出现供给过剩。",
+      "dependencies": [
+        "MICRO.3_1.03"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "带适用前提的结论",
+      "paraphrase": "价格下限高于未管制均衡价格时，典型向上供给和向下需求的市场出现供给过剩。",
+      "quantifiers": [],
+      "scope": "有效价格下限和单调曲线",
+      "source_id": "MICRO.OS.3-4-price-ceilings-and-price-floors",
+      "source_span": "§3.4，Price Floors、图3.22〔HTML #fs-idm54900352〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "3 Demand and Supply"
+    },
+    "MICRO.3_5.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.3_5.01",
+      "claim_type": "identity",
+      "concepts": [
+        "surplus",
+        "efficiency",
+        "equilibrium"
+      ],
+      "conclusion": "教材的交易框架把消费者剩余与生产者剩余之和称为社会剩余。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "若计算外部效果，需要另外加减外部收益或成本"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [
+            "若计算外部效果，需要另外加减外部收益或成本"
+          ],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "代数恒等式",
+      "paraphrase": "教材的交易框架把消费者剩余与生产者剩余之和称为社会剩余。",
+      "quantifiers": [],
+      "scope": "私人成本反映相关社会成本的局部市场模型",
+      "source_id": "MICRO.OS.3-5-demand-supply-and-efficiency",
+      "source_span": "§3.5，Consumer and Producer Surplus、图3.23〔HTML #fs-idm16695504〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "3 Demand and Supply"
+    },
+    "MICRO.4_1.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.4_1.01",
+      "claim_type": "definition",
+      "concepts": [
+        "labor",
+        "supply",
+        "demand"
+      ],
+      "conclusion": "劳动市场中家庭主要供给劳动，企业需求劳动。劳动量可以按人数也可按时长；价格单位须对应。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "给定术语的模型定义",
+      "paraphrase": "劳动市场中家庭主要供给劳动，企业需求劳动。劳动量可以按人数也可按时长；价格单位须对应。",
+      "quantifiers": [],
+      "scope": "工资和劳动数量的口径",
+      "source_id": "MICRO.OS.4-1-demand-and-supply-at-work-in-labor-markets",
+      "source_span": "§4.1 Demand and Supply at Work in Labor Markets",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "4 Labor and Financial Markets"
+    },
+    "MICRO.5_1.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.5_1.01",
+      "claim_type": "universal",
+      "concepts": [
+        "demand",
+        "elasticity",
+        "price"
+      ],
+      "conclusion": "教材解释符号时写出需求价格弹性始终为负。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        },
+        {
+          "assumptions": [
+            "两价格不同且分母有效"
+          ],
+          "description": "把“always”读成包含水平和垂直极端的普遍量词。",
+          "id": "literal",
+          "omissions": [
+            "方向以百分比差值符号编码"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "指定模型中的全称陈述",
+      "paraphrase": "教材解释符号时写出需求价格弹性始终为负。",
+      "quantifiers": [],
+      "quote": "price elasticity of demand is always a negative number",
+      "scope": "本节向下需求说明；对全称字面和局部模型分别核查",
+      "source_id": "MICRO.OS.5-1-price-elasticity-of-demand-and-price-elasticity-of-supply",
+      "source_span": "§5.1，分类定义表之前〔HTML #fs-idp21961264〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "5 Elasticity"
+    },
+    "MICRO.5_1.02": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.5_1.02",
+      "claim_type": "identity",
+      "concepts": [
+        "elasticity",
+        "price",
+        "demand",
+        "supply"
+      ],
+      "conclusion": "用两个观测点的中点作为百分比变化的基数，互换起点和终点不会改变弹性数值。",
+      "dependencies": [],
+      "explicit_premises": [
+        "分子和分母的差值交换符号"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "代数恒等式",
+      "paraphrase": "用两个观测点的中点作为百分比变化的基数，互换起点和终点不会改变弹性数值。",
+      "quantifiers": [],
+      "scope": "对应中点分母非零、价格发生变化",
+      "source_id": "MICRO.OS.5-1-price-elasticity-of-demand-and-price-elasticity-of-supply",
+      "source_span": "§5.1，The Midpoint Method〔HTML #fs-idm24209232〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "5 Elasticity"
+    },
+    "MICRO.5_2.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.5_2.01",
+      "claim_type": "existential",
+      "concepts": [
+        "demand",
+        "elasticity",
+        "price"
+      ],
+      "conclusion": "需求量在不同价格下固定时，教材定义该垂直需求曲线的价格弹性为零。",
+      "dependencies": [
+        "MICRO.5_1.02"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "模型中存在见证",
+      "paraphrase": "需求量在不同价格下固定时，教材定义该垂直需求曲线的价格弹性为零。",
+      "quantifiers": [],
+      "scope": "价格变化非零的完全无弹性需求",
+      "source_id": "MICRO.OS.5-2-polar-cases-of-elasticity-and-constant-elasticity",
+      "source_span": "§5.2，极端弹性开头及图5.5",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "5 Elasticity"
+    },
+    "MICRO.5_2.02": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.5_2.02",
+      "claim_type": "conditional",
+      "concepts": [
+        "elasticity",
+        "price",
+        "demand",
+        "supply"
+      ],
+      "conclusion": "教材区分单位弹性的需求曲线和穿过原点的单位弹性线性供给。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "带适用前提的结论",
+      "paraphrase": "教材区分单位弹性的需求曲线和穿过原点的单位弹性线性供给。",
+      "quantifiers": [],
+      "scope": "指定连续曲线或由中点百分比作比较",
+      "source_id": "MICRO.OS.5-2-polar-cases-of-elasticity-and-constant-elasticity",
+      "source_span": "§5.2，Constant Unitary Elasticity、图5.6–5.7〔HTML #fs-idp42680448〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "5 Elasticity"
+    },
+    "MICRO.5_4.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.5_4.01",
+      "claim_type": "definition",
+      "concepts": [
+        "elasticity",
+        "demand",
+        "income"
+      ],
+      "conclusion": "收入弹性以收入的相对变化为分母、需求量的相对变化为分子。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "给定术语的模型定义",
+      "paraphrase": "收入弹性以收入的相对变化为分母、需求量的相对变化为分子。",
+      "quantifiers": [],
+      "scope": "其他决定条件固定、基数和收入变化非零",
+      "source_id": "MICRO.OS.5-4-elasticity-in-areas-other-than-price",
+      "source_span": "§5.4，Income Elasticity of Demand",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "5 Elasticity"
+    },
+    "MICRO.6_1.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.6_1.01",
+      "claim_type": "definition",
+      "concepts": [
+        "utility",
+        "preference",
+        "budget"
+      ],
+      "conclusion": "教材以效用值表示同一个人的选择满意度，提醒不能直接用不同个人的效用单位比较。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "给定术语的模型定义",
+      "paraphrase": "教材以效用值表示同一个人的选择满意度，提醒不能直接用不同个人的效用单位比较。",
+      "quantifiers": [],
+      "scope": "个人内比较和效用表示",
+      "source_id": "MICRO.OS.6-1-consumption-choices",
+      "source_span": "§6.1，Total Utility and Diminishing Marginal Utility〔HTML #fs-idp3152848〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "6 Consumer Choices"
+    },
+    "MICRO.6_1.02": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.6_1.02",
+      "claim_type": "conditional",
+      "concepts": [
+        "utility",
+        "choice"
+      ],
+      "conclusion": "在该商品效用递减例中，每增加一单位得到的新增效用下降。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "带适用前提的结论",
+      "paraphrase": "在该商品效用递减例中，每增加一单位得到的新增效用下降。",
+      "quantifiers": [],
+      "scope": "个人、其他消费量不变、指定递减效用表",
+      "source_id": "MICRO.OS.6-1-consumption-choices",
+      "source_span": "§6.1，José 效用表及边际效用递减段〔HTML #fs-idm111185456〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "6 Consumer Choices"
+    },
+    "MICRO.6_1.03": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.6_1.03",
+      "claim_type": "conditional",
+      "concepts": [
+        "utility",
+        "choice",
+        "budget"
+      ],
+      "conclusion": "该段把效用最优点表述为两商品边际效用之比等于价格之比。José 例含离散交换，碰巧在其最优点满足边际比等式。",
+      "dependencies": [
+        "MICRO.2_1.01",
+        "MICRO.6_1.01",
+        "MICRO.6_1.02"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "连续一阶必要条件依赖可微、内点与预算活动；离散最优以所有可行交换无改进表达"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [
+            "连续一阶必要条件依赖可微、内点与预算活动；离散最优以所有可行交换无改进表达"
+          ],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        },
+        {
+          "assumptions": [
+            "正价格与整数单位",
+            "单个消费者在有限预算内效用最大"
+          ],
+          "description": "把教材等式当作任意可负担离散选择的必要条件。",
+          "id": "literal",
+          "omissions": [
+            "不引入未定义的无限小交易"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "带适用前提的结论",
+      "paraphrase": "该段把效用最优点表述为两商品边际效用之比等于价格之比。José 例含离散交换，碰巧在其最优点满足边际比等式。",
+      "quantifiers": [],
+      "scope": "两个正价格商品；按连续内点、角点和离散情形分开解读",
+      "source_id": "MICRO.OS.6-1-consumption-choices",
+      "source_span": "§6.1，Finding the Utility-Maximizing Choice，表6.4、一般规则〔HTML #fs-idp25912608〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "6 Consumer Choices"
+    },
+    "MICRO.6_1.04": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.6_1.04",
+      "claim_type": "definition",
+      "concepts": [
+        "utility",
+        "preference",
+        "choice"
+      ],
+      "conclusion": "比较备选方案的偏好排序是这一选择论证的关键，数值只是说明方式。",
+      "dependencies": [
+        "MICRO.6_1.01"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "给定术语的模型定义",
+      "paraphrase": "比较备选方案的偏好排序是这一选择论证的关键，数值只是说明方式。",
+      "quantifiers": [],
+      "scope": "可比较的备选方案；固定个人",
+      "source_id": "MICRO.OS.6-1-consumption-choices",
+      "source_span": "§6.1，Measuring Utility with Numbers〔HTML #fs-idp3152848〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "6 Consumer Choices"
+    },
+    "MICRO.6_2.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.6_2.01",
+      "claim_type": "conditional",
+      "concepts": [
+        "income",
+        "demand",
+        "preference"
+      ],
+      "conclusion": "收入上升而较少消费的商品按教材定义为低档品；是否低档取决于消费者及区间。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "带适用前提的结论",
+      "paraphrase": "收入上升而较少消费的商品按教材定义为低档品；是否低档取决于消费者及区间。",
+      "quantifiers": [],
+      "scope": "固定价格与偏好、收入变化区间",
+      "source_id": "MICRO.OS.6-2-how-changes-in-income-and-prices-affect-consumption-choices",
+      "source_span": "§6.2，How Changes in Income Affect Consumer Choices〔HTML #fs-idp24498848〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "6 Consumer Choices"
+    },
+    "MICRO.6_2.02": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.6_2.02",
+      "claim_type": "conditional",
+      "concepts": [
+        "income",
+        "demand",
+        "price",
+        "utility"
+      ],
+      "conclusion": "价格变化带来相对价格即替代机制，也改变购买力；对低档品这两种方向可对抗。",
+      "dependencies": [
+        "MICRO.3_2.01",
+        "MICRO.6_2.01"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "带适用前提的结论",
+      "paraphrase": "价格变化带来相对价格即替代机制，也改变购买力；对低档品这两种方向可对抗。",
+      "quantifiers": [],
+      "scope": "固定偏好、相对价格与实际购买力区分",
+      "source_id": "MICRO.OS.6-2-how-changes-in-income-and-prices-affect-consumption-choices",
+      "source_span": "§6.2，Substitution and Income Effects〔HTML #fs-idp2339568〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "6 Consumer Choices"
+    },
+    "MICRO.6_3.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.6_3.01",
+      "claim_type": "empirical",
+      "concepts": [
+        "preference",
+        "choice"
+      ],
+      "conclusion": "从相同结果的不同心理框架出发，人们可能有不同决定；教材以损失敏感和心理核算为例。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "只覆盖所述条件下的教材模型；经验效果需单独识别"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "经验陈述",
+      "paraphrase": "从相同结果的不同心理框架出发，人们可能有不同决定；教材以损失敏感和心理核算为例。",
+      "quantifiers": [],
+      "scope": "情境、受试者和经验研究",
+      "source_id": "MICRO.OS.6-3-behavioral-economics-an-alternative-framework-for-consumer-choice",
+      "source_span": "§6.3，Behavioral Economics，损失和框架案例〔HTML #eip-31〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "6 Consumer Choices"
+    },
+    "MICRO.7_1.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.7_1.01",
+      "claim_type": "identity",
+      "concepts": [
+        "profit",
+        "opportunity",
+        "cost"
+      ],
+      "conclusion": "会计利润扣除显性成本；经济利润还扣除隐性机会成本。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "代数恒等式",
+      "paraphrase": "会计利润扣除显性成本；经济利润还扣除隐性机会成本。",
+      "quantifiers": [],
+      "scope": "同一企业、同期同一收益，且分别汇总显性隐性成本",
+      "source_id": "MICRO.OS.7-1-explicit-and-implicit-costs-and-accounting-and-economic-profit",
+      "source_span": "§7.1，会计利润与经济利润的定义〔HTML #fs-idm45004656〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "7 Production, Costs, and Industry Structure"
+    },
+    "MICRO.7_2.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.7_2.01",
+      "claim_type": "definition",
+      "concepts": [
+        "technology",
+        "cost",
+        "labor"
+      ],
+      "conclusion": "短期内某些投入固定，指定可变投入的增量对应其边际产量。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "给定术语的模型定义",
+      "paraphrase": "短期内某些投入固定，指定可变投入的增量对应其边际产量。",
+      "quantifiers": [],
+      "scope": "给定短期和固定资本",
+      "source_id": "MICRO.OS.7-2-production-in-the-short-run",
+      "source_span": "§7.2，Fixed and Variable Inputs〔HTML #eip-687〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "7 Production, Costs, and Industry Structure"
+    },
+    "MICRO.7_3.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.7_3.01",
+      "claim_type": "definition",
+      "concepts": [
+        "cost",
+        "marginal"
+      ],
+      "conclusion": "相邻产量之间的边际成本等于总成本增量与产量增量之比。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "给定术语的模型定义",
+      "paraphrase": "相邻产量之间的边际成本等于总成本增量与产量增量之比。",
+      "quantifiers": [],
+      "scope": "总成本量纲与产量正增量",
+      "source_id": "MICRO.OS.7-3-costs-in-the-short-run",
+      "source_span": "§7.3，平均成本、边际成本定义和组件表〔HTML #eip-343〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "7 Production, Costs, and Industry Structure"
+    },
+    "MICRO.7_3.02": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.7_3.02",
+      "claim_type": "universal",
+      "concepts": [
+        "cost",
+        "marginal"
+      ],
+      "conclusion": "该段写道首个单位边际成本总是等于总成本。",
+      "dependencies": [
+        "MICRO.7_3.01"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "若取字面恒等式，需总成本 C(0)=0；表没有列出 C(0)"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [
+            "若取字面恒等式，需总成本 C(0)=0；表没有列出 C(0)"
+          ],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        },
+        {
+          "assumptions": [
+            "首个单位是从产量0到1"
+          ],
+          "description": "把“always”扩展到正固定成本的所有企业。",
+          "id": "literal",
+          "omissions": [
+            "有限整数成本表不表达跨期沉没性"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "指定模型中的全称陈述",
+      "paraphrase": "该段写道首个单位边际成本总是等于总成本。",
+      "quantifiers": [],
+      "quote": "the marginal cost of the first unit of output is always the same as total cost",
+      "scope": "首单位离散增量、总成本从零产量延伸比较；对字面与表的特例分别核查",
+      "source_id": "MICRO.OS.7-3-costs-in-the-short-run",
+      "source_span": "§7.3，widgets 成本表后的首件成本陈述〔HTML #eip-270〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "7 Production, Costs, and Industry Structure"
+    },
+    "MICRO.7_3.03": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.7_3.03",
+      "claim_type": "identity",
+      "concepts": [
+        "cost",
+        "marginal"
+      ],
+      "conclusion": "短期总成本等于固定成本与可变成本之和。固定成本不会因产量为零而必然消失。",
+      "dependencies": [
+        "MICRO.7_2.01"
+      ],
+      "explicit_premises": [
+        "固定成本独立于产量",
+        "零产量可变成本取0"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "代数恒等式",
+      "paraphrase": "短期总成本等于固定成本与可变成本之和。固定成本不会因产量为零而必然消失。",
+      "quantifiers": [],
+      "scope": "短期固定投入和给定成本口径",
+      "source_id": "MICRO.OS.7-3-costs-in-the-short-run",
+      "source_span": "§7.3，Fixed and Variable Costs 与 The Clip Joint 表〔HTML #fs-idm30866864〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "7 Production, Costs, and Industry Structure"
+    },
+    "MICRO.7_3.04": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.7_3.04",
+      "claim_type": "identity",
+      "concepts": [
+        "cost",
+        "marginal"
+      ],
+      "conclusion": "正产量下平均总成本等于平均固定成本加平均可变成本。总量恒等式需除以同样正产量。",
+      "dependencies": [
+        "MICRO.7_3.03"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "代数恒等式",
+      "paraphrase": "正产量下平均总成本等于平均固定成本加平均可变成本。总量恒等式需除以同样正产量。",
+      "quantifiers": [],
+      "scope": "同一产量 q>0",
+      "source_id": "MICRO.OS.7-3-costs-in-the-short-run",
+      "source_span": "§7.3，Average Total Cost 与 Average Variable Cost〔HTML #fs-idm42454032〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "7 Production, Costs, and Industry Structure"
+    },
+    "MICRO.7_4.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.7_4.01",
+      "claim_type": "definition",
+      "concepts": [
+        "technology",
+        "cost",
+        "labor"
+      ],
+      "conclusion": "长期生产分析将所有生产要素置为可调整，企业可利用这一余地寻求更有效的投入组合。",
+      "dependencies": [
+        "MICRO.7_2.01"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "给定术语的模型定义",
+      "paraphrase": "长期生产分析将所有生产要素置为可调整，企业可利用这一余地寻求更有效的投入组合。",
+      "quantifiers": [],
+      "scope": "生产集合中的长期可调性",
+      "source_id": "MICRO.OS.7-4-production-in-the-long-run",
+      "source_span": "§7.4，长短期生产函数对照〔HTML #eip-552〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "7 Production, Costs, and Industry Structure"
+    },
+    "MICRO.7_key_concepts_and_summary.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.7_key_concepts_and_summary.01",
+      "claim_type": "universal",
+      "concepts": [
+        "technology",
+        "marginal",
+        "labor"
+      ],
+      "conclusion": "摘要以短期资本固定解释边际产量递减，并给出长期无此递减的表述。",
+      "dependencies": [
+        "MICRO.7_4.01"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "“diminishing returns”可能指固定要素机制或一般规模报酬；后者与§7.5的定义并非同一对象"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [
+            "“diminishing returns”可能指固定要素机制或一般规模报酬；后者与§7.5的定义并非同一对象"
+          ],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "指定模型中的全称陈述",
+      "paraphrase": "摘要以短期资本固定解释边际产量递减，并给出长期无此递减的表述。",
+      "quantifiers": [],
+      "scope": "短期固定要素效应与长期规模报酬必须分别定义",
+      "source_id": "MICRO.OS.7-key-concepts-and-summary",
+      "source_span": "第7章章末摘要，7.4 小标题下〔HTML #fs-id1170277144237〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "7 Production, Costs, and Industry Structure"
+    },
+    "MICRO.7_5.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.7_5.01",
+      "claim_type": "definition",
+      "concepts": [
+        "technology",
+        "cost",
+        "scale"
+      ],
+      "conclusion": "随产量扩大，长期平均成本下降称规模经济；上升称规模不经济。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "给定术语的模型定义",
+      "paraphrase": "随产量扩大，长期平均成本下降称规模经济；上升称规模不经济。",
+      "quantifiers": [],
+      "scope": "投入可调整后的最小平均成本；与单要素边际产量有别",
+      "source_id": "MICRO.OS.7-5-costs-in-the-long-run",
+      "source_span": "§7.5，Economies of Scale〔HTML #fs-idm25136992〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "7 Production, Costs, and Industry Structure"
+    },
+    "MICRO.8_1.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.8_1.01",
+      "claim_type": "definition",
+      "concepts": [
+        "competition",
+        "price"
+      ],
+      "conclusion": "完全竞争企业是价格接受者，企业规模相对市场很小。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "给定术语的模型定义",
+      "paraphrase": "完全竞争企业是价格接受者，企业规模相对市场很小。",
+      "quantifiers": [],
+      "scope": "同质产品、众多参与者、企业产量变化不改给定价格",
+      "source_id": "MICRO.OS.8-1-perfect-competition-and-why-it-matters",
+      "source_span": "§8.1 Perfect Competition and Why It Matters",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "8 Perfect Competition"
+    },
+    "MICRO.8_2.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.8_2.01",
+      "claim_type": "identity",
+      "concepts": [
+        "competition",
+        "price",
+        "profit",
+        "marginal"
+      ],
+      "conclusion": "在固定市场价格下，企业出售的每个新增单位带来的收入等于市场价格。",
+      "dependencies": [
+        "MICRO.8_1.01"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "代数恒等式",
+      "paraphrase": "在固定市场价格下，企业出售的每个新增单位带来的收入等于市场价格。",
+      "quantifiers": [],
+      "scope": "企业价格接受且出售数量增加",
+      "source_id": "MICRO.OS.8-2-how-perfectly-competitive-firms-make-output-decisions",
+      "source_span": "§8.2，边际收入和边际成本讨论〔HTML #ch08mod02_p10〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "8 Perfect Competition"
+    },
+    "MICRO.8_2.02": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.8_2.02",
+      "claim_type": "conditional",
+      "concepts": [
+        "competition",
+        "profit",
+        "marginal"
+      ],
+      "conclusion": "教材以边际收入和边际成本相等或邻近交点说明覆盆子农场最优产量。书中离散数据的70、80单位利润相同，80对应边际相等。",
+      "dependencies": [
+        "MICRO.8_2.01"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "若主张任意MR=MC点都是最优，需要排除下降侧交点或验证单峰性"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [
+            "若主张任意MR=MC点都是最优，需要排除下降侧交点或验证单峰性"
+          ],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "带适用前提的结论",
+      "paraphrase": "教材以边际收入和边际成本相等或邻近交点说明覆盆子农场最优产量。书中离散数据的70、80单位利润相同，80对应边际相等。",
+      "quantifiers": [],
+      "scope": "离散数据及上穿交点，保留停产选择和全局比较",
+      "source_id": "MICRO.OS.8-2-how-perfectly-competitive-firms-make-output-decisions",
+      "source_span": "§8.2，图8.3、表8.3及正文中MR=MC结论〔HTML #ch08mod02_p15〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "8 Perfect Competition"
+    },
+    "MICRO.8_2.03": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.8_2.03",
+      "claim_type": "conditional",
+      "concepts": [
+        "competition",
+        "profit",
+        "cost"
+      ],
+      "conclusion": "短期使用变量成本的覆盖能力判断继续营业。既已承担的固定成本不因短期停产消失。",
+      "dependencies": [
+        "MICRO.7_3.03",
+        "MICRO.8_2.01"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "带适用前提的结论",
+      "paraphrase": "短期使用变量成本的覆盖能力判断继续营业。既已承担的固定成本不因短期停产消失。",
+      "quantifiers": [],
+      "scope": "正产量与零产量共享固定成本；考察总收入和总可变成本",
+      "source_id": "MICRO.OS.8-2-how-perfectly-competitive-firms-make-output-decisions",
+      "source_span": "§8.2，The Shutdown Point",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "8 Perfect Competition"
+    },
+    "MICRO.8_3.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.8_3.01",
+      "claim_type": "conditional",
+      "concepts": [
+        "competition",
+        "profit",
+        "equilibrium"
+      ],
+      "conclusion": "可进入和退出的典型长期完全竞争模型中，正经济利润触发进入，长期均衡经济利润为零。",
+      "dependencies": [
+        "MICRO.7_1.01",
+        "MICRO.8_1.01"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "带适用前提的结论",
+      "paraphrase": "可进入和退出的典型长期完全竞争模型中，正经济利润触发进入，长期均衡经济利润为零。",
+      "quantifiers": [],
+      "scope": "企业有可比成本与自由进入退出；“经济利润”含机会成本",
+      "source_id": "MICRO.OS.8-3-entry-and-exit-decisions-in-the-long-run",
+      "source_span": "§8.3，long-run equilibrium 的进入退出叙述〔HTML #ch08mod03_p08〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "8 Perfect Competition"
+    },
+    "MICRO.8_4.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.8_4.01",
+      "claim_type": "conditional",
+      "concepts": [
+        "competition",
+        "efficiency",
+        "marginal",
+        "surplus",
+        "external"
+      ],
+      "conclusion": "给定教材基准条件，竞争的价格等于企业边际成本用作配置效率基准；原节明确把污染等因素排除。",
+      "dependencies": [
+        "MICRO.3_5.01",
+        "MICRO.8_2.01"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "带适用前提的结论",
+      "paraphrase": "给定教材基准条件，竞争的价格等于企业边际成本用作配置效率基准；原节明确把污染等因素排除。",
+      "quantifiers": [],
+      "scope": "无外部效果并使用边际愿付和边际社会成本的简化竞争模型",
+      "source_id": "MICRO.OS.8-4-efficiency-in-perfectly-competitive-markets",
+      "source_span": "§8.4，配置效率与外部问题的范围说明〔HTML #ch08mod04_p09〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "8 Perfect Competition"
+    },
+    "MICRO.9_1.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.9_1.01",
+      "claim_type": "definition",
+      "concepts": [
+        "monopoly",
+        "competition",
+        "scale"
+      ],
+      "conclusion": "进入壁垒使单一企业可以维持市场地位；规模经济是形成自然垄断的一种机制。",
+      "dependencies": [
+        "MICRO.7_5.01"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "给定术语的模型定义",
+      "paraphrase": "进入壁垒使单一企业可以维持市场地位；规模经济是形成自然垄断的一种机制。",
+      "quantifiers": [],
+      "scope": "给定市场边界与产业规模",
+      "source_id": "MICRO.OS.9-1-how-monopolies-form-barriers-to-entry",
+      "source_span": "§9.1 How Monopolies Form: Barriers to Entry",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "9 Monopoly"
+    },
+    "MICRO.9_2.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.9_2.01",
+      "claim_type": "conditional",
+      "concepts": [
+        "monopoly",
+        "competition",
+        "demand",
+        "price"
+      ],
+      "conclusion": "完全竞争个体接受水平的感知需求曲线，而单一供给者面对市场需求，典型情况下随产量改变价格。",
+      "dependencies": [
+        "MICRO.8_1.01"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "带适用前提的结论",
+      "paraphrase": "完全竞争个体接受水平的感知需求曲线，而单一供给者面对市场需求，典型情况下随产量改变价格。",
+      "quantifiers": [],
+      "scope": "单一定价与所定义相关市场；通常向下的市场需求",
+      "source_id": "MICRO.OS.9-2-how-a-profit-maximizing-monopoly-chooses-output-and-price",
+      "source_span": "§9.2，Demand Curves Perceived by a Perfectly Competitive Firm and by a Monopoly〔HTML #fs-idm34638752〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "9 Monopoly"
+    },
+    "MICRO.9_2.02": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.9_2.02",
+      "claim_type": "conditional",
+      "concepts": [
+        "monopoly",
+        "profit",
+        "price",
+        "marginal"
+      ],
+      "conclusion": "单一定价者必须考虑增售一单位会降低原有销量上的收入，因此其边际收入与价格可能不同。",
+      "dependencies": [
+        "MICRO.9_2.01"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "带适用前提的结论",
+      "paraphrase": "单一定价者必须考虑增售一单位会降低原有销量上的收入，因此其边际收入与价格可能不同。",
+      "quantifiers": [],
+      "scope": "降价适用于所有单位；非价格歧视的静态案例",
+      "source_id": "MICRO.OS.9-2-how-a-profit-maximizing-monopoly-chooses-output-and-price",
+      "source_span": "§9.2，HealthPill，图9.5及边际收益计算段〔HTML #fs-idp217228672〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "9 Monopoly"
+    },
+    "MICRO.10_2.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.10_2.01",
+      "claim_type": "existential",
+      "concepts": [
+        "game",
+        "preference",
+        "equilibrium"
+      ],
+      "conclusion": "两个玩家都选单方支配策略时，可达双方都较差但没有单方改进激励的结果。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "模型中存在见证",
+      "paraphrase": "两个玩家都选单方支配策略时，可达双方都较差但没有单方改进激励的结果。",
+      "quantifiers": [],
+      "scope": "二人一次博弈、指定收益序",
+      "source_id": "MICRO.OS.10-2-oligopoly",
+      "source_span": "§10.2，Prisoner’s Dilemma 与表10.2〔HTML #fs-idm65658480〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "10 Monopolistic Competition and Oligopoly"
+    },
+    "MICRO.11_3.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.11_3.01",
+      "claim_type": "conditional",
+      "concepts": [
+        "monopoly",
+        "cost",
+        "scale",
+        "efficiency"
+      ],
+      "conclusion": "自然垄断的定价选择可以有不同成本覆盖和产量效果，边际成本定价可能无法覆盖平均成本。",
+      "dependencies": [
+        "MICRO.7_5.01",
+        "MICRO.9_1.01"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "带适用前提的结论",
+      "paraphrase": "自然垄断的定价选择可以有不同成本覆盖和产量效果，边际成本定价可能无法覆盖平均成本。",
+      "quantifiers": [],
+      "scope": "自然垄断、给定需求和成本曲线",
+      "source_id": "MICRO.OS.11-3-regulating-natural-monopolies",
+      "source_span": "§11.3 Regulating Natural Monopolies",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "11 Monopoly and Antitrust Policy"
+    },
+    "MICRO.12_1.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.12_1.01",
+      "claim_type": "identity",
+      "concepts": [
+        "efficiency",
+        "marginal",
+        "cost",
+        "external"
+      ],
+      "conclusion": "有污染时，社会成本还包括私人生产者未支付的外部成本；边际社会成本可高于边际私人成本。",
+      "dependencies": [
+        "MICRO.8_4.01"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "代数恒等式",
+      "paraphrase": "有污染时，社会成本还包括私人生产者未支付的外部成本；边际社会成本可高于边际私人成本。",
+      "quantifiers": [],
+      "scope": "单位污染损害可正则地货币化并计入",
+      "source_id": "MICRO.OS.12-1-the-economics-of-pollution",
+      "source_span": "§12.1，社会成本定义与图12.2〔HTML #fs-idm6243184〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "12 Environmental Protection and Negative Externalities"
+    },
+    "MICRO.13_3.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.13_3.01",
+      "claim_type": "conditional",
+      "concepts": [
+        "external",
+        "game",
+        "efficiency"
+      ],
+      "conclusion": "公共品通常按非排他与非竞争界定，在他人付费也能使用时可出现搭便车激励。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "带适用前提的结论",
+      "paraphrase": "公共品通常按非排他与非竞争界定，在他人付费也能使用时可出现搭便车激励。",
+      "quantifiers": [],
+      "scope": "公共品与指定收益结构，非普遍行为预测",
+      "source_id": "MICRO.OS.13-3-public-goods",
+      "source_span": "§13.3，Public Goods、free rider 段〔HTML #fs-idp69829808〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "13 Positive Externalities and Public Goods"
+    },
+    "MICRO.14_2.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.14_2.01",
+      "claim_type": "conditional",
+      "concepts": [
+        "labor",
+        "monopoly",
+        "marginal",
+        "supply"
+      ],
+      "conclusion": "需要提高全体工资才能增雇时，劳动力买方的边际支出可高于新增工人本人的工资。",
+      "dependencies": [
+        "MICRO.4_1.01",
+        "MICRO.9_2.02"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "带适用前提的结论",
+      "paraphrase": "需要提高全体工资才能增雇时，劳动力买方的边际支出可高于新增工人本人的工资。",
+      "quantifiers": [],
+      "scope": "单薪率、向上劳动供给、平台或岗位没有差别定价",
+      "source_id": "MICRO.OS.14-2-wages-and-employment-in-an-imperfectly-competitive-labor-market",
+      "source_span": "§14.2，monopsony 与劳动边际支出",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "14 Labor Markets and Income"
+    },
+    "MICRO.15_2.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.15_2.01",
+      "claim_type": "causal",
+      "concepts": [
+        "income",
+        "incentive"
+      ],
+      "conclusion": "劳动收入增加但转移支付相应下降时，可支配所得的增量受到削弱，可能影响工作激励。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "只覆盖所述条件下的教材模型；经验效果需单独识别"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "模型或经验机制",
+      "paraphrase": "劳动收入增加但转移支付相应下降时，可支配所得的增量受到削弱，可能影响工作激励。",
+      "quantifiers": [],
+      "scope": "计划资格规则及实际就业反应",
+      "source_id": "MICRO.OS.15-2-the-poverty-trap",
+      "source_span": "§15.2 The Poverty Trap",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "15 Poverty and Economic Inequality"
+    },
+    "MICRO.16_1.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.16_1.01",
+      "claim_type": "causal",
+      "concepts": [
+        "information",
+        "price",
+        "efficiency"
+      ],
+      "conclusion": "卖方比买方更了解质量时，买方可能出价较低，导致高品质卖方减少交易。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "只覆盖所述条件下的教材模型；经验效果需单独识别"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "模型或经验机制",
+      "paraphrase": "卖方比买方更了解质量时，买方可能出价较低，导致高品质卖方减少交易。",
+      "quantifiers": [],
+      "scope": "质量不可直接观测、没有足以改变估计的可靠信号",
+      "source_id": "MICRO.OS.16-1-the-problem-of-imperfect-information-and-asymmetric-information",
+      "source_span": "§16.1，Lemons 讨论",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "16 Information, Risk, and Insurance"
+    },
+    "MICRO.17_1.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.17_1.01",
+      "claim_type": "definition",
+      "concepts": [
+        "finance",
+        "price"
+      ],
+      "conclusion": "股票表示企业股权。公司首次对外销售收入与后来投资者之间的二级交易在资金归属上不同。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "给定术语的模型定义",
+      "paraphrase": "股票表示企业股权。公司首次对外销售收入与后来投资者之间的二级交易在资金归属上不同。",
+      "quantifiers": [],
+      "scope": "证券语境；不含二次增发",
+      "source_id": "MICRO.OS.17-1-how-businesses-raise-financial-capital",
+      "source_span": "§17.1，Stocks 讨论",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "17 Financial Markets"
+    },
+    "MICRO.18_3.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.18_3.01",
+      "claim_type": "existential",
+      "concepts": [
+        "game",
+        "preference",
+        "aggregation"
+      ],
+      "conclusion": "个体排序都可传递，但对至少三个选项逐对表决可能产生多数循环。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "partial_named_projection",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "模型中存在见证",
+      "paraphrase": "个体排序都可传递，但对至少三个选项逐对表决可能产生多数循环。",
+      "quantifiers": [],
+      "scope": "三决策者、三选项成对多数规则",
+      "source_id": "MICRO.OS.18-3-flaws-in-the-democratic-system-of-government",
+      "source_span": "§18.3，图18.2，三家庭的成对表决〔HTML #fs-idm18491056〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "18 Public Economy"
+    },
+    "MICRO.19_1.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.19_1.01",
+      "claim_type": "definition",
+      "concepts": [
+        "opportunity",
+        "trade",
+        "technology"
+      ],
+      "conclusion": "比较优势用机会成本衡量；绝对优势用给定资源产出的生产率衡量。",
+      "dependencies": [
+        "MICRO.2_1.02"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "给定术语的模型定义",
+      "paraphrase": "比较优势用机会成本衡量；绝对优势用给定资源产出的生产率衡量。",
+      "quantifiers": [],
+      "scope": "给定国家、产品和投入计量",
+      "source_id": "MICRO.OS.19-1-absolute-and-comparative-advantage",
+      "source_span": "§19.1，Comparative Advantage〔HTML #fs-idp36463776〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "19 International Trade"
+    },
+    "MICRO.19_2.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.19_2.01",
+      "claim_type": "existential",
+      "concepts": [
+        "trade",
+        "opportunity",
+        "technology"
+      ],
+      "conclusion": "一国即使两种产品都有绝对优势，在机会成本不同且贸易条件适当时也可存在双方获益的交换。",
+      "dependencies": [
+        "MICRO.19_1.01"
+      ],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "模型中存在见证",
+      "paraphrase": "一国即使两种产品都有绝对优势，在机会成本不同且贸易条件适当时也可存在双方获益的交换。",
+      "quantifiers": [],
+      "scope": "两国两品，机会成本区分、成交比例在有效区间、无交易成本",
+      "source_id": "MICRO.OS.19-2-what-happens-when-a-country-has-an-absolute-advantage-in-all-goods",
+      "source_span": "§19.2，PPF 斜率和能获益的贸易范围〔HTML #fs-idm104434272〕",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "19 International Trade"
+    },
+    "MICRO.20_1.01": {
+      "author": "David Shapiro; Daniel MacDonald; Steven A. Greenlaw",
+      "claim_id": "MICRO.20_1.01",
+      "claim_type": "definition",
+      "concepts": [
+        "trade",
+        "supply",
+        "price"
+      ],
+      "conclusion": "限制进口的政策工具包括关税、进口配额与非关税壁垒，制度工具的纳入方式不同。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按选定市场、比较条件和时间尺度转述。",
+          "id": "contextual",
+          "omissions": [
+            "保留原比较方向及边界；形式投影的附加条件另列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "给定术语的模型定义",
+      "paraphrase": "限制进口的政策工具包括关税、进口配额与非关税壁垒，制度工具的纳入方式不同。",
+      "quantifiers": [],
+      "scope": "教材的对外贸易政策分类",
+      "source_id": "MICRO.OS.20-1-protectionism-an-indirect-subsidy-from-consumers-to-producers",
+      "source_span": "§20.1，Tariffs、Import Quotas、Nontariff Barriers",
+      "time_context": "OpenStax 第3版网页 d5cadb4；静态模型或明确短期/长期",
+      "chapter": "20 Globalization and Protectionism"
+    },
+    "V2.MIC.01": {
+      "claim_id": "V2.MIC.01",
+      "source_id": "MICRO.OS.11-3-regulating-natural-monopolies",
+      "source_span": "§11.3 Fig. 11.3 anchor fs-idm11565008",
+      "chapter": "11 Monopoly and Antitrust Policy",
+      "paraphrase": "示意图中边际成本定价的 C 点为 8 单位，价格 3.5，平均成本 5.7，按同一成本口径必然发生亏损。",
+      "claim_type": "conditional",
+      "concepts": [
+        "cost"
+      ],
+      "layer": "v2_source_registration",
+      "dependencies": [
+        "MICRO.11_3.01"
+      ],
+      "formalization_status": "partial_named_projection",
+      "scope": "定位所示版本及例证范围"
+    },
+    "V2.MIC.02": {
+      "claim_id": "V2.MIC.02",
+      "source_id": "MICRO.OS.11-3-regulating-natural-monopolies",
+      "source_span": "§11.3 Fig. 11.3 anchor fs-idp46214288",
+      "chapter": "11 Monopoly and Antitrust Policy",
+      "paraphrase": "示意图的平均成本定价 F 点为 6 单位，价格 6.5，由价格等于平均成本得到零经济利润。",
+      "claim_type": "conditional",
+      "concepts": [
+        "cost"
+      ],
+      "layer": "v2_source_registration",
+      "dependencies": [
+        "MICRO.11_3.01"
+      ],
+      "formalization_status": "partial_named_projection",
+      "scope": "定位所示版本及例证范围"
+    },
+    "V2.MIC.03": {
+      "claim_id": "V2.MIC.03",
+      "source_id": "MICRO.OS.11-3-regulating-natural-monopolies",
+      "source_span": "§11.3 anchor fs-idm115588496",
+      "chapter": "11 Monopoly and Antitrust Policy",
+      "paraphrase": "自然垄断示例中拆为两家会使各自规模变小，沿给定下降平均成本曲线可能提高单位成本。",
+      "claim_type": "conditional",
+      "concepts": [
+        "cost"
+      ],
+      "layer": "v2_source_registration",
+      "dependencies": [
+        "MICRO.11_3.01"
+      ],
+      "formalization_status": "pending",
+      "scope": "定位所示版本及例证范围"
+    },
+    "V2.MIC.04": {
+      "claim_id": "V2.MIC.04",
+      "source_id": "MICRO.OS.18-3-flaws-in-the-democratic-system-of-government",
+      "source_span": "§18.3 Fig. 18.2 anchor fs-idm18491056",
+      "chapter": "18 Public Economy",
+      "paraphrase": "三户投票的图示中，火鸡以 2 比 1 胜牛肉，牛肉以 2 比 1 胜千层面。",
+      "claim_type": "conditional",
+      "concepts": [
+        "preference"
+      ],
+      "layer": "v2_source_registration",
+      "dependencies": [
+        "MICRO.18_3.01"
+      ],
+      "formalization_status": "pending",
+      "scope": "定位所示版本及例证范围"
+    },
+    "V2.MIC.05": {
+      "claim_id": "V2.MIC.05",
+      "source_id": "MICRO.OS.18-3-flaws-in-the-democratic-system-of-government",
+      "source_span": "§18.3 Fig. 18.2 anchor fs-idm53892624",
+      "chapter": "18 Public Economy",
+      "paraphrase": "同一图示中千层面又胜火鸡，构成三条多数关系的有向循环。",
+      "claim_type": "conditional",
+      "concepts": [
+        "preference"
+      ],
+      "layer": "v2_source_registration",
+      "dependencies": [
+        "V2.MIC.04"
+      ],
+      "formalization_status": "pending",
+      "scope": "定位所示版本及例证范围"
+    },
+    "V2.MIC.06": {
+      "claim_id": "V2.MIC.06",
+      "source_id": "MICRO.OS.19-2-what-happens-when-a-country-has-an-absolute-advantage-in-all-goods",
+      "source_span": "§19.2 Fig. 19.4 anchor fs-idm67597744",
+      "chapter": "19 International Trade",
+      "paraphrase": "在线性生产可能性边界的例子里，斜率绝对值表达多产一单位冰箱所放弃的鞋产量。",
+      "claim_type": "definition",
+      "concepts": [
+        "opportunity"
+      ],
+      "layer": "v2_source_registration",
+      "dependencies": [
+        "MICRO.19_1.01"
+      ],
+      "formalization_status": "pending",
+      "scope": "定位所示版本及例证范围"
+    },
+    "V2.MIC.07": {
+      "claim_id": "V2.MIC.07",
+      "source_id": "MICRO.OS.19-2-what-happens-when-a-country-has-an-absolute-advantage-in-all-goods",
+      "source_span": "§19.2 anchor fs-idm104434272",
+      "chapter": "19 International Trade",
+      "paraphrase": "存在使双方获益的贸易条件区间时，需要比较各自机会成本与交换比率。",
+      "claim_type": "conditional",
+      "concepts": [
+        "opportunity"
+      ],
+      "layer": "v2_source_registration",
+      "dependencies": [
+        "MICRO.19_2.01"
+      ],
+      "formalization_status": "pending",
+      "scope": "定位所示版本及例证范围"
+    },
+    "V2.MIC.08": {
+      "claim_id": "V2.MIC.08",
+      "source_id": "MICRO.OS.19-2-what-happens-when-a-country-has-an-absolute-advantage-in-all-goods",
+      "source_span": "§19.2 Table 19.9 anchor fs-idm101294960",
+      "chapter": "19 International Trade",
+      "paraphrase": "教材的墨西哥数值例在专业化之前设定鞋和冰箱产量各为 4000 与 5000。这里描述的是教材模型初始配置。",
+      "claim_type": "empirical",
+      "concepts": [
+        "opportunity"
+      ],
+      "layer": "v2_source_registration",
+      "dependencies": [
+        "V2.MIC.07"
+      ],
+      "formalization_status": "pending",
+      "scope": "定位所示版本及例证范围"
+    }
+  },
+  "sections": [
+    {
+      "id": "Preface",
+      "sources": [
+        "MICRO.OS.preface"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "1 Welcome to Economics!",
+      "sources": [
+        "MICRO.OS.1-introduction",
+        "MICRO.OS.1-1-what-is-economics-and-why-is-it-important",
+        "MICRO.OS.1-2-microeconomics-and-macroeconomics",
+        "MICRO.OS.1-3-how-economists-use-theories-and-models-to-understand-economic-issues",
+        "MICRO.OS.1-4-how-to-organize-economies-an-overview-of-economic-systems",
+        "MICRO.OS.1-key-terms",
+        "MICRO.OS.1-key-concepts-and-summary",
+        "MICRO.OS.1-self-check-questions",
+        "MICRO.OS.1-review-questions",
+        "MICRO.OS.1-critical-thinking-questions"
+      ],
+      "claims": 1,
+      "topics": [
+        "分析层次与聚合"
+      ]
+    },
+    {
+      "id": "2 Choice in a World of Scarcity",
+      "sources": [
+        "MICRO.OS.2-introduction-to-choice-in-a-world-of-scarcity",
+        "MICRO.OS.2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+        "MICRO.OS.2-2-the-production-possibilities-frontier-and-social-choices",
+        "MICRO.OS.2-3-confronting-objections-to-the-economic-approach",
+        "MICRO.OS.2-key-terms",
+        "MICRO.OS.2-key-concepts-and-summary",
+        "MICRO.OS.2-self-check-questions",
+        "MICRO.OS.2-review-questions",
+        "MICRO.OS.2-critical-thinking-questions",
+        "MICRO.OS.2-problems"
+      ],
+      "claims": 3,
+      "topics": [
+        "预算可行集",
+        "机会成本",
+        "经济效率"
+      ]
+    },
+    {
+      "id": "3 Demand and Supply",
+      "sources": [
+        "MICRO.OS.3-introduction-to-demand-and-supply",
+        "MICRO.OS.3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+        "MICRO.OS.3-2-shifts-in-demand-and-supply-for-goods-and-services",
+        "MICRO.OS.3-3-changes-in-equilibrium-price-and-quantity-the-four-step-process",
+        "MICRO.OS.3-4-price-ceilings-and-price-floors",
+        "MICRO.OS.3-5-demand-supply-and-efficiency",
+        "MICRO.OS.3-key-terms",
+        "MICRO.OS.3-key-concepts-and-summary",
+        "MICRO.OS.3-self-check-questions",
+        "MICRO.OS.3-review-questions",
+        "MICRO.OS.3-critical-thinking-questions",
+        "MICRO.OS.3-problems"
+      ],
+      "claims": 7,
+      "topics": [
+        "需求关系",
+        "价格",
+        "供给关系"
+      ]
+    },
+    {
+      "id": "4 Labor and Financial Markets",
+      "sources": [
+        "MICRO.OS.4-introduction-to-labor-and-financial-markets",
+        "MICRO.OS.4-1-demand-and-supply-at-work-in-labor-markets",
+        "MICRO.OS.4-2-demand-and-supply-in-financial-markets",
+        "MICRO.OS.4-3-the-market-system-as-an-efficient-mechanism-for-information",
+        "MICRO.OS.4-key-terms",
+        "MICRO.OS.4-key-concepts-and-summary",
+        "MICRO.OS.4-self-check-questions",
+        "MICRO.OS.4-review-questions",
+        "MICRO.OS.4-critical-thinking-questions",
+        "MICRO.OS.4-problems"
+      ],
+      "claims": 1,
+      "topics": [
+        "劳动量和劳动市场",
+        "供给关系",
+        "需求关系"
+      ]
+    },
+    {
+      "id": "5 Elasticity",
+      "sources": [
+        "MICRO.OS.5-introduction-to-elasticity",
+        "MICRO.OS.5-1-price-elasticity-of-demand-and-price-elasticity-of-supply",
+        "MICRO.OS.5-2-polar-cases-of-elasticity-and-constant-elasticity",
+        "MICRO.OS.5-3-elasticity-and-pricing",
+        "MICRO.OS.5-4-elasticity-in-areas-other-than-price",
+        "MICRO.OS.5-key-terms",
+        "MICRO.OS.5-key-concepts-and-summary",
+        "MICRO.OS.5-self-check-questions",
+        "MICRO.OS.5-review-questions",
+        "MICRO.OS.5-critical-thinking-questions",
+        "MICRO.OS.5-problems"
+      ],
+      "claims": 5,
+      "topics": [
+        "需求关系",
+        "弹性",
+        "价格"
+      ]
+    },
+    {
+      "id": "6 Consumer Choices",
+      "sources": [
+        "MICRO.OS.6-introduction-to-consumer-choices",
+        "MICRO.OS.6-1-consumption-choices",
+        "MICRO.OS.6-2-how-changes-in-income-and-prices-affect-consumption-choices",
+        "MICRO.OS.6-3-behavioral-economics-an-alternative-framework-for-consumer-choice",
+        "MICRO.OS.6-key-terms",
+        "MICRO.OS.6-key-concepts-and-summary",
+        "MICRO.OS.6-self-check-questions",
+        "MICRO.OS.6-review-questions",
+        "MICRO.OS.6-critical-thinking-questions",
+        "MICRO.OS.6-problems"
+      ],
+      "claims": 7,
+      "topics": [
+        "效用",
+        "偏好",
+        "消费选择"
+      ]
+    },
+    {
+      "id": "7 Production, Costs, and Industry Structure",
+      "sources": [
+        "MICRO.OS.7-introduction-to-production-costs-and-industry-structure",
+        "MICRO.OS.7-1-explicit-and-implicit-costs-and-accounting-and-economic-profit",
+        "MICRO.OS.7-2-production-in-the-short-run",
+        "MICRO.OS.7-3-costs-in-the-short-run",
+        "MICRO.OS.7-4-production-in-the-long-run",
+        "MICRO.OS.7-5-costs-in-the-long-run",
+        "MICRO.OS.7-key-terms",
+        "MICRO.OS.7-key-concepts-and-summary",
+        "MICRO.OS.7-self-check-questions",
+        "MICRO.OS.7-review-questions",
+        "MICRO.OS.7-critical-thinking-questions",
+        "MICRO.OS.7-problems"
+      ],
+      "claims": 9,
+      "topics": [
+        "成本",
+        "边际量",
+        "生产技术"
+      ]
+    },
+    {
+      "id": "8 Perfect Competition",
+      "sources": [
+        "MICRO.OS.8-introduction-to-perfect-competition",
+        "MICRO.OS.8-1-perfect-competition-and-why-it-matters",
+        "MICRO.OS.8-2-how-perfectly-competitive-firms-make-output-decisions",
+        "MICRO.OS.8-3-entry-and-exit-decisions-in-the-long-run",
+        "MICRO.OS.8-4-efficiency-in-perfectly-competitive-markets",
+        "MICRO.OS.8-key-terms",
+        "MICRO.OS.8-key-concepts-and-summary",
+        "MICRO.OS.8-self-check-questions",
+        "MICRO.OS.8-review-questions",
+        "MICRO.OS.8-critical-thinking-questions",
+        "MICRO.OS.8-problems"
+      ],
+      "claims": 6,
+      "topics": [
+        "完全竞争",
+        "利润",
+        "边际量"
+      ]
+    },
+    {
+      "id": "9 Monopoly",
+      "sources": [
+        "MICRO.OS.9-introduction-to-a-monopoly",
+        "MICRO.OS.9-1-how-monopolies-form-barriers-to-entry",
+        "MICRO.OS.9-2-how-a-profit-maximizing-monopoly-chooses-output-and-price",
+        "MICRO.OS.9-key-terms",
+        "MICRO.OS.9-key-concepts-and-summary",
+        "MICRO.OS.9-self-check-questions",
+        "MICRO.OS.9-review-questions",
+        "MICRO.OS.9-critical-thinking-questions",
+        "MICRO.OS.9-problems"
+      ],
+      "claims": 3,
+      "topics": [
+        "垄断及买方市场势力",
+        "完全竞争",
+        "价格"
+      ]
+    },
+    {
+      "id": "10 Monopolistic Competition and Oligopoly",
+      "sources": [
+        "MICRO.OS.10-introduction-to-monopolistic-competition-and-oligopoly",
+        "MICRO.OS.10-1-monopolistic-competition",
+        "MICRO.OS.10-2-oligopoly",
+        "MICRO.OS.10-key-terms",
+        "MICRO.OS.10-key-concepts-and-summary",
+        "MICRO.OS.10-self-check-questions",
+        "MICRO.OS.10-review-questions",
+        "MICRO.OS.10-critical-thinking-questions",
+        "MICRO.OS.10-problems"
+      ],
+      "claims": 1,
+      "topics": [
+        "博弈与表决",
+        "偏好",
+        "均衡"
+      ]
+    },
+    {
+      "id": "11 Monopoly and Antitrust Policy",
+      "sources": [
+        "MICRO.OS.11-introduction-to-monopoly-and-antitrust-policy",
+        "MICRO.OS.11-1-corporate-mergers",
+        "MICRO.OS.11-2-regulating-anticompetitive-behavior",
+        "MICRO.OS.11-3-regulating-natural-monopolies",
+        "MICRO.OS.11-4-the-great-deregulation-experiment",
+        "MICRO.OS.11-key-terms",
+        "MICRO.OS.11-key-concepts-and-summary",
+        "MICRO.OS.11-self-check-questions",
+        "MICRO.OS.11-review-questions",
+        "MICRO.OS.11-critical-thinking-questions",
+        "MICRO.OS.11-problems"
+      ],
+      "claims": 4,
+      "topics": [
+        "成本",
+        "垄断及买方市场势力",
+        "规模"
+      ]
+    },
+    {
+      "id": "12 Environmental Protection and Negative Externalities",
+      "sources": [
+        "MICRO.OS.12-introduction-to-environmental-protection-and-negative-externalities",
+        "MICRO.OS.12-1-the-economics-of-pollution",
+        "MICRO.OS.12-2-command-and-control-regulation",
+        "MICRO.OS.12-3-market-oriented-environmental-tools",
+        "MICRO.OS.12-4-the-benefits-and-costs-of-u-s-environmental-laws",
+        "MICRO.OS.12-5-international-environmental-issues",
+        "MICRO.OS.12-6-the-tradeoff-between-economic-output-and-environmental-protection",
+        "MICRO.OS.12-key-terms",
+        "MICRO.OS.12-key-concepts-and-summary",
+        "MICRO.OS.12-self-check-questions",
+        "MICRO.OS.12-review-questions",
+        "MICRO.OS.12-critical-thinking-questions",
+        "MICRO.OS.12-problems"
+      ],
+      "claims": 1,
+      "topics": [
+        "经济效率",
+        "边际量",
+        "成本"
+      ]
+    },
+    {
+      "id": "13 Positive Externalities and Public Goods",
+      "sources": [
+        "MICRO.OS.13-introduction-to-positive-externalities-and-public-goods",
+        "MICRO.OS.13-1-investments-in-innovation",
+        "MICRO.OS.13-2-how-governments-can-encourage-innovation",
+        "MICRO.OS.13-3-public-goods",
+        "MICRO.OS.13-key-terms",
+        "MICRO.OS.13-key-concepts-and-summary",
+        "MICRO.OS.13-self-check-questions",
+        "MICRO.OS.13-review-questions",
+        "MICRO.OS.13-critical-thinking-questions",
+        "MICRO.OS.13-problems"
+      ],
+      "claims": 1,
+      "topics": [
+        "外部性与未计私人收益",
+        "博弈与表决",
+        "经济效率"
+      ]
+    },
+    {
+      "id": "14 Labor Markets and Income",
+      "sources": [
+        "MICRO.OS.14-introduction-to-labor-markets-and-income",
+        "MICRO.OS.14-1-the-theory-of-labor-markets",
+        "MICRO.OS.14-2-wages-and-employment-in-an-imperfectly-competitive-labor-market",
+        "MICRO.OS.14-3-market-power-on-the-supply-side-of-labor-markets-unions",
+        "MICRO.OS.14-4-bilateral-monopoly",
+        "MICRO.OS.14-5-employment-discrimination",
+        "MICRO.OS.14-6-immigration",
+        "MICRO.OS.14-key-terms",
+        "MICRO.OS.14-key-concepts-and-summary",
+        "MICRO.OS.14-self-check-questions",
+        "MICRO.OS.14-review-questions",
+        "MICRO.OS.14-critical-thinking-questions"
+      ],
+      "claims": 1,
+      "topics": [
+        "劳动量和劳动市场",
+        "垄断及买方市场势力",
+        "边际量"
+      ]
+    },
+    {
+      "id": "15 Poverty and Economic Inequality",
+      "sources": [
+        "MICRO.OS.15-introduction-to-poverty-and-economic-inequality",
+        "MICRO.OS.15-1-drawing-the-poverty-line",
+        "MICRO.OS.15-2-the-poverty-trap",
+        "MICRO.OS.15-3-the-safety-net",
+        "MICRO.OS.15-4-income-inequality-measurement-and-causes",
+        "MICRO.OS.15-5-government-policies-to-reduce-income-inequality",
+        "MICRO.OS.15-key-terms",
+        "MICRO.OS.15-key-concepts-and-summary",
+        "MICRO.OS.15-self-check-questions",
+        "MICRO.OS.15-review-questions",
+        "MICRO.OS.15-critical-thinking-questions",
+        "MICRO.OS.15-problems"
+      ],
+      "claims": 1,
+      "topics": [
+        "收入与购买力",
+        "激励"
+      ]
+    },
+    {
+      "id": "16 Information, Risk, and Insurance",
+      "sources": [
+        "MICRO.OS.16-introduction-to-information-risk-and-insurance",
+        "MICRO.OS.16-1-the-problem-of-imperfect-information-and-asymmetric-information",
+        "MICRO.OS.16-2-insurance-and-imperfect-information",
+        "MICRO.OS.16-key-terms",
+        "MICRO.OS.16-key-concepts-and-summary",
+        "MICRO.OS.16-self-check-questions",
+        "MICRO.OS.16-review-questions",
+        "MICRO.OS.16-critical-thinking-questions",
+        "MICRO.OS.16-problems"
+      ],
+      "claims": 1,
+      "topics": [
+        "信息不对称",
+        "价格",
+        "经济效率"
+      ]
+    },
+    {
+      "id": "17 Financial Markets",
+      "sources": [
+        "MICRO.OS.17-introduction-to-financial-markets",
+        "MICRO.OS.17-1-how-businesses-raise-financial-capital",
+        "MICRO.OS.17-2-how-households-supply-financial-capital",
+        "MICRO.OS.17-3-how-to-accumulate-personal-wealth",
+        "MICRO.OS.17-key-terms",
+        "MICRO.OS.17-key-concepts-and-summary",
+        "MICRO.OS.17-self-check-questions",
+        "MICRO.OS.17-review-questions",
+        "MICRO.OS.17-critical-thinking-questions",
+        "MICRO.OS.17-problems"
+      ],
+      "claims": 1,
+      "topics": [
+        "金融资本及股权",
+        "价格"
+      ]
+    },
+    {
+      "id": "18 Public Economy",
+      "sources": [
+        "MICRO.OS.18-introduction-to-public-economy",
+        "MICRO.OS.18-1-voter-participation-and-costs-of-elections",
+        "MICRO.OS.18-2-special-interest-politics",
+        "MICRO.OS.18-3-flaws-in-the-democratic-system-of-government",
+        "MICRO.OS.18-key-terms",
+        "MICRO.OS.18-key-concepts-and-summary",
+        "MICRO.OS.18-self-check-questions",
+        "MICRO.OS.18-review-questions",
+        "MICRO.OS.18-critical-thinking-questions",
+        "MICRO.OS.18-problems"
+      ],
+      "claims": 3,
+      "topics": [
+        "偏好",
+        "博弈与表决",
+        "分析层次与聚合"
+      ]
+    },
+    {
+      "id": "19 International Trade",
+      "sources": [
+        "MICRO.OS.19-introduction-to-international-trade",
+        "MICRO.OS.19-1-absolute-and-comparative-advantage",
+        "MICRO.OS.19-2-what-happens-when-a-country-has-an-absolute-advantage-in-all-goods",
+        "MICRO.OS.19-3-intra-industry-trade-between-similar-economies",
+        "MICRO.OS.19-4-the-benefits-of-reducing-barriers-to-international-trade",
+        "MICRO.OS.19-key-terms",
+        "MICRO.OS.19-key-concepts-and-summary",
+        "MICRO.OS.19-self-check-questions",
+        "MICRO.OS.19-review-questions",
+        "MICRO.OS.19-critical-thinking-questions",
+        "MICRO.OS.19-problems"
+      ],
+      "claims": 5,
+      "topics": [
+        "机会成本",
+        "国际贸易",
+        "生产技术"
+      ]
+    },
+    {
+      "id": "20 Globalization and Protectionism",
+      "sources": [
+        "MICRO.OS.20-introduction-to-globalization-and-protectionism",
+        "MICRO.OS.20-1-protectionism-an-indirect-subsidy-from-consumers-to-producers",
+        "MICRO.OS.20-2-international-trade-and-its-effects-on-jobs-wages-and-working-conditions",
+        "MICRO.OS.20-3-arguments-in-support-of-restricting-imports",
+        "MICRO.OS.20-4-how-governments-enact-trade-policy-globally-regionally-and-nationally",
+        "MICRO.OS.20-5-the-tradeoffs-of-trade-policy",
+        "MICRO.OS.20-key-terms",
+        "MICRO.OS.20-key-concepts-and-summary",
+        "MICRO.OS.20-self-check-questions",
+        "MICRO.OS.20-review-questions",
+        "MICRO.OS.20-critical-thinking-questions",
+        "MICRO.OS.20-problems"
+      ],
+      "claims": 1,
+      "topics": [
+        "国际贸易",
+        "供给关系",
+        "价格"
+      ]
+    },
+    {
+      "id": "A | The Use of Mathematics in Principles of Economics",
+      "sources": [
+        "MICRO.OS.a-the-use-of-mathematics-in-principles-of-economics"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "B | Indifference Curves",
+      "sources": [
+        "MICRO.OS.b-indifference-curves"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "C | Present Discounted Value",
+      "sources": [
+        "MICRO.OS.c-present-discounted-value"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "Chapter 1",
+      "sources": [
+        "MICRO.OS.chapter-1"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "Chapter 2",
+      "sources": [
+        "MICRO.OS.chapter-2"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "Chapter 3",
+      "sources": [
+        "MICRO.OS.chapter-3"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "Chapter 4",
+      "sources": [
+        "MICRO.OS.chapter-4"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "Chapter 5",
+      "sources": [
+        "MICRO.OS.chapter-5"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "Chapter 6",
+      "sources": [
+        "MICRO.OS.chapter-6"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "Chapter 7",
+      "sources": [
+        "MICRO.OS.chapter-7"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "Chapter 8",
+      "sources": [
+        "MICRO.OS.chapter-8"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "Chapter 9",
+      "sources": [
+        "MICRO.OS.chapter-9"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "Chapter 10",
+      "sources": [
+        "MICRO.OS.chapter-10"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "Chapter 11",
+      "sources": [
+        "MICRO.OS.chapter-11"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "Chapter 12",
+      "sources": [
+        "MICRO.OS.chapter-12"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "Chapter 13",
+      "sources": [
+        "MICRO.OS.chapter-13"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "Chapter 14",
+      "sources": [
+        "MICRO.OS.chapter-14"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "Chapter 15",
+      "sources": [
+        "MICRO.OS.chapter-15"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "Chapter 16",
+      "sources": [
+        "MICRO.OS.chapter-16"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "Chapter 17",
+      "sources": [
+        "MICRO.OS.chapter-17"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "Chapter 18",
+      "sources": [
+        "MICRO.OS.chapter-18"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "Chapter 19",
+      "sources": [
+        "MICRO.OS.chapter-19"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "Chapter 20",
+      "sources": [
+        "MICRO.OS.chapter-20"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "References",
+      "sources": [
+        "MICRO.OS.references"
+      ],
+      "claims": 0,
+      "topics": []
+    }
+  ],
+  "passage_references": [
+    {
+      "id": "passage:MICRO.1_2.01",
+      "claim": "MICRO.1_2.01",
+      "source": "MICRO.OS.1-2-microeconomics-and-macroeconomics",
+      "locator": "§1.2 Microeconomics and Macroeconomics"
+    },
+    {
+      "id": "passage:MICRO.2_1.01",
+      "claim": "MICRO.2_1.01",
+      "source": "MICRO.OS.2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+      "locator": "§2.1，Alphonso 预算约束与图2.2"
+    },
+    {
+      "id": "passage:MICRO.2_1.02",
+      "claim": "MICRO.2_1.02",
+      "source": "MICRO.OS.2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+      "locator": "§2.1，The Concept of Opportunity Cost"
+    },
+    {
+      "id": "passage:MICRO.2_2.01",
+      "claim": "MICRO.2_2.01",
+      "source": "MICRO.OS.2-2-the-production-possibilities-frontier-and-social-choices",
+      "locator": "§2.2，Productive Efficiency and Allocative Efficiency"
+    },
+    {
+      "id": "passage:MICRO.3_1.01",
+      "claim": "MICRO.3_1.01",
+      "source": "MICRO.OS.3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+      "locator": "§3.1, Demand for Goods and Services〔HTML #fs-idp162371840〕"
+    },
+    {
+      "id": "passage:MICRO.3_1.02",
+      "claim": "MICRO.3_1.02",
+      "source": "MICRO.OS.3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+      "locator": "§3.1, Supply of Goods and Services〔HTML #fs-idp102318432〕"
+    },
+    {
+      "id": "passage:MICRO.3_1.03",
+      "claim": "MICRO.3_1.03",
+      "source": "MICRO.OS.3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+      "locator": "§3.1，Equilibrium—Where Demand and Supply Intersect"
+    },
+    {
+      "id": "passage:MICRO.3_2.01",
+      "claim": "MICRO.3_2.01",
+      "source": "MICRO.OS.3-2-shifts-in-demand-and-supply-for-goods-and-services",
+      "locator": "§3.2, The Ceteris Paribus Assumption〔HTML #fs-idm144923824〕"
+    },
+    {
+      "id": "passage:MICRO.3_4.01",
+      "claim": "MICRO.3_4.01",
+      "source": "MICRO.OS.3-4-price-ceilings-and-price-floors",
+      "locator": "§3.4，Price Ceilings、图3.21〔HTML #fs-idm61612032〕"
+    },
+    {
+      "id": "passage:MICRO.3_4.02",
+      "claim": "MICRO.3_4.02",
+      "source": "MICRO.OS.3-4-price-ceilings-and-price-floors",
+      "locator": "§3.4，Price Floors、图3.22〔HTML #fs-idm54900352〕"
+    },
+    {
+      "id": "passage:MICRO.3_5.01",
+      "claim": "MICRO.3_5.01",
+      "source": "MICRO.OS.3-5-demand-supply-and-efficiency",
+      "locator": "§3.5，Consumer and Producer Surplus、图3.23〔HTML #fs-idm16695504〕"
+    },
+    {
+      "id": "passage:MICRO.4_1.01",
+      "claim": "MICRO.4_1.01",
+      "source": "MICRO.OS.4-1-demand-and-supply-at-work-in-labor-markets",
+      "locator": "§4.1 Demand and Supply at Work in Labor Markets"
+    },
+    {
+      "id": "passage:MICRO.5_1.01",
+      "claim": "MICRO.5_1.01",
+      "source": "MICRO.OS.5-1-price-elasticity-of-demand-and-price-elasticity-of-supply",
+      "locator": "§5.1，分类定义表之前〔HTML #fs-idp21961264〕"
+    },
+    {
+      "id": "passage:MICRO.5_1.02",
+      "claim": "MICRO.5_1.02",
+      "source": "MICRO.OS.5-1-price-elasticity-of-demand-and-price-elasticity-of-supply",
+      "locator": "§5.1，The Midpoint Method〔HTML #fs-idm24209232〕"
+    },
+    {
+      "id": "passage:MICRO.5_2.01",
+      "claim": "MICRO.5_2.01",
+      "source": "MICRO.OS.5-2-polar-cases-of-elasticity-and-constant-elasticity",
+      "locator": "§5.2，极端弹性开头及图5.5"
+    },
+    {
+      "id": "passage:MICRO.5_2.02",
+      "claim": "MICRO.5_2.02",
+      "source": "MICRO.OS.5-2-polar-cases-of-elasticity-and-constant-elasticity",
+      "locator": "§5.2，Constant Unitary Elasticity、图5.6–5.7〔HTML #fs-idp42680448〕"
+    },
+    {
+      "id": "passage:MICRO.5_4.01",
+      "claim": "MICRO.5_4.01",
+      "source": "MICRO.OS.5-4-elasticity-in-areas-other-than-price",
+      "locator": "§5.4，Income Elasticity of Demand"
+    },
+    {
+      "id": "passage:MICRO.6_1.01",
+      "claim": "MICRO.6_1.01",
+      "source": "MICRO.OS.6-1-consumption-choices",
+      "locator": "§6.1，Total Utility and Diminishing Marginal Utility〔HTML #fs-idp3152848〕"
+    },
+    {
+      "id": "passage:MICRO.6_1.02",
+      "claim": "MICRO.6_1.02",
+      "source": "MICRO.OS.6-1-consumption-choices",
+      "locator": "§6.1，José 效用表及边际效用递减段〔HTML #fs-idm111185456〕"
+    },
+    {
+      "id": "passage:MICRO.6_1.03",
+      "claim": "MICRO.6_1.03",
+      "source": "MICRO.OS.6-1-consumption-choices",
+      "locator": "§6.1，Finding the Utility-Maximizing Choice，表6.4、一般规则〔HTML #fs-idp25912608〕"
+    },
+    {
+      "id": "passage:MICRO.6_1.04",
+      "claim": "MICRO.6_1.04",
+      "source": "MICRO.OS.6-1-consumption-choices",
+      "locator": "§6.1，Measuring Utility with Numbers〔HTML #fs-idp3152848〕"
+    },
+    {
+      "id": "passage:MICRO.6_2.01",
+      "claim": "MICRO.6_2.01",
+      "source": "MICRO.OS.6-2-how-changes-in-income-and-prices-affect-consumption-choices",
+      "locator": "§6.2，How Changes in Income Affect Consumer Choices〔HTML #fs-idp24498848〕"
+    },
+    {
+      "id": "passage:MICRO.6_2.02",
+      "claim": "MICRO.6_2.02",
+      "source": "MICRO.OS.6-2-how-changes-in-income-and-prices-affect-consumption-choices",
+      "locator": "§6.2，Substitution and Income Effects〔HTML #fs-idp2339568〕"
+    },
+    {
+      "id": "passage:MICRO.6_3.01",
+      "claim": "MICRO.6_3.01",
+      "source": "MICRO.OS.6-3-behavioral-economics-an-alternative-framework-for-consumer-choice",
+      "locator": "§6.3，Behavioral Economics，损失和框架案例〔HTML #eip-31〕"
+    },
+    {
+      "id": "passage:MICRO.7_1.01",
+      "claim": "MICRO.7_1.01",
+      "source": "MICRO.OS.7-1-explicit-and-implicit-costs-and-accounting-and-economic-profit",
+      "locator": "§7.1，会计利润与经济利润的定义〔HTML #fs-idm45004656〕"
+    },
+    {
+      "id": "passage:MICRO.7_2.01",
+      "claim": "MICRO.7_2.01",
+      "source": "MICRO.OS.7-2-production-in-the-short-run",
+      "locator": "§7.2，Fixed and Variable Inputs〔HTML #eip-687〕"
+    },
+    {
+      "id": "passage:MICRO.7_3.01",
+      "claim": "MICRO.7_3.01",
+      "source": "MICRO.OS.7-3-costs-in-the-short-run",
+      "locator": "§7.3，平均成本、边际成本定义和组件表〔HTML #eip-343〕"
+    },
+    {
+      "id": "passage:MICRO.7_3.02",
+      "claim": "MICRO.7_3.02",
+      "source": "MICRO.OS.7-3-costs-in-the-short-run",
+      "locator": "§7.3，widgets 成本表后的首件成本陈述〔HTML #eip-270〕"
+    },
+    {
+      "id": "passage:MICRO.7_3.03",
+      "claim": "MICRO.7_3.03",
+      "source": "MICRO.OS.7-3-costs-in-the-short-run",
+      "locator": "§7.3，Fixed and Variable Costs 与 The Clip Joint 表〔HTML #fs-idm30866864〕"
+    },
+    {
+      "id": "passage:MICRO.7_3.04",
+      "claim": "MICRO.7_3.04",
+      "source": "MICRO.OS.7-3-costs-in-the-short-run",
+      "locator": "§7.3，Average Total Cost 与 Average Variable Cost〔HTML #fs-idm42454032〕"
+    },
+    {
+      "id": "passage:MICRO.7_4.01",
+      "claim": "MICRO.7_4.01",
+      "source": "MICRO.OS.7-4-production-in-the-long-run",
+      "locator": "§7.4，长短期生产函数对照〔HTML #eip-552〕"
+    },
+    {
+      "id": "passage:MICRO.7_key_concepts_and_summary.01",
+      "claim": "MICRO.7_key_concepts_and_summary.01",
+      "source": "MICRO.OS.7-key-concepts-and-summary",
+      "locator": "第7章章末摘要，7.4 小标题下〔HTML #fs-id1170277144237〕"
+    },
+    {
+      "id": "passage:MICRO.7_5.01",
+      "claim": "MICRO.7_5.01",
+      "source": "MICRO.OS.7-5-costs-in-the-long-run",
+      "locator": "§7.5，Economies of Scale〔HTML #fs-idm25136992〕"
+    },
+    {
+      "id": "passage:MICRO.8_1.01",
+      "claim": "MICRO.8_1.01",
+      "source": "MICRO.OS.8-1-perfect-competition-and-why-it-matters",
+      "locator": "§8.1 Perfect Competition and Why It Matters"
+    },
+    {
+      "id": "passage:MICRO.8_2.01",
+      "claim": "MICRO.8_2.01",
+      "source": "MICRO.OS.8-2-how-perfectly-competitive-firms-make-output-decisions",
+      "locator": "§8.2，边际收入和边际成本讨论〔HTML #ch08mod02_p10〕"
+    },
+    {
+      "id": "passage:MICRO.8_2.02",
+      "claim": "MICRO.8_2.02",
+      "source": "MICRO.OS.8-2-how-perfectly-competitive-firms-make-output-decisions",
+      "locator": "§8.2，图8.3、表8.3及正文中MR=MC结论〔HTML #ch08mod02_p15〕"
+    },
+    {
+      "id": "passage:MICRO.8_2.03",
+      "claim": "MICRO.8_2.03",
+      "source": "MICRO.OS.8-2-how-perfectly-competitive-firms-make-output-decisions",
+      "locator": "§8.2，The Shutdown Point"
+    },
+    {
+      "id": "passage:MICRO.8_3.01",
+      "claim": "MICRO.8_3.01",
+      "source": "MICRO.OS.8-3-entry-and-exit-decisions-in-the-long-run",
+      "locator": "§8.3，long-run equilibrium 的进入退出叙述〔HTML #ch08mod03_p08〕"
+    },
+    {
+      "id": "passage:MICRO.8_4.01",
+      "claim": "MICRO.8_4.01",
+      "source": "MICRO.OS.8-4-efficiency-in-perfectly-competitive-markets",
+      "locator": "§8.4，配置效率与外部问题的范围说明〔HTML #ch08mod04_p09〕"
+    },
+    {
+      "id": "passage:MICRO.9_1.01",
+      "claim": "MICRO.9_1.01",
+      "source": "MICRO.OS.9-1-how-monopolies-form-barriers-to-entry",
+      "locator": "§9.1 How Monopolies Form: Barriers to Entry"
+    },
+    {
+      "id": "passage:MICRO.9_2.01",
+      "claim": "MICRO.9_2.01",
+      "source": "MICRO.OS.9-2-how-a-profit-maximizing-monopoly-chooses-output-and-price",
+      "locator": "§9.2，Demand Curves Perceived by a Perfectly Competitive Firm and by a Monopoly〔HTML #fs-idm34638752〕"
+    },
+    {
+      "id": "passage:MICRO.9_2.02",
+      "claim": "MICRO.9_2.02",
+      "source": "MICRO.OS.9-2-how-a-profit-maximizing-monopoly-chooses-output-and-price",
+      "locator": "§9.2，HealthPill，图9.5及边际收益计算段〔HTML #fs-idp217228672〕"
+    },
+    {
+      "id": "passage:MICRO.10_2.01",
+      "claim": "MICRO.10_2.01",
+      "source": "MICRO.OS.10-2-oligopoly",
+      "locator": "§10.2，Prisoner’s Dilemma 与表10.2〔HTML #fs-idm65658480〕"
+    },
+    {
+      "id": "passage:MICRO.11_3.01",
+      "claim": "MICRO.11_3.01",
+      "source": "MICRO.OS.11-3-regulating-natural-monopolies",
+      "locator": "§11.3 Regulating Natural Monopolies"
+    },
+    {
+      "id": "passage:MICRO.12_1.01",
+      "claim": "MICRO.12_1.01",
+      "source": "MICRO.OS.12-1-the-economics-of-pollution",
+      "locator": "§12.1，社会成本定义与图12.2〔HTML #fs-idm6243184〕"
+    },
+    {
+      "id": "passage:MICRO.13_3.01",
+      "claim": "MICRO.13_3.01",
+      "source": "MICRO.OS.13-3-public-goods",
+      "locator": "§13.3，Public Goods、free rider 段〔HTML #fs-idp69829808〕"
+    },
+    {
+      "id": "passage:MICRO.14_2.01",
+      "claim": "MICRO.14_2.01",
+      "source": "MICRO.OS.14-2-wages-and-employment-in-an-imperfectly-competitive-labor-market",
+      "locator": "§14.2，monopsony 与劳动边际支出"
+    },
+    {
+      "id": "passage:MICRO.15_2.01",
+      "claim": "MICRO.15_2.01",
+      "source": "MICRO.OS.15-2-the-poverty-trap",
+      "locator": "§15.2 The Poverty Trap"
+    },
+    {
+      "id": "passage:MICRO.16_1.01",
+      "claim": "MICRO.16_1.01",
+      "source": "MICRO.OS.16-1-the-problem-of-imperfect-information-and-asymmetric-information",
+      "locator": "§16.1，Lemons 讨论"
+    },
+    {
+      "id": "passage:MICRO.17_1.01",
+      "claim": "MICRO.17_1.01",
+      "source": "MICRO.OS.17-1-how-businesses-raise-financial-capital",
+      "locator": "§17.1，Stocks 讨论"
+    },
+    {
+      "id": "passage:MICRO.18_3.01",
+      "claim": "MICRO.18_3.01",
+      "source": "MICRO.OS.18-3-flaws-in-the-democratic-system-of-government",
+      "locator": "§18.3，图18.2，三家庭的成对表决〔HTML #fs-idm18491056〕"
+    },
+    {
+      "id": "passage:MICRO.19_1.01",
+      "claim": "MICRO.19_1.01",
+      "source": "MICRO.OS.19-1-absolute-and-comparative-advantage",
+      "locator": "§19.1，Comparative Advantage〔HTML #fs-idp36463776〕"
+    },
+    {
+      "id": "passage:MICRO.19_2.01",
+      "claim": "MICRO.19_2.01",
+      "source": "MICRO.OS.19-2-what-happens-when-a-country-has-an-absolute-advantage-in-all-goods",
+      "locator": "§19.2，PPF 斜率和能获益的贸易范围〔HTML #fs-idm104434272〕"
+    },
+    {
+      "id": "passage:MICRO.20_1.01",
+      "claim": "MICRO.20_1.01",
+      "source": "MICRO.OS.20-1-protectionism-an-indirect-subsidy-from-consumers-to-producers",
+      "locator": "§20.1，Tariffs、Import Quotas、Nontariff Barriers"
+    },
+    {
+      "id": "passage:V2.MIC.01",
+      "claim": "V2.MIC.01",
+      "source": "MICRO.OS.11-3-regulating-natural-monopolies",
+      "locator": "§11.3 Fig. 11.3 anchor fs-idm11565008"
+    },
+    {
+      "id": "passage:V2.MIC.02",
+      "claim": "V2.MIC.02",
+      "source": "MICRO.OS.11-3-regulating-natural-monopolies",
+      "locator": "§11.3 Fig. 11.3 anchor fs-idp46214288"
+    },
+    {
+      "id": "passage:V2.MIC.03",
+      "claim": "V2.MIC.03",
+      "source": "MICRO.OS.11-3-regulating-natural-monopolies",
+      "locator": "§11.3 anchor fs-idm115588496"
+    },
+    {
+      "id": "passage:V2.MIC.04",
+      "claim": "V2.MIC.04",
+      "source": "MICRO.OS.18-3-flaws-in-the-democratic-system-of-government",
+      "locator": "§18.3 Fig. 18.2 anchor fs-idm18491056"
+    },
+    {
+      "id": "passage:V2.MIC.05",
+      "claim": "V2.MIC.05",
+      "source": "MICRO.OS.18-3-flaws-in-the-democratic-system-of-government",
+      "locator": "§18.3 Fig. 18.2 anchor fs-idm53892624"
+    },
+    {
+      "id": "passage:V2.MIC.06",
+      "claim": "V2.MIC.06",
+      "source": "MICRO.OS.19-2-what-happens-when-a-country-has-an-absolute-advantage-in-all-goods",
+      "locator": "§19.2 Fig. 19.4 anchor fs-idm67597744"
+    },
+    {
+      "id": "passage:V2.MIC.07",
+      "claim": "V2.MIC.07",
+      "source": "MICRO.OS.19-2-what-happens-when-a-country-has-an-absolute-advantage-in-all-goods",
+      "locator": "§19.2 anchor fs-idm104434272"
+    },
+    {
+      "id": "passage:V2.MIC.08",
+      "claim": "V2.MIC.08",
+      "source": "MICRO.OS.19-2-what-happens-when-a-country-has-an-absolute-advantage-in-all-goods",
+      "locator": "§19.2 Table 19.9 anchor fs-idm101294960"
+    }
+  ],
+  "relations": [
+    {
+      "from": "MICRO.2_1.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.2_1.01"
+    },
+    {
+      "from": "MICRO.3_2.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.3_1.01"
+    },
+    {
+      "from": "MICRO.3_2.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.3_1.02"
+    },
+    {
+      "from": "MICRO.3_4.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.3_1.03"
+    },
+    {
+      "from": "MICRO.3_4.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.3_1.03"
+    },
+    {
+      "from": "MICRO.5_2.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.5_1.02"
+    },
+    {
+      "from": "MICRO.6_1.03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.2_1.01"
+    },
+    {
+      "from": "MICRO.6_1.03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.6_1.01"
+    },
+    {
+      "from": "MICRO.6_1.03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.6_1.02"
+    },
+    {
+      "from": "MICRO.6_1.04",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.6_1.01"
+    },
+    {
+      "from": "MICRO.6_2.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.3_2.01"
+    },
+    {
+      "from": "MICRO.6_2.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.6_2.01"
+    },
+    {
+      "from": "MICRO.7_3.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.7_3.01"
+    },
+    {
+      "from": "MICRO.7_3.03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.7_2.01"
+    },
+    {
+      "from": "MICRO.7_3.04",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.7_3.03"
+    },
+    {
+      "from": "MICRO.7_4.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.7_2.01"
+    },
+    {
+      "from": "MICRO.7_key_concepts_and_summary.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.7_4.01"
+    },
+    {
+      "from": "MICRO.8_2.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.8_1.01"
+    },
+    {
+      "from": "MICRO.8_2.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.8_2.01"
+    },
+    {
+      "from": "MICRO.8_2.03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.7_3.03"
+    },
+    {
+      "from": "MICRO.8_2.03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.8_2.01"
+    },
+    {
+      "from": "MICRO.8_3.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.7_1.01"
+    },
+    {
+      "from": "MICRO.8_3.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.8_1.01"
+    },
+    {
+      "from": "MICRO.8_4.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.3_5.01"
+    },
+    {
+      "from": "MICRO.8_4.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.8_2.01"
+    },
+    {
+      "from": "MICRO.9_1.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.7_5.01"
+    },
+    {
+      "from": "MICRO.9_2.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.8_1.01"
+    },
+    {
+      "from": "MICRO.9_2.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.9_2.01"
+    },
+    {
+      "from": "MICRO.11_3.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.7_5.01"
+    },
+    {
+      "from": "MICRO.11_3.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.9_1.01"
+    },
+    {
+      "from": "MICRO.12_1.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.8_4.01"
+    },
+    {
+      "from": "MICRO.14_2.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.4_1.01"
+    },
+    {
+      "from": "MICRO.14_2.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.9_2.02"
+    },
+    {
+      "from": "MICRO.19_1.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.2_1.02"
+    },
+    {
+      "from": "MICRO.19_2.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.19_1.01"
+    },
+    {
+      "from": "V2.MIC.01",
+      "to": "MICRO.11_3.01",
+      "relation": "derives",
+      "status": "candidate_v2"
+    },
+    {
+      "from": "V2.MIC.02",
+      "to": "MICRO.11_3.01",
+      "relation": "derives",
+      "status": "candidate_v2"
+    },
+    {
+      "from": "V2.MIC.03",
+      "to": "MICRO.11_3.01",
+      "relation": "derives",
+      "status": "candidate_v2"
+    },
+    {
+      "from": "V2.MIC.04",
+      "to": "MICRO.18_3.01",
+      "relation": "derives",
+      "status": "candidate_v2"
+    },
+    {
+      "from": "V2.MIC.05",
+      "to": "V2.MIC.04",
+      "relation": "derives",
+      "status": "candidate_v2"
+    },
+    {
+      "from": "V2.MIC.06",
+      "to": "MICRO.19_1.01",
+      "relation": "derives",
+      "status": "candidate_v2"
+    },
+    {
+      "from": "V2.MIC.07",
+      "to": "MICRO.19_2.01",
+      "relation": "derives",
+      "status": "candidate_v2"
+    },
+    {
+      "from": "V2.MIC.08",
+      "to": "V2.MIC.07",
+      "relation": "derives",
+      "status": "candidate_v2"
+    }
+  ],
+  "statement": "relations are candidate source mappings"
+}

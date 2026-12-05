@@ -1,0 +1,11 @@
+'BookLean.Atlas.Models.Capital.originalBindingIncompatible' depends on axioms: [propext, Quot.sound]
+'BookLean.Atlas.Models.Mao.uniqueAtStageAllowsSwitch' does not depend on any axioms
+'BookLean.Atlas.Models.Hayek.monopolizedGoodBlocksExit' does not depend on any axioms
+'BookLean.Atlas.Models.Micro.firstMarginalEqCostIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BookLean.Atlas.Models.Capital.annualProfitNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BookLean.Atlas.Models.Capital.equalAnnualRates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BookLean.Atlas.Models.Micro.regulatedBatchLoss' does not depend on any axioms
+'BookLean.Atlas.Models.Micro.regulatedBreakEven' does not depend on any axioms
+'BookLean.Atlas.Models.Micro.majorityCycle' depends on axioms: [propext]
+
+InfoTree replay exit=0

@@ -1,0 +1,3143 @@
+{
+  "BookLeanCertificates.q_166a3c1acb168ee5": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GE.ge",
+      "GT.gt",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLEInt",
+      "Int.instLTInt",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GE.ge",
+      "GT.gt",
+      "HAdd",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLEInt",
+      "Int.instLTInt",
+      "LE",
+      "LT",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_194fefca3f6dbfa1": {
+    "direct": [
+      "And",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd.hAdd",
+      "HMul.hMul",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Int.instMul",
+      "Int.instSub",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instHMul",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd",
+      "HAdd.hAdd",
+      "HMul",
+      "HMul.hMul",
+      "HSub",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Int.instMul",
+      "Int.instSub",
+      "LT",
+      "LT.lt",
+      "Mul",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "Sub",
+      "instHAdd",
+      "instHMul",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "BookLeanCertificates.q_194fefca3f6dbfa1_feasible": {
+    "direct": [
+      "And",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "LT",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "OfNat",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_23c990ddd24c48a3": {
+    "direct": [
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GE.ge",
+      "HAdd.hAdd",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instLEInt",
+      "Int.instSub",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GE.ge",
+      "HAdd",
+      "HAdd.hAdd",
+      "HSub",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instLEInt",
+      "Int.instSub",
+      "LE",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "Sub",
+      "instHAdd",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_263684bdae8921f0": {
+    "direct": [
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "True",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "True",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_2740bf21116a6972": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "LT",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_332d22d039957152": {
+    "direct": [
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "LT",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_3ba0dd765219b1f7": {
+    "direct": [
+      "And",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd.hAdd",
+      "HMul.hMul",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Int.instMul",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "True",
+      "instHAdd",
+      "instHMul",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd",
+      "HAdd.hAdd",
+      "HMul",
+      "HMul.hMul",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Int.instMul",
+      "LT",
+      "LT.lt",
+      "Mul",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "True",
+      "instHAdd",
+      "instHMul",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_3e8380a66de021c1": {
+    "direct": [
+      "And",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLEInt",
+      "Int.instLTInt",
+      "LE.le",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLEInt",
+      "Int.instLTInt",
+      "LE",
+      "LE.le",
+      "LT",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_50e5c3baca62aeae": {
+    "direct": [
+      "And",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd.hAdd",
+      "HMul.hMul",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Int.instMul",
+      "Int.instSub",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instHMul",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd",
+      "HAdd.hAdd",
+      "HMul",
+      "HMul.hMul",
+      "HSub",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Int.instMul",
+      "Int.instSub",
+      "LT",
+      "LT.lt",
+      "Mul",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "Sub",
+      "instHAdd",
+      "instHMul",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_5263bc70968539f0": {
+    "direct": [
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd.hAdd",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instSub",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd",
+      "HAdd.hAdd",
+      "HSub",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instSub",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "Sub",
+      "instHAdd",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_59240d1d45d5ef90": {
+    "direct": [
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLEInt",
+      "Int.instLTInt",
+      "LE.le",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLEInt",
+      "Int.instLTInt",
+      "LE",
+      "LE.le",
+      "LT",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "OfNat",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_65f4579ab2f0fde1": {
+    "direct": [
+      "And",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "True",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "LT",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "True",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_69f126bdf320b994": {
+    "direct": [
+      "And",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd.hAdd",
+      "HMul.hMul",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Int.instMul",
+      "Int.instSub",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "True",
+      "instHAdd",
+      "instHMul",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd",
+      "HAdd.hAdd",
+      "HMul",
+      "HMul.hMul",
+      "HSub",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Int.instMul",
+      "Int.instSub",
+      "LT",
+      "LT.lt",
+      "Mul",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "Sub",
+      "True",
+      "instHAdd",
+      "instHMul",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_730e5595debf0d87": {
+    "direct": [
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GE.ge",
+      "HAdd.hAdd",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instLEInt",
+      "Int.instSub",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GE.ge",
+      "HAdd",
+      "HAdd.hAdd",
+      "HSub",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instLEInt",
+      "Int.instSub",
+      "LE",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "Sub",
+      "instHAdd",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_78ef554597d6875b": {
+    "direct": [
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd.hAdd",
+      "HMul.hMul",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Int.instMul",
+      "Int.instSub",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instHMul",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd",
+      "HAdd.hAdd",
+      "HMul",
+      "HMul.hMul",
+      "HSub",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Int.instMul",
+      "Int.instSub",
+      "LT",
+      "LT.lt",
+      "Mul",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "Sub",
+      "instHAdd",
+      "instHMul",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_7ad4fb9578d78e49": {
+    "direct": [
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLEInt",
+      "Int.instLTInt",
+      "LE.le",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLEInt",
+      "Int.instLTInt",
+      "LE",
+      "LE.le",
+      "LT",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "BookLeanCertificates.q_7ad4fb9578d78e49_feasible": {
+    "direct": [
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLEInt",
+      "Int.instLTInt",
+      "LE.le",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLEInt",
+      "Int.instLTInt",
+      "LE",
+      "LE.le",
+      "LT",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "OfNat",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_7c68cdf11df156e5": {
+    "direct": [
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_7ef7e59f3ca4cafa": {
+    "direct": [
+      "And",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd.hAdd",
+      "HMul.hMul",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Int.instMul",
+      "Int.instSub",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "True",
+      "instHAdd",
+      "instHMul",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd",
+      "HAdd.hAdd",
+      "HMul",
+      "HMul.hMul",
+      "HSub",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Int.instMul",
+      "Int.instSub",
+      "LT",
+      "LT.lt",
+      "Mul",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "Sub",
+      "True",
+      "instHAdd",
+      "instHMul",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_919048c70d598f7f": {
+    "direct": [
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Nat",
+      "Nat.cast",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "LT",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "OfNat",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_9b6edd713f7072e6": {
+    "direct": [
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GT.gt",
+      "HAdd",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "LT",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_a6869906b88ed0bc": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GE.ge",
+      "GT.gt",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLEInt",
+      "Int.instLTInt",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GE.ge",
+      "GT.gt",
+      "HAdd",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLEInt",
+      "Int.instLTInt",
+      "LE",
+      "LT",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_a88cce37139bc2ad": {
+    "direct": [
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "True",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "True",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_ae384af9c01547e0": {
+    "direct": [
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd.hAdd",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instSub",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "True",
+      "instHAdd",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd",
+      "HAdd.hAdd",
+      "HSub",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instSub",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "Sub",
+      "True",
+      "instHAdd",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_ba6065536b2746d1": {
+    "direct": [
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd.hAdd",
+      "HMul.hMul",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Int.instMul",
+      "Int.instSub",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instHMul",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd",
+      "HAdd.hAdd",
+      "HMul",
+      "HMul.hMul",
+      "HSub",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Int.instMul",
+      "Int.instSub",
+      "LT",
+      "LT.lt",
+      "Mul",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "Sub",
+      "instHAdd",
+      "instHMul",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_c1c80e08679f92c4": {
+    "direct": [
+      "And",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd.hAdd",
+      "HMul.hMul",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Int.instMul",
+      "Int.instSub",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "True",
+      "instHAdd",
+      "instHMul",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd",
+      "HAdd.hAdd",
+      "HMul",
+      "HMul.hMul",
+      "HSub",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Int.instMul",
+      "Int.instSub",
+      "LT",
+      "LT.lt",
+      "Mul",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "Sub",
+      "True",
+      "instHAdd",
+      "instHMul",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_cd9455b30ae135ad": {
+    "direct": [
+      "And",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd.hAdd",
+      "HMul.hMul",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Int.instMul",
+      "Int.instSub",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instHMul",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd",
+      "HAdd.hAdd",
+      "HMul",
+      "HMul.hMul",
+      "HSub",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Int.instMul",
+      "Int.instSub",
+      "LT",
+      "LT.lt",
+      "Mul",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "Sub",
+      "instHAdd",
+      "instHMul",
+      "instHSub",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "BookLeanCertificates.q_cd9455b30ae135ad_feasible": {
+    "direct": [
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "LT",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "OfNat",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_da551004f2ea44cb": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GE.ge",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLEInt",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GE.ge",
+      "HAdd",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLEInt",
+      "LE",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_e689a205f79ffd57": {
+    "direct": [
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "True",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Bool",
+      "Bool.true",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "True",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_f7dc9b5e5456ee90": {
+    "direct": [
+      "And",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd.hAdd",
+      "HMul.hMul",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Int.instMul",
+      "LT.lt",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instHMul",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd",
+      "HAdd.hAdd",
+      "HMul",
+      "HMul.hMul",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Int.instMul",
+      "LT",
+      "LT.lt",
+      "Mul",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instHMul",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_fe2213e049162391": {
+    "direct": [
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Nat",
+      "Nat.cast",
+      "Not",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "BookLeanCertificates.q_fe2213e049162391_feasible": {
+    "direct": [
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Nat",
+      "Nat.cast",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "HAdd",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "OfNat",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLeanCertificates.q_ffaad22ece2b33df": {
+    "direct": [
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GE.ge",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLEInt",
+      "Nat",
+      "Nat.cast",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Eq",
+      "Exists",
+      "Fin",
+      "Fin.val",
+      "GE.ge",
+      "HAdd",
+      "HAdd.hAdd",
+      "Int",
+      "Int.instAdd",
+      "Int.instLEInt",
+      "LE",
+      "Nat",
+      "Nat.cast",
+      "NatCast",
+      "OfNat",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instNatCastInt",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.barbershopFirstBatch": {
+    "direct": [
+      "And",
+      "BookLean.MicroSupplement.costAfter",
+      "BookLean.MicroSupplement.costBefore",
+      "BookLean.MicroSupplement.outputAfter",
+      "BookLean.MicroSupplement.outputBefore",
+      "BookLean.MicroSupplement.tableMarginal",
+      "Eq",
+      "GT.gt",
+      "HMul.hMul",
+      "HSub.hSub",
+      "Int",
+      "Int.instLTInt",
+      "Int.instMul",
+      "Int.instSub",
+      "Ne",
+      "OfNat.ofNat",
+      "instHMul",
+      "instHSub",
+      "instOfNat"
+    ],
+    "transitive": [
+      "And",
+      "BookLean.MicroSupplement.costAfter",
+      "BookLean.MicroSupplement.costBefore",
+      "BookLean.MicroSupplement.outputAfter",
+      "BookLean.MicroSupplement.outputBefore",
+      "BookLean.MicroSupplement.tableMarginal",
+      "Eq",
+      "GT.gt",
+      "HMul",
+      "HMul.hMul",
+      "HSub",
+      "HSub.hSub",
+      "Int",
+      "Int.instLTInt",
+      "Int.instMul",
+      "Int.instSub",
+      "LT",
+      "Mul",
+      "Nat",
+      "Ne",
+      "OfNat",
+      "OfNat.ofNat",
+      "Sub",
+      "instHMul",
+      "instHSub",
+      "instOfNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.budget": {
+    "direct": [
+      "Nat"
+    ],
+    "transitive": [
+      "Nat"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.budget.eq_1": {
+    "direct": [
+      "BookLean.MicroSupplement.budget",
+      "Eq",
+      "Nat",
+      "OfNat.ofNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "BookLean.MicroSupplement.budget",
+      "Eq",
+      "Nat",
+      "OfNat",
+      "OfNat.ofNat",
+      "instOfNatNat"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.cost": {
+    "direct": [
+      "Nat"
+    ],
+    "transitive": [
+      "Nat"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.cost.eq_1": {
+    "direct": [
+      "BookLean.MicroSupplement.cost",
+      "BookLean.MicroSupplement.priceA",
+      "BookLean.MicroSupplement.priceB",
+      "Eq",
+      "HAdd.hAdd",
+      "HMul.hMul",
+      "Nat",
+      "instAddNat",
+      "instHAdd",
+      "instHMul",
+      "instMulNat"
+    ],
+    "transitive": [
+      "Add",
+      "BookLean.MicroSupplement.cost",
+      "BookLean.MicroSupplement.priceA",
+      "BookLean.MicroSupplement.priceB",
+      "Eq",
+      "HAdd",
+      "HAdd.hAdd",
+      "HMul",
+      "HMul.hMul",
+      "Mul",
+      "Nat",
+      "instAddNat",
+      "instHAdd",
+      "instHMul",
+      "instMulNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.costAfter": {
+    "direct": [
+      "Int"
+    ],
+    "transitive": [
+      "Int"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.costBefore": {
+    "direct": [
+      "Int"
+    ],
+    "transitive": [
+      "Int"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.diminishingMarginalUtility": {
+    "direct": [
+      "And",
+      "BookLean.MicroSupplement.lastMarginal",
+      "BookLean.MicroSupplement.valueA",
+      "BookLean.MicroSupplement.valueB",
+      "GT.gt",
+      "Nat",
+      "OfNat.ofNat",
+      "instLTNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "And",
+      "BookLean.MicroSupplement.lastMarginal",
+      "BookLean.MicroSupplement.valueA",
+      "BookLean.MicroSupplement.valueB",
+      "GT.gt",
+      "LT",
+      "Nat",
+      "OfNat",
+      "OfNat.ofNat",
+      "instLTNat",
+      "instOfNatNat"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.discreteOptimalInterior": {
+    "direct": [
+      "And",
+      "BookLean.MicroSupplement.budget",
+      "BookLean.MicroSupplement.cost",
+      "BookLean.MicroSupplement.utility",
+      "Eq",
+      "LE.le",
+      "LT.lt",
+      "Nat",
+      "OfNat.ofNat",
+      "instLENat",
+      "instLTNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "And",
+      "BookLean.MicroSupplement.budget",
+      "BookLean.MicroSupplement.cost",
+      "BookLean.MicroSupplement.utility",
+      "Eq",
+      "LE",
+      "LE.le",
+      "LT",
+      "LT.lt",
+      "Nat",
+      "OfNat",
+      "OfNat.ofNat",
+      "instLENat",
+      "instLTNat",
+      "instOfNatNat"
+    ],
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "BookLean.MicroSupplement.discreteOptimalInterior._proof_1_5": {
+    "direct": [
+      "False",
+      "HAdd.hAdd",
+      "HMul.hMul",
+      "LE.le",
+      "LT.lt",
+      "Nat",
+      "Not",
+      "OfNat.ofNat",
+      "instAddNat",
+      "instHAdd",
+      "instHMul",
+      "instLENat",
+      "instLTNat",
+      "instMulNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "False",
+      "HAdd",
+      "HAdd.hAdd",
+      "HMul",
+      "HMul.hMul",
+      "LE",
+      "LE.le",
+      "LT",
+      "LT.lt",
+      "Mul",
+      "Nat",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "instAddNat",
+      "instHAdd",
+      "instHMul",
+      "instLENat",
+      "instLTNat",
+      "instMulNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "BookLean.MicroSupplement.discreteOptimalInterior._proof_1_6": {
+    "direct": [
+      "False",
+      "HAdd.hAdd",
+      "HMul.hMul",
+      "LE.le",
+      "LT.lt",
+      "Nat",
+      "Not",
+      "OfNat.ofNat",
+      "instAddNat",
+      "instHAdd",
+      "instHMul",
+      "instLENat",
+      "instLTNat",
+      "instMulNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Add",
+      "False",
+      "HAdd",
+      "HAdd.hAdd",
+      "HMul",
+      "HMul.hMul",
+      "LE",
+      "LE.le",
+      "LT",
+      "LT.lt",
+      "Mul",
+      "Nat",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "instAddNat",
+      "instHAdd",
+      "instHMul",
+      "instLENat",
+      "instLTNat",
+      "instMulNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "BookLean.MicroSupplement.greedyChoosesBBA": {
+    "direct": [
+      "And",
+      "BookLean.MicroSupplement.budget",
+      "BookLean.MicroSupplement.cost",
+      "BookLean.MicroSupplement.lastMarginal",
+      "BookLean.MicroSupplement.priceA",
+      "BookLean.MicroSupplement.priceB",
+      "BookLean.MicroSupplement.valueA",
+      "BookLean.MicroSupplement.valueB",
+      "Eq",
+      "GT.gt",
+      "HMul.hMul",
+      "LE.le",
+      "Nat",
+      "OfNat.ofNat",
+      "instHMul",
+      "instLENat",
+      "instLTNat",
+      "instMulNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "And",
+      "BookLean.MicroSupplement.budget",
+      "BookLean.MicroSupplement.cost",
+      "BookLean.MicroSupplement.lastMarginal",
+      "BookLean.MicroSupplement.priceA",
+      "BookLean.MicroSupplement.priceB",
+      "BookLean.MicroSupplement.valueA",
+      "BookLean.MicroSupplement.valueB",
+      "Eq",
+      "GT.gt",
+      "HMul",
+      "HMul.hMul",
+      "LE",
+      "LE.le",
+      "LT",
+      "Mul",
+      "Nat",
+      "OfNat",
+      "OfNat.ofNat",
+      "instHMul",
+      "instLENat",
+      "instLTNat",
+      "instMulNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.lastMarginal": {
+    "direct": [
+      "Nat"
+    ],
+    "transitive": [
+      "Nat"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.lastUnitRatiosDiffer": {
+    "direct": [
+      "And",
+      "BookLean.MicroSupplement.lastMarginal",
+      "BookLean.MicroSupplement.priceA",
+      "BookLean.MicroSupplement.priceB",
+      "BookLean.MicroSupplement.valueA",
+      "BookLean.MicroSupplement.valueB",
+      "Eq",
+      "HMul.hMul",
+      "Nat",
+      "Ne",
+      "OfNat.ofNat",
+      "instHMul",
+      "instMulNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "And",
+      "BookLean.MicroSupplement.lastMarginal",
+      "BookLean.MicroSupplement.priceA",
+      "BookLean.MicroSupplement.priceB",
+      "BookLean.MicroSupplement.valueA",
+      "BookLean.MicroSupplement.valueB",
+      "Eq",
+      "HMul",
+      "HMul.hMul",
+      "Mul",
+      "Nat",
+      "Ne",
+      "OfNat",
+      "OfNat.ofNat",
+      "instHMul",
+      "instMulNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.outputAfter": {
+    "direct": [
+      "Int"
+    ],
+    "transitive": [
+      "Int"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.outputBefore": {
+    "direct": [
+      "Int"
+    ],
+    "transitive": [
+      "Int"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.positiveVariableCostWitness": {
+    "direct": [
+      "And",
+      "Eq",
+      "GT.gt",
+      "HAdd.hAdd",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Int.instSub",
+      "Ne",
+      "OfNat.ofNat",
+      "instHAdd",
+      "instHSub",
+      "instOfNat"
+    ],
+    "transitive": [
+      "Add",
+      "And",
+      "Eq",
+      "GT.gt",
+      "HAdd",
+      "HAdd.hAdd",
+      "HSub",
+      "HSub.hSub",
+      "Int",
+      "Int.instAdd",
+      "Int.instLTInt",
+      "Int.instSub",
+      "LT",
+      "Nat",
+      "Ne",
+      "OfNat",
+      "OfNat.ofNat",
+      "Sub",
+      "instHAdd",
+      "instHSub",
+      "instOfNat",
+      "outParam"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.priceA": {
+    "direct": [
+      "Nat"
+    ],
+    "transitive": [
+      "Nat"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.priceA.eq_1": {
+    "direct": [
+      "BookLean.MicroSupplement.priceA",
+      "Eq",
+      "Nat",
+      "OfNat.ofNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "BookLean.MicroSupplement.priceA",
+      "Eq",
+      "Nat",
+      "OfNat",
+      "OfNat.ofNat",
+      "instOfNatNat"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.priceB": {
+    "direct": [
+      "Nat"
+    ],
+    "transitive": [
+      "Nat"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.priceB.eq_1": {
+    "direct": [
+      "BookLean.MicroSupplement.priceB",
+      "Eq",
+      "Nat",
+      "OfNat.ofNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "BookLean.MicroSupplement.priceB",
+      "Eq",
+      "Nat",
+      "OfNat",
+      "OfNat.ofNat",
+      "instOfNatNat"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.tableMarginal": {
+    "direct": [
+      "Int"
+    ],
+    "transitive": [
+      "Int"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.utility": {
+    "direct": [
+      "Nat"
+    ],
+    "transitive": [
+      "Nat"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.valueA": {
+    "direct": [
+      "Nat"
+    ],
+    "transitive": [
+      "Nat"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.valueA.match_1": {
+    "direct": [
+      "Nat",
+      "OfNat.ofNat",
+      "Unit",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Nat",
+      "OfNat",
+      "OfNat.ofNat",
+      "Unit",
+      "instOfNatNat"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.valueB": {
+    "direct": [
+      "Nat"
+    ],
+    "transitive": [
+      "Nat"
+    ],
+    "axioms": []
+  },
+  "BookLean.MicroSupplement.valueB.match_1": {
+    "direct": [
+      "Nat",
+      "OfNat.ofNat",
+      "Unit",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Nat",
+      "OfNat",
+      "OfNat.ofNat",
+      "Unit",
+      "instOfNatNat"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.Meal": {
+    "direct": [],
+    "transitive": [],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.Meal._sizeOf_1": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "Nat"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "Nat"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.Meal._sizeOf_inst": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "SizeOf"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "SizeOf"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.Meal.beef": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.Meal.beef.elim": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.beef",
+      "BookLean.Atlas.Models.Micro.Meal.ctorIdx",
+      "Eq",
+      "Nat"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.beef",
+      "BookLean.Atlas.Models.Micro.Meal.ctorIdx",
+      "Eq",
+      "Nat"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.Meal.beef.sizeOf_spec": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal._sizeOf_inst",
+      "BookLean.Atlas.Models.Micro.Meal.beef",
+      "Eq",
+      "Nat",
+      "OfNat.ofNat",
+      "SizeOf.sizeOf",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal._sizeOf_inst",
+      "BookLean.Atlas.Models.Micro.Meal.beef",
+      "Eq",
+      "Nat",
+      "OfNat",
+      "OfNat.ofNat",
+      "SizeOf",
+      "SizeOf.sizeOf",
+      "instOfNatNat"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.Meal.casesOn": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.beef",
+      "BookLean.Atlas.Models.Micro.Meal.lasagna",
+      "BookLean.Atlas.Models.Micro.Meal.turkey"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.beef",
+      "BookLean.Atlas.Models.Micro.Meal.lasagna",
+      "BookLean.Atlas.Models.Micro.Meal.turkey"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.Meal.ctorElim": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.ctorElimType",
+      "BookLean.Atlas.Models.Micro.Meal.ctorIdx",
+      "Eq",
+      "Nat"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.ctorElimType",
+      "BookLean.Atlas.Models.Micro.Meal.ctorIdx",
+      "Eq",
+      "Nat"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.Meal.ctorElimType": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "Nat"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "Nat"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.Meal.ctorIdx": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "Nat"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "Nat"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.Meal.lasagna": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.Meal.lasagna.elim": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.ctorIdx",
+      "BookLean.Atlas.Models.Micro.Meal.lasagna",
+      "Eq",
+      "Nat"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.ctorIdx",
+      "BookLean.Atlas.Models.Micro.Meal.lasagna",
+      "Eq",
+      "Nat"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.Meal.lasagna.sizeOf_spec": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal._sizeOf_inst",
+      "BookLean.Atlas.Models.Micro.Meal.lasagna",
+      "Eq",
+      "Nat",
+      "OfNat.ofNat",
+      "SizeOf.sizeOf",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal._sizeOf_inst",
+      "BookLean.Atlas.Models.Micro.Meal.lasagna",
+      "Eq",
+      "Nat",
+      "OfNat",
+      "OfNat.ofNat",
+      "SizeOf",
+      "SizeOf.sizeOf",
+      "instOfNatNat"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.Meal.noConfusion": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.noConfusionType",
+      "Eq"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.noConfusionType",
+      "Eq"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.Meal.noConfusionType": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.Meal.ofNat": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "Nat"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "Nat"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.Meal.ofNat_ctorIdx": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.ctorIdx",
+      "BookLean.Atlas.Models.Micro.Meal.ofNat",
+      "Eq"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.ctorIdx",
+      "BookLean.Atlas.Models.Micro.Meal.ofNat",
+      "Eq",
+      "Nat"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.Meal.rec": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.beef",
+      "BookLean.Atlas.Models.Micro.Meal.lasagna",
+      "BookLean.Atlas.Models.Micro.Meal.turkey"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.beef",
+      "BookLean.Atlas.Models.Micro.Meal.lasagna",
+      "BookLean.Atlas.Models.Micro.Meal.turkey"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.Meal.recOn": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.beef",
+      "BookLean.Atlas.Models.Micro.Meal.lasagna",
+      "BookLean.Atlas.Models.Micro.Meal.turkey"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.beef",
+      "BookLean.Atlas.Models.Micro.Meal.lasagna",
+      "BookLean.Atlas.Models.Micro.Meal.turkey"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.Meal.toCtorIdx": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "Nat"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "Nat"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.Meal.turkey": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.Meal.turkey.elim": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.ctorIdx",
+      "BookLean.Atlas.Models.Micro.Meal.turkey",
+      "Eq",
+      "Nat"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.ctorIdx",
+      "BookLean.Atlas.Models.Micro.Meal.turkey",
+      "Eq",
+      "Nat"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.Meal.turkey.sizeOf_spec": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal._sizeOf_inst",
+      "BookLean.Atlas.Models.Micro.Meal.turkey",
+      "Eq",
+      "Nat",
+      "OfNat.ofNat",
+      "SizeOf.sizeOf",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal._sizeOf_inst",
+      "BookLean.Atlas.Models.Micro.Meal.turkey",
+      "Eq",
+      "Nat",
+      "OfNat",
+      "OfNat.ofNat",
+      "SizeOf",
+      "SizeOf.sizeOf",
+      "instOfNatNat"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.firstMarginalEqCostIff": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.marginal",
+      "Eq",
+      "Iff",
+      "Int",
+      "Nat",
+      "OfNat.ofNat",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.marginal",
+      "Eq",
+      "Iff",
+      "Int",
+      "Nat",
+      "OfNat",
+      "OfNat.ofNat",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "BookLean.Atlas.Models.Micro.firstMarginalEqCostIff._proof_1_1": {
+    "direct": [
+      "Eq",
+      "False",
+      "HSub.hSub",
+      "Iff",
+      "Int",
+      "Int.instSub",
+      "Nat",
+      "Not",
+      "OfNat.ofNat",
+      "instHSub",
+      "instOfNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "Eq",
+      "False",
+      "HSub",
+      "HSub.hSub",
+      "Iff",
+      "Int",
+      "Int.instSub",
+      "Nat",
+      "Not",
+      "OfNat",
+      "OfNat.ofNat",
+      "Sub",
+      "instHSub",
+      "instOfNat",
+      "instOfNatNat",
+      "outParam"
+    ],
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "BookLean.Atlas.Models.Micro.instDecidableEqMeal": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "DecidableEq"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "DecidableEq"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.instDecidableEqMeal._proof_1": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.ctorIdx",
+      "Eq",
+      "Nat"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.ctorIdx",
+      "Eq",
+      "Nat"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.instDecidableEqMeal._proof_2": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.ctorIdx",
+      "Eq",
+      "False",
+      "Nat",
+      "Not"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.ctorIdx",
+      "Eq",
+      "False",
+      "Nat",
+      "Not"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.majorityCycle": {
+    "direct": [
+      "And",
+      "BookLean.Atlas.Models.Micro.Meal.beef",
+      "BookLean.Atlas.Models.Micro.Meal.lasagna",
+      "BookLean.Atlas.Models.Micro.Meal.turkey",
+      "BookLean.Atlas.Models.Micro.votes",
+      "Eq",
+      "Nat",
+      "OfNat.ofNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "And",
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.beef",
+      "BookLean.Atlas.Models.Micro.Meal.lasagna",
+      "BookLean.Atlas.Models.Micro.Meal.turkey",
+      "BookLean.Atlas.Models.Micro.votes",
+      "Eq",
+      "Nat",
+      "OfNat",
+      "OfNat.ofNat",
+      "instOfNatNat"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  "BookLean.Atlas.Models.Micro.marginal": {
+    "direct": [
+      "Int",
+      "Nat"
+    ],
+    "transitive": [
+      "Int",
+      "Nat"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.operatingProfitAt": {
+    "direct": [
+      "Int"
+    ],
+    "transitive": [
+      "Int"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.rank": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "Fin",
+      "Nat",
+      "OfNat.ofNat",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "Fin",
+      "Nat",
+      "OfNat",
+      "OfNat.ofNat",
+      "instOfNatNat"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  "BookLean.Atlas.Models.Micro.rank._sparseCasesOn_1": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.beef",
+      "BookLean.Atlas.Models.Micro.Meal.ctorIdx",
+      "BookLean.Atlas.Models.Micro.Meal.turkey",
+      "Nat.hasNotBit"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.beef",
+      "BookLean.Atlas.Models.Micro.Meal.ctorIdx",
+      "BookLean.Atlas.Models.Micro.Meal.turkey",
+      "Nat",
+      "Nat.hasNotBit"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  "BookLean.Atlas.Models.Micro.rank._sparseCasesOn_2": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.beef",
+      "BookLean.Atlas.Models.Micro.Meal.ctorIdx",
+      "BookLean.Atlas.Models.Micro.Meal.lasagna",
+      "Nat.hasNotBit"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.beef",
+      "BookLean.Atlas.Models.Micro.Meal.ctorIdx",
+      "BookLean.Atlas.Models.Micro.Meal.lasagna",
+      "Nat",
+      "Nat.hasNotBit"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  "BookLean.Atlas.Models.Micro.rank._sparseCasesOn_3": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.ctorIdx",
+      "BookLean.Atlas.Models.Micro.Meal.lasagna",
+      "BookLean.Atlas.Models.Micro.Meal.turkey",
+      "Nat.hasNotBit"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.ctorIdx",
+      "BookLean.Atlas.Models.Micro.Meal.lasagna",
+      "BookLean.Atlas.Models.Micro.Meal.turkey",
+      "Nat",
+      "Nat.hasNotBit"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  "BookLean.Atlas.Models.Micro.rank.match_1": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.beef",
+      "BookLean.Atlas.Models.Micro.Meal.lasagna",
+      "BookLean.Atlas.Models.Micro.Meal.turkey",
+      "Nat",
+      "OfNat.ofNat",
+      "Unit",
+      "instOfNatNat"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "BookLean.Atlas.Models.Micro.Meal.beef",
+      "BookLean.Atlas.Models.Micro.Meal.lasagna",
+      "BookLean.Atlas.Models.Micro.Meal.turkey",
+      "Nat",
+      "OfNat",
+      "OfNat.ofNat",
+      "Unit",
+      "instOfNatNat"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  },
+  "BookLean.Atlas.Models.Micro.regulatedBatchLoss": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.operatingProfitAt",
+      "Eq",
+      "Int",
+      "Int.instNegInt",
+      "Neg.neg",
+      "OfNat.ofNat",
+      "instOfNat"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.operatingProfitAt",
+      "Eq",
+      "Int",
+      "Int.instNegInt",
+      "Nat",
+      "Neg",
+      "Neg.neg",
+      "OfNat",
+      "OfNat.ofNat",
+      "instOfNat"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.regulatedBreakEven": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.operatingProfitAt",
+      "Eq",
+      "Int",
+      "OfNat.ofNat",
+      "instOfNat"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.operatingProfitAt",
+      "Eq",
+      "Int",
+      "Nat",
+      "OfNat",
+      "OfNat.ofNat",
+      "instOfNat"
+    ],
+    "axioms": []
+  },
+  "BookLean.Atlas.Models.Micro.votes": {
+    "direct": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "Nat"
+    ],
+    "transitive": [
+      "BookLean.Atlas.Models.Micro.Meal",
+      "Nat"
+    ],
+    "axioms": [
+      "propext"
+    ]
+  }
+}

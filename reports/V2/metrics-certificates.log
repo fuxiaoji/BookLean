@@ -1,0 +1,40 @@
+'BookLean.AtlasCertificates.capital_0_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.capital_1_core_0' depends on axioms: [propext, Quot.sound]
+'BookLean.AtlasCertificates.capital_1_core_0_minimal_0' does not depend on any axioms
+'BookLean.AtlasCertificates.capital_1_core_0_minimal_1' does not depend on any axioms
+'BookLean.AtlasCertificates.capital_1_core_0_minimal_2' does not depend on any axioms
+'BookLean.AtlasCertificates.capital_1_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.capital_1_repair_lower_0_0' depends on axioms: [propext, Quot.sound]
+'BookLean.AtlasCertificates.capital_2_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.capital_3_core_0' depends on axioms: [propext, Quot.sound]
+'BookLean.AtlasCertificates.capital_3_core_0_minimal_0' does not depend on any axioms
+'BookLean.AtlasCertificates.capital_3_core_0_minimal_1' does not depend on any axioms
+'BookLean.AtlasCertificates.capital_3_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.capital_3_repair_lower_0_0' depends on axioms: [propext, Quot.sound]
+'BookLean.AtlasCertificates.capital_4_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.capital_5_core_0' depends on axioms: [propext, Quot.sound]
+'BookLean.AtlasCertificates.capital_5_core_0_minimal_0' does not depend on any axioms
+'BookLean.AtlasCertificates.capital_5_core_0_minimal_1' does not depend on any axioms
+'BookLean.AtlasCertificates.capital_5_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.capital_5_repair_lower_0_0' depends on axioms: [propext, Quot.sound]
+'BookLean.AtlasCertificates.capital_6_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.mao_0_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.mao_1_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.mao_2_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.mao_3_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.mao_4_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.mao_5_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.mao_6_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.mao_7_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.hayek_0_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.hayek_1_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.hayek_2_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.micro_0_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.micro_1_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.micro_2_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.micro_3_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.micro_4_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.micro_5_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.micro_6_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.capital_revision_0_repair' does not depend on any axioms
+'BookLean.AtlasCertificates.capital_revision_1_repair' does not depend on any axioms

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BookLean Atlas</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header class="mast">
+  <a class="wordmark" href="#atlas"><span class="mark" aria-hidden="true">∴</span> BookLean <b>Atlas</b></a>
+  <div class="controls">
+    <label><span data-t="work">作品</span> <select id="book"></select></label>
+    <label><span data-t="model">模型</span> <select id="variant"></select></label>
+    <button id="lang" type="button">EN</button>
+  </div>
+</header>
+<main id="atlas">
+  <section class="hero">
+    <div><div id="edition"></div><h1 id="title"></h1></div>
+    <div id="totals" class="totals"></div>
+  </section>
+  <nav class="features" id="features" aria-label="案例"></nav>
+  <section class="studio">
+    <aside class="outline">
+      <div class="panel-heading"><h2 data-t="outline">原著目录</h2><button id="reset" data-t="all">全书</button></div>
+      <label class="find"><span data-t="search">搜索命题或主题</span><input type="search" id="search" placeholder="ID / query"></label>
+      <div id="chapters" class="chapters"></div>
+    </aside>
+    <section class="workspace">
+      <div class="toolbar">
+        <div id="views" role="tablist" aria-label="图谱层级"></div>
+        <div class="tools">
+          <select id="filter" aria-label="证据状态"></select>
+          <button id="fit" data-t="fit">适应</button>
+          <select id="export" aria-label="导出">
+            <option value="" data-t="export">导出</option><option>SVG</option>
+            <option>PNG</option><option>JSON</option><option>HTML</option>
+          </select>
+        </div>
+      </div>
+      <div class="trail"><span id="breadcrumb"></span><span id="selection-count"></span></div>
+      <div id="graph" class="graph" aria-label="逻辑图谱"></div>
+      <div class="graph-footer">
+        <div id="legend"></div>
+        <div class="tools">
+          <button id="ancestors" data-t="ancestors">上游</button>
+          <button id="descendants" data-t="descendants">下游</button>
+          <button id="zoom-in" aria-label="放大">+</button>
+          <button id="zoom-out" aria-label="缩小">−</button>
+        </div>
+      </div>
+    </section>
+    <aside class="inspector">
+      <div class="panel-heading"><h2 data-t="evidence">证据详情</h2></div>
+      <div id="inspect-tabs" role="tablist"></div>
+      <div id="inspect" class="detail"></div>
+    </aside>
+  </section>
+</main>
+<script id="atlas-data" type="application/json">@@DATA@@</script>
+<script>@@VENDOR@@</script>
+<script>@@APP@@</script>
+</body>
+</html>

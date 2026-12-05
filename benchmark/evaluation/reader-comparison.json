@@ -1,0 +1,208 @@
+{
+  "model": "Codex CLI built-in ChatGPT default",
+  "sample_size": 12,
+  "results": {
+    "subjective_reader": {
+      "status": "completed",
+      "predictions": {
+        "d01": {
+          "defective": true,
+          "confidence": 1
+        },
+        "d02": {
+          "defective": true,
+          "confidence": 1
+        },
+        "d03": {
+          "defective": true,
+          "confidence": 1
+        },
+        "d04": {
+          "defective": true,
+          "confidence": 1
+        },
+        "d05": {
+          "defective": true,
+          "confidence": 1
+        },
+        "d06": {
+          "defective": true,
+          "confidence": 1
+        },
+        "d07": {
+          "defective": false,
+          "confidence": 0
+        },
+        "d08": {
+          "defective": false,
+          "confidence": 0
+        },
+        "d09": {
+          "defective": true,
+          "confidence": 1
+        },
+        "d10": {
+          "defective": true,
+          "confidence": 1
+        },
+        "d11": {
+          "defective": false,
+          "confidence": 0
+        },
+        "d12": {
+          "defective": false,
+          "confidence": 0
+        }
+      },
+      "seconds": 16.266,
+      "usage": [
+        {
+          "input_tokens": 30548,
+          "cached_input_tokens": 13952,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 210,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "prompt_bytes": 37100,
+      "scores": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "tn": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0,
+        "auroc": 1.0,
+        "auprc_average_precision": 1.0,
+        "spearman": 0.8401680504168058
+      }
+    },
+    "argument_reader": {
+      "status": "completed",
+      "predictions": {
+        "d01": {
+          "defective": true,
+          "confidence": 1
+        },
+        "d02": {
+          "defective": true,
+          "confidence": 1
+        },
+        "d03": {
+          "defective": true,
+          "confidence": 1
+        },
+        "d04": {
+          "defective": true,
+          "confidence": 1
+        },
+        "d05": {
+          "defective": true,
+          "confidence": 1
+        },
+        "d06": {
+          "defective": true,
+          "confidence": 1
+        },
+        "d07": {
+          "defective": false,
+          "confidence": 0
+        },
+        "d08": {
+          "defective": false,
+          "confidence": 0
+        },
+        "d09": {
+          "defective": true,
+          "confidence": 1
+        },
+        "d10": {
+          "defective": true,
+          "confidence": 1
+        },
+        "d11": {
+          "defective": false,
+          "confidence": 0
+        },
+        "d12": {
+          "defective": false,
+          "confidence": 0
+        }
+      },
+      "seconds": 14.547,
+      "usage": [
+        {
+          "input_tokens": 30562,
+          "cached_input_tokens": 13952,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 210,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "prompt_bytes": 37192,
+      "scores": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "tn": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0,
+        "auroc": 1.0,
+        "auprc_average_precision": 1.0,
+        "spearman": 0.8401680504168058
+      }
+    },
+    "one_formalization": {
+      "status": "completed",
+      "scores": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "tn": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0,
+        "auroc": 1.0,
+        "auprc_average_precision": 1.0,
+        "spearman": 0.9981668178901743
+      }
+    },
+    "v1_counterexample": {
+      "status": "completed",
+      "scores": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "tn": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0,
+        "auroc": 1.0,
+        "auprc_average_precision": 1.0,
+        "spearman": 1.0
+      }
+    },
+    "v2_nonvacuous": {
+      "status": "completed",
+      "scores": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "tn": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0,
+        "auroc": 1.0,
+        "auprc_average_precision": 1.0,
+        "spearman": 1.0
+      }
+    }
+  }
+}

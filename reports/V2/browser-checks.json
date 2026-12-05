@@ -1,0 +1,15 @@
+[
+  "local HTTP, whole-book overview",
+  "multi-premise conflict hyperedge and rejected source link",
+  "same conflict case toggles to V1 repair",
+  "upstream/downstream and statement/term dependency toggle",
+  "scope repair picker, Shapley display, ranked influence graph",
+  "SVG export",
+  "PNG export",
+  "JSON export",
+  "HTML export",
+  "capital: offline file without network",
+  "mao: offline file without network",
+  "hayek: offline file without network",
+  "micro: offline file without network"
+]

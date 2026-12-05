@@ -1,0 +1,8 @@
+# Logic Atlas and quantitative evaluation
+
+Use the V2 workspace next to the V1 Git snapshot. Run commands from the V2 root. Use `BOOKLEAN_LEAN` for the verified Lean 4.29 executable if Lean is not on PATH. Preserve inherited certificates and review receipts. Add new interpretation scenarios in separate named compartments.
+
+1. Run `python -m atlas.build.lean_export` and `python -m atlas.build.data`. These commands extract actual Lean statement and proof-term dependencies, and re-elaborate tactic states. Record parsed source tactics with their original coordinates. Keep conjectured source relations separate and encode joint premises through argument nodes.
+2. Run `python -m metrics.run` and `python -m metrics.certify`. Compare scoped MUSs, minimal deletion repairs, weighted costs, partial bounds and per-item contributions. Audit optional assumptions separately. Use `lean/BookLean/Metrics/Principles.lean` and `reports/V2/metrics.md` for mathematical meaning and qualifications.
+3. Run `python -m atlas.build.html`; open `atlas/site/index.html` offline or serve `atlas/site` using Python's HTTP server on loopback. The independent book HTML files work offline. Jointly inspect selected source passages, proof terms, trace, interpretation and validation receipts. Publish only edition metadata, short citations and authorized extracts.
+4. Run `python -m benchmark.logicbench` on frozen synthetic inputs. Use perturbation regimes, clean and paraphrase controls, source-grouped splits and the matched model comparison. Compare results based on original argument sets with separately measured source validity and scope.

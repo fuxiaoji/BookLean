@@ -5,3 +5,4 @@ __pycache__/
 *.olean
 *.ilean
 *.zip
+atlas/graph_export/proofs/custom_*

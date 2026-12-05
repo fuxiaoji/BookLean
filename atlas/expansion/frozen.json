@@ -1,0 +1,36 @@
+{
+  "source_manifest_sha256": "9d8b3d3a1b1ad22095f9595c5e32232ed0e2c2a52bee3a0b064c89e08d6e0103",
+  "argument_manifest_sha256": "b0acac908a0045c5d53c3101c638afa6c31f6ce2cb8558a3166f9877da8653df",
+  "seed": 20261205,
+  "strata": {
+    "capital": {
+      "size": 8,
+      "source_recheck_sample": [
+        "V2.CAP.01",
+        "V2.CAP.06"
+      ]
+    },
+    "hayek": {
+      "size": 7,
+      "source_recheck_sample": [
+        "V2.HAY.04",
+        "V2.HAY.05"
+      ]
+    },
+    "mao": {
+      "size": 8,
+      "source_recheck_sample": [
+        "V2.MAO.01",
+        "V2.MAO.08"
+      ]
+    },
+    "micro": {
+      "size": 8,
+      "source_recheck_sample": [
+        "V2.MIC.04",
+        "V2.MIC.07"
+      ]
+    }
+  },
+  "scope": "random within purposively registered additions; does not estimate the whole work"
+}

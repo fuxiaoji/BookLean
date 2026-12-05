@@ -1,0 +1,8 @@
+'BookLean.MicroSupplement.diminishingMarginalUtility' does not depend on any axioms
+'BookLean.MicroSupplement.greedyChoosesBBA' does not depend on any axioms
+'BookLean.MicroSupplement.discreteOptimalInterior' depends on axioms: [propext, Quot.sound]
+'BookLean.MicroSupplement.lastUnitRatiosDiffer' does not depend on any axioms
+'BookLean.MicroSupplement.barbershopFirstBatch' does not depend on any axioms
+'BookLean.MicroSupplement.positiveVariableCostWitness' does not depend on any axioms
+
+InfoTree replay exit=0

@@ -1,0 +1,16 @@
+{
+  "registration": "Freeze source-linked inference units before running V2 named proofs; V1 discovery queries are excluded from this denominator.",
+  "units": [
+    {"id":"V2.CAP.A1","book":"capital","kind":"source_projection","premises":["CAP.V2.C16.01","CAP.V3.C02.01"],"conclusion":"V2.CAP.01","declaration":"BookLean.Atlas.Models.Capital.annualProfitNumerator","scope":"每轮剩余量固定，预付资本分母为正。数学证书核验乘法和年度率分子分母的口径。"},
+    {"id":"V2.CAP.A2","book":"capital","kind":"source_projection","premises":["CAP.V3.C02.01","V2.CAP.01"],"conclusion":"V2.CAP.03","declaration":"BookLean.Atlas.Models.Capital.equalAnnualRates","scope":"相同年度剩余量、相同预付资本总额。"},
+    {"id":"V2.CAP.A3","book":"capital","kind":"source_projection","premises":["V2.CAP.04"],"conclusion":"V2.CAP.05","declaration":null,"scope":"原著两例的实际支出与预付额单位不同，待完整编码。"},
+    {"id":"V2.MAO.A1","book":"mao","kind":"source_projection","premises":["MAO.PR.C05","MAO.PR.C09"],"conclusion":"V2.MAO.07","declaration":null,"scope":"区分一次实践成功、理论确认与客观阶段变化，待独立语义复核。"},
+    {"id":"V2.MAO.A2","book":"mao","kind":"analytical_projection","premises":["MAO.CO.C09","MAO.CO.C12"],"conclusion":"MAO.CO.C14","declaration":"BookLean.Atlas.Models.Mao.uniqueAtStageAllowsSwitch","scope":"形式见证区分存在性、逐段唯一性和阶段间换位。推理探针而非原著论证评分。"},
+    {"id":"V2.MAO.A3","book":"mao","kind":"source_projection","premises":["V2.MAO.01","V2.MAO.03"],"conclusion":"V2.MAO.05","declaration":null,"scope":"研究与认识规范，形式有效性待审。"},
+    {"id":"V2.HAY.A1","book":"hayek","kind":"source_projection","premises":["HAYEK.Power.02","HAYEK.Choice.03"],"conclusion":"V2.HAY.05","declaration":"BookLean.Atlas.Models.Hayek.monopolizedGoodBlocksExit","scope":"针对同一商品，无独立可达的其他供给者。单一供给并不单独推出一般政治自由的结论。"},
+    {"id":"V2.HAY.A2","book":"hayek","kind":"source_projection","premises":["V2.HAY.01","HAYEK.Liberal.04"],"conclusion":"V2.HAY.02","declaration":null,"scope":"规则能否促成分散协调依赖制度机制，暂未验证。"},
+    {"id":"V2.MIC.A1","book":"micro","kind":"source_projection","premises":["MICRO.11_3.01"],"conclusion":"V2.MIC.01","declaration":"BookLean.Atlas.Models.Micro.regulatedBatchLoss","scope":"沿原图 C 点取值，以十倍单位避免舍入。"},
+    {"id":"V2.MIC.A2","book":"micro","kind":"source_projection","premises":["MICRO.11_3.01"],"conclusion":"V2.MIC.02","declaration":"BookLean.Atlas.Models.Micro.regulatedBreakEven","scope":"沿原图 F 点取值，以十倍单位避免舍入。"},
+    {"id":"V2.MIC.A3","book":"micro","kind":"source_projection","premises":["V2.MIC.04","V2.MIC.05"],"conclusion":"MICRO.18_3.01","declaration":"BookLean.Atlas.Models.Micro.majorityCycle","scope":"固定三户排序，只验证逐对多数关系。"}
+  ]
+}

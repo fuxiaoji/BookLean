@@ -1,0 +1,3939 @@
+{
+  "nodes": {
+    "CAP.V1.C01.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C01.01",
+      "claim_type": "definition",
+      "concepts": [
+        "commodity",
+        "use_value"
+      ],
+      "conclusion": "使用价值体现事物的有用属性，是财富的物质内容。",
+      "dependencies": [],
+      "explicit_premises": [
+        "对象是商品分析中的使用价值。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "有用性的社会差异与具体实物度量。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "stipulative",
+      "paraphrase": "使用价值体现事物的有用属性，是财富的物质内容。",
+      "quantifiers": [],
+      "scope": "资本主义社会财富的商品分析",
+      "source_id": "CAP.V1.C01",
+      "source_span": "V1 Ch01, BookLean DOM blocks 0019–0021, anchors 018 to 022",
+      "time_context": "概念分析",
+      "chapter": "V1 Ch01"
+    },
+    "CAP.V1.C01.02": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C01.02",
+      "claim_type": "conditional",
+      "concepts": [
+        "commodity",
+        "exchange",
+        "value"
+      ],
+      "conclusion": "一个商品的多种有效交换价值表达共同的量，交换价值与该共同内容可区分。",
+      "dependencies": [
+        "CAP.V1.C01.01"
+      ],
+      "explicit_premises": [
+        "规定数量的商品具有可替换的有效交换价值。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "交换比例所处市场和时期一致",
+        "可替换关系满足必要的相容性。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "从交换比例到共同社会实体的论证需要单独复核。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "一个商品的多种有效交换价值表达共同的量，交换价值与该共同内容可区分。",
+      "quantifiers": [],
+      "scope": "商品的多种交换比例",
+      "source_id": "CAP.V1.C01",
+      "source_span": "V1 Ch01, BookLean DOM blocks 0022–0026",
+      "time_context": "同一语境",
+      "chapter": "V1 Ch01"
+    },
+    "CAP.V1.C01.03": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C01.03",
+      "claim_type": "definition",
+      "concepts": [
+        "social_time",
+        "labour"
+      ],
+      "conclusion": "社会必要劳动时间依赖正常生产条件及社会平均技能与强度。",
+      "dependencies": [],
+      "explicit_premises": [
+        "同一商品类型",
+        "给定社会生产条件。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "正常条件、平均强度与时期比较指标须明确。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "无统计聚合规则。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "stipulative",
+      "paraphrase": "社会必要劳动时间依赖正常生产条件及社会平均技能与强度。",
+      "quantifiers": [],
+      "scope": "商品生产的社会尺度",
+      "source_id": "CAP.V1.C01",
+      "source_span": "V1 Ch01, BookLean DOM blocks 0032–0034, anchors 035 to 038",
+      "time_context": "生产条件给定时",
+      "chapter": "V1 Ch01"
+    },
+    "CAP.V1.C01.04": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C01.04",
+      "claim_type": "conditional",
+      "concepts": [
+        "social_time",
+        "value",
+        "commodity"
+      ],
+      "conclusion": "商品价值量由社会必要劳动时间决定；较慢的个体耗时不直接抬高单位价值。",
+      "dependencies": [
+        "CAP.V1.C01.03"
+      ],
+      "explicit_premises": [
+        "商品作为其类别的平均样本处理。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "以统一价值单位表示标准化的抽象劳动。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "价格与价值分别处理。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "商品价值量由社会必要劳动时间决定；较慢的个体耗时不直接抬高单位价值。",
+      "quantifiers": [],
+      "scope": "劳动时间计值的同类商品",
+      "source_id": "CAP.V1.C01",
+      "source_span": "V1 Ch01, BookLean DOM blocks 0033–0035, anchors 036 to 039",
+      "time_context": "同一社会时期",
+      "chapter": "V1 Ch01"
+    },
+    "CAP.V1.C01.05": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C01.05",
+      "claim_type": "tendency",
+      "concepts": [
+        "productivity",
+        "social_time",
+        "value"
+      ],
+      "conclusion": "在影响劳动耗费的条件按分析保持可比时，较高生产率降低单位商品价值。",
+      "dependencies": [
+        "CAP.V1.C01.04"
+      ],
+      "explicit_premises": [
+        "单位商品在相同量的劳动下产量较高。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "产品类型与劳动标准相同。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "原文还列举技能、科学、组织、自然条件。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "tendency with possible exceptions",
+      "paraphrase": "在影响劳动耗费的条件按分析保持可比时，较高生产率降低单位商品价值。",
+      "quantifiers": [],
+      "scope": "单位商品社会必要劳动时间",
+      "source_id": "CAP.V1.C01",
+      "source_span": "V1 Ch01, BookLean DOM blocks 0035, anchors 039",
+      "time_context": "生产率发生变化",
+      "chapter": "V1 Ch01"
+    },
+    "CAP.V1.C01.06": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C01.06",
+      "claim_type": "definition",
+      "concepts": [
+        "labour",
+        "commodity",
+        "use_value",
+        "value"
+      ],
+      "conclusion": "同一生产活动作为具体有用劳动形成使用价值，作为抽象劳动形成价值。",
+      "dependencies": [
+        "CAP.V1.C01.01",
+        "CAP.V1.C01.04"
+      ],
+      "explicit_premises": [
+        "区别劳动的特定有用形式与抽象耗费。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "同质劳动及熟练系数的社会折算未数值化。"
+          ]
+        },
+        {
+          "assumptions": [
+            "这里的“无商品”限定在单位内部诸环节互无独立交换",
+            "整数或布尔量限制在模型 division 登记的取值域。"
+          ],
+          "description": "用同一生产单位内部的非市场分工构造区别案例。",
+          "id": "isolated_enterprise",
+          "omissions": [
+            "同质劳动及熟练系数的社会折算未数值化。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "stipulative",
+      "paraphrase": "同一生产活动作为具体有用劳动形成使用价值，作为抽象劳动形成价值。",
+      "quantifiers": [],
+      "scope": "商品所体现的劳动二重性",
+      "source_id": "CAP.V1.C01",
+      "source_span": "V1 Ch01, BookLean DOM blocks 0041–0049, anchors 049 to 059",
+      "time_context": "概念分析",
+      "chapter": "V1 Ch01"
+    },
+    "CAP.V1.C01.07": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C01.07",
+      "claim_type": "conditional",
+      "concepts": [
+        "commodity",
+        "labour"
+      ],
+      "conclusion": "社会分工是商品生产的必要条件，反向蕴含不成立。",
+      "dependencies": [
+        "CAP.V1.C01.01"
+      ],
+      "explicit_premises": [
+        "商品生产所需的社会分工。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "将个别工厂内分工同市场交换区分。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "历史例证与反向蕴含的适用域。"
+          ]
+        },
+        {
+          "assumptions": [
+            "布尔量代表给定制度中存在该性质",
+            "整数或布尔量限制在模型 division 登记的取值域。"
+          ],
+          "description": "商品生产需要社会分工。",
+          "id": "necessary_not_sufficient",
+          "omissions": [
+            "历史例证与反向蕴含的适用域。"
+          ]
+        },
+        {
+          "assumptions": [
+            "用于控制组",
+            "作者归属以正向句为准",
+            "整数或布尔量限制在模型 division 登记的取值域。"
+          ],
+          "description": "倒置必要条件方向的既知反例探针，原著明确拒绝反向。",
+          "id": "reversed_probe",
+          "omissions": [
+            "历史例证与反向蕴含的适用域。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "社会分工是商品生产的必要条件，反向蕴含不成立。",
+      "quantifiers": [],
+      "scope": "社会分工与商品生产",
+      "source_id": "CAP.V1.C01",
+      "source_span": "V1 Ch01, BookLean DOM blocks 0043, anchors 051",
+      "time_context": "不限定历史时点",
+      "chapter": "V1 Ch01"
+    },
+    "CAP.V1.C03.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C03.01",
+      "claim_type": "definition",
+      "concepts": [
+        "money",
+        "price",
+        "value"
+      ],
+      "conclusion": "货币的价值尺度职能和价格标准职能有别；后者以所定金量单位衡量其他金量。",
+      "dependencies": [
+        "CAP.V1.C01.04"
+      ],
+      "explicit_premises": [
+        "假设金是货币商品。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "金量标准不随金的商品价值自动变更。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "信用货币制度不在这一款分析内。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "stipulative",
+      "paraphrase": "货币的价值尺度职能和价格标准职能有别；后者以所定金量单位衡量其他金量。",
+      "quantifiers": [],
+      "scope": "货币商品作为金",
+      "source_id": "CAP.V1.C03",
+      "source_span": "V1 Ch03, BookLean DOM blocks 0016–0018",
+      "time_context": "货币制度既定",
+      "chapter": "V1 Ch03"
+    },
+    "CAP.V1.C03.02": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C03.02",
+      "claim_type": "existential",
+      "concepts": [
+        "money",
+        "price",
+        "value"
+      ],
+      "conclusion": "价格形式允许货币价格量偏离价值量，甚至可给本身无价值的对象附价格。",
+      "dependencies": [
+        "CAP.V1.C03.01"
+      ],
+      "explicit_premises": [
+        "价值采取货币价格形式。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "统计和规范计值不能直接同一化。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "第二类偏离与数量偏离有别。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "existence within scope",
+      "paraphrase": "价格形式允许货币价格量偏离价值量，甚至可给本身无价值的对象附价格。",
+      "quantifiers": [
+        "∃ object in the registered scope"
+      ],
+      "scope": "货币价格形式",
+      "source_id": "CAP.V1.C03",
+      "source_span": "V1 Ch03, BookLean DOM blocks 0026–0029, anchors a14 to a15",
+      "time_context": "交换前的价格表达",
+      "chapter": "V1 Ch03"
+    },
+    "CAP.V1.C05.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C05.01",
+      "claim_type": "conditional",
+      "concepts": [
+        "exchange",
+        "value"
+      ],
+      "conclusion": "在等价交换的纯粹假设下，双方交换的价值量相同。",
+      "dependencies": [
+        "CAP.V1.C01.02",
+        "CAP.V1.C03.02"
+      ],
+      "explicit_premises": [
+        "纯粹形式为等价物交换。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "个别成交价格等于价值是此处的限定。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "现实的非等价交换另行承认。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "在等价交换的纯粹假设下，双方交换的价值量相同。",
+      "quantifiers": [],
+      "scope": "纯粹简单商品流通",
+      "source_id": "CAP.V1.C05",
+      "source_span": "V1 Ch05, BookLean DOM blocks 0005–0008",
+      "time_context": "单次交换",
+      "chapter": "V1 Ch05"
+    },
+    "CAP.V1.C05.02": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C05.02",
+      "claim_type": "conditional",
+      "concepts": [
+        "exchange",
+        "value",
+        "surplus"
+      ],
+      "conclusion": "单凭卖贵或买贱可以重新分配价值，但无法从整个流通体系增加既有价值总额。",
+      "dependencies": [
+        "CAP.V1.C05.01"
+      ],
+      "explicit_premises": [
+        "同一交换双方均计入",
+        "分析抽象掉生产过程。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "闭合账户",
+        "交易双方使用一致计值单位。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "生产与流通的联合解释随后转向劳动力。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "单凭卖贵或买贱可以重新分配价值，但无法从整个流通体系增加既有价值总额。",
+      "quantifiers": [],
+      "scope": "简单流通与总体剩余价值",
+      "source_id": "CAP.V1.C05",
+      "source_span": "V1 Ch05, BookLean DOM blocks 0024–0029",
+      "time_context": "交易前后",
+      "chapter": "V1 Ch05"
+    },
+    "CAP.V1.C06.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C06.01",
+      "claim_type": "definition",
+      "concepts": [
+        "labour_power",
+        "commodity"
+      ],
+      "conclusion": "劳动力卖者有人身处分权，且缺乏独立变卖自身产品所需条件。",
+      "dependencies": [
+        "CAP.V1.C05.02"
+      ],
+      "explicit_premises": [
+        "货币所有者需要在市场遇到可以出售劳动力的人。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "自由是双重制度条件。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "不把特定历史前提写为所有劳动的定义。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "stipulative",
+      "paraphrase": "劳动力卖者有人身处分权，且缺乏独立变卖自身产品所需条件。",
+      "quantifiers": [],
+      "scope": "劳动力作为商品的条件",
+      "source_id": "CAP.V1.C06",
+      "source_span": "V1 Ch06, BookLean DOM blocks 0004–0008",
+      "time_context": "资本主义市场关系形成时",
+      "chapter": "V1 Ch06"
+    },
+    "CAP.V1.C06.02": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C06.02",
+      "claim_type": "conditional",
+      "concepts": [
+        "labour_power",
+        "value"
+      ],
+      "conclusion": "劳动力价值随其必要生活资料价值而定，必要需要含历史和道德因素及训练成本。",
+      "dependencies": [
+        "CAP.V1.C06.01"
+      ],
+      "explicit_premises": [
+        "把劳动力作为一种可再生产的商品。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "生活资料篮子和折旧期已明确。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "不能化约为纯生理最低给养。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "劳动力价值随其必要生活资料价值而定，必要需要含历史和道德因素及训练成本。",
+      "quantifiers": [],
+      "scope": "既定国家和时期的劳动力再生产",
+      "source_id": "CAP.V1.C06",
+      "source_span": "V1 Ch06, BookLean DOM blocks 0011–0017, anchors 6a to 10a",
+      "time_context": "一次劳动力更新期间",
+      "chapter": "V1 Ch06"
+    },
+    "CAP.V1.C07.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C07.01",
+      "claim_type": "conditional",
+      "concepts": [
+        "labour_power",
+        "value",
+        "surplus",
+        "labour"
+      ],
+      "conclusion": "劳动力的价值和其使用所创造的价值是不同量；后者可大于前者而产生剩余价值。",
+      "dependencies": [
+        "CAP.V1.C05.01",
+        "CAP.V1.C06.02"
+      ],
+      "explicit_premises": [
+        "劳动力以原先规定的价值买卖",
+        "其使用延续超过必要劳动时间。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "将必要劳动与总劳动用统一价值率计量。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "不由价值差推出经验中的任意工资水平。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "劳动力的价值和其使用所创造的价值是不同量；后者可大于前者而产生剩余价值。",
+      "quantifiers": [],
+      "scope": "资本购买并使用劳动力",
+      "source_id": "CAP.V1.C07",
+      "source_span": "V1 Ch07, BookLean DOM blocks 0052–0058",
+      "time_context": "同一生产期",
+      "chapter": "V1 Ch07"
+    },
+    "CAP.V1.C08.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C08.01",
+      "claim_type": "definition",
+      "concepts": [
+        "constant",
+        "variable",
+        "value"
+      ],
+      "conclusion": "不变资本以生产资料形式再现既有价值，可变资本通过劳动力再生产等价价值并可增殖。",
+      "dependencies": [
+        "CAP.V1.C07.01"
+      ],
+      "explicit_premises": [
+        "区分生产资料与劳动力的价值职能。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "生产资料耗用与全部预付额分账。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "价值重估并不自动改变分类。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "stipulative",
+      "paraphrase": "不变资本以生产资料形式再现既有价值，可变资本通过劳动力再生产等价价值并可增殖。",
+      "quantifiers": [],
+      "scope": "资本投入在价值形成中的职能",
+      "source_id": "CAP.V1.C08",
+      "source_span": "V1 Ch08, BookLean DOM blocks 0018–0024, anchors 6a to 8a",
+      "time_context": "生产期",
+      "chapter": "V1 Ch08"
+    },
+    "CAP.V1.C09.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C09.01",
+      "claim_type": "identity",
+      "concepts": [
+        "surplus",
+        "variable",
+        "workday"
+      ],
+      "conclusion": "剩余价值率 s/v 与剩余劳动时间／必要劳动时间相等。",
+      "dependencies": [
+        "CAP.V1.C07.01",
+        "CAP.V1.C08.01"
+      ],
+      "explicit_premises": [
+        "同一计量期间",
+        "必要劳动及可变资本均为正。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "新价值按同一劳动价值率标定。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "II卷年剩余价值率使用预付额有另一口径。"
+          ]
+        },
+        {
+          "assumptions": [
+            "同期价值口径",
+            "正可变资本",
+            "整数或布尔量限制在模型 profit_trend 登记的取值域。"
+          ],
+          "description": "候选独立条件：两期剥削率相同。",
+          "id": "preserve_exploitation",
+          "omissions": [
+            "II卷年剩余价值率使用预付额有另一口径。"
+          ]
+        },
+        {
+          "assumptions": [
+            "时间以抽象整数单位计，忽略劳动强度变化",
+            "整数或布尔量限制在模型 workday 登记的取值域。"
+          ],
+          "description": "以必要劳动和剩余劳动分解两期工作日。",
+          "id": "time_parts",
+          "omissions": [
+            "II卷年剩余价值率使用预付额有另一口径。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "exact under conventions",
+      "paraphrase": "剩余价值率 s/v 与剩余劳动时间／必要劳动时间相等。",
+      "quantifiers": [],
+      "scope": "同期直接生产中的剩余价值率",
+      "source_id": "CAP.V1.C09",
+      "source_span": "V1 Ch09, BookLean DOM blocks 0014–0019",
+      "time_context": "同一工作日或可比生产期",
+      "chapter": "V1 Ch09"
+    },
+    "CAP.V1.C10.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C10.01",
+      "claim_type": "conditional",
+      "concepts": [
+        "workday",
+        "surplus"
+      ],
+      "conclusion": "工作日可变，但自然限制与社会限制提供弹性的上界。",
+      "dependencies": [
+        "CAP.V1.C09.01"
+      ],
+      "explicit_premises": [
+        "必要劳动给定，剩余劳动可变。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "不同社会对弹性上界判断不同。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "无统一数值上界。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "工作日可变，但自然限制与社会限制提供弹性的上界。",
+      "quantifiers": [],
+      "scope": "工作日可延长的界限",
+      "source_id": "CAP.V1.C10",
+      "source_span": "V1 Ch10, BookLean DOM blocks 0008–0013",
+      "time_context": "一工作日",
+      "chapter": "V1 Ch10"
+    },
+    "CAP.V1.C11.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C11.01",
+      "claim_type": "identity",
+      "concepts": [
+        "surplus",
+        "variable",
+        "workday"
+      ],
+      "conclusion": "剩余价值总量等于预付可变资本与对应的剩余价值率的乘积。",
+      "dependencies": [
+        "CAP.V1.C09.01"
+      ],
+      "explicit_premises": [
+        "分母口径同前",
+        "讨论同规模下人数／剥削程度替代。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "同类劳动在对照内折算一致。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "极限尤其工作日上界另受约束。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "exact under conventions",
+      "paraphrase": "剩余价值总量等于预付可变资本与对应的剩余价值率的乘积。",
+      "quantifiers": [],
+      "scope": "同期生产的剩余价值总量",
+      "source_id": "CAP.V1.C11",
+      "source_span": "V1 Ch11, BookLean DOM blocks 0005–0012",
+      "time_context": "同一生产期",
+      "chapter": "V1 Ch11"
+    },
+    "CAP.V1.C12.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C12.01",
+      "claim_type": "definition",
+      "concepts": [
+        "surplus",
+        "workday",
+        "productivity"
+      ],
+      "conclusion": "延长工作日增加绝对剩余价值；在工作日给定时缩短必要劳动增加相对剩余部分。",
+      "dependencies": [
+        "CAP.V1.C09.01"
+      ],
+      "explicit_premises": [
+        "所论是必要劳动和剩余劳动两部分的变化。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "工资等于劳动力价值的比较条件须显式化。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "两种增殖机制可同时出现。"
+          ]
+        },
+        {
+          "assumptions": [
+            "在原义中工作日相同",
+            "删去此条件的结果是控制探针",
+            "整数或布尔量限制在模型 workday 登记的取值域。"
+          ],
+          "description": "跟踪相对剩余部分是否增大。",
+          "id": "unchanged_duration",
+          "omissions": [
+            "两种增殖机制可同时出现。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "stipulative",
+      "paraphrase": "延长工作日增加绝对剩余价值；在工作日给定时缩短必要劳动增加相对剩余部分。",
+      "quantifiers": [],
+      "scope": "绝对与相对剩余价值",
+      "source_id": "CAP.V1.C12",
+      "source_span": "V1 Ch12, BookLean DOM blocks 0008–0011, anchors 2a to 3a",
+      "time_context": "固定或变动工作日",
+      "chapter": "V1 Ch12"
+    },
+    "CAP.V1.C12.02": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C12.02",
+      "claim_type": "conditional",
+      "concepts": [
+        "productivity",
+        "labour_power",
+        "surplus"
+      ],
+      "conclusion": "一般相对剩余价值机制通过降低必要生活资料价值及关联投入价值缩短必要劳动。",
+      "dependencies": [
+        "CAP.V1.C06.02",
+        "CAP.V1.C12.01"
+      ],
+      "explicit_premises": [
+        "工资品或其生产资料受生产率变化影响。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "工资品篮子固定且价值下降实际传导。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "个别资本靠较低个别价值取得额外剩余价值是另一个层次。"
+          ]
+        },
+        {
+          "assumptions": [
+            "工资品篮子与劳动强度保持可比，价值下降传导到必要劳动",
+            "整数或布尔量限制在模型 workday 登记的取值域。"
+          ],
+          "description": "将工资品链条传导完毕后的必要劳动下降固定为对照条件。",
+          "id": "shorter_necessary",
+          "omissions": [
+            "个别资本靠较低个别价值取得额外剩余价值是另一个层次。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "一般相对剩余价值机制通过降低必要生活资料价值及关联投入价值缩短必要劳动。",
+      "quantifiers": [],
+      "scope": "全社会相对剩余价值机制",
+      "source_id": "CAP.V1.C12",
+      "source_span": "V1 Ch12, BookLean DOM blocks 0011–0017",
+      "time_context": "比较静态",
+      "chapter": "V1 Ch12"
+    },
+    "CAP.V1.C15.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C15.01",
+      "claim_type": "conditional",
+      "concepts": [
+        "fixed",
+        "constant",
+        "value"
+      ],
+      "conclusion": "机器不生成额外价值，只将其耗用的部分价值移到产品。",
+      "dependencies": [
+        "CAP.V1.C08.01"
+      ],
+      "explicit_premises": [
+        "机器进入整个劳动过程，但只按价值损耗进入价值形成。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "分离本期耗用额与预付存量。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "后文也讨论物质和无形损耗。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "机器不生成额外价值，只将其耗用的部分价值移到产品。",
+      "quantifiers": [],
+      "scope": "正常使用机器的生产折旧",
+      "source_id": "CAP.V1.C15",
+      "source_span": "V1 Ch15, BookLean DOM blocks 0035–0044",
+      "time_context": "一个生产期",
+      "chapter": "V1 Ch15"
+    },
+    "CAP.V1.C16.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C16.01",
+      "claim_type": "conditional",
+      "concepts": [
+        "surplus",
+        "workday",
+        "productivity"
+      ],
+      "conclusion": "两种剩余价值都含超出必要劳动的工作时间；机制区别在比较时固定或改变的量。",
+      "dependencies": [
+        "CAP.V1.C12.01"
+      ],
+      "explicit_premises": [
+        "存在必要劳动和剩余劳动的划分。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "固定比较基准。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "绝对、相对概念并非互斥的产业分类。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "两种剩余价值都含超出必要劳动的工作时间；机制区别在比较时固定或改变的量。",
+      "quantifiers": [],
+      "scope": "增殖形式的概念关系",
+      "source_id": "CAP.V1.C16",
+      "source_span": "V1 Ch16, BookLean DOM blocks 0007–0010",
+      "time_context": "资本主义生产形成后",
+      "chapter": "V1 Ch16"
+    },
+    "CAP.V1.C17.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C17.01",
+      "claim_type": "conditional",
+      "concepts": [
+        "surplus",
+        "labour_power",
+        "productivity",
+        "workday"
+      ],
+      "conclusion": "当工作日长度和劳动强度不变时，新创造的总价值量不随同一日实物产量而自动上升。",
+      "dependencies": [
+        "CAP.V1.C01.05",
+        "CAP.V1.C12.01"
+      ],
+      "explicit_premises": [
+        "工作日长度和劳动强度固定。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "单位劳动的价值表达不变",
+        "比较同一长度生产期间。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "原章另有其他变量组合。"
+          ]
+        },
+        {
+          "assumptions": [
+            "两期以同一劳动时间单位和强度换算",
+            "整数或布尔量限制在模型 workday 登记的取值域。"
+          ],
+          "description": "单列工作日相同的比较条件。",
+          "id": "fixed_time_comparison",
+          "omissions": [
+            "原章另有其他变量组合。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "当工作日长度和劳动强度不变时，新创造的总价值量不随同一日实物产量而自动上升。",
+      "quantifiers": [],
+      "scope": "工时和强度不变、生产率可变",
+      "source_id": "CAP.V1.C17",
+      "source_span": "V1 Ch17, BookLean DOM blocks 0008–0016",
+      "time_context": "比较静态",
+      "chapter": "V1 Ch17"
+    },
+    "CAP.V1.C19.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C19.01",
+      "claim_type": "definition",
+      "concepts": [
+        "labour",
+        "labour_power",
+        "price"
+      ],
+      "conclusion": "所谓劳动价格的工资表现形式以劳动力的价值为基础，会遮蔽工作日中的必要与剩余部分。",
+      "dependencies": [
+        "CAP.V1.C06.02",
+        "CAP.V1.C07.01"
+      ],
+      "explicit_premises": [
+        "买卖的是劳动力。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "交换和使用不同步。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "意识形态和市场解释并存。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "stipulative",
+      "paraphrase": "所谓劳动价格的工资表现形式以劳动力的价值为基础，会遮蔽工作日中的必要与剩余部分。",
+      "quantifiers": [],
+      "scope": "工资表现形式",
+      "source_id": "CAP.V1.C19",
+      "source_span": "V1 Ch19, BookLean DOM blocks 0010–0014",
+      "time_context": "劳动力买卖之后",
+      "chapter": "V1 Ch19"
+    },
+    "CAP.V1.C23.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C23.01",
+      "claim_type": "conditional",
+      "concepts": [
+        "reproduction",
+        "surplus",
+        "accumulation"
+      ],
+      "conclusion": "全部剩余价值作为个人收入消费时，在其他条件相同时只发生简单再生产。",
+      "dependencies": [
+        "CAP.V1.C07.01"
+      ],
+      "explicit_premises": [
+        "剩余价值不资本化",
+        "其他条件相同。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "资本能够在市场补偿实物投入。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "社会再生产条件在II卷单列。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "全部剩余价值作为个人收入消费时，在其他条件相同时只发生简单再生产。",
+      "quantifiers": [],
+      "scope": "个别资本的简单再生产",
+      "source_id": "CAP.V1.C23",
+      "source_span": "V1 Ch23, BookLean DOM blocks 0009–0014",
+      "time_context": "连续生产期",
+      "chapter": "V1 Ch23"
+    },
+    "CAP.V1.C24.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C24.01",
+      "claim_type": "definition",
+      "concepts": [
+        "accumulation",
+        "surplus",
+        "reproduction"
+      ],
+      "conclusion": "以剩余价值充作新的资本是积累。",
+      "dependencies": [
+        "CAP.V1.C23.01"
+      ],
+      "explicit_premises": [
+        "已获得剩余价值。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "追加劳动与生产资料可被购入并使用。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "积累和单纯货币储藏有别。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "stipulative",
+      "paraphrase": "以剩余价值充作新的资本是积累。",
+      "quantifiers": [],
+      "scope": "剩余价值资本化",
+      "source_id": "CAP.V1.C24",
+      "source_span": "V1 Ch24, BookLean DOM blocks 0005–0011",
+      "time_context": "后续生产周期",
+      "chapter": "V1 Ch24"
+    },
+    "CAP.V1.C25.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C25.01",
+      "claim_type": "definition",
+      "concepts": [
+        "composition",
+        "constant",
+        "variable"
+      ],
+      "conclusion": "技术构成用实物配置说明，价值构成按不变资本与可变资本划分，有机构成是被技术构成决定并反映其变动的价值构成。",
+      "dependencies": [
+        "CAP.V1.C08.01"
+      ],
+      "explicit_premises": [
+        "区别价值和物质面。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "原料价格变化需要识别。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "概念关系缺少惟一数学函数。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "stipulative",
+      "paraphrase": "技术构成用实物配置说明，价值构成按不变资本与可变资本划分，有机构成是被技术构成决定并反映其变动的价值构成。",
+      "quantifiers": [],
+      "scope": "资本构成的三种分析口径",
+      "source_id": "CAP.V1.C25",
+      "source_span": "V1 Ch25, BookLean DOM blocks 0008–0011",
+      "time_context": "分析给定时期",
+      "chapter": "V1 Ch25"
+    },
+    "CAP.V1.C25.02": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C25.02",
+      "claim_type": "causal",
+      "concepts": [
+        "accumulation",
+        "composition",
+        "variable"
+      ],
+      "conclusion": "随积累发生的技术和价值构成变化通过劳动需求相对降低形成相对过剩人口。",
+      "dependencies": [
+        "CAP.V1.C24.01",
+        "CAP.V1.C25.01"
+      ],
+      "explicit_premises": [
+        "积累伴随构成变化",
+        "分析劳动人口相对资本需求。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "工资、劳动供给、产业间重新配置与时间尺度需建模。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "不等同于投入增加后雇佣总人数必然下降。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "proposed causal account",
+      "paraphrase": "随积累发生的技术和价值构成变化通过劳动需求相对降低形成相对过剩人口。",
+      "quantifiers": [],
+      "scope": "资本主义积累与相对过剩人口",
+      "source_id": "CAP.V1.C25",
+      "source_span": "V1 Ch25, BookLean DOM blocks 0043–0050",
+      "time_context": "累积进程",
+      "chapter": "V1 Ch25"
+    },
+    "CAP.V1.C32.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V1.C32.01",
+      "claim_type": "tendency",
+      "concepts": [
+        "accumulation",
+        "class"
+      ],
+      "conclusion": "作者将资本集中和劳动组织的社会化描述为改变资本主义私有制的趋势。",
+      "dependencies": [
+        "CAP.V1.C25.02"
+      ],
+      "explicit_premises": [
+        "所述过程基于先前的生产者剥夺与资本集中。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "趋势机制及历史适用域待识别。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "经验方向需要外部历史资料。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "tendency with possible exceptions",
+      "paraphrase": "作者将资本集中和劳动组织的社会化描述为改变资本主义私有制的趋势。",
+      "quantifiers": [],
+      "scope": "资本主义私有制的历史趋势",
+      "source_id": "CAP.V1.C32",
+      "source_span": "V1 Ch32, BookLean DOM blocks 0003–0007",
+      "time_context": "概括历史发展",
+      "chapter": "V1 Ch32"
+    },
+    "CAP.V2.C02.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V2.C02.01",
+      "claim_type": "conditional",
+      "concepts": [
+        "reproduction",
+        "surplus"
+      ],
+      "conclusion": "在全部剩余价值作为收入消费的假设下，生产资本循环恢复原规模。",
+      "dependencies": [
+        "CAP.V1.C23.01"
+      ],
+      "explicit_premises": [
+        "固定价格与规模的分析起点",
+        "剩余价值全用于个人消费。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "循环实现且投入品取得。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "不替代部门间交换条件。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "在全部剩余价值作为收入消费的假设下，生产资本循环恢复原规模。",
+      "quantifiers": [],
+      "scope": "生产资本循环的简单再生产",
+      "source_id": "CAP.V2.C02",
+      "source_span": "V2 Ch02, BookLean DOM blocks 0009–0012",
+      "time_context": "同一规模的循环",
+      "chapter": "V2 Ch02"
+    },
+    "CAP.V2.C05.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V2.C05.01",
+      "claim_type": "conditional",
+      "concepts": [
+        "turnover",
+        "surplus"
+      ],
+      "conclusion": "生产时间一般包含但可大于劳动时间；处于纯流通阶段的资本不执行生产职能。",
+      "dependencies": [],
+      "explicit_premises": [
+        "区分资本所在的阶段。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "在途、储备和劳动停顿依具体语境分类。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "不混同流通过程成本或生产过程续行。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "生产时间一般包含但可大于劳动时间；处于纯流通阶段的资本不执行生产职能。",
+      "quantifiers": [],
+      "scope": "资本在生产与流通的时间",
+      "source_id": "CAP.V2.C05",
+      "source_span": "V2 Ch05, BookLean DOM blocks 0003–0012",
+      "time_context": "同一循环",
+      "chapter": "V2 Ch05"
+    },
+    "CAP.V2.C07.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V2.C07.01",
+      "claim_type": "identity",
+      "concepts": [
+        "turnover"
+      ],
+      "conclusion": "周转时间是生产时间与流通时间之和。",
+      "dependencies": [
+        "CAP.V2.C05.01"
+      ],
+      "explicit_premises": [
+        "连续经过所分析的阶段，资本回到起始形式。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "使用适合该循环的时点边界。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "复合资本的固定资产寿命可能跨多轮。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "exact under conventions",
+      "paraphrase": "周转时间是生产时间与流通时间之和。",
+      "quantifiers": [],
+      "scope": "单笔预付资本完成一次周转",
+      "source_id": "CAP.V2.C07",
+      "source_span": "V2 Ch07, BookLean DOM blocks 0003–0014",
+      "time_context": "同一完整周期",
+      "chapter": "V2 Ch07"
+    },
+    "CAP.V2.C08.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V2.C08.01",
+      "claim_type": "definition",
+      "concepts": [
+        "fixed",
+        "constant",
+        "variable"
+      ],
+      "conclusion": "固定资本的有用形态留在生产中并逐步转移价值；固定／流动与不变／可变是不同划分。",
+      "dependencies": [
+        "CAP.V1.C08.01",
+        "CAP.V1.C15.01"
+      ],
+      "explicit_premises": [
+        "依据价值循环方式识别固定资本。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "在模型中给出两次分类的可观测角色。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "流动不变部分以及固定资本所含及边界。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "stipulative",
+      "paraphrase": "固定资本的有用形态留在生产中并逐步转移价值；固定／流动与不变／可变是不同划分。",
+      "quantifiers": [],
+      "scope": "按价值周转方式区分生产资本",
+      "source_id": "CAP.V2.C08",
+      "source_span": "V2 Ch08, BookLean DOM blocks 0004–0016",
+      "time_context": "多次生产期",
+      "chapter": "V2 Ch08"
+    },
+    "CAP.V2.C16.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V2.C16.01",
+      "claim_type": "identity",
+      "concepts": [
+        "surplus",
+        "variable",
+        "turnover"
+      ],
+      "conclusion": "在假定条件下，年剩余价值率为实际每轮率乘周转次数。",
+      "dependencies": [
+        "CAP.V1.C09.01",
+        "CAP.V2.C07.01"
+      ],
+      "explicit_premises": [
+        "一笔预付可变资本重复周转，实际每轮率相同。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "每轮预付额和整个年度一致",
+        "按完整周转计。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "实际期间异质时应按各轮聚合。"
+          ]
+        },
+        {
+          "assumptions": [
+            "个别周转处理为整数",
+            "周转条件为研究设定",
+            "整数或布尔量限制在模型 turnover 登记的取值域。"
+          ],
+          "description": "II卷的年度比例换算，模型中每轮剩余相同而B周转较快。",
+          "id": "constant_cycle_surplus",
+          "omissions": [
+            "实际期间异质时应按各轮聚合。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "exact under conventions",
+      "paraphrase": "在假定条件下，年剩余价值率为实际每轮率乘周转次数。",
+      "quantifiers": [],
+      "scope": "固定每次真实剩余价值率的预付资本多周转",
+      "source_id": "CAP.V2.C16",
+      "source_span": "V2 Ch16, BookLean DOM blocks 0010–0018",
+      "time_context": "年内完整同类周转",
+      "chapter": "V2 Ch16"
+    },
+    "CAP.V2.C20.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V2.C20.01",
+      "claim_type": "conditional",
+      "concepts": [
+        "reproduction",
+        "exchange",
+        "value",
+        "use_value"
+      ],
+      "conclusion": "社会再生产需说明年产品每部分价值和物质用途，个别资本的单纯货币售购假定不够。",
+      "dependencies": [
+        "CAP.V1.C23.01",
+        "CAP.V2.C02.01"
+      ],
+      "explicit_premises": [
+        "先假定按价值交换与计值稳定",
+        "一并研究生产和个人消费。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "构成用途的实物流通约束可度量。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "原文明确论及一定价格偏离不改实物总流向，但个体价值关系可变。"
+          ]
+        },
+        {
+          "assumptions": [
+            "这不是从价值量推导物量种类，而是模型附加约束",
+            "整数或布尔量限制在模型 reproduction 登记的取值域。"
+          ],
+          "description": "候选的价值与物质匹配桥接假设，表示平衡的金额确实带回对应投入类别。",
+          "id": "material_matching",
+          "omissions": [
+            "原文明确论及一定价格偏离不改实物总流向，但个体价值关系可变。"
+          ]
+        },
+        {
+          "assumptions": [
+            "原文未声称等量价值必导致实物匹配",
+            "整数或布尔量限制在模型 reproduction 登记的取值域。"
+          ],
+          "description": "探针：只检验价值量等式能否推出实物补偿条件。作者显式区分了价值和实物补偿。",
+          "id": "value_is_enough_probe",
+          "omissions": [
+            "原文明确论及一定价格偏离不改实物总流向，但个体价值关系可变。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "社会再生产需说明年产品每部分价值和物质用途，个别资本的单纯货币售购假定不够。",
+      "quantifiers": [],
+      "scope": "社会总资本的简单再生产",
+      "source_id": "CAP.V2.C20.01",
+      "source_span": "V2 Ch20, BookLean DOM blocks 0006–0015",
+      "time_context": "年度",
+      "chapter": "V2 Ch20"
+    },
+    "CAP.V2.C20.02": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V2.C20.02",
+      "claim_type": "identity",
+      "concepts": [
+        "departments",
+        "reproduction",
+        "value",
+        "constant",
+        "variable",
+        "surplus"
+      ],
+      "conclusion": "每部类年产品价值为耗用不变资本、补偿可变资本与剩余价值之和。",
+      "dependencies": [
+        "CAP.V1.C08.01",
+        "CAP.V2.C08.01"
+      ],
+      "explicit_premises": [
+        "年产品按价值计量",
+        "已区分使用存量与耗用。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "不遗漏本年新增价值或重复计转移价值。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "和III卷按预付总资本为分母有口径异同。"
+          ]
+        },
+        {
+          "assumptions": [
+            "固定资产当期尚未完全转移",
+            "整数或布尔量限制在模型 capital_bases 登记的取值域。"
+          ],
+          "description": "区分留在生产中的固定资本价值和已转移价值。",
+          "id": "fixed_balance",
+          "omissions": [
+            "和III卷按预付总资本为分母有口径异同。"
+          ]
+        },
+        {
+          "assumptions": [
+            "单一金额抽象，单独记录种类匹配",
+            "整数或布尔量限制在模型 reproduction 登记的取值域。"
+          ],
+          "description": "只捕捉补偿所耗用不变资本的等价值额。",
+          "id": "realized_capital_replacement",
+          "omissions": [
+            "和III卷按预付总资本为分母有口径异同。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "exact under conventions",
+      "paraphrase": "每部类年产品价值为耗用不变资本、补偿可变资本与剩余价值之和。",
+      "quantifiers": [],
+      "scope": "两部类年产品的价值账户",
+      "source_id": "CAP.V2.C20.01",
+      "source_span": "V2 Ch20, BookLean DOM blocks 0013–0022",
+      "time_context": "年度",
+      "chapter": "V2 Ch20"
+    },
+    "CAP.V2.C20.03": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V2.C20.03",
+      "claim_type": "identity",
+      "concepts": [
+        "departments",
+        "reproduction",
+        "constant",
+        "variable",
+        "surplus"
+      ],
+      "conclusion": "在模型设定下，I部类 v+s 的生产资料须与II部类 c 的消费品互换。",
+      "dependencies": [
+        "CAP.V2.C20.01",
+        "CAP.V2.C20.02"
+      ],
+      "explicit_premises": [
+        "简单再生产按价值交换",
+        "I只产生产资料，II只产消费品。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "部类划分穷尽，忽略积存及额外外部流量。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "本式是交换的必要条件，充分性需考虑其他物量匹配。"
+          ]
+        },
+        {
+          "assumptions": [
+            "I为生产资料，II为消费资料",
+            "假设实现的交换按同一价值量计",
+            "整数或布尔量限制在模型 reproduction 登记的取值域。"
+          ],
+          "description": "年度简单再生产中的价值交换量平衡。",
+          "id": "two_departments_same_values",
+          "omissions": [
+            "本式是交换的必要条件，充分性需考虑其他物量匹配。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "exact under conventions",
+      "paraphrase": "在模型设定下，I部类 v+s 的生产资料须与II部类 c 的消费品互换。",
+      "quantifiers": [],
+      "scope": "两部类简单再生产的部类间交换",
+      "source_id": "CAP.V2.C20.01",
+      "source_span": "V2 Ch20, BookLean DOM blocks 0034–0042",
+      "time_context": "年度",
+      "chapter": "V2 Ch20"
+    },
+    "CAP.V2.C21.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V2.C21.01",
+      "claim_type": "conditional",
+      "concepts": [
+        "departments",
+        "reproduction",
+        "accumulation"
+      ],
+      "conclusion": "I和II积累应按其生产资料及消费资料用途区别分析，I的一部分剩余产品可作追加资本物质基础。",
+      "dependencies": [
+        "CAP.V1.C24.01",
+        "CAP.V2.C20.03"
+      ],
+      "explicit_premises": [
+        "一部分剩余价值资本化而非全消费。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "把技术系数和消费安排写入额外模型。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "局部筹资不等同于两部类同时能扩大。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "I和II积累应按其生产资料及消费资料用途区别分析，I的一部分剩余产品可作追加资本物质基础。",
+      "quantifiers": [],
+      "scope": "扩大再生产的资本追加",
+      "source_id": "CAP.V2.C21.01",
+      "source_span": "V2 Ch21, BookLean DOM blocks 0006–0011",
+      "time_context": "年度相邻期间",
+      "chapter": "V2 Ch21"
+    },
+    "CAP.V3.C01.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V3.C01.01",
+      "claim_type": "identity",
+      "concepts": [
+        "cost",
+        "constant",
+        "variable",
+        "value",
+        "surplus"
+      ],
+      "conclusion": "成本价格补偿所耗资本；商品价值可记为成本价格加剩余价值。",
+      "dependencies": [
+        "CAP.V1.C08.01",
+        "CAP.V2.C20.02"
+      ],
+      "explicit_premises": [
+        "常量资本取转移到商品的份额，且可变资本取该期耗用部分。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "所有项采用同一价值度量。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "成本价格与III卷把投入按生产价格购买时的成本需区分。"
+          ]
+        },
+        {
+          "assumptions": [
+            "一次生产期，现金预付可变资本恰等于本期耗用可变资本",
+            "整数或布尔量限制在模型 capital_bases 登记的取值域。"
+          ],
+          "description": "本期商品成本为本期耗用不变资本加本期可变资本。",
+          "id": "consumed_capital",
+          "omissions": [
+            "成本价格与III卷把投入按生产价格购买时的成本需区分。"
+          ]
+        },
+        {
+          "assumptions": [
+            "c1、c2为非负基准成本，变量域已载明",
+            "整数或布尔量限制在模型 aggregation 登记的取值域。"
+          ],
+          "description": "以独立的基准成本写出成本加剩余价值的价值分解。",
+          "id": "output_decomposition",
+          "omissions": [
+            "成本价格与III卷把投入按生产价格购买时的成本需区分。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "exact under conventions",
+      "paraphrase": "成本价格补偿所耗资本；商品价值可记为成本价格加剩余价值。",
+      "quantifiers": [],
+      "scope": "商品的成本价格及价值分解",
+      "source_id": "CAP.V3.C01",
+      "source_span": "V3 Ch01, BookLean DOM blocks 0005–0009",
+      "time_context": "生产期",
+      "chapter": "V3 Ch01"
+    },
+    "CAP.V3.C02.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V3.C02.01",
+      "claim_type": "identity",
+      "concepts": [
+        "profit",
+        "surplus",
+        "constant",
+        "variable"
+      ],
+      "conclusion": "剩余价值相对于总预付资本是利润率，相对于可变资本是剩余价值率。",
+      "dependencies": [
+        "CAP.V1.C09.01",
+        "CAP.V3.C01.01"
+      ],
+      "explicit_premises": [
+        "观察同一剩余价值量",
+        "分母为正。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "期间及预付额均同口径。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "部门均等化之后的实际利润需用所得利润量。"
+          ]
+        },
+        {
+          "assumptions": [
+            "分离预付不变资本与耗用量",
+            "现金预付可变资本恰等于本期耗用可变资本",
+            "整数或布尔量限制在模型 capital_bases 登记的取值域。"
+          ],
+          "description": "利润率分母是预付总资本。",
+          "id": "advanced_capital",
+          "omissions": [
+            "部门均等化之后的实际利润需用所得利润量。"
+          ]
+        },
+        {
+          "assumptions": [
+            "两部门预付可变资本相等且为正",
+            "分母都正",
+            "整数或布尔量限制在模型 turnover 登记的取值域。"
+          ],
+          "description": "按单轮率定义构造A的单轮利润率高于B。",
+          "id": "one_cycle_order",
+          "omissions": [
+            "部门均等化之后的实际利润需用所得利润量。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "exact under conventions",
+      "paraphrase": "剩余价值相对于总预付资本是利润率，相对于可变资本是剩余价值率。",
+      "quantifiers": [],
+      "scope": "未计入再分配的个别资本获利率",
+      "source_id": "CAP.V3.C02",
+      "source_span": "V3 Ch02, BookLean DOM blocks 0005–0008",
+      "time_context": "同一生产期",
+      "chapter": "V3 Ch02"
+    },
+    "CAP.V3.C09.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V3.C09.01",
+      "claim_type": "conditional",
+      "concepts": [
+        "profit",
+        "composition",
+        "surplus",
+        "constant",
+        "cost"
+      ],
+      "conclusion": "同一部类的剩余价值和预付资本固定时，固定资本当期转移量变动改变成本和产品价值而不改变该定义下利润率。",
+      "dependencies": [
+        "CAP.V1.C15.01",
+        "CAP.V3.C01.01",
+        "CAP.V3.C02.01"
+      ],
+      "explicit_premises": [
+        "预付额与剩余额既定",
+        "分析先抽象不同周转。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "不把结果中的成本价格比例错放到利润分母。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "机器实际生产条件变化可能同时影响其他项。"
+          ]
+        },
+        {
+          "assumptions": [
+            "一次生产期",
+            "审计提出的同一化测试",
+            "整数或布尔量限制在模型 capital_bases 登记的取值域。"
+          ],
+          "description": "区分测试：将“成本”和“分母”误用作同一金额是否仍可能。原文区别两者。",
+          "id": "consumed_vs_advanced",
+          "omissions": [
+            "机器实际生产条件变化可能同时影响其他项。"
+          ]
+        },
+        {
+          "assumptions": [
+            "暂不作部门间利润均等化",
+            "使用II卷年化规则与III卷预付总资本口径",
+            "整数或布尔量限制在模型 turnover 登记的取值域。"
+          ],
+          "description": "审计探针：单轮排序是否能迁移到年度利润率。第9章明确暂且撇开不同周转造成的差别。",
+          "id": "turnover_transfer_probe",
+          "omissions": [
+            "机器实际生产条件变化可能同时影响其他项。"
+          ]
+        },
+        {
+          "assumptions": [
+            "同期比较的完成周转次数相同",
+            "整数或布尔量限制在模型 turnover 登记的取值域。"
+          ],
+          "description": "第9章对照适用的周转控制条件。",
+          "id": "equal_turnover_scope",
+          "omissions": [
+            "机器实际生产条件变化可能同时影响其他项。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "同一部类的剩余价值和预付资本固定时，固定资本当期转移量变动改变成本和产品价值而不改变该定义下利润率。",
+      "quantifiers": [],
+      "scope": "生产价格计算中的耗用与预付区别",
+      "source_id": "CAP.V3.C09",
+      "source_span": "V3 Ch09, BookLean DOM blocks 0003–0012",
+      "time_context": "年度",
+      "chapter": "V3 Ch09"
+    },
+    "CAP.V3.C09.02": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V3.C09.02",
+      "claim_type": "identity",
+      "concepts": [
+        "price",
+        "cost",
+        "profit",
+        "surplus"
+      ],
+      "conclusion": "在分配模型中，生产价格为成本加平均利润，社会总利润等于总剩余价值，总生产价格等于总价值。",
+      "dependencies": [
+        "CAP.V3.C01.01",
+        "CAP.V3.C02.01"
+      ],
+      "explicit_premises": [
+        "平均利润按预付资本分摊",
+        "同一总资本封闭账户。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "投入计值和归一化须另行确定。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "该式的数值例证及后续投入成本修正的关系需分开检验。"
+          ]
+        },
+        {
+          "assumptions": [
+            "同一计值单位，两个部类构成闭合账户",
+            "整数或布尔量限制在模型 aggregation 登记的取值域。"
+          ],
+          "description": "部门间重新分配的总量前提，利润总量等于剩余价值总量。",
+          "id": "annual_totals",
+          "omissions": [
+            "该式的数值例证及后续投入成本修正的关系需分开检验。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "exact under conventions",
+      "paraphrase": "在分配模型中，生产价格为成本加平均利润，社会总利润等于总剩余价值，总生产价格等于总价值。",
+      "quantifiers": [],
+      "scope": "社会总量的生产价格均等化",
+      "source_id": "CAP.V3.C09",
+      "source_span": "V3 Ch09, BookLean DOM blocks 0013–0017",
+      "time_context": "同一年度",
+      "chapter": "V3 Ch09"
+    },
+    "CAP.V3.C09.03": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V3.C09.03",
+      "claim_type": "conditional",
+      "concepts": [
+        "price",
+        "cost",
+        "value",
+        "profit"
+      ],
+      "conclusion": "投入商品本身可以按偏离价值的生产价格买进，因而把成本价格等同于已耗生产资料的价值可能误差。",
+      "dependencies": [
+        "CAP.V3.C09.02"
+      ],
+      "explicit_premises": [
+        "本部门投入来自其他按生产价格出售的部门。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "指明投入和产出价格同一时点或跨时点",
+        "规定归一化。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "价值转形的解释争论不能由一项总量恒等式解决。"
+          ]
+        },
+        {
+          "assumptions": [
+            "色散的总成本效应只作为一个会计量，未求解价格系统",
+            "整数或布尔量限制在模型 aggregation 登记的取值域。"
+          ],
+          "description": "成本从基准价值计值改为另一计值时所需的净成本抵消条件。",
+          "id": "cost_conversion_probe",
+          "omissions": [
+            "价值转形的解释争论不能由一项总量恒等式解决。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "投入商品本身可以按偏离价值的生产价格买进，因而把成本价格等同于已耗生产资料的价值可能误差。",
+      "quantifiers": [],
+      "scope": "成本投入按生产价格购买",
+      "source_id": "CAP.V3.C09",
+      "source_span": "V3 Ch09, BookLean DOM blocks 0031–0034",
+      "time_context": "跨部门中间投入",
+      "chapter": "V3 Ch09"
+    },
+    "CAP.V3.C10.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V3.C10.01",
+      "claim_type": "causal",
+      "concepts": [
+        "competition",
+        "profit",
+        "price"
+      ],
+      "conclusion": "竞争中资本的部门间分配被用于说明利润率趋同和生产价格形成。",
+      "dependencies": [
+        "CAP.V3.C09.02"
+      ],
+      "explicit_premises": [
+        "个别部门利润率有差别。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "移动成本、时间与市场结构需具体化。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "机制的动态收敛需要附加条件。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "proposed causal account",
+      "paraphrase": "竞争中资本的部门间分配被用于说明利润率趋同和生产价格形成。",
+      "quantifiers": [],
+      "scope": "有部门间资本移动的竞争条件",
+      "source_id": "CAP.V3.C10",
+      "source_span": "V3 Ch10, BookLean DOM blocks 0004–0010",
+      "time_context": "调整过程",
+      "chapter": "V3 Ch10"
+    },
+    "CAP.V3.C13.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V3.C13.01",
+      "claim_type": "conditional",
+      "concepts": [
+        "composition",
+        "profit",
+        "surplus",
+        "constant",
+        "variable"
+      ],
+      "conclusion": "可变资本和剩余价值固定、不变资本增加时，利润率下降。",
+      "dependencies": [
+        "CAP.V3.C02.01",
+        "CAP.V1.C25.01"
+      ],
+      "explicit_premises": [
+        "以数表示同样的可变资本和剩余价值率",
+        "正的初始利润。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "比较中保持两期盈利为正",
+        "用正的总资本分母。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "第14章允许实际剩余价值率和资本要素价格变化。"
+          ]
+        },
+        {
+          "assumptions": [
+            "同一期间长度",
+            "全模型分母恒正",
+            "整数或布尔量限制在模型 profit_trend 登记的取值域。"
+          ],
+          "description": "第13章对照：可变资本固定、预付不变资本增加。",
+          "id": "fixed_rate_comparison",
+          "omissions": [
+            "第14章允许实际剩余价值率和资本要素价格变化。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "可变资本和剩余价值固定、不变资本增加时，利润率下降。",
+      "quantifiers": [],
+      "scope": "利润率的纯比例比较",
+      "source_id": "CAP.V3.C13",
+      "source_span": "V3 Ch13, BookLean DOM blocks 0004–0008",
+      "time_context": "固定剥削率的两阶段比较",
+      "chapter": "V3 Ch13"
+    },
+    "CAP.V3.C14.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V3.C14.01",
+      "claim_type": "tendency",
+      "concepts": [
+        "profit",
+        "surplus",
+        "productivity",
+        "constant"
+      ],
+      "conclusion": "剩余价值率升高及不变资本要素便宜等条件可削弱或抵消利润率下降作用。",
+      "dependencies": [
+        "CAP.V3.C13.01",
+        "CAP.V1.C12.02"
+      ],
+      "explicit_premises": [
+        "利润率有既述下降压力。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "定量比较须给出各项变化幅度和合适口径。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "不能从倾向推出任何单一实际期间的必然下降。"
+          ]
+        },
+        {
+          "assumptions": [
+            "同期价值口径",
+            "尚未设定变化幅度",
+            "整数或布尔量限制在模型 profit_trend 登记的取值域。"
+          ],
+          "description": "将第14章所列提高剥削程度的作用单列为比较方向。",
+          "id": "counteraction",
+          "omissions": [
+            "不能从倾向推出任何单一实际期间的必然下降。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "tendency with possible exceptions",
+      "paraphrase": "剩余价值率升高及不变资本要素便宜等条件可削弱或抵消利润率下降作用。",
+      "quantifiers": [],
+      "scope": "利润率趋势的反作用条件",
+      "source_id": "CAP.V3.C14",
+      "source_span": "V3 Ch14, BookLean DOM blocks 0003–0016",
+      "time_context": "资本主义发展中",
+      "chapter": "V3 Ch14"
+    },
+    "CAP.V3.C15.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V3.C15.01",
+      "claim_type": "conditional",
+      "concepts": [
+        "profit",
+        "surplus",
+        "composition"
+      ],
+      "conclusion": "利润率下降可以与利润量上升并存，因为预付总资本规模也可上升。",
+      "dependencies": [
+        "CAP.V3.C02.01",
+        "CAP.V3.C13.01"
+      ],
+      "explicit_premises": [
+        "比较同一利润口径",
+        "利润量是率与预付总资本的乘积。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "分母正且规模增幅足以覆盖率下降。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "原文讨论有机构成上升与利润量的其他路径。"
+          ]
+        },
+        {
+          "assumptions": [
+            "同一模型以同口径剩余价值代表尚未再分配的利润量",
+            "整数或布尔量限制在模型 profit_trend 登记的取值域。"
+          ],
+          "description": "研究探针：利润率下降的条件能否单独限制利润量。原文给出可反向变动的机制。",
+          "id": "distinct_rate_mass",
+          "omissions": [
+            "原文讨论有机构成上升与利润量的其他路径。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "利润率下降可以与利润量上升并存，因为预付总资本规模也可上升。",
+      "quantifiers": [],
+      "scope": "率与量两个不同指标",
+      "source_id": "CAP.V3.C15",
+      "source_span": "V3 Ch15, BookLean DOM blocks 0010–0019",
+      "time_context": "两个时期或更大规模资本",
+      "chapter": "V3 Ch15"
+    },
+    "CAP.V3.C52.01": {
+      "author": "Karl Marx",
+      "claim_id": "CAP.V3.C52.01",
+      "claim_type": "empirical",
+      "concepts": [
+        "class"
+      ],
+      "conclusion": "以工资、利润、地租为主要收入来源划出三大阶级，同时承认经验中界线不纯、来源分类可进一步细分。",
+      "dependencies": [],
+      "explicit_premises": [
+        "按主要收入及生产关系区分。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "有等价划分标准才能进行跨社会比较。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "手稿在提出问题后中断。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "historical or empirical",
+      "paraphrase": "以工资、利润、地租为主要收入来源划出三大阶级，同时承认经验中界线不纯、来源分类可进一步细分。",
+      "quantifiers": [],
+      "scope": "现代资本主义社会阶级结构",
+      "source_id": "CAP.V3.C52",
+      "source_span": "V3 Ch52, BookLean DOM blocks 0003–0008",
+      "time_context": "作者讨论的英格兰背景",
+      "chapter": "V3 Ch52"
+    }
+  },
+  "sections": [
+    {
+      "id": "Paratext",
+      "sources": [
+        "CAP.V1.part0",
+        "CAP.V1.appendix",
+        "CAP.V2.ch00",
+        "CAP.V3.pref",
+        "CAP.V3.supp"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V1 Ch01",
+      "sources": [
+        "CAP.V1.C01"
+      ],
+      "claims": 7,
+      "topics": [
+        "商品",
+        "价值",
+        "社会必要劳动时间"
+      ]
+    },
+    {
+      "id": "V1 Ch02",
+      "sources": [
+        "CAP.V1.C02"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V1 Ch03",
+      "sources": [
+        "CAP.V1.C03"
+      ],
+      "claims": 2,
+      "topics": [
+        "货币",
+        "价格",
+        "价值"
+      ]
+    },
+    {
+      "id": "V1 Ch04",
+      "sources": [
+        "CAP.V1.C04"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V1 Ch05",
+      "sources": [
+        "CAP.V1.C05"
+      ],
+      "claims": 2,
+      "topics": [
+        "交换",
+        "价值",
+        "剩余价值"
+      ]
+    },
+    {
+      "id": "V1 Ch06",
+      "sources": [
+        "CAP.V1.C06"
+      ],
+      "claims": 2,
+      "topics": [
+        "劳动力",
+        "商品",
+        "价值"
+      ]
+    },
+    {
+      "id": "V1 Ch07",
+      "sources": [
+        "CAP.V1.C07"
+      ],
+      "claims": 1,
+      "topics": [
+        "劳动力",
+        "价值",
+        "剩余价值"
+      ]
+    },
+    {
+      "id": "V1 Ch08",
+      "sources": [
+        "CAP.V1.C08"
+      ],
+      "claims": 1,
+      "topics": [
+        "不变资本",
+        "可变资本",
+        "价值"
+      ]
+    },
+    {
+      "id": "V1 Ch09",
+      "sources": [
+        "CAP.V1.C09"
+      ],
+      "claims": 1,
+      "topics": [
+        "剩余价值",
+        "可变资本",
+        "工作日"
+      ]
+    },
+    {
+      "id": "V1 Ch10",
+      "sources": [
+        "CAP.V1.C10"
+      ],
+      "claims": 1,
+      "topics": [
+        "工作日",
+        "剩余价值"
+      ]
+    },
+    {
+      "id": "V1 Ch11",
+      "sources": [
+        "CAP.V1.C11"
+      ],
+      "claims": 1,
+      "topics": [
+        "剩余价值",
+        "可变资本",
+        "工作日"
+      ]
+    },
+    {
+      "id": "V1 Ch12",
+      "sources": [
+        "CAP.V1.C12"
+      ],
+      "claims": 2,
+      "topics": [
+        "剩余价值",
+        "劳动生产率",
+        "工作日"
+      ]
+    },
+    {
+      "id": "V1 Ch13",
+      "sources": [
+        "CAP.V1.C13"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V1 Ch14",
+      "sources": [
+        "CAP.V1.C14"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V1 Ch15",
+      "sources": [
+        "CAP.V1.C15"
+      ],
+      "claims": 1,
+      "topics": [
+        "固定资本",
+        "不变资本",
+        "价值"
+      ]
+    },
+    {
+      "id": "V1 Ch16",
+      "sources": [
+        "CAP.V1.C16"
+      ],
+      "claims": 1,
+      "topics": [
+        "剩余价值",
+        "工作日",
+        "劳动生产率"
+      ]
+    },
+    {
+      "id": "V1 Ch17",
+      "sources": [
+        "CAP.V1.C17"
+      ],
+      "claims": 1,
+      "topics": [
+        "剩余价值",
+        "劳动力",
+        "劳动生产率"
+      ]
+    },
+    {
+      "id": "V1 Ch18",
+      "sources": [
+        "CAP.V1.C18"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V1 Ch19",
+      "sources": [
+        "CAP.V1.C19"
+      ],
+      "claims": 1,
+      "topics": [
+        "劳动",
+        "劳动力",
+        "价格"
+      ]
+    },
+    {
+      "id": "V1 Ch20",
+      "sources": [
+        "CAP.V1.C20"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V1 Ch21",
+      "sources": [
+        "CAP.V1.C21"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V1 Ch22",
+      "sources": [
+        "CAP.V1.C22"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V1 Ch23",
+      "sources": [
+        "CAP.V1.C23"
+      ],
+      "claims": 1,
+      "topics": [
+        "再生产",
+        "剩余价值",
+        "资本积累"
+      ]
+    },
+    {
+      "id": "V1 Ch24",
+      "sources": [
+        "CAP.V1.C24"
+      ],
+      "claims": 1,
+      "topics": [
+        "资本积累",
+        "剩余价值",
+        "再生产"
+      ]
+    },
+    {
+      "id": "V1 Ch25",
+      "sources": [
+        "CAP.V1.C25"
+      ],
+      "claims": 2,
+      "topics": [
+        "资本构成",
+        "可变资本",
+        "不变资本"
+      ]
+    },
+    {
+      "id": "V1 Ch26",
+      "sources": [
+        "CAP.V1.C26"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V1 Ch27",
+      "sources": [
+        "CAP.V1.C27"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V1 Ch28",
+      "sources": [
+        "CAP.V1.C28"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V1 Ch29",
+      "sources": [
+        "CAP.V1.C29"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V1 Ch30",
+      "sources": [
+        "CAP.V1.C30"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V1 Ch31",
+      "sources": [
+        "CAP.V1.C31"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V1 Ch32",
+      "sources": [
+        "CAP.V1.C32"
+      ],
+      "claims": 1,
+      "topics": [
+        "资本积累",
+        "阶级"
+      ]
+    },
+    {
+      "id": "V1 Ch33",
+      "sources": [
+        "CAP.V1.C33"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V2 Ch01",
+      "sources": [
+        "CAP.V2.C01"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V2 Ch02",
+      "sources": [
+        "CAP.V2.C02"
+      ],
+      "claims": 1,
+      "topics": [
+        "再生产",
+        "剩余价值"
+      ]
+    },
+    {
+      "id": "V2 Ch03",
+      "sources": [
+        "CAP.V2.C03"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V2 Ch04",
+      "sources": [
+        "CAP.V2.C04"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V2 Ch05",
+      "sources": [
+        "CAP.V2.C05"
+      ],
+      "claims": 1,
+      "topics": [
+        "周转",
+        "剩余价值"
+      ]
+    },
+    {
+      "id": "V2 Ch06",
+      "sources": [
+        "CAP.V2.C06"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V2 Ch07",
+      "sources": [
+        "CAP.V2.C07"
+      ],
+      "claims": 1,
+      "topics": [
+        "周转"
+      ]
+    },
+    {
+      "id": "V2 Ch08",
+      "sources": [
+        "CAP.V2.C08"
+      ],
+      "claims": 1,
+      "topics": [
+        "固定资本",
+        "不变资本",
+        "可变资本"
+      ]
+    },
+    {
+      "id": "V2 Ch09",
+      "sources": [
+        "CAP.V2.C09"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V2 Ch10",
+      "sources": [
+        "CAP.V2.C10"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V2 Ch11",
+      "sources": [
+        "CAP.V2.C11"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V2 Ch12",
+      "sources": [
+        "CAP.V2.C12"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V2 Ch13",
+      "sources": [
+        "CAP.V2.C13"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V2 Ch14",
+      "sources": [
+        "CAP.V2.C14"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V2 Ch15",
+      "sources": [
+        "CAP.V2.C15"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V2 Ch16",
+      "sources": [
+        "CAP.V2.C16"
+      ],
+      "claims": 1,
+      "topics": [
+        "剩余价值",
+        "可变资本",
+        "周转"
+      ]
+    },
+    {
+      "id": "V2 Ch17",
+      "sources": [
+        "CAP.V2.C17"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V2 Ch18",
+      "sources": [
+        "CAP.V2.C18"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V2 Ch19",
+      "sources": [
+        "CAP.V2.C19"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V2 Ch20",
+      "sources": [
+        "CAP.V2.C20.01",
+        "CAP.V2.C20.02",
+        "CAP.V2.C20.03",
+        "CAP.V2.C20.04"
+      ],
+      "claims": 3,
+      "topics": [
+        "再生产",
+        "价值",
+        "社会生产两部类"
+      ]
+    },
+    {
+      "id": "V2 Ch21",
+      "sources": [
+        "CAP.V2.C21.01",
+        "CAP.V2.C21.02"
+      ],
+      "claims": 1,
+      "topics": [
+        "社会生产两部类",
+        "再生产",
+        "资本积累"
+      ]
+    },
+    {
+      "id": "V3 Ch01",
+      "sources": [
+        "CAP.V3.C01"
+      ],
+      "claims": 1,
+      "topics": [
+        "成本价格",
+        "不变资本",
+        "可变资本"
+      ]
+    },
+    {
+      "id": "V3 Ch02",
+      "sources": [
+        "CAP.V3.C02"
+      ],
+      "claims": 1,
+      "topics": [
+        "利润",
+        "剩余价值",
+        "不变资本"
+      ]
+    },
+    {
+      "id": "V3 Ch03",
+      "sources": [
+        "CAP.V3.C03"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch04",
+      "sources": [
+        "CAP.V3.C04"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch05",
+      "sources": [
+        "CAP.V3.C05"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch06",
+      "sources": [
+        "CAP.V3.C06"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch07",
+      "sources": [
+        "CAP.V3.C07"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch08",
+      "sources": [
+        "CAP.V3.C08"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch09",
+      "sources": [
+        "CAP.V3.C09"
+      ],
+      "claims": 3,
+      "topics": [
+        "利润",
+        "成本价格",
+        "剩余价值"
+      ]
+    },
+    {
+      "id": "V3 Ch10",
+      "sources": [
+        "CAP.V3.C10"
+      ],
+      "claims": 1,
+      "topics": [
+        "竞争",
+        "利润",
+        "价格"
+      ]
+    },
+    {
+      "id": "V3 Ch11",
+      "sources": [
+        "CAP.V3.C11"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch12",
+      "sources": [
+        "CAP.V3.C12"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch13",
+      "sources": [
+        "CAP.V3.C13"
+      ],
+      "claims": 1,
+      "topics": [
+        "资本构成",
+        "利润",
+        "剩余价值"
+      ]
+    },
+    {
+      "id": "V3 Ch14",
+      "sources": [
+        "CAP.V3.C14"
+      ],
+      "claims": 1,
+      "topics": [
+        "利润",
+        "剩余价值",
+        "劳动生产率"
+      ]
+    },
+    {
+      "id": "V3 Ch15",
+      "sources": [
+        "CAP.V3.C15"
+      ],
+      "claims": 1,
+      "topics": [
+        "利润",
+        "剩余价值",
+        "资本构成"
+      ]
+    },
+    {
+      "id": "V3 Ch16",
+      "sources": [
+        "CAP.V3.C16"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch17",
+      "sources": [
+        "CAP.V3.C17"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch18",
+      "sources": [
+        "CAP.V3.C18"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch19",
+      "sources": [
+        "CAP.V3.C19"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch20",
+      "sources": [
+        "CAP.V3.C20"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch21",
+      "sources": [
+        "CAP.V3.C21"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch22",
+      "sources": [
+        "CAP.V3.C22"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch23",
+      "sources": [
+        "CAP.V3.C23"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch24",
+      "sources": [
+        "CAP.V3.C24"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch25",
+      "sources": [
+        "CAP.V3.C25"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch26",
+      "sources": [
+        "CAP.V3.C26"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch27",
+      "sources": [
+        "CAP.V3.C27"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch28",
+      "sources": [
+        "CAP.V3.C28"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch29",
+      "sources": [
+        "CAP.V3.C29"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch30",
+      "sources": [
+        "CAP.V3.C30"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch31",
+      "sources": [
+        "CAP.V3.C31"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch32",
+      "sources": [
+        "CAP.V3.C32"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch33",
+      "sources": [
+        "CAP.V3.C33"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch34",
+      "sources": [
+        "CAP.V3.C34"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch35",
+      "sources": [
+        "CAP.V3.C35"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch36",
+      "sources": [
+        "CAP.V3.C36"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch37",
+      "sources": [
+        "CAP.V3.C37"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch38",
+      "sources": [
+        "CAP.V3.C38"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch39",
+      "sources": [
+        "CAP.V3.C39"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch40",
+      "sources": [
+        "CAP.V3.C40"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch41",
+      "sources": [
+        "CAP.V3.C41"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch42",
+      "sources": [
+        "CAP.V3.C42"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch43",
+      "sources": [
+        "CAP.V3.C43"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch44",
+      "sources": [
+        "CAP.V3.C44"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch45",
+      "sources": [
+        "CAP.V3.C45"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch46",
+      "sources": [
+        "CAP.V3.C46"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch47",
+      "sources": [
+        "CAP.V3.C47"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch48",
+      "sources": [
+        "CAP.V3.C48"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch49",
+      "sources": [
+        "CAP.V3.C49"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch50",
+      "sources": [
+        "CAP.V3.C50"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch51",
+      "sources": [
+        "CAP.V3.C51"
+      ],
+      "claims": 0,
+      "topics": []
+    },
+    {
+      "id": "V3 Ch52",
+      "sources": [
+        "CAP.V3.C52"
+      ],
+      "claims": 1,
+      "topics": [
+        "阶级"
+      ]
+    }
+  ],
+  "passage_references": [
+    {
+      "id": "passage:CAP.V1.C01.01",
+      "claim": "CAP.V1.C01.01",
+      "source": "CAP.V1.C01",
+      "locator": "V1 Ch01, BookLean DOM blocks 0019–0021, anchors 018 to 022"
+    },
+    {
+      "id": "passage:CAP.V1.C01.02",
+      "claim": "CAP.V1.C01.02",
+      "source": "CAP.V1.C01",
+      "locator": "V1 Ch01, BookLean DOM blocks 0022–0026"
+    },
+    {
+      "id": "passage:CAP.V1.C01.03",
+      "claim": "CAP.V1.C01.03",
+      "source": "CAP.V1.C01",
+      "locator": "V1 Ch01, BookLean DOM blocks 0032–0034, anchors 035 to 038"
+    },
+    {
+      "id": "passage:CAP.V1.C01.04",
+      "claim": "CAP.V1.C01.04",
+      "source": "CAP.V1.C01",
+      "locator": "V1 Ch01, BookLean DOM blocks 0033–0035, anchors 036 to 039"
+    },
+    {
+      "id": "passage:CAP.V1.C01.05",
+      "claim": "CAP.V1.C01.05",
+      "source": "CAP.V1.C01",
+      "locator": "V1 Ch01, BookLean DOM blocks 0035, anchors 039"
+    },
+    {
+      "id": "passage:CAP.V1.C01.06",
+      "claim": "CAP.V1.C01.06",
+      "source": "CAP.V1.C01",
+      "locator": "V1 Ch01, BookLean DOM blocks 0041–0049, anchors 049 to 059"
+    },
+    {
+      "id": "passage:CAP.V1.C01.07",
+      "claim": "CAP.V1.C01.07",
+      "source": "CAP.V1.C01",
+      "locator": "V1 Ch01, BookLean DOM blocks 0043, anchors 051"
+    },
+    {
+      "id": "passage:CAP.V1.C03.01",
+      "claim": "CAP.V1.C03.01",
+      "source": "CAP.V1.C03",
+      "locator": "V1 Ch03, BookLean DOM blocks 0016–0018"
+    },
+    {
+      "id": "passage:CAP.V1.C03.02",
+      "claim": "CAP.V1.C03.02",
+      "source": "CAP.V1.C03",
+      "locator": "V1 Ch03, BookLean DOM blocks 0026–0029, anchors a14 to a15"
+    },
+    {
+      "id": "passage:CAP.V1.C05.01",
+      "claim": "CAP.V1.C05.01",
+      "source": "CAP.V1.C05",
+      "locator": "V1 Ch05, BookLean DOM blocks 0005–0008"
+    },
+    {
+      "id": "passage:CAP.V1.C05.02",
+      "claim": "CAP.V1.C05.02",
+      "source": "CAP.V1.C05",
+      "locator": "V1 Ch05, BookLean DOM blocks 0024–0029"
+    },
+    {
+      "id": "passage:CAP.V1.C06.01",
+      "claim": "CAP.V1.C06.01",
+      "source": "CAP.V1.C06",
+      "locator": "V1 Ch06, BookLean DOM blocks 0004–0008"
+    },
+    {
+      "id": "passage:CAP.V1.C06.02",
+      "claim": "CAP.V1.C06.02",
+      "source": "CAP.V1.C06",
+      "locator": "V1 Ch06, BookLean DOM blocks 0011–0017, anchors 6a to 10a"
+    },
+    {
+      "id": "passage:CAP.V1.C07.01",
+      "claim": "CAP.V1.C07.01",
+      "source": "CAP.V1.C07",
+      "locator": "V1 Ch07, BookLean DOM blocks 0052–0058"
+    },
+    {
+      "id": "passage:CAP.V1.C08.01",
+      "claim": "CAP.V1.C08.01",
+      "source": "CAP.V1.C08",
+      "locator": "V1 Ch08, BookLean DOM blocks 0018–0024, anchors 6a to 8a"
+    },
+    {
+      "id": "passage:CAP.V1.C09.01",
+      "claim": "CAP.V1.C09.01",
+      "source": "CAP.V1.C09",
+      "locator": "V1 Ch09, BookLean DOM blocks 0014–0019"
+    },
+    {
+      "id": "passage:CAP.V1.C10.01",
+      "claim": "CAP.V1.C10.01",
+      "source": "CAP.V1.C10",
+      "locator": "V1 Ch10, BookLean DOM blocks 0008–0013"
+    },
+    {
+      "id": "passage:CAP.V1.C11.01",
+      "claim": "CAP.V1.C11.01",
+      "source": "CAP.V1.C11",
+      "locator": "V1 Ch11, BookLean DOM blocks 0005–0012"
+    },
+    {
+      "id": "passage:CAP.V1.C12.01",
+      "claim": "CAP.V1.C12.01",
+      "source": "CAP.V1.C12",
+      "locator": "V1 Ch12, BookLean DOM blocks 0008–0011, anchors 2a to 3a"
+    },
+    {
+      "id": "passage:CAP.V1.C12.02",
+      "claim": "CAP.V1.C12.02",
+      "source": "CAP.V1.C12",
+      "locator": "V1 Ch12, BookLean DOM blocks 0011–0017"
+    },
+    {
+      "id": "passage:CAP.V1.C15.01",
+      "claim": "CAP.V1.C15.01",
+      "source": "CAP.V1.C15",
+      "locator": "V1 Ch15, BookLean DOM blocks 0035–0044"
+    },
+    {
+      "id": "passage:CAP.V1.C16.01",
+      "claim": "CAP.V1.C16.01",
+      "source": "CAP.V1.C16",
+      "locator": "V1 Ch16, BookLean DOM blocks 0007–0010"
+    },
+    {
+      "id": "passage:CAP.V1.C17.01",
+      "claim": "CAP.V1.C17.01",
+      "source": "CAP.V1.C17",
+      "locator": "V1 Ch17, BookLean DOM blocks 0008–0016"
+    },
+    {
+      "id": "passage:CAP.V1.C19.01",
+      "claim": "CAP.V1.C19.01",
+      "source": "CAP.V1.C19",
+      "locator": "V1 Ch19, BookLean DOM blocks 0010–0014"
+    },
+    {
+      "id": "passage:CAP.V1.C23.01",
+      "claim": "CAP.V1.C23.01",
+      "source": "CAP.V1.C23",
+      "locator": "V1 Ch23, BookLean DOM blocks 0009–0014"
+    },
+    {
+      "id": "passage:CAP.V1.C24.01",
+      "claim": "CAP.V1.C24.01",
+      "source": "CAP.V1.C24",
+      "locator": "V1 Ch24, BookLean DOM blocks 0005–0011"
+    },
+    {
+      "id": "passage:CAP.V1.C25.01",
+      "claim": "CAP.V1.C25.01",
+      "source": "CAP.V1.C25",
+      "locator": "V1 Ch25, BookLean DOM blocks 0008–0011"
+    },
+    {
+      "id": "passage:CAP.V1.C25.02",
+      "claim": "CAP.V1.C25.02",
+      "source": "CAP.V1.C25",
+      "locator": "V1 Ch25, BookLean DOM blocks 0043–0050"
+    },
+    {
+      "id": "passage:CAP.V1.C32.01",
+      "claim": "CAP.V1.C32.01",
+      "source": "CAP.V1.C32",
+      "locator": "V1 Ch32, BookLean DOM blocks 0003–0007"
+    },
+    {
+      "id": "passage:CAP.V2.C02.01",
+      "claim": "CAP.V2.C02.01",
+      "source": "CAP.V2.C02",
+      "locator": "V2 Ch02, BookLean DOM blocks 0009–0012"
+    },
+    {
+      "id": "passage:CAP.V2.C05.01",
+      "claim": "CAP.V2.C05.01",
+      "source": "CAP.V2.C05",
+      "locator": "V2 Ch05, BookLean DOM blocks 0003–0012"
+    },
+    {
+      "id": "passage:CAP.V2.C07.01",
+      "claim": "CAP.V2.C07.01",
+      "source": "CAP.V2.C07",
+      "locator": "V2 Ch07, BookLean DOM blocks 0003–0014"
+    },
+    {
+      "id": "passage:CAP.V2.C08.01",
+      "claim": "CAP.V2.C08.01",
+      "source": "CAP.V2.C08",
+      "locator": "V2 Ch08, BookLean DOM blocks 0004–0016"
+    },
+    {
+      "id": "passage:CAP.V2.C16.01",
+      "claim": "CAP.V2.C16.01",
+      "source": "CAP.V2.C16",
+      "locator": "V2 Ch16, BookLean DOM blocks 0010–0018"
+    },
+    {
+      "id": "passage:CAP.V2.C20.01",
+      "claim": "CAP.V2.C20.01",
+      "source": "CAP.V2.C20.01",
+      "locator": "V2 Ch20, BookLean DOM blocks 0006–0015"
+    },
+    {
+      "id": "passage:CAP.V2.C20.02",
+      "claim": "CAP.V2.C20.02",
+      "source": "CAP.V2.C20.01",
+      "locator": "V2 Ch20, BookLean DOM blocks 0013–0022"
+    },
+    {
+      "id": "passage:CAP.V2.C20.03",
+      "claim": "CAP.V2.C20.03",
+      "source": "CAP.V2.C20.01",
+      "locator": "V2 Ch20, BookLean DOM blocks 0034–0042"
+    },
+    {
+      "id": "passage:CAP.V2.C21.01",
+      "claim": "CAP.V2.C21.01",
+      "source": "CAP.V2.C21.01",
+      "locator": "V2 Ch21, BookLean DOM blocks 0006–0011"
+    },
+    {
+      "id": "passage:CAP.V3.C01.01",
+      "claim": "CAP.V3.C01.01",
+      "source": "CAP.V3.C01",
+      "locator": "V3 Ch01, BookLean DOM blocks 0005–0009"
+    },
+    {
+      "id": "passage:CAP.V3.C02.01",
+      "claim": "CAP.V3.C02.01",
+      "source": "CAP.V3.C02",
+      "locator": "V3 Ch02, BookLean DOM blocks 0005–0008"
+    },
+    {
+      "id": "passage:CAP.V3.C09.01",
+      "claim": "CAP.V3.C09.01",
+      "source": "CAP.V3.C09",
+      "locator": "V3 Ch09, BookLean DOM blocks 0003–0012"
+    },
+    {
+      "id": "passage:CAP.V3.C09.02",
+      "claim": "CAP.V3.C09.02",
+      "source": "CAP.V3.C09",
+      "locator": "V3 Ch09, BookLean DOM blocks 0013–0017"
+    },
+    {
+      "id": "passage:CAP.V3.C09.03",
+      "claim": "CAP.V3.C09.03",
+      "source": "CAP.V3.C09",
+      "locator": "V3 Ch09, BookLean DOM blocks 0031–0034"
+    },
+    {
+      "id": "passage:CAP.V3.C10.01",
+      "claim": "CAP.V3.C10.01",
+      "source": "CAP.V3.C10",
+      "locator": "V3 Ch10, BookLean DOM blocks 0004–0010"
+    },
+    {
+      "id": "passage:CAP.V3.C13.01",
+      "claim": "CAP.V3.C13.01",
+      "source": "CAP.V3.C13",
+      "locator": "V3 Ch13, BookLean DOM blocks 0004–0008"
+    },
+    {
+      "id": "passage:CAP.V3.C14.01",
+      "claim": "CAP.V3.C14.01",
+      "source": "CAP.V3.C14",
+      "locator": "V3 Ch14, BookLean DOM blocks 0003–0016"
+    },
+    {
+      "id": "passage:CAP.V3.C15.01",
+      "claim": "CAP.V3.C15.01",
+      "source": "CAP.V3.C15",
+      "locator": "V3 Ch15, BookLean DOM blocks 0010–0019"
+    },
+    {
+      "id": "passage:CAP.V3.C52.01",
+      "claim": "CAP.V3.C52.01",
+      "source": "CAP.V3.C52",
+      "locator": "V3 Ch52, BookLean DOM blocks 0003–0008"
+    }
+  ],
+  "relations": [
+    {
+      "from": "CAP.V1.C01.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C01.01"
+    },
+    {
+      "from": "CAP.V1.C01.04",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C01.03"
+    },
+    {
+      "from": "CAP.V1.C01.05",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C01.04"
+    },
+    {
+      "from": "CAP.V1.C01.06",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C01.01"
+    },
+    {
+      "from": "CAP.V1.C01.06",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C01.04"
+    },
+    {
+      "from": "CAP.V1.C01.07",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C01.01"
+    },
+    {
+      "from": "CAP.V1.C03.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C01.04"
+    },
+    {
+      "from": "CAP.V1.C03.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C03.01"
+    },
+    {
+      "from": "CAP.V1.C05.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C01.02"
+    },
+    {
+      "from": "CAP.V1.C05.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C03.02"
+    },
+    {
+      "from": "CAP.V1.C05.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C05.01"
+    },
+    {
+      "from": "CAP.V1.C06.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C05.02"
+    },
+    {
+      "from": "CAP.V1.C06.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C06.01"
+    },
+    {
+      "from": "CAP.V1.C07.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C05.01"
+    },
+    {
+      "from": "CAP.V1.C07.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C06.02"
+    },
+    {
+      "from": "CAP.V1.C08.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C07.01"
+    },
+    {
+      "from": "CAP.V1.C09.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C07.01"
+    },
+    {
+      "from": "CAP.V1.C09.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C08.01"
+    },
+    {
+      "from": "CAP.V1.C10.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C09.01"
+    },
+    {
+      "from": "CAP.V1.C11.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C09.01"
+    },
+    {
+      "from": "CAP.V1.C12.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C09.01"
+    },
+    {
+      "from": "CAP.V1.C12.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C06.02"
+    },
+    {
+      "from": "CAP.V1.C12.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C12.01"
+    },
+    {
+      "from": "CAP.V1.C15.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C08.01"
+    },
+    {
+      "from": "CAP.V1.C16.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C12.01"
+    },
+    {
+      "from": "CAP.V1.C17.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C01.05"
+    },
+    {
+      "from": "CAP.V1.C17.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C12.01"
+    },
+    {
+      "from": "CAP.V1.C19.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C06.02"
+    },
+    {
+      "from": "CAP.V1.C19.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C07.01"
+    },
+    {
+      "from": "CAP.V1.C23.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C07.01"
+    },
+    {
+      "from": "CAP.V1.C24.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C23.01"
+    },
+    {
+      "from": "CAP.V1.C25.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C08.01"
+    },
+    {
+      "from": "CAP.V1.C25.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C24.01"
+    },
+    {
+      "from": "CAP.V1.C25.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C25.01"
+    },
+    {
+      "from": "CAP.V1.C32.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C25.02"
+    },
+    {
+      "from": "CAP.V2.C02.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C23.01"
+    },
+    {
+      "from": "CAP.V2.C07.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V2.C05.01"
+    },
+    {
+      "from": "CAP.V2.C08.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C08.01"
+    },
+    {
+      "from": "CAP.V2.C08.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C15.01"
+    },
+    {
+      "from": "CAP.V2.C16.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C09.01"
+    },
+    {
+      "from": "CAP.V2.C16.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V2.C07.01"
+    },
+    {
+      "from": "CAP.V2.C20.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C23.01"
+    },
+    {
+      "from": "CAP.V2.C20.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V2.C02.01"
+    },
+    {
+      "from": "CAP.V2.C20.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C08.01"
+    },
+    {
+      "from": "CAP.V2.C20.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V2.C08.01"
+    },
+    {
+      "from": "CAP.V2.C20.03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V2.C20.01"
+    },
+    {
+      "from": "CAP.V2.C20.03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V2.C20.02"
+    },
+    {
+      "from": "CAP.V2.C21.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C24.01"
+    },
+    {
+      "from": "CAP.V2.C21.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V2.C20.03"
+    },
+    {
+      "from": "CAP.V3.C01.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C08.01"
+    },
+    {
+      "from": "CAP.V3.C01.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V2.C20.02"
+    },
+    {
+      "from": "CAP.V3.C02.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C09.01"
+    },
+    {
+      "from": "CAP.V3.C02.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V3.C01.01"
+    },
+    {
+      "from": "CAP.V3.C09.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C15.01"
+    },
+    {
+      "from": "CAP.V3.C09.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V3.C01.01"
+    },
+    {
+      "from": "CAP.V3.C09.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V3.C02.01"
+    },
+    {
+      "from": "CAP.V3.C09.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V3.C01.01"
+    },
+    {
+      "from": "CAP.V3.C09.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V3.C02.01"
+    },
+    {
+      "from": "CAP.V3.C09.03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V3.C09.02"
+    },
+    {
+      "from": "CAP.V3.C10.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V3.C09.02"
+    },
+    {
+      "from": "CAP.V3.C13.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V3.C02.01"
+    },
+    {
+      "from": "CAP.V3.C13.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C25.01"
+    },
+    {
+      "from": "CAP.V3.C14.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V3.C13.01"
+    },
+    {
+      "from": "CAP.V3.C14.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C12.02"
+    },
+    {
+      "from": "CAP.V3.C15.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V3.C02.01"
+    },
+    {
+      "from": "CAP.V3.C15.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V3.C13.01"
+    }
+  ],
+  "statement": "relations are candidate source mappings"
+}

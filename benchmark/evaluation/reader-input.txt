@@ -1,0 +1,263 @@
+Document d01
+1. Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.
+2. Given (the premise is available and the extended scope applies). Hence the premise is available.
+3. Given the gate is open; (the gate is open if and only if the indicator lights). Hence the indicator lights.
+4. Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds tomorrow.
+5. Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.
+6. Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.
+7. Given the module is active; if the module is active, then the conclusion follows in this context; if the conclusion follows in this context, then the module is active. Hence the conclusion follows in this context.
+8. Given if the order is confirmed, then the receipt is valid; (the order is confirmed and the second order is confirmed). Hence the receipt is valid.
+9. Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.
+10. Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.
+11. Given (the gate is open and the backup is active). Hence the gate is open.
+12. Given the assumption holds today; (the assumption holds today if and only if the prediction holds today). Hence the prediction holds today.
+13. Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.
+14. Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.
+15. Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.
+16. Given the order is confirmed; if the order is confirmed, then the receipt is valid; if the receipt is valid, then the order is confirmed. Hence the receipt is valid.
+17. Given if the original rule applies, then the statement is accepted; the revised rule applies. Hence the statement is accepted.
+18. Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.
+19. Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.
+20. Given (the assumption holds today and the prediction holds tomorrow). Hence the assumption holds today.
+
+Document d02
+1. Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.
+2. Given the premise is available; if the premise is available, then the conclusion is justified; if the conclusion is justified, then the premise is available. Hence the conclusion is justified.
+3. Given if the gate is open, then the indicator lights; (the gate is open and the backup is active). Hence the indicator lights.
+4. Given if the assumption holds today, then the prediction holds today. Hence the prediction holds today.
+5. Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.
+6. Given (the cost condition holds and the accounting period changes). Hence the cost condition holds.
+7. Given the module is active; (the module is active if and only if the conclusion follows in this context). Hence the conclusion follows in this context.
+8. Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.
+9. Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.
+10. Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.
+11. Given the gate is open; if the gate is open, then the indicator lights; if the indicator lights, then the gate is open. Hence the indicator lights.
+12. Given if the assumption holds today, then the prediction holds today; (the assumption holds today and the prediction holds tomorrow). Hence the prediction holds today.
+13. Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.
+14. Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.
+15. Given (the module is active and another module is active). Hence the module is active.
+16. Given the order is confirmed; (the order is confirmed if and only if the receipt is valid). Hence the receipt is valid.
+17. Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.
+18. Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.
+19. Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.
+20. Given if the assumption holds today, then the prediction holds today; if the prediction holds today, then the assumption holds today. Hence the prediction holds today.
+
+Document d03
+1. Given the gate is open; (the gate is open if and only if the indicator lights). Hence the indicator lights.
+2. Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds tomorrow.
+3. Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.
+4. Given the cost condition holds; if the margin is positive, then the cost condition holds. Hence the margin is positive.
+5. Given the module is active; if the module is active, then the conclusion follows in this context; if the conclusion follows in this context, then the module is active. Hence the conclusion follows in this context.
+6. Given if the order is confirmed, then the receipt is valid; the second order is confirmed. Hence the receipt is valid.
+7. Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.
+8. Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.
+9. Given (the gate is open and the backup is active). Hence the gate is open.
+10. Given the assumption holds today; (the assumption holds today if and only if the prediction holds today). Hence the prediction holds today.
+11. Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.
+12. Given the margin is positive; if the cost condition holds, then the margin is positive. Hence the cost condition holds.
+13. Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.
+14. Given the order is confirmed; if the order is confirmed, then the receipt is valid; if the receipt is valid, then the order is confirmed. Hence the receipt is valid.
+15. Given if the original rule applies, then the statement is accepted; (the original rule applies and the revised rule applies). Hence the statement is accepted.
+16. Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.
+17. Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.
+18. Given (the assumption holds today and the prediction holds tomorrow). Hence the assumption holds today.
+19. Given the first sample passes; (the first sample passes if and only if the guarantee applies). Hence the guarantee applies.
+20. Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.
+
+Document d04
+1. Given if the gate is open, then the indicator lights; (the gate is open and the backup is active). Hence the indicator lights.
+2. Given if the assumption holds today, then the prediction holds today. Hence the prediction holds today.
+3. Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.
+4. Given (the cost condition holds and the accounting period changes). Hence the cost condition holds.
+5. Given the module is active; (the module is active if and only if the conclusion follows in this context). Hence the conclusion follows in this context.
+6. Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.
+7. Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.
+8. Given the premise is available; if the conclusion is justified, then the premise is available. Hence the conclusion is justified.
+9. Given the gate is open; if the gate is open, then the indicator lights; if the indicator lights, then the gate is open. Hence the indicator lights.
+10. Given if the assumption holds today, then the prediction holds today; (the assumption holds today and the prediction holds tomorrow). Hence the prediction holds today.
+11. Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.
+12. Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.
+13. Given (the module is active and another module is active). Hence the module is active.
+14. Given the order is confirmed; (the order is confirmed if and only if the receipt is valid). Hence the receipt is valid.
+15. Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.
+16. Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.
+17. Given the gate is open; if the indicator lights, then the gate is open. Hence the indicator lights.
+18. Given the assumption holds today; if the assumption holds today, then the prediction holds today; if the prediction holds today, then the assumption holds today. Hence the prediction holds today.
+19. Given if the first sample passes, then the guarantee applies; the second sample passes. Hence the guarantee applies.
+20. Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.
+
+Document d05
+1. Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.
+2. Given if the premise is available, then the conclusion is justified; if the conclusion is justified, then the premise is available. Hence the conclusion is justified.
+3. Given if the gate is open, then the indicator lights; (the gate is open and the backup is active). Hence the indicator lights.
+4. Given if the assumption holds today, then the prediction holds today. Hence the prediction holds today.
+5. Given the first sample passes; it is false that (the first sample passes); if the first sample passes, then the guarantee applies. Hence the guarantee applies.
+6. Given (the cost condition holds and the accounting period changes). Hence the cost condition holds.
+7. Given the module is active; (the module is active if and only if another module is active). Hence the conclusion follows in this context.
+8. Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.
+9. Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.
+10. Given the premise is available; if the conclusion is justified, then the premise is available. Hence the conclusion is justified.
+11. Given the gate is open; if the gate is open, then the indicator lights; if the indicator lights, then the gate is open. Hence the indicator lights.
+12. Given if the assumption holds today, then the prediction holds today; (the assumption holds today and the prediction holds tomorrow). Hence the prediction holds today.
+13. Given if the first sample passes, then the guarantee applies. Hence the guarantee applies.
+14. Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.
+15. Given (the module is active or another module is active). Hence the module is active.
+16. Given the order is confirmed; (the order is confirmed if and only if the receipt is valid). Hence the receipt is valid.
+17. Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.
+18. Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.
+19. Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.
+20. Given if the assumption holds today, then the prediction holds today; if the prediction holds today, then the assumption holds today. Hence the prediction holds today.
+
+Document d06
+1. Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the revised rule applies.
+2. Given the conclusion is justified; if the premise is available, then the conclusion is justified. Hence the premise is available.
+3. Given the gate is open; if the indicator lights, then the gate is open. Hence the indicator lights.
+4. Given if the assumption holds today, then the prediction holds today; if the prediction holds today, then the assumption holds today. Hence the prediction holds today.
+5. Given if the first sample passes, then the guarantee applies; (the first sample passes and the second sample passes). Hence the guarantee applies.
+6. Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.
+7. Given the module is active; it is false that (the module is active); if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.
+8. Given (the order is confirmed and the second order is confirmed). Hence the order is confirmed.
+9. Given the original rule applies; (the original rule applies if and only if the statement is accepted). Hence the statement is accepted.
+10. Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.
+11. Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.
+12. Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.
+13. Given if the first sample passes, then the guarantee applies; if the guarantee applies, then the first sample passes. Hence the guarantee applies.
+14. Given if the cost condition holds, then the margin is positive; (the cost condition holds and the accounting period changes). Hence the margin is positive.
+15. Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.
+16. Given the order is confirmed; it is false that (the order is confirmed); if the order is confirmed, then the receipt is valid. Hence the receipt is valid.
+17. Given (the original rule applies and the revised rule applies). Hence the original rule applies.
+18. Given the premise is available; (the premise is available if and only if the conclusion is justified). Hence the conclusion is justified.
+19. Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.
+20. Given the prediction holds today; if the assumption holds today, then the prediction holds today. Hence the assumption holds today.
+
+Document d07
+1. Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.
+2. Given (the premise is available and the extended scope applies). Hence the premise is available.
+3. Given the gate is open; (the gate is open if and only if the indicator lights). Hence the indicator lights.
+4. Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.
+5. Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.
+6. Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.
+7. Given the module is active; if the module is active, then the conclusion follows in this context; if the conclusion follows in this context, then the module is active. Hence the conclusion follows in this context.
+8. Given if the order is confirmed, then the receipt is valid; (the order is confirmed and the second order is confirmed). Hence the receipt is valid.
+9. Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.
+10. Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.
+11. Given (the gate is open and the backup is active). Hence the gate is open.
+12. Given the assumption holds today; (the assumption holds today if and only if the prediction holds today). Hence the prediction holds today.
+13. Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.
+14. Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.
+15. Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.
+16. Given the order is confirmed; if the order is confirmed, then the receipt is valid; if the receipt is valid, then the order is confirmed. Hence the receipt is valid.
+17. Given if the original rule applies, then the statement is accepted; (the original rule applies and the revised rule applies). Hence the statement is accepted.
+18. Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.
+19. Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.
+20. Given (the assumption holds today and the prediction holds tomorrow). Hence the assumption holds today.
+
+Document d08
+1. Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.
+2. Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.
+3. Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.
+4. Given the assumption holds today; if the assumption holds today, then the prediction holds today; if the prediction holds today, then the assumption holds today. Hence the prediction holds today.
+5. Given if the first sample passes, then the guarantee applies; (the first sample passes and the second sample passes). Hence the guarantee applies.
+6. Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.
+7. Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.
+8. Given (the order is confirmed and the second order is confirmed). Hence the order is confirmed.
+9. Given the original rule applies; (the original rule applies if and only if the statement is accepted). Hence the statement is accepted.
+10. Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.
+11. Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.
+12. Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.
+13. Given the first sample passes; if the first sample passes, then the guarantee applies; if the guarantee applies, then the first sample passes. Hence the guarantee applies.
+14. Given if the cost condition holds, then the margin is positive; (the cost condition holds and the accounting period changes). Hence the margin is positive.
+15. Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.
+16. Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.
+17. Given (the original rule applies and the revised rule applies). Hence the original rule applies.
+18. Given the premise is available; (the premise is available if and only if the conclusion is justified). Hence the conclusion is justified.
+19. Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.
+20. Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.
+
+Document d09
+1. Given the gate is open; (the gate is open if and only if the indicator lights). Hence the indicator lights.
+2. Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.
+3. Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.
+4. Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.
+5. Given the module is active; if the module is active, then the conclusion follows in this context; if the conclusion follows in this context, then the module is active. Hence the conclusion follows in this context.
+6. Given if the order is confirmed, then the receipt is valid; (the order is confirmed and the second order is confirmed). Hence the receipt is valid.
+7. Given the original rule applies; if the original rule applies, then the statement is accepted. Hence the statement is accepted.
+8. Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.
+9. Given (the gate is open and the backup is active). Hence the gate is open.
+10. Given the assumption holds today; (the assumption holds today if and only if the prediction holds today). Hence the prediction holds today.
+11. Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.
+12. Given the margin is positive; if the cost condition holds, then the margin is positive. Hence the cost condition holds.
+13. Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.
+14. Given the order is confirmed; if the order is confirmed, then the receipt is valid; if the receipt is valid, then the order is confirmed. Hence the receipt is valid.
+15. Given if the original rule applies, then the statement is accepted; (the original rule applies and the revised rule applies). Hence the statement is accepted.
+16. Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.
+17. Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.
+18. Given (the assumption holds today and the prediction holds tomorrow). Hence the assumption holds today.
+19. Given the first sample passes; (the first sample passes if and only if the guarantee applies). Hence the guarantee applies.
+20. Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.
+
+Document d10
+1. Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.
+2. Given the assumption holds today; if the assumption holds today, then the prediction holds today; if the prediction holds today, then the assumption holds today. Hence the prediction holds today.
+3. Given if the first sample passes, then the guarantee applies; (the first sample passes and the second sample passes). Hence the guarantee applies.
+4. Given the cost condition holds; if the cost condition holds, then the margin is positive. Hence the margin is positive.
+5. Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.
+6. Given (the order is confirmed or the second order is confirmed). Hence the order is confirmed.
+7. Given the original rule applies; (the original rule applies if and only if the statement is accepted). Hence the statement is accepted.
+8. Given the premise is available; if the premise is available, then the conclusion is justified. Hence the conclusion is justified.
+9. Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.
+10. Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.
+11. Given the first sample passes; if the first sample passes, then the guarantee applies; if the guarantee applies, then the first sample passes. Hence the guarantee applies.
+12. Given if the cost condition holds, then the margin is positive; (the cost condition holds and the accounting period changes). Hence the margin is positive.
+13. Given the module is active; if the module is active, then the conclusion follows in this context. Hence the conclusion follows in this context.
+14. Given the order is confirmed; if the order is confirmed, then the receipt is valid. Hence the receipt is valid.
+15. Given (the original rule applies and the revised rule applies). Hence the original rule applies.
+16. Given the premise is available; (the premise is available if and only if the conclusion is justified). Hence the conclusion is justified.
+17. Given the gate is open; if the gate is open, then the indicator lights. Hence the indicator lights.
+18. Given the assumption holds today; if the assumption holds today, then the prediction holds today. Hence the prediction holds today.
+19. Given the first sample passes; if the first sample passes, then the guarantee applies. Hence the guarantee applies.
+20. Given the cost condition holds; if the cost condition holds, then the margin is positive; if the margin is positive, then the cost condition holds. Hence the margin is positive.
+
+Document d11
+1. Given it is false that (it is false that ((the gate is open and the backup is active))); it is false that (it is false that (if the gate is open, then the indicator lights)). Hence it is false that (it is false that (the indicator lights)).
+2. Given it is false that (it is false that (if the assumption holds today, then the prediction holds today)); it is false that (it is false that (the assumption holds today)). Hence it is false that (it is false that (the prediction holds today)).
+3. Given it is false that (it is false that (if the first sample passes, then the guarantee applies)); it is false that (it is false that (the first sample passes)). Hence it is false that (it is false that (the guarantee applies)).
+4. Given it is false that (it is false that ((the cost condition holds and the accounting period changes))). Hence it is false that (it is false that (the cost condition holds)).
+5. Given it is false that (it is false that ((the module is active if and only if the conclusion follows in this context))); it is false that (it is false that (the module is active)). Hence it is false that (it is false that (the conclusion follows in this context)).
+6. Given it is false that (it is false that (if the order is confirmed, then the receipt is valid)); it is false that (it is false that (the order is confirmed)). Hence it is false that (it is false that (the receipt is valid)).
+7. Given it is false that (it is false that (if the original rule applies, then the statement is accepted)); it is false that (it is false that (the original rule applies)). Hence it is false that (it is false that (the statement is accepted)).
+8. Given it is false that (it is false that (if the premise is available, then the conclusion is justified)); it is false that (it is false that (the premise is available)). Hence it is false that (it is false that (the conclusion is justified)).
+9. Given it is false that (it is false that (if the indicator lights, then the gate is open)); it is false that (it is false that (if the gate is open, then the indicator lights)); it is false that (it is false that (the gate is open)). Hence it is false that (it is false that (the indicator lights)).
+10. Given it is false that (it is false that ((the assumption holds today and the prediction holds tomorrow))); it is false that (it is false that (if the assumption holds today, then the prediction holds today)). Hence it is false that (it is false that (the prediction holds today)).
+11. Given it is false that (it is false that (if the first sample passes, then the guarantee applies)); it is false that (it is false that (the first sample passes)). Hence it is false that (it is false that (the guarantee applies)).
+12. Given it is false that (it is false that (if the cost condition holds, then the margin is positive)); it is false that (it is false that (the cost condition holds)). Hence it is false that (it is false that (the margin is positive)).
+13. Given it is false that (it is false that ((the module is active and another module is active))). Hence it is false that (it is false that (the module is active)).
+14. Given it is false that (it is false that ((the order is confirmed if and only if the receipt is valid))); it is false that (it is false that (the order is confirmed)). Hence it is false that (it is false that (the receipt is valid)).
+15. Given it is false that (it is false that (if the original rule applies, then the statement is accepted)); it is false that (it is false that (the original rule applies)). Hence it is false that (it is false that (the statement is accepted)).
+16. Given it is false that (it is false that (if the premise is available, then the conclusion is justified)); it is false that (it is false that (the premise is available)). Hence it is false that (it is false that (the conclusion is justified)).
+17. Given it is false that (it is false that (if the gate is open, then the indicator lights)); it is false that (it is false that (the gate is open)). Hence it is false that (it is false that (the indicator lights)).
+18. Given it is false that (it is false that (if the prediction holds today, then the assumption holds today)); it is false that (it is false that (if the assumption holds today, then the prediction holds today)); it is false that (it is false that (the assumption holds today)). Hence it is false that (it is false that (the prediction holds today)).
+19. Given it is false that (it is false that ((the first sample passes and the second sample passes))); it is false that (it is false that (if the first sample passes, then the guarantee applies)). Hence it is false that (it is false that (the guarantee applies)).
+20. Given it is false that (it is false that (if the cost condition holds, then the margin is positive)); it is false that (it is false that (the cost condition holds)). Hence it is false that (it is false that (the margin is positive)).
+
+Document d12
+1. Given it is false that (it is false that (if the gate is open, then the indicator lights)); it is false that (it is false that (the gate is open)). Hence it is false that (it is false that (the indicator lights)).
+2. Given it is false that (it is false that (if the prediction holds today, then the assumption holds today)); it is false that (it is false that (if the assumption holds today, then the prediction holds today)); it is false that (it is false that (the assumption holds today)). Hence it is false that (it is false that (the prediction holds today)).
+3. Given it is false that (it is false that ((the first sample passes and the second sample passes))); it is false that (it is false that (if the first sample passes, then the guarantee applies)). Hence it is false that (it is false that (the guarantee applies)).
+4. Given it is false that (it is false that (if the cost condition holds, then the margin is positive)); it is false that (it is false that (the cost condition holds)). Hence it is false that (it is false that (the margin is positive)).
+5. Given it is false that (it is false that (if the module is active, then the conclusion follows in this context)); it is false that (it is false that (the module is active)). Hence it is false that (it is false that (the conclusion follows in this context)).
+6. Given it is false that (it is false that ((the order is confirmed and the second order is confirmed))). Hence it is false that (it is false that (the order is confirmed)).
+7. Given it is false that (it is false that ((the original rule applies if and only if the statement is accepted))); it is false that (it is false that (the original rule applies)). Hence it is false that (it is false that (the statement is accepted)).
+8. Given it is false that (it is false that (if the premise is available, then the conclusion is justified)); it is false that (it is false that (the premise is available)). Hence it is false that (it is false that (the conclusion is justified)).
+9. Given it is false that (it is false that (if the gate is open, then the indicator lights)); it is false that (it is false that (the gate is open)). Hence it is false that (it is false that (the indicator lights)).
+10. Given it is false that (it is false that (if the assumption holds today, then the prediction holds today)); it is false that (it is false that (the assumption holds today)). Hence it is false that (it is false that (the prediction holds today)).
+11. Given it is false that (it is false that (if the guarantee applies, then the first sample passes)); it is false that (it is false that (if the first sample passes, then the guarantee applies)); it is false that (it is false that (the first sample passes)). Hence it is false that (it is false that (the guarantee applies)).
+12. Given it is false that (it is false that ((the cost condition holds and the accounting period changes))); it is false that (it is false that (if the cost condition holds, then the margin is positive)). Hence it is false that (it is false that (the margin is positive)).
+13. Given it is false that (it is false that (if the module is active, then the conclusion follows in this context)); it is false that (it is false that (the module is active)). Hence it is false that (it is false that (the conclusion follows in this context)).
+14. Given it is false that (it is false that (if the order is confirmed, then the receipt is valid)); it is false that (it is false that (the order is confirmed)). Hence it is false that (it is false that (the receipt is valid)).
+15. Given it is false that (it is false that ((the original rule applies and the revised rule applies))). Hence it is false that (it is false that (the original rule applies)).
+16. Given it is false that (it is false that ((the premise is available if and only if the conclusion is justified))); it is false that (it is false that (the premise is available)). Hence it is false that (it is false that (the conclusion is justified)).
+17. Given it is false that (it is false that (if the gate is open, then the indicator lights)); it is false that (it is false that (the gate is open)). Hence it is false that (it is false that (the indicator lights)).
+18. Given it is false that (it is false that (if the assumption holds today, then the prediction holds today)); it is false that (it is false that (the assumption holds today)). Hence it is false that (it is false that (the prediction holds today)).
+19. Given it is false that (it is false that (if the first sample passes, then the guarantee applies)); it is false that (it is false that (the first sample passes)). Hence it is false that (it is false that (the guarantee applies)).
+20. Given it is false that (it is false that (if the margin is positive, then the cost condition holds)); it is false that (it is false that (if the cost condition holds, then the margin is positive)); it is false that (it is false that (the cost condition holds)). Hence it is false that (it is false that (the margin is positive)).

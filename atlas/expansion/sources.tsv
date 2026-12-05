@@ -1,0 +1,32 @@
+book	id	source	locator	type	concept	depends	paraphrase
+capital	V2.CAP.01	CAP.V3.C04	V3 Ch04 DOM 0029–0031	identity	profit	CAP.V2.C16.01	若每轮剩余价值按同额 s 计且一年周转 n 次，年度实现额为 sn，年度利润率的分母仍为预付总资本。
+capital	V2.CAP.02	CAP.V3.C04	V3 Ch04 DOM 0030	conditional	profit	CAP.V3.C02.01	把剩余价值率与可变资本份额相乘时，公式要求两处可变资本采用同一期间和口径。
+capital	V2.CAP.03	CAP.V3.C04	V3 Ch04 DOM 0018–0023	conditional	profit	V2.CAP.01	固定资本组成各异并不单独决定利润率。例中各资本的年度剩余价值和预付总额相同，因而年度率相同。
+capital	V2.CAP.04	CAP.V2.C16	V2 Ch16 DOM 0016–0018	conditional	surplus	CAP.V2.C16.01	在每周投入和剥削率相同的两个例子中，年剩余价值量同为 5000，但用 500 与 5000 的预付额作分母产生不同年度剩余价值率。
+capital	V2.CAP.05	CAP.V2.C16	V2 Ch16 DOM 0004–0008	definition	advance	CAP.V2.C07.01	例中周转次数以年实际花费的可变资本总额除以单次预付的可变资本计算，分别为 5000 和 500。
+capital	V2.CAP.06	CAP.V2.C15	V2 Ch15 DOM 0106–0109	tendency	advance	CAP.V2.C07.01	在举例的工作和流通期间结构及其他条件不变时，每周投资规模扩大也增大解出的阶段性游离资本量。
+capital	V2.CAP.07	CAP.V2.C15	V2 Ch15 DOM 0112–0114	causal	advance	V2.CAP.06	释放出的资本可暂以货币持有，流通期缩短可使款项早于继续投入的需要返回。
+capital	V2.CAP.08	CAP.V2.C15	V2 Ch15 DOM 0119–0125	conditional	advance	V2.CAP.06	编者在本章附评指出，在按原规模持续生产的前提下，应从资金是否可用区分暂时返回和最终从周转中排除。
+mao	V2.MAO.01	MAO.V1.193005	反对本本主义 §1 DOM 0005–0006	normative	experience	MAO.PR.C05	作者要求讨论者先调查问题的现状与历史，将熟悉事实置于评价问题之前。
+mao	V2.MAO.02	MAO.V1.193005	反对本本主义 §2 DOM 0011–0012	conditional	experience	V2.MAO.01	调查材料须先于结论。作者特别批评在没有实际调查时先行决定结论。
+mao	V2.MAO.03	MAO.V1.193005	反对本本主义 §2 DOM 0013	conditional	experience	MAO.CO.C08	少量表面材料不足以支撑对整体情况的判断。
+mao	V2.MAO.04	MAO.V1.193005	反对本本主义 §2 DOM 0014	conditional	experience	V2.MAO.01	接触知情者并了解问题来由与现状，可作为取得调查材料的方式。调查不等于单一的实地访问形式。
+mao	V2.MAO.05	MAO.V1.193005	反对本本主义 §3 DOM 0016–0019	normative	experience	V2.MAO.02	纠正不顾情境地套用书本结论的办法是调查实际情况。
+mao	V2.MAO.06	MAO.practice	实践论 DOM 0021–0022	conditional	experience	MAO.PR.C08	仅有感性经验不保证把握内部联系。材料还需要经过处理才形成理论性的认识。
+mao	V2.MAO.07	MAO.practice	实践论 DOM 0025	conditional	stage	MAO.PR.C09	实践检验的完成条件绑定到同一个客观过程及其所处阶段。
+mao	V2.MAO.08	MAO.practice	实践论 DOM 0029–0030	tendency	stage	MAO.PR.C12	该文把人对具体阶段的认识与客观过程的进一步发展联系起来，并把改变认识能力也纳入实践过程。
+hayek	V2.HAY.01	HAYEK.RD.Liberal	IEA 2005 印页 46–47	conditional	procompetition	HAYEK.Liberal.02	防止欺诈和打破垄断可以作为促成竞争的国家活动，判断取决于该活动的制度作用。
+hayek	V2.HAY.02	HAYEK.RD.Law	IEA 2005 印页 56–57	conditional	rulelaw	HAYEK.Law.01	已知政府行为受事前规则约束的前提下，个体更能据此安排各自目的。
+hayek	V2.HAY.03	HAYEK.RD.Law	IEA 2005 印页 58–59	conditional	rulelaw	HAYEK.Law.03	如果授权允许政府无限裁量，则程序意义上的合法性可与任意统治并存。
+hayek	V2.HAY.04	HAYEK.RD.Inevitability	IEA 2005 印页 60–61	empirical	monopoly	HAYEK.Inevitability.02	作者把美国保护政策与德国鼓励卡特尔的政策分别作为垄断未必由技术规模自动导致的历史证据。
+hayek	V2.HAY.05	HAYEK.RD.Choice	IEA 2005 印页 62–63	conditional	choice	HAYEK.Choice.02	若单一控制者能设定全部供给与获取条件，持有货币对消费范围的保障取决于有哪些商品实际可取得。
+hayek	V2.HAY.06	HAYEK.RD.Selection	IEA 2005 印页 52–53	conditional	central	HAYEK.Selection.02	作者以组织是否容许为共同目标牺牲通常行为约束解释职位筛选，前提是该组织奖励此类选择。
+hayek	V2.HAY.07	HAYEK.RD.Security	IEA 2005 印页 68–69	normative	choice	HAYEK.Security.05	作者承认保障自由可能伴随物质代价，并认为个人应准备承受部分代价。
+micro	V2.MIC.01	MICRO.OS.11-3-regulating-natural-monopolies	§11.3 Fig. 11.3 anchor fs-idm11565008	conditional	cost	MICRO.11_3.01	示意图中边际成本定价的 C 点为 8 单位，价格 3.5，平均成本 5.7，按同一成本口径必然发生亏损。
+micro	V2.MIC.02	MICRO.OS.11-3-regulating-natural-monopolies	§11.3 Fig. 11.3 anchor fs-idp46214288	conditional	cost	MICRO.11_3.01	示意图的平均成本定价 F 点为 6 单位，价格 6.5，由价格等于平均成本得到零经济利润。
+micro	V2.MIC.03	MICRO.OS.11-3-regulating-natural-monopolies	§11.3 anchor fs-idm115588496	conditional	cost	MICRO.11_3.01	自然垄断示例中拆为两家会使各自规模变小，沿给定下降平均成本曲线可能提高单位成本。
+micro	V2.MIC.04	MICRO.OS.18-3-flaws-in-the-democratic-system-of-government	§18.3 Fig. 18.2 anchor fs-idm18491056	conditional	preference	MICRO.18_3.01	三户投票的图示中，火鸡以 2 比 1 胜牛肉，牛肉以 2 比 1 胜千层面。
+micro	V2.MIC.05	MICRO.OS.18-3-flaws-in-the-democratic-system-of-government	§18.3 Fig. 18.2 anchor fs-idm53892624	conditional	preference	V2.MIC.04	同一图示中千层面又胜火鸡，构成三条多数关系的有向循环。
+micro	V2.MIC.06	MICRO.OS.19-2-what-happens-when-a-country-has-an-absolute-advantage-in-all-goods	§19.2 Fig. 19.4 anchor fs-idm67597744	definition	opportunity	MICRO.19_1.01	在线性生产可能性边界的例子里，斜率绝对值表达多产一单位冰箱所放弃的鞋产量。
+micro	V2.MIC.07	MICRO.OS.19-2-what-happens-when-a-country-has-an-absolute-advantage-in-all-goods	§19.2 anchor fs-idm104434272	conditional	opportunity	MICRO.19_2.01	存在使双方获益的贸易条件区间时，需要比较各自机会成本与交换比率。
+micro	V2.MIC.08	MICRO.OS.19-2-what-happens-when-a-country-has-an-absolute-advantage-in-all-goods	§19.2 Table 19.9 anchor fs-idm101294960	empirical	opportunity	V2.MIC.07	教材的墨西哥数值例在专业化之前设定鞋和冰箱产量各为 4000 与 5000。这里描述的是教材模型初始配置。
