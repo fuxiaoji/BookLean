@@ -1,0 +1,5 @@
+BookLean_V1_Skill.zip: 34 entries and integrity checks passed
+BookLean_V1_轻量科研验收包.zip: 440 entries and integrity checks passed
+{"run": "E:\\leanreasearch\\BookLean\\.local\\release-audit-9dsfl_wo\\BookLean\\runs\\controls-f417c9cf241f", "sources": 1, "concepts": 8, "claims": 21, "modeled_claims": 21, "queries": 29}
+{"build_exit": 0, "verified": 29}
+Extracted Skill verified 29 queries with a fresh kernel replay and byte-identical Lean source.

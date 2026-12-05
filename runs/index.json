@@ -1,0 +1,74 @@
+{
+  "version": "1.0",
+  "runs": {
+    "capital": {
+      "directory": "capital-f1c4487b502c",
+      "corpus": "corpora/capital/corpus.json",
+      "review": "corpora/capital/review.json",
+      "mode": "deep",
+      "limit": 100,
+      "previous": ["capital-507f617b764d", "capital-c7d065d2e52f"]
+    },
+    "mao": {
+      "directory": "mao-4a34f9fa80e9",
+      "corpus": "corpora/mao/corpus.json",
+      "review": "corpora/mao/review.json",
+      "mode": "deep",
+      "limit": 100,
+      "previous": ["mao-83694ae29322", "mao-63feccf24d19"]
+    },
+    "hayek": {
+      "directory": "hayek-d4b58f0bd33f",
+      "corpus": "corpora/hayek/corpus.json",
+      "review": "corpora/hayek/review.json",
+      "mode": "deep",
+      "limit": 46,
+      "previous": ["hayek-7fabc3e5fcdc", "hayek-0e2e170b183c", "hayek-7c225dd7f666"]
+    },
+    "micro": {
+      "directory": "micro-9f1c1b2f5b9e",
+      "corpus": "corpora/micro/corpus.json",
+      "review": "corpora/micro/review.json",
+      "mode": "deep",
+      "limit": 85,
+      "previous": ["micro-61b4ad5074e6", "micro-8563920eac1d"]
+    },
+    "controls": {
+      "directory": "controls-f417c9cf241f",
+      "corpus": "experiments/controls/corpus.json",
+      "mode": "deep",
+      "limit": 120,
+      "previous": ["controls-93d910d6223f", "controls-c693e5bd13ea"]
+    },
+    "holdout": {
+      "directory": "holdout-c7fbc5fc2f13",
+      "frozen_forward_test": "holdout-67648adaff9c",
+      "corpus": "corpora/holdout/corpus.json",
+      "review": "corpora/holdout/review.json",
+      "mode": "quick",
+      "limit": 24,
+      "previous": ["holdout-67648adaff9c", "holdout-0410bd7a0d40"]
+    },
+    "capital_revision": {
+      "directory": "capital_revision-2d9710477a3d",
+      "corpus": "experiments/capital_revision/corpus.json",
+      "mode": "deep",
+      "limit": 50,
+      "previous": ["capital_revision-3d44410c9d09"]
+    }
+  },
+  "lean": "4.29.0",
+  "lean_release_sha256_windows": "df4e5d9e56bc8d4562e50ae4039ce120e87e8f788fb85d2f2a7810e2d3bf1a1e",
+  "upstream_lean": "4.35.0",
+  "z3": "4.15.4",
+  "solver_timeout_ms": 1000,
+  "mathlib": {
+    "revision": "8a178386ffc0f5fef0b77738bb5449d50efeea95",
+    "cache_exit": 0,
+    "build_exit": 0,
+    "kernel_replay_exit": 0,
+    "fresh_kernel_replay_exit": 0,
+    "summary": "固定提交的 Mathlib 实数扩展已通过预编译缓存加载、Lake 构建和全量内核重放，提供实数域的有限概率、期望与最优化表示。"
+  },
+  "certification_has_fresh_kernel_replay": true
+}

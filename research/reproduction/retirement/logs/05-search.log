@@ -1,0 +1,67 @@
+== every move ==
+depth 1: 14 new positions, 14 in all; best so far 0
+depth 2: 124 new positions, 138 in all; best so far 70000
+depth 3: 868 new positions, 1006 in all; best so far 70000
+depth 4: 5880 new positions, 6886 in all; best so far 70000
+depth 5: 40766 new positions, 47652 in all; best so far 77000
+depth 6: 297423 new positions, 345075 in all; best so far 77000
+most Roth money at no tax: +$77000 (taxed $0)
+  after-tax 401(k) contribution $70000
+  traditional IRA contribution $7000
+  roll $100000 from IRA into 401(k)
+  in-plan Roth rollover $70000
+  convert $7000 to Roth
+cheapest way to put $7,000 of new money in the Roth: $0 of income taxed
+  after-tax 401(k) contribution $23500
+  in-plan Roth rollover $7000
+== without rolling IRA money into the 401(k) ==
+depth 1: 10 new positions, 10 in all; best so far 0
+depth 2: 69 new positions, 79 in all; best so far 70000
+depth 3: 402 new positions, 481 in all; best so far 70000
+depth 4: 2320 new positions, 2801 in all; best so far 70000
+depth 5: 13886 new positions, 16687 in all; best so far 70000
+depth 6: 88574 new positions, 105261 in all; best so far 70000
+most Roth money at no tax: +$70000 (taxed $0)
+  after-tax 401(k) contribution $70000
+  in-plan Roth rollover $70000
+cheapest way to put $7,000 of new money in the Roth: $0 of income taxed
+  after-tax 401(k) contribution $23500
+  in-plan Roth rollover $7000
+== IRA moves only (no after-tax 401(k) money) ==
+depth 1: 11 new positions, 11 in all; best so far 0
+depth 2: 68 new positions, 79 in all; best so far 0
+depth 3: 297 new positions, 376 in all; best so far 7000
+depth 4: 1260 new positions, 1636 in all; best so far 7000
+depth 5: 5678 new positions, 7314 in all; best so far 7000
+depth 6: 26808 new positions, 34122 in all; best so far 7000
+most Roth money at no tax: +$7000 (taxed $0)
+  roll $100000 from IRA into 401(k)
+  traditional IRA contribution $7000
+  convert $7000 to Roth
+cheapest way to put $7,000 of new money in the Roth: $0 of income taxed
+  roll $100000 from IRA into 401(k)
+  traditional IRA contribution $7000
+  convert $7000 to Roth
+== IRA moves only, and no roll-in ==
+depth 1: 7 new positions, 7 in all; best so far 0
+depth 2: 31 new positions, 38 in all; best so far 0
+depth 3: 105 new positions, 143 in all; best so far 0
+depth 4: 371 new positions, 514 in all; best so far 0
+depth 5: 1368 new positions, 1882 in all; best so far 0
+depth 6: 5097 new positions, 6979 in all; best so far 0
+most Roth money at no tax: +$0 (taxed $0)
+cheapest way to put $7,000 of new money in the Roth: $6543 of income taxed
+  traditional IRA contribution $7000
+  convert $7000 to Roth
+== the same person earning $140,000 (below the Roth limit) ==
+depth 1: 12 new positions, 12 in all; best so far 7000
+depth 2: 79 new positions, 91 in all; best so far 7000
+depth 3: 351 new positions, 442 in all; best so far 7000
+depth 4: 1448 new positions, 1890 in all; best so far 7000
+depth 5: 6308 new positions, 8198 in all; best so far 7000
+depth 6: 29223 new positions, 37421 in all; best so far 7000
+most Roth money at no tax: +$7000 (taxed $0)
+  Roth IRA contribution $7000
+cheapest way to put $7,000 of new money in the Roth: $0 of income taxed
+  Roth IRA contribution $7000
+tree: 47653 positions

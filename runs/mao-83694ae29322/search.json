@@ -1,0 +1,671 @@
+{
+  "configuration": {
+    "queries_sha256": "0f1e9b2834f4032d7157fa4d48c0b30ed2bfd49293e430fef32690dfe6d4857e",
+    "timeout_ms": 1000,
+    "z3_version": "4.15.4"
+  },
+  "results": {
+    "q_0153b38ff221a330": {
+      "assignment": {
+        "application0": true,
+        "reason0": true,
+        "sense0": true,
+        "true0": true,
+        "verified0": true,
+        "verified1": false
+      },
+      "calls": 7,
+      "elapsed_s": 0.00262,
+      "id": "q_0153b38ff221a330",
+      "status": "sat"
+    },
+    "q_06fca41cfc6f085e": {
+      "assignment": {
+        "formative_practice": true,
+        "theory_decisive": true
+      },
+      "calls": 3,
+      "elapsed_s": 0.001302,
+      "id": "q_06fca41cfc6f085e",
+      "status": "sat"
+    },
+    "q_09d954bf55cc41a3": {
+      "assignment": {
+        "minor_bad": true,
+        "observed_one": true,
+        "system_bad": false
+      },
+      "calls": 4,
+      "elapsed_s": 0.002112,
+      "id": "q_09d954bf55cc41a3",
+      "status": "sat"
+    },
+    "q_0d62b7c6d976ae56": {
+      "assignment": {
+        "application0": true,
+        "changed": true,
+        "reason0": true,
+        "verified1": false
+      },
+      "calls": 5,
+      "elapsed_s": 0.001739,
+      "id": "q_0d62b7c6d976ae56",
+      "status": "sat"
+    },
+    "q_13a53f2aae43d2de": {
+      "assignment": {
+        "coexist": false,
+        "necessary_conditions": true,
+        "transformation": true
+      },
+      "calls": 4,
+      "elapsed_s": 0.00653,
+      "id": "q_13a53f2aae43d2de",
+      "status": "sat"
+    },
+    "q_16092358dc03c83a": {
+      "assignment": {
+        "formative_practice": true,
+        "ordinary_context": false,
+        "practice_primary": false,
+        "theory_decisive": true
+      },
+      "calls": 5,
+      "elapsed_s": 0.001942,
+      "id": "q_16092358dc03c83a",
+      "status": "sat"
+    },
+    "q_16239926b14ea18e": {
+      "assignment": {
+        "ordinary_context": false,
+        "practice_primary": false,
+        "theory_decisive": true
+      },
+      "calls": 4,
+      "elapsed_s": 0.002049,
+      "id": "q_16239926b14ea18e",
+      "status": "sat"
+    },
+    "q_29c10904f694fc31": {
+      "assignment": {
+        "formative_practice": true,
+        "ordinary_context": false,
+        "practice_primary": false
+      },
+      "calls": 4,
+      "elapsed_s": 0.001874,
+      "id": "q_29c10904f694fc31",
+      "status": "sat"
+    },
+    "q_2be960128ce7a5bc": {
+      "assignment": {
+        "coexist": true,
+        "necessary_conditions": true,
+        "numerically_same": false
+      },
+      "calls": 4,
+      "elapsed_s": 0.003169,
+      "id": "q_2be960128ce7a5bc",
+      "status": "sat"
+    },
+    "q_300c7755481cb7b7": {
+      "assignment": {
+        "possibility_a": true,
+        "possibility_b": true,
+        "predicted_a": true
+      },
+      "calls": 4,
+      "elapsed_s": 0.001536,
+      "id": "q_300c7755481cb7b7",
+      "status": "sat"
+    },
+    "q_36b438d117256062": {
+      "assignment": {
+        "a0": false,
+        "a1": true,
+        "b0": true,
+        "b1": false,
+        "fundamental0": true,
+        "fundamental1": true
+      },
+      "calls": 7,
+      "elapsed_s": 0.001527,
+      "id": "q_36b438d117256062",
+      "status": "sat"
+    },
+    "q_372f216a42478e61": {
+      "assignment": {
+        "application0": true,
+        "reason0": true,
+        "verified1": false
+      },
+      "calls": 4,
+      "elapsed_s": 0.001487,
+      "id": "q_372f216a42478e61",
+      "status": "sat"
+    },
+    "q_37589b0f566d3939": {
+      "assignment": {
+        "a0": false,
+        "a1": true,
+        "b0": true,
+        "b1": false
+      },
+      "calls": 5,
+      "elapsed_s": 0.002537,
+      "id": "q_37589b0f566d3939",
+      "status": "sat"
+    },
+    "q_486615dbc8b3e22c": {
+      "assignment": {
+        "application0": true,
+        "reason0": true,
+        "true0": true,
+        "verified0": true,
+        "verified1": false
+      },
+      "calls": 6,
+      "elapsed_s": 0.002432,
+      "id": "q_486615dbc8b3e22c",
+      "status": "sat"
+    },
+    "q_49f88e61ac599583": {
+      "assignment": {
+        "formative_practice": true,
+        "ordinary_context": false,
+        "theory_decisive": true
+      },
+      "calls": 4,
+      "elapsed_s": 0.0013,
+      "id": "q_49f88e61ac599583",
+      "status": "sat"
+    },
+    "q_4a0e5ce64e9527cb": {
+      "assignment": {
+        "a0": false,
+        "a1": true,
+        "fundamental0": true,
+        "fundamental1": true
+      },
+      "calls": 5,
+      "elapsed_s": 0.001346,
+      "id": "q_4a0e5ce64e9527cb",
+      "status": "sat"
+    },
+    "q_4ba69395ecaebdb0": {
+      "assignment": {
+        "changed": true,
+        "reason0": false,
+        "sense0": false,
+        "true1": false,
+        "verified0": true,
+        "verified1": false
+      },
+      "calls": 7,
+      "elapsed_s": 0.002198,
+      "id": "q_4ba69395ecaebdb0",
+      "status": "sat"
+    },
+    "q_4cc76ba218fa192b": {
+      "assignment": {
+        "complete_scope": false,
+        "minor_bad": true,
+        "observed_one": true,
+        "other_bad": false,
+        "system_bad": false
+      },
+      "calls": 6,
+      "elapsed_s": 0.003421,
+      "id": "q_4cc76ba218fa192b",
+      "status": "sat"
+    },
+    "q_4d1efceec9690ca7": {
+      "assignment": {
+        "adequate": true,
+        "expected": false,
+        "validated": false
+      },
+      "calls": 4,
+      "elapsed_s": 0.001544,
+      "id": "q_4d1efceec9690ca7",
+      "status": "sat"
+    },
+    "q_4db18342ed307715": {
+      "assignment": {
+        "adequate": true,
+        "expected": true,
+        "validated": false
+      },
+      "calls": 4,
+      "elapsed_s": 0.002008,
+      "id": "q_4db18342ed307715",
+      "status": "sat"
+    },
+    "q_5183ec898adc50d2": {
+      "assignment": {
+        "application0": true,
+        "changed": true,
+        "reason0": true,
+        "sense0": true,
+        "verified1": false
+      },
+      "calls": 6,
+      "elapsed_s": 0.002054,
+      "id": "q_5183ec898adc50d2",
+      "status": "sat"
+    },
+    "q_535086e27039403c": {
+      "assignment": {
+        "minor_bad": true,
+        "observed_one": true,
+        "other_bad": false,
+        "system_bad": false
+      },
+      "calls": 5,
+      "elapsed_s": 0.001469,
+      "id": "q_535086e27039403c",
+      "status": "sat"
+    },
+    "q_633ec2fb474e9677": {
+      "assignment": {
+        "a0": false,
+        "a1": true,
+        "b0": true,
+        "b1": false
+      },
+      "calls": 5,
+      "elapsed_s": 0.003702,
+      "id": "q_633ec2fb474e9677",
+      "status": "sat"
+    },
+    "q_6e9a66554c661ac9": {
+      "assignment": {
+        "coexist": true,
+        "necessary_conditions": true,
+        "numerically_same": false,
+        "transformation": true
+      },
+      "calls": 5,
+      "elapsed_s": 0.002887,
+      "id": "q_6e9a66554c661ac9",
+      "status": "sat"
+    },
+    "q_7026152826309b76": {
+      "assignment": {
+        "expected": true,
+        "validated": false
+      },
+      "calls": 3,
+      "elapsed_s": 0.00251,
+      "id": "q_7026152826309b76",
+      "status": "sat"
+    },
+    "q_723a900f82b0153b": {
+      "assignment": {
+        "application0": true,
+        "changed": true,
+        "reason0": true,
+        "true0": true,
+        "verified0": true,
+        "verified1": false
+      },
+      "calls": 7,
+      "elapsed_s": 0.00232,
+      "id": "q_723a900f82b0153b",
+      "status": "sat"
+    },
+    "q_72cc0c5701489c1b": {
+      "assignment": {
+        "aspect_left_of_a": true,
+        "kind_a_principal": false
+      },
+      "calls": 3,
+      "elapsed_s": 0.001958,
+      "id": "q_72cc0c5701489c1b",
+      "status": "sat"
+    },
+    "q_7748921f6c0ffb70": {
+      "assignment": {
+        "application0": true,
+        "changed": true,
+        "reason0": true,
+        "true0": true,
+        "verified0": true
+      },
+      "calls": 6,
+      "elapsed_s": 0.0014,
+      "id": "q_7748921f6c0ffb70",
+      "status": "sat"
+    },
+    "q_78e1d65b37013b2f": {
+      "assignment": {
+        "adverse_path": false,
+        "extra_condition": false,
+        "possibility_a": true,
+        "possibility_b": true,
+        "predicted_a": true
+      },
+      "calls": 6,
+      "elapsed_s": 0.002997,
+      "id": "q_78e1d65b37013b2f",
+      "status": "sat"
+    },
+    "q_7ca18d25748c6293": {
+      "assignment": {
+        "formative_practice": true,
+        "ordinary_context": false,
+        "theory_decisive": true
+      },
+      "calls": 4,
+      "elapsed_s": 0.001775,
+      "id": "q_7ca18d25748c6293",
+      "status": "sat"
+    },
+    "q_8b8ec7f256622be3": {
+      "assignment": {
+        "application0": true,
+        "changed": true,
+        "reason0": true,
+        "sense0": true,
+        "true0": true,
+        "verified0": true,
+        "verified1": false
+      },
+      "calls": 8,
+      "elapsed_s": 0.002042,
+      "id": "q_8b8ec7f256622be3",
+      "status": "sat"
+    },
+    "q_8d9b9d09fd9205ac": {
+      "assignment": {
+        "changed": true,
+        "true1": false,
+        "verified0": true,
+        "verified1": false
+      },
+      "calls": 5,
+      "elapsed_s": 0.001912,
+      "id": "q_8d9b9d09fd9205ac",
+      "status": "sat"
+    },
+    "q_91a3f86e7b84e7af": {
+      "assignment": {
+        "complete_scope": false,
+        "minor_bad": true,
+        "observed_one": true,
+        "other_bad": false,
+        "system_bad": false
+      },
+      "calls": 6,
+      "elapsed_s": 0.003031,
+      "id": "q_91a3f86e7b84e7af",
+      "status": "sat"
+    },
+    "q_93796fed3aa69fef": {
+      "assignment": {
+        "application0": true,
+        "changed": true,
+        "reason0": true,
+        "sense0": true,
+        "true1": false,
+        "verified0": true,
+        "verified1": false
+      },
+      "calls": 8,
+      "elapsed_s": 0.001963,
+      "id": "q_93796fed3aa69fef",
+      "status": "sat"
+    },
+    "q_959509453696dfe3": {
+      "assignment": {
+        "coexist": true,
+        "necessary_conditions": true,
+        "transformation": true
+      },
+      "calls": 4,
+      "elapsed_s": 0.001004,
+      "id": "q_959509453696dfe3",
+      "status": "sat"
+    },
+    "q_9b9be7e63dab84fd": {
+      "assignment": {
+        "complete_scope": false,
+        "minor_bad": true,
+        "observed_one": true,
+        "system_bad": false
+      },
+      "calls": 5,
+      "elapsed_s": 0.00182,
+      "id": "q_9b9be7e63dab84fd",
+      "status": "sat"
+    },
+    "q_a8ce2b5d31f0cb54": {
+      "assignment": {
+        "extra_condition": false,
+        "possibility_a": true,
+        "possibility_b": true,
+        "predicted_a": false
+      },
+      "calls": 5,
+      "elapsed_s": 0.002078,
+      "id": "q_a8ce2b5d31f0cb54",
+      "status": "sat"
+    },
+    "q_b2058f3a2cd9db88": {
+      "assignment": {
+        "a0": false,
+        "a1": false,
+        "b0": true,
+        "b1": true,
+        "fundamental0": true,
+        "fundamental1": true
+      },
+      "calls": 7,
+      "elapsed_s": 0.002758,
+      "id": "q_b2058f3a2cd9db88",
+      "status": "sat"
+    },
+    "q_b222f0f7d52e617f": {
+      "assignment": {
+        "application0": true,
+        "changed": true,
+        "reason0": true,
+        "sense0": true,
+        "true0": true,
+        "verified0": true
+      },
+      "calls": 7,
+      "elapsed_s": 0.001637,
+      "id": "q_b222f0f7d52e617f",
+      "status": "sat"
+    },
+    "q_b741b8e999295099": {
+      "assignment": {
+        "a0": false,
+        "a1": false,
+        "b0": true,
+        "b1": true,
+        "fundamental0": true,
+        "fundamental1": true
+      },
+      "calls": 7,
+      "elapsed_s": 0.002586,
+      "id": "q_b741b8e999295099",
+      "status": "sat"
+    },
+    "q_bff73751a6b89b20": {
+      "assignment": {
+        "complete_scope": false,
+        "minor_bad": true,
+        "observed_one": true,
+        "other_bad": false
+      },
+      "calls": 5,
+      "elapsed_s": 0.00287,
+      "id": "q_bff73751a6b89b20",
+      "status": "sat"
+    },
+    "q_c5b7c9b2aa554697": {
+      "assignment": {
+        "adverse_path": false,
+        "extra_condition": false,
+        "possibility_b": true,
+        "predicted_a": true
+      },
+      "calls": 5,
+      "elapsed_s": 0.002507,
+      "id": "q_c5b7c9b2aa554697",
+      "status": "sat"
+    },
+    "q_c761f2f3b51fe141": {
+      "assignment": {
+        "application0": true,
+        "changed": true,
+        "reason0": true,
+        "true1": false,
+        "verified0": true,
+        "verified1": false
+      },
+      "calls": 7,
+      "elapsed_s": 0.002637,
+      "id": "q_c761f2f3b51fe141",
+      "status": "sat"
+    },
+    "q_cba0d70cdc7c12e4": {
+      "assignment": {
+        "application0": true,
+        "changed": true,
+        "reason0": true,
+        "sense0": true
+      },
+      "calls": 5,
+      "elapsed_s": 0.001356,
+      "id": "q_cba0d70cdc7c12e4",
+      "status": "sat"
+    },
+    "q_ce0d78bac057f860": {
+      "assignment": {
+        "aspect_left_of_a": true,
+        "aspect_left_of_b": false,
+        "kind_a_principal": false,
+        "kind_b_principal": true
+      },
+      "calls": 5,
+      "elapsed_s": 0.002399,
+      "id": "q_ce0d78bac057f860",
+      "status": "sat"
+    },
+    "q_d2a065f0ae14df0b": {
+      "assignment": {
+        "minor_bad": true,
+        "observed_one": true,
+        "other_bad": false,
+        "system_bad": false
+      },
+      "calls": 5,
+      "elapsed_s": 0.001522,
+      "id": "q_d2a065f0ae14df0b",
+      "status": "sat"
+    },
+    "q_d2c58bc19cdeed12": {
+      "assignment": {
+        "reason0": false,
+        "sense0": false,
+        "true0": true,
+        "verified0": true
+      },
+      "calls": 5,
+      "elapsed_s": 0.001837,
+      "id": "q_d2c58bc19cdeed12",
+      "status": "sat"
+    },
+    "q_d45f270ae3abd2b1": {
+      "assignment": {
+        "aspect_left_of_a": true,
+        "kind_a_principal": false,
+        "kind_b_principal": true
+      },
+      "calls": 4,
+      "elapsed_s": 0.001533,
+      "id": "q_d45f270ae3abd2b1",
+      "status": "sat"
+    },
+    "q_d9c683d7cc7225b8": {
+      "assignment": {
+        "application0": true,
+        "reason0": true,
+        "sense0": true,
+        "verified1": false
+      },
+      "calls": 5,
+      "elapsed_s": 0.001524,
+      "id": "q_d9c683d7cc7225b8",
+      "status": "sat"
+    },
+    "q_df2c1084ea0f8242": {
+      "assignment": {
+        "extra_condition": false,
+        "possibility_b": true,
+        "predicted_a": true
+      },
+      "calls": 4,
+      "elapsed_s": 0.002017,
+      "id": "q_df2c1084ea0f8242",
+      "status": "sat"
+    },
+    "q_e5e08916e41f4721": {
+      "assignment": {
+        "a0": false,
+        "a1": true
+      },
+      "calls": 3,
+      "elapsed_s": 0.002031,
+      "id": "q_e5e08916e41f4721",
+      "status": "sat"
+    },
+    "q_ee721662503cd668": {
+      "assignment": {
+        "formative_practice": true,
+        "theory_decisive": true
+      },
+      "calls": 3,
+      "elapsed_s": 0.001588,
+      "id": "q_ee721662503cd668",
+      "status": "sat"
+    },
+    "q_f2f3d7f834aaf536": {
+      "assignment": {
+        "formative_practice": true,
+        "ordinary_context": false,
+        "theory_decisive": true
+      },
+      "calls": 4,
+      "elapsed_s": 0.001351,
+      "id": "q_f2f3d7f834aaf536",
+      "status": "sat"
+    },
+    "q_f32131aa497454c8": {
+      "assignment": {
+        "possibility_b": true,
+        "predicted_a": true
+      },
+      "calls": 3,
+      "elapsed_s": 0.001185,
+      "id": "q_f32131aa497454c8",
+      "status": "sat"
+    },
+    "q_f3269d1a9a8f8411": {
+      "assignment": {
+        "complete_scope": false,
+        "minor_bad": true,
+        "observed_one": true,
+        "other_bad": false,
+        "system_bad": false
+      },
+      "calls": 6,
+      "elapsed_s": 0.002707,
+      "id": "q_f3269d1a9a8f8411",
+      "status": "sat"
+    }
+  }
+}

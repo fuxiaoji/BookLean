@@ -1,0 +1,81 @@
+{
+  "checks": {
+    "command": [
+      "lean",
+      "E:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineB.lean"
+    ],
+    "exit": 1,
+    "output": "'BookLeanCertificates.q_correct' does not depend on any axioms\n'BookLeanCertificates.q_correct_feasible' does not depend on any axioms\nE:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineB.lean:11:128: error: Tactic `decide` proved that the proposition\n  ¬∃ v_e v_t, ((v_t = true → v_e = true) ∧ v_e = true) ∧ ¬v_t = true\nis false\n'BookLeanCertificates.q_direction' depends on axioms: [sorryAx]\n'BookLeanCertificates.q_direction_feasible' does not depend on any axioms\nE:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineB.lean:17:163: error: Tactic `decide` proved that the proposition\n  ¬∃ v_e v_p v_q, ((v_p = true ∧ ¬v_e = true → v_q = true) ∧ v_p = true) ∧ ¬v_q = true\nis false\n'BookLeanCertificates.q_exception' depends on axioms: [sorryAx]\n'BookLeanCertificates.q_exception_feasible' does not depend on any axioms\nE:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineB.lean:23:111: error: Tactic `decide` proved that the proposition\n  ¬∃ v_p v_q, (v_p = true → v_q = true) ∧ ¬v_q = true\nis false\n'BookLeanCertificates.q_missing' depends on axioms: [sorryAx]\n'BookLeanCertificates.q_missing_feasible' does not depend on any axioms\nE:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineB.lean:29:131: error: Tactic `decide` proved that the proposition\n  ¬∃ v_a v_b, (v_a = true ∨ v_b = true) ∧ ¬(v_a = true ∧ v_b = true)\nis false\n'BookLeanCertificates.q_quantifier' depends on axioms: [sorryAx]\n'BookLeanCertificates.q_quantifier_feasible' does not depend on any axioms\n",
+    "seconds": 1.126
+  },
+  "exact_tokens": null,
+  "new_host_assignments": 0,
+  "results": {
+    "compatible": {
+      "reason": "Global comparison requires a shared theory",
+      "status": "UNKNOWN"
+    },
+    "correct": {
+      "checks": {
+        "q_correct": "PROVED"
+      },
+      "guard": "q_correct_feasible",
+      "retained_premises": [
+        "g1",
+        "g2"
+      ],
+      "status": "PROVED"
+    },
+    "crosschapter": {
+      "reason": "Global comparison requires a shared theory",
+      "status": "UNKNOWN"
+    },
+    "definition": {
+      "reason": "Global comparison requires a shared theory",
+      "status": "UNKNOWN"
+    },
+    "direction": {
+      "checks": {
+        "q_direction": "PROVED"
+      },
+      "guard": "q_direction_feasible",
+      "retained_premises": [
+        "g1",
+        "g2"
+      ],
+      "status": "UNKNOWN"
+    },
+    "exception": {
+      "checks": {
+        "q_exception": "PROVED"
+      },
+      "guard": "q_exception_feasible",
+      "retained_premises": [
+        "g1",
+        "g2"
+      ],
+      "status": "UNKNOWN"
+    },
+    "missing": {
+      "checks": {
+        "q_missing": "PROVED"
+      },
+      "guard": "q_missing_feasible",
+      "retained_premises": [
+        "g1"
+      ],
+      "status": "UNKNOWN"
+    },
+    "quantifier": {
+      "checks": {
+        "q_quantifier": "PROVED"
+      },
+      "guard": "q_quantifier_feasible",
+      "retained_premises": [
+        "g1"
+      ],
+      "status": "UNKNOWN"
+    }
+  },
+  "uses_frozen_theory_ir": true
+}

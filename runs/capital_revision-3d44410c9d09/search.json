@@ -1,0 +1,307 @@
+{
+  "configuration": {
+    "activation_check_version": 1,
+    "queries_sha256": "d399d706213c5c5d2d8468c419cb3205f8cda446761ebc5ddce37e85ce541906",
+    "timeout_ms": 1000,
+    "z3_version": "4.15.4"
+  },
+  "results": {
+    "q_045397c88598f87e": {
+      "activation_checks": [
+        {
+          "assignment": {
+            "c1": 0,
+            "c2": 0,
+            "delta1": 0,
+            "delta2": 0,
+            "p1": 0,
+            "p2": 0,
+            "s1": 0,
+            "s2": 0
+          },
+          "status": "sat"
+        }
+      ],
+      "calls": 10,
+      "elapsed_s": 0.008316,
+      "id": "q_045397c88598f87e",
+      "status": "unsat"
+    },
+    "q_0f945a0cf15ab1ff": {
+      "assignment": {
+        "c1": 0,
+        "c2": 0,
+        "delta1": 0,
+        "delta2": 0,
+        "p1": 0,
+        "p2": 0,
+        "s1": 0,
+        "s2": 1
+      },
+      "calls": 10,
+      "elapsed_s": 0.005659,
+      "id": "q_0f945a0cf15ab1ff",
+      "status": "sat"
+    },
+    "q_20177249bd161dc2": {
+      "assignment": {
+        "c1": 0,
+        "c2": 0,
+        "delta1": 0,
+        "delta2": -1,
+        "p1": 0,
+        "p2": 0,
+        "s1": 0,
+        "s2": 0
+      },
+      "calls": 10,
+      "elapsed_s": 0.00593,
+      "id": "q_20177249bd161dc2",
+      "status": "sat"
+    },
+    "q_23ab8c97e5e90f27": {
+      "assignment": {
+        "advanced": 1,
+        "consumed": 0,
+        "cost_reference": 1,
+        "denominator_reference": 2,
+        "variable": 1
+      },
+      "calls": 8,
+      "elapsed_s": 0.006988,
+      "id": "q_23ab8c97e5e90f27",
+      "status": "sat"
+    },
+    "q_2dd6cf27d492c904": {
+      "assignment": {
+        "c1": 0,
+        "c2": 0,
+        "delta1": 0,
+        "delta2": 1,
+        "p1": 0,
+        "p2": 0,
+        "s1": 0,
+        "s2": 0
+      },
+      "calls": 11,
+      "elapsed_s": 0.006887,
+      "id": "q_2dd6cf27d492c904",
+      "status": "sat"
+    },
+    "q_2f7b625b4ac42432": {
+      "assignment": {
+        "advanced": 0,
+        "consumed": 1,
+        "cost_reference": 2,
+        "denominator_reference": 1,
+        "variable": 1
+      },
+      "calls": 8,
+      "elapsed_s": 0.004387,
+      "id": "q_2f7b625b4ac42432",
+      "status": "sat"
+    },
+    "q_47e2e957e7b7d9cd": {
+      "assignment": {
+        "advanced": 0,
+        "cost_reference": 1,
+        "denominator_reference": 2,
+        "variable": 2
+      },
+      "calls": 7,
+      "elapsed_s": 0.005345,
+      "id": "q_47e2e957e7b7d9cd",
+      "status": "sat"
+    },
+    "q_60bdd576793c9625": {
+      "assignment": {
+        "advanced": 1,
+        "consumed": 0,
+        "denominator_reference": 2,
+        "variable": 1
+      },
+      "calls": 7,
+      "elapsed_s": 0.00522,
+      "id": "q_60bdd576793c9625",
+      "status": "sat"
+    },
+    "q_652142f0512e8812": {
+      "assignment": {
+        "c1": 0,
+        "c2": 0,
+        "delta1": 0,
+        "delta2": 0,
+        "p1": 0,
+        "p2": 0,
+        "s1": 0,
+        "s2": 1
+      },
+      "calls": 10,
+      "elapsed_s": 0.006073,
+      "id": "q_652142f0512e8812",
+      "status": "sat"
+    },
+    "q_6ddaf8c38a7c2dd9": {
+      "activation_checks": [
+        {
+          "assignment": {
+            "delta1": 0,
+            "delta2": 0,
+            "p1": 0,
+            "p2": 0,
+            "s1": 0,
+            "s2": 0
+          },
+          "status": "sat"
+        }
+      ],
+      "calls": 8,
+      "elapsed_s": 0.007858,
+      "id": "q_6ddaf8c38a7c2dd9",
+      "status": "unsat"
+    },
+    "q_7b21ebe32a9687f8": {
+      "assignment": {
+        "advanced": 1,
+        "consumed": 0,
+        "cost_reference": 1,
+        "denominator_reference": 2
+      },
+      "calls": 7,
+      "elapsed_s": 0.003508,
+      "id": "q_7b21ebe32a9687f8",
+      "status": "sat"
+    },
+    "q_7cc29ca638b24144": {
+      "assignment": {
+        "c1": 0,
+        "c2": 0,
+        "delta1": 0,
+        "delta2": 0,
+        "p1": 0,
+        "p2": 0,
+        "s1": 0,
+        "s2": 1
+      },
+      "calls": 10,
+      "elapsed_s": 0.005458,
+      "id": "q_7cc29ca638b24144",
+      "status": "sat"
+    },
+    "q_88ab8a95ebaf6e36": {
+      "assignment": {
+        "advanced": 0,
+        "consumed": 0,
+        "cost_reference": 1,
+        "denominator_reference": 1,
+        "variable": 1
+      },
+      "calls": 6,
+      "elapsed_s": 0.004649,
+      "id": "q_88ab8a95ebaf6e36",
+      "status": "sat"
+    },
+    "q_8b1cdf48df2cf215": {
+      "assignment": {
+        "cost_reference": 1,
+        "denominator_reference": 2
+      },
+      "calls": 4,
+      "elapsed_s": 0.00397,
+      "id": "q_8b1cdf48df2cf215",
+      "status": "sat"
+    },
+    "q_8fd1f622d8573233": {
+      "assignment": {
+        "advanced": 1,
+        "consumed": 0,
+        "cost_reference": 1,
+        "denominator_reference": 2,
+        "variable": 1
+      },
+      "calls": 8,
+      "elapsed_s": 0.005261,
+      "id": "q_8fd1f622d8573233",
+      "status": "sat"
+    },
+    "q_9840fc79fae2cb95": {
+      "assignment": {
+        "advanced": 1,
+        "consumed": 0,
+        "cost_reference": 1,
+        "denominator_reference": 2,
+        "variable": 1
+      },
+      "calls": 8,
+      "elapsed_s": 0.004952,
+      "id": "q_9840fc79fae2cb95",
+      "status": "sat"
+    },
+    "q_9b5c2437c6da8536": {
+      "assignment": {
+        "consumed": 0,
+        "cost_reference": 1,
+        "denominator_reference": 2,
+        "variable": 1
+      },
+      "calls": 6,
+      "elapsed_s": 0.003119,
+      "id": "q_9b5c2437c6da8536",
+      "status": "sat"
+    },
+    "q_a0303b22b467d22f": {
+      "assignment": {
+        "advanced": 1,
+        "consumed": 0,
+        "cost_reference": 1,
+        "variable": 1
+      },
+      "calls": 6,
+      "elapsed_s": 0.005063,
+      "id": "q_a0303b22b467d22f",
+      "status": "sat"
+    },
+    "q_b4a64c1c39531edf": {
+      "assignment": {
+        "advanced": 0,
+        "consumed": 0,
+        "cost_reference": 1,
+        "denominator_reference": 2,
+        "variable": 1
+      },
+      "calls": 7,
+      "elapsed_s": 0.012089,
+      "id": "q_b4a64c1c39531edf",
+      "status": "sat"
+    },
+    "q_b97c721b401ce77b": {
+      "assignment": {
+        "c1": 0,
+        "c2": 0,
+        "delta1": 0,
+        "delta2": 0,
+        "p1": 0,
+        "p2": 0,
+        "s1": 0,
+        "s2": 0
+      },
+      "calls": 9,
+      "elapsed_s": 0.004764,
+      "id": "q_b97c721b401ce77b",
+      "status": "sat"
+    },
+    "q_d7ca180374739c1e": {
+      "assignment": {
+        "advanced": 1,
+        "consumed": 0,
+        "cost_reference": 1,
+        "denominator_reference": 2,
+        "variable": 1
+      },
+      "calls": 8,
+      "elapsed_s": 0.00442,
+      "id": "q_d7ca180374739c1e",
+      "status": "sat"
+    }
+  }
+}

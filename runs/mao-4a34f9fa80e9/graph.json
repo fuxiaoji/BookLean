@@ -1,0 +1,701 @@
+{
+  "argument_cycles": [],
+  "claims": [
+    "MAO.PR.C01",
+    "MAO.PR.C02",
+    "MAO.PR.C03",
+    "MAO.PR.C04",
+    "MAO.PR.C05",
+    "MAO.PR.C06",
+    "MAO.PR.C07",
+    "MAO.PR.C08",
+    "MAO.PR.C09",
+    "MAO.PR.C10",
+    "MAO.PR.C11",
+    "MAO.PR.C12",
+    "MAO.PR.C13",
+    "MAO.CO.C01",
+    "MAO.CO.C02",
+    "MAO.CO.C03",
+    "MAO.CO.C04",
+    "MAO.CO.C05",
+    "MAO.CO.C06",
+    "MAO.CO.C07",
+    "MAO.CO.C08",
+    "MAO.CO.C09",
+    "MAO.CO.C10",
+    "MAO.CO.C11",
+    "MAO.CO.C12",
+    "MAO.CO.C13",
+    "MAO.CO.C14",
+    "MAO.CO.C15",
+    "MAO.CO.C16",
+    "MAO.CO.C17",
+    "MAO.CO.C18",
+    "MAO.ST.C01",
+    "MAO.ST.C02",
+    "MAO.ST.C03",
+    "MAO.ST.C04",
+    "MAO.ST.C05",
+    "MAO.PW.C01",
+    "MAO.PW.C02",
+    "MAO.PW.C03",
+    "MAO.PW.C04",
+    "MAO.PW.C05"
+  ],
+  "concept_index": {
+    "aspect": [
+      "MAO.CO.C13",
+      "MAO.CO.C14",
+      "MAO.CO.C15"
+    ],
+    "contradiction": [
+      "MAO.CO.C01",
+      "MAO.CO.C02",
+      "MAO.CO.C03",
+      "MAO.CO.C04",
+      "MAO.CO.C05",
+      "MAO.CO.C06",
+      "MAO.CO.C07",
+      "MAO.CO.C08",
+      "MAO.CO.C09",
+      "MAO.CO.C10",
+      "MAO.CO.C11",
+      "MAO.CO.C12",
+      "MAO.CO.C13",
+      "MAO.CO.C14",
+      "MAO.CO.C16",
+      "MAO.CO.C17",
+      "MAO.CO.C18"
+    ],
+    "fundamental": [
+      "MAO.CO.C09"
+    ],
+    "general": [
+      "MAO.CO.C01",
+      "MAO.CO.C03",
+      "MAO.CO.C04",
+      "MAO.CO.C06",
+      "MAO.CO.C07",
+      "MAO.CO.C08",
+      "MAO.CO.C10",
+      "MAO.ST.C01",
+      "MAO.PW.C02"
+    ],
+    "identity": [
+      "MAO.CO.C16",
+      "MAO.CO.C17",
+      "MAO.CO.C18"
+    ],
+    "objectivity": [
+      "MAO.PR.C04",
+      "MAO.PR.C07",
+      "MAO.PR.C11",
+      "MAO.CO.C08",
+      "MAO.ST.C01",
+      "MAO.ST.C03",
+      "MAO.ST.C04",
+      "MAO.ST.C05",
+      "MAO.PW.C01",
+      "MAO.PW.C02",
+      "MAO.PW.C03",
+      "MAO.PW.C04"
+    ],
+    "possibility": [
+      "MAO.PW.C01",
+      "MAO.PW.C03",
+      "MAO.PW.C04",
+      "MAO.PW.C05"
+    ],
+    "practice": [
+      "MAO.PR.C01",
+      "MAO.PR.C02",
+      "MAO.PR.C03",
+      "MAO.PR.C04",
+      "MAO.PR.C05",
+      "MAO.PR.C06",
+      "MAO.PR.C09",
+      "MAO.PR.C10",
+      "MAO.PR.C13",
+      "MAO.CO.C08",
+      "MAO.CO.C15",
+      "MAO.ST.C05"
+    ],
+    "principal": [
+      "MAO.CO.C11",
+      "MAO.CO.C12",
+      "MAO.CO.C13"
+    ],
+    "reason": [
+      "MAO.PR.C06",
+      "MAO.PR.C07",
+      "MAO.PR.C08",
+      "MAO.PR.C09",
+      "MAO.PR.C11",
+      "MAO.PR.C13",
+      "MAO.CO.C15",
+      "MAO.ST.C04",
+      "MAO.ST.C05"
+    ],
+    "sense": [
+      "MAO.PR.C05",
+      "MAO.PR.C06",
+      "MAO.PR.C07",
+      "MAO.PR.C08",
+      "MAO.PR.C13",
+      "MAO.ST.C04"
+    ],
+    "stage": [
+      "MAO.PR.C03",
+      "MAO.PR.C06",
+      "MAO.PR.C08",
+      "MAO.PR.C10",
+      "MAO.PR.C11",
+      "MAO.PR.C12",
+      "MAO.PR.C13",
+      "MAO.CO.C02",
+      "MAO.CO.C03",
+      "MAO.CO.C05",
+      "MAO.CO.C07",
+      "MAO.CO.C09",
+      "MAO.CO.C10",
+      "MAO.CO.C11",
+      "MAO.CO.C12",
+      "MAO.CO.C13",
+      "MAO.CO.C14",
+      "MAO.CO.C15",
+      "MAO.CO.C18",
+      "MAO.ST.C01",
+      "MAO.ST.C02",
+      "MAO.ST.C05",
+      "MAO.PW.C01",
+      "MAO.PW.C03",
+      "MAO.PW.C05"
+    ],
+    "struggle": [
+      "MAO.CO.C18"
+    ],
+    "truth": [
+      "MAO.PR.C01",
+      "MAO.PR.C03",
+      "MAO.PR.C04",
+      "MAO.PR.C09",
+      "MAO.PR.C10",
+      "MAO.PR.C12",
+      "MAO.PR.C13",
+      "MAO.ST.C05"
+    ],
+    "whole": [
+      "MAO.ST.C02",
+      "MAO.ST.C03",
+      "MAO.ST.C04",
+      "MAO.PW.C02",
+      "MAO.PW.C04"
+    ]
+  },
+  "edges": [
+    {
+      "from": "MAO.PR.C02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C01"
+    },
+    {
+      "from": "MAO.PR.C03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C01"
+    },
+    {
+      "from": "MAO.PR.C04",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C01"
+    },
+    {
+      "from": "MAO.PR.C05",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C01"
+    },
+    {
+      "from": "MAO.PR.C06",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C05"
+    },
+    {
+      "from": "MAO.PR.C07",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C05"
+    },
+    {
+      "from": "MAO.PR.C07",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C06"
+    },
+    {
+      "from": "MAO.PR.C08",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C05"
+    },
+    {
+      "from": "MAO.PR.C08",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C06"
+    },
+    {
+      "from": "MAO.PR.C09",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C04"
+    },
+    {
+      "from": "MAO.PR.C09",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C08"
+    },
+    {
+      "from": "MAO.PR.C10",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C04"
+    },
+    {
+      "from": "MAO.PR.C10",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C09"
+    },
+    {
+      "from": "MAO.PR.C11",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C10"
+    },
+    {
+      "from": "MAO.PR.C12",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C10"
+    },
+    {
+      "from": "MAO.PR.C13",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C08"
+    },
+    {
+      "from": "MAO.PR.C13",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C09"
+    },
+    {
+      "from": "MAO.PR.C13",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C10"
+    },
+    {
+      "from": "MAO.CO.C02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C01"
+    },
+    {
+      "from": "MAO.CO.C03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C01"
+    },
+    {
+      "from": "MAO.CO.C04",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C03"
+    },
+    {
+      "from": "MAO.CO.C05",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C03"
+    },
+    {
+      "from": "MAO.CO.C06",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C03"
+    },
+    {
+      "from": "MAO.CO.C07",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C03"
+    },
+    {
+      "from": "MAO.CO.C08",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C07"
+    },
+    {
+      "from": "MAO.CO.C08",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C07"
+    },
+    {
+      "from": "MAO.CO.C09",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C03"
+    },
+    {
+      "from": "MAO.CO.C09",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C05"
+    },
+    {
+      "from": "MAO.CO.C10",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C03"
+    },
+    {
+      "from": "MAO.CO.C10",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C07"
+    },
+    {
+      "from": "MAO.CO.C11",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C03"
+    },
+    {
+      "from": "MAO.CO.C11",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C07"
+    },
+    {
+      "from": "MAO.CO.C12",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C09"
+    },
+    {
+      "from": "MAO.CO.C12",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C11"
+    },
+    {
+      "from": "MAO.CO.C13",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C11"
+    },
+    {
+      "from": "MAO.CO.C13",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C12"
+    },
+    {
+      "from": "MAO.CO.C14",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C13"
+    },
+    {
+      "from": "MAO.CO.C15",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C08"
+    },
+    {
+      "from": "MAO.CO.C15",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C09"
+    },
+    {
+      "from": "MAO.CO.C15",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C14"
+    },
+    {
+      "from": "MAO.CO.C16",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C01"
+    },
+    {
+      "from": "MAO.CO.C16",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C13"
+    },
+    {
+      "from": "MAO.CO.C17",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C16"
+    },
+    {
+      "from": "MAO.CO.C18",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C03"
+    },
+    {
+      "from": "MAO.CO.C18",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C16"
+    },
+    {
+      "from": "MAO.ST.C01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C07"
+    },
+    {
+      "from": "MAO.ST.C01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C10"
+    },
+    {
+      "from": "MAO.ST.C03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.ST.C02"
+    },
+    {
+      "from": "MAO.ST.C04",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C07"
+    },
+    {
+      "from": "MAO.ST.C04",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.ST.C03"
+    },
+    {
+      "from": "MAO.ST.C05",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C08"
+    },
+    {
+      "from": "MAO.ST.C05",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C09"
+    },
+    {
+      "from": "MAO.ST.C05",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C10"
+    },
+    {
+      "from": "MAO.PW.C01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PR.C04"
+    },
+    {
+      "from": "MAO.PW.C02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C08"
+    },
+    {
+      "from": "MAO.PW.C02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.ST.C03"
+    },
+    {
+      "from": "MAO.PW.C03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PW.C01"
+    },
+    {
+      "from": "MAO.PW.C03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PW.C02"
+    },
+    {
+      "from": "MAO.PW.C04",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.CO.C08"
+    },
+    {
+      "from": "MAO.PW.C04",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.ST.C03"
+    },
+    {
+      "from": "MAO.PW.C04",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PW.C02"
+    },
+    {
+      "from": "MAO.PW.C05",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PW.C03"
+    },
+    {
+      "from": "MAO.PW.C05",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MAO.PW.C04"
+    }
+  ],
+  "possible_definition_changes": [
+    {
+      "concept": "practice",
+      "definition_a": {
+        "level": "认识主体与过程",
+        "meaning": "社会生产为基本实践，亦含科学实验等社会活动；实践是认识的来源和检验标准",
+        "source_id": "MAO.practice",
+        "source_span": "实践论, BookLean DOM blocks 0007–0010",
+        "unit": "活动或阶段"
+      },
+      "definition_b": {
+        "level": "历史例示",
+        "meaning": "历史案例中实践阶段提供新材料并要求重新检验既有认识",
+        "source_id": "MAO.strategy",
+        "source_span": "中国革命战争的战略问题, BookLean DOM blocks 0040–0041",
+        "unit": "活动或阶段"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "truth",
+      "definition_a": {
+        "level": "认识过程",
+        "meaning": "在社会实践中检验认识，达到预期是此处证实描述的一部分",
+        "source_id": "MAO.practice",
+        "source_span": "实践论, BookLean DOM blocks 0010",
+        "unit": "命题和检验"
+      },
+      "definition_b": {
+        "level": "带时间指标的过程",
+        "meaning": "认识作用于实践并再检验；具体阶段的完成不等于对整个进程的终局把握",
+        "source_id": "MAO.practice",
+        "source_span": "实践论, BookLean DOM blocks 0024–0029",
+        "unit": "命题和检验"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "stage",
+      "definition_a": {
+        "level": "过程",
+        "meaning": "一个过程中的分期，根本矛盾可持续而各阶段的条件及其表现不同",
+        "source_id": "MAO.contradiction",
+        "source_span": "矛盾论, BookLean DOM blocks 0048–0052",
+        "unit": "时间段"
+      },
+      "definition_b": {
+        "level": "历史情境",
+        "meaning": "针对当时中日战争作出的三阶段假设，作为具有历史对象的预测分期",
+        "source_id": "MAO.protracted",
+        "source_span": "论持久战, BookLean DOM blocks 0066–0067",
+        "unit": "时间段"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "contradiction",
+      "definition_a": {
+        "level": "过程",
+        "meaning": "事物过程中的相互对立和联系，文本把它用于运动和发展分析",
+        "source_id": "MAO.contradiction",
+        "source_span": "矛盾论, BookLean DOM blocks 0015–0019",
+        "unit": "有关联的对立关系"
+      },
+      "definition_b": {
+        "level": "矛盾的两方面",
+        "meaning": "同一过程的互相排斥而又彼此依存的方面，可在条件变化时转换地位",
+        "source_id": "MAO.contradiction",
+        "source_span": "矛盾论, BookLean DOM blocks 0086–0091",
+        "unit": "关系"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "general",
+      "definition_a": {
+        "level": "过程类",
+        "meaning": "不同种类过程有自己的特殊矛盾；一般性质由特殊事例抽出",
+        "source_id": "MAO.contradiction",
+        "source_span": "矛盾论, BookLean DOM blocks 0037–0042",
+        "unit": "相对于对象范围的性质"
+      },
+      "definition_b": {
+        "level": "历史案例",
+        "meaning": "文中把一般规律与按性质、时段或地域限制的历史规律区别",
+        "source_id": "MAO.strategy",
+        "source_span": "中国革命战争的战略问题, BookLean DOM blocks 0010–0019",
+        "unit": "适用域"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "objectivity",
+      "definition_a": {
+        "level": "认识过程",
+        "meaning": "根据丰富而合实际的材料形成认识，并回到实践检验",
+        "source_id": "MAO.practice",
+        "source_span": "实践论, BookLean DOM blocks 0019–0024",
+        "unit": "材料、命题、比对"
+      },
+      "definition_b": {
+        "level": "历史案例",
+        "meaning": "反对以片面特征和一时表现代表整体，要求用具体条件论证",
+        "source_id": "MAO.protracted",
+        "source_span": "论持久战, BookLean DOM blocks 0031–0035",
+        "unit": "证据和范围"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    }
+  ]
+}

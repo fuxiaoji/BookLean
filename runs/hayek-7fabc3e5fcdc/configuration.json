@@ -1,0 +1,21 @@
+{
+  "corpus_sha256": "cdd637daa8e5a568145c5e04fe38153db046dd072e8eb1cc3442873e0cebc7f6",
+  "kernel_replay": true,
+  "lean_timeout": 240,
+  "limit": 46,
+  "mode": "deep",
+  "scripts": {
+    "audit.py": "0ec0e34847eaef23f092a1003fc43ad7095f2da5063686f59a48726bf8f15c83",
+    "build_graph.py": "59be9d5e46f4684acacb65d93c1e7d487d6d89ef8f053a03730b99986d008169",
+    "common.py": "f788c38b436a8f1755c373f170547d5f0925e8d8d2d3b16a79f2acfa4639e0db",
+    "generate_queries.py": "144ab768e60a7a5377fec47b39d7a3411b4cd5e011d2cc0330bbfb159652067b",
+    "ingest.py": "8276ce08a9c0bcec11ba8bcd17ef142b1e87d07642904dc6d86dc86584a5062c",
+    "logic.py": "7dad232b20204d87a915ab2cce86e3297b1f25e7652cbc2102703804b18de283",
+    "search_countermodels.py": "101bc78f64b6e3f9727265b0ca9be114a8978d9f8cc65001cff31970a2604f49",
+    "segment.py": "f11360e72aa6fc774882b0382fd1214fb87acc183c74a26f8cddcffe52abe692",
+    "summarize_findings.py": "e66b776a35e1b05e9deb8040f76eb61bd02f62e49dd0c4674832c1c396e6cc45",
+    "validate_registry.py": "ce3840ca9235c448810aa9f835726830a78b8ce25916f2ac730dbc17665c9a5f",
+    "verify_certificates.py": "dfb62a117c15c6b4f7e486c3439dfe46e999c1ea772cb3f35cf86d07502cc960"
+  },
+  "timeout_ms": 1000
+}

@@ -1,0 +1,3463 @@
+{
+  "clusters": [
+    "6a4a51c0672c",
+    "fd89df6b10e1",
+    "617c42545d98",
+    "ad31c32caad3",
+    "b64ff788de7e",
+    "ff8ce43e968f",
+    "1735d8f26f03",
+    "8aad07035cad",
+    "bc9ea643d28c",
+    "8bce52cc3d75",
+    "7fb70e09ecca",
+    "a0bf73119097",
+    "2436e81d2e78",
+    "96916b011345",
+    "9a7f762b1514",
+    "af40272ab4d0",
+    "377db329382f",
+    "a932f748ad6e",
+    "7b2b8a9f605b",
+    "e6d7515d83fb",
+    "d4d27718ce31",
+    "6818421eb718",
+    "dfefdc682c50",
+    "888b48beb891",
+    "bb24a3ccc176",
+    "be5eda54f3ef",
+    "31c8912e8099",
+    "4435184fb151",
+    "74d493aa3006",
+    "7d5a8e3aca6c",
+    "bbbf68a6cde3",
+    "ddf080f042bf",
+    "f196ceb008d5"
+  ],
+  "findings": [
+    {
+      "category": "F8",
+      "certificate": "certificates/BookLeanCertificates.lean#q_13a53f2aae43d2de",
+      "claims": [
+        "MAO.CO.C16",
+        "MAO.CO.C17"
+      ],
+      "cluster": "8bce52cc3d75",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C16",
+          "concepts": [
+            "identity",
+            "contradiction"
+          ],
+          "expr": "coexist and necessary_conditions",
+          "id": "coexist",
+          "interpretation": "codependence_projection",
+          "role": "definition",
+          "scope": "Conditioned coexistence and transformation"
+        },
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C17",
+          "concepts": [
+            "identity",
+            "contradiction"
+          ],
+          "expr": "transformation and necessary_conditions",
+          "id": "transfer",
+          "interpretation": "transformation_projection",
+          "role": "definition",
+          "scope": "Conditioned coexistence and transformation"
+        }
+      ],
+      "id": "q_13a53f2aae43d2de",
+      "novelty": "unassessed",
+      "query": {
+        "case": "identity_conditions",
+        "chapters": [
+          "矛盾论"
+        ],
+        "concepts": [
+          "contradiction",
+          "identity"
+        ],
+        "id": "q_13a53f2aae43d2de",
+        "kind": "equivalence",
+        "premises": [
+          "coexist",
+          "transfer"
+        ],
+        "purpose": "concept_drift",
+        "scope": "Conditioned coexistence and transformation",
+        "target": null
+      },
+      "scope": "Conditioned coexistence and transformation",
+      "solver": {
+        "assignment": {
+          "coexist": false,
+          "necessary_conditions": true,
+          "transformation": true
+        },
+        "calls": 4,
+        "elapsed_s": 0.016185,
+        "id": "q_13a53f2aae43d2de",
+        "status": "sat"
+      },
+      "source_review": "证书选择 necessary_conditions=true、transformation=true、coexist=false；三个布尔值没有把转化发生的前后时刻、两方面的共同过程和所需条件分别表达。《矛盾论》第5节 0086、0091–0092 对彼此依存和有条件转化有区分，且在一个统一体内讨论两方面。不能根据这项赋值得出有条件转化可脱离同一过程内的任何依存。保留为任意独立谓词可区分的编码诊断。",
+      "status": "COUNTERMODEL",
+      "title": "同一性两方面比较省略了时间与对象关系"
+    },
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_4cc76ba218fa192b",
+      "claims": [
+        "MAO.PW.C02",
+        "MAO.PW.C04",
+        "MAO.ST.C03"
+      ],
+      "cluster": "6a4a51c0672c",
+      "deletion_minimal": false,
+      "evidence": "E3",
+      "groups": [
+        {
+          "chapter": "中国革命战争的战略问题",
+          "claim_id": "MAO.ST.C03",
+          "concepts": [
+            "whole",
+            "objectivity"
+          ],
+          "expr": "minor_bad and not other_bad",
+          "id": "partial_not_whole",
+          "interpretation": "whole_part",
+          "role": "premise",
+          "scope": "Two parts of an abstract system"
+        },
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C02",
+          "concepts": [
+            "objectivity",
+            "whole",
+            "general"
+          ],
+          "expr": "observed_one and not complete_scope",
+          "id": "partial_observation",
+          "interpretation": "observation_scope",
+          "role": "premise",
+          "scope": "Two parts of an abstract system"
+        },
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C04",
+          "concepts": [
+            "objectivity",
+            "whole",
+            "possibility"
+          ],
+          "expr": "implies(minor_bad and observed_one, system_bad)",
+          "id": "bad_inference",
+          "interpretation": "false_single_factor",
+          "role": "target",
+          "scope": "Two parts of an abstract system"
+        }
+      ],
+      "id": "q_4cc76ba218fa192b",
+      "novelty": "unassessed",
+      "query": {
+        "case": "local_global",
+        "chapters": [
+          "中国革命战争的战略问题",
+          "论持久战"
+        ],
+        "concepts": [
+          "general",
+          "objectivity",
+          "possibility",
+          "whole"
+        ],
+        "id": "q_4cc76ba218fa192b",
+        "kind": "entailment",
+        "premises": [
+          "partial_not_whole",
+          "partial_observation"
+        ],
+        "purpose": "",
+        "scope": "Two parts of an abstract system",
+        "target": "bad_inference"
+      },
+      "scope": "Two parts of an abstract system",
+      "solver": {
+        "assignment": {
+          "complete_scope": false,
+          "minor_bad": true,
+          "observed_one": true,
+          "other_bad": false,
+          "system_bad": false
+        },
+        "calls": 6,
+        "elapsed_s": 0.002203,
+        "id": "q_4cc76ba218fa192b",
+        "status": "sat"
+      },
+      "source_review": "逆译见证：只观察到一个非决定性子部分异常，未覆盖全部范围，另一子部分正常，整体也可以不异常。《中国革命战争的战略问题》0026–0028 已陈述有些局部失败可以和整体未显著恶化并存，并保留决定性局部会改变整体的可能。《论持久战》0032 与后续论述同样反对把单一侧面或阶段当成全部。布尔模型没有给出整体的真实聚合机制，只在抽象层面验证文本所支持的相容可能，不能用于任何实际历史因果或决策推断。",
+      "status": "COUNTERMODEL",
+      "title": "观察到非决定性局部异常不足以推出整体异常"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_2be960128ce7a5bc",
+      "claims": [
+        "MAO.CO.C16"
+      ],
+      "cluster": "a932f748ad6e",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C16",
+          "concepts": [
+            "identity",
+            "contradiction"
+          ],
+          "expr": "implies(coexist and necessary_conditions, numerically_same)",
+          "id": "not_equality",
+          "interpretation": "misread_as_object_equality",
+          "role": "target",
+          "scope": "Conditioned coexistence and transformation"
+        }
+      ],
+      "id": "q_2be960128ce7a5bc",
+      "novelty": "unassessed",
+      "query": {
+        "case": "identity_conditions",
+        "chapters": [
+          "矛盾论"
+        ],
+        "concepts": [
+          "contradiction",
+          "identity"
+        ],
+        "id": "q_2be960128ce7a5bc",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "Conditioned coexistence and transformation",
+        "target": "not_equality"
+      },
+      "scope": "Conditioned coexistence and transformation",
+      "solver": {
+        "assignment": {
+          "coexist": true,
+          "necessary_conditions": true,
+          "numerically_same": false
+        },
+        "calls": 4,
+        "elapsed_s": 0.001694,
+        "id": "q_2be960128ce7a5bc",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_f3269d1a9a8f8411",
+      "claims": [
+        "MAO.PW.C02",
+        "MAO.PW.C04",
+        "MAO.ST.C02",
+        "MAO.ST.C03"
+      ],
+      "cluster": "ff8ce43e968f",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "中国革命战争的战略问题",
+          "claim_id": "MAO.ST.C03",
+          "concepts": [
+            "whole",
+            "objectivity"
+          ],
+          "expr": "minor_bad and not other_bad",
+          "id": "partial_not_whole",
+          "interpretation": "whole_part",
+          "role": "premise",
+          "scope": "Two parts of an abstract system"
+        },
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C02",
+          "concepts": [
+            "objectivity",
+            "whole",
+            "general"
+          ],
+          "expr": "observed_one and not complete_scope",
+          "id": "partial_observation",
+          "interpretation": "observation_scope",
+          "role": "premise",
+          "scope": "Two parts of an abstract system"
+        },
+        {
+          "chapter": "中国革命战争的战略问题",
+          "claim_id": "MAO.ST.C02",
+          "concepts": [
+            "whole",
+            "stage"
+          ],
+          "expr": "iff(system_bad, minor_bad and other_bad)",
+          "id": "global_requires_both",
+          "interpretation": "illustrative_aggregation",
+          "role": "assumption",
+          "scope": "Two parts of an abstract system"
+        },
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C04",
+          "concepts": [
+            "objectivity",
+            "whole",
+            "possibility"
+          ],
+          "expr": "implies(minor_bad and observed_one, system_bad)",
+          "id": "bad_inference",
+          "interpretation": "false_single_factor",
+          "role": "target",
+          "scope": "Two parts of an abstract system"
+        }
+      ],
+      "id": "q_f3269d1a9a8f8411",
+      "novelty": "unassessed",
+      "query": {
+        "case": "local_global",
+        "chapters": [
+          "中国革命战争的战略问题",
+          "论持久战"
+        ],
+        "concepts": [
+          "general",
+          "objectivity",
+          "possibility",
+          "stage",
+          "whole"
+        ],
+        "id": "q_f3269d1a9a8f8411",
+        "kind": "entailment",
+        "premises": [
+          "partial_not_whole",
+          "partial_observation",
+          "global_requires_both"
+        ],
+        "purpose": "repair",
+        "scope": "Two parts of an abstract system",
+        "target": "bad_inference"
+      },
+      "scope": "Two parts of an abstract system",
+      "solver": {
+        "assignment": {
+          "complete_scope": false,
+          "minor_bad": true,
+          "observed_one": true,
+          "other_bad": false,
+          "system_bad": false
+        },
+        "calls": 6,
+        "elapsed_s": 0.003468,
+        "id": "q_f3269d1a9a8f8411",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "试验附加条件仍容许反例"
+    },
+    {
+      "category": "F5",
+      "certificate": "certificates/BookLeanCertificates.lean#q_633ec2fb474e9677",
+      "claims": [
+        "MAO.CO.C12"
+      ],
+      "cluster": "e6d7515d83fb",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C12",
+          "concepts": [
+            "principal",
+            "contradiction",
+            "stage"
+          ],
+          "expr": "a0 != b0 and a1 != b1 and a0 == a1",
+          "id": "across_stages",
+          "interpretation": "process_wide_misreading",
+          "role": "definition",
+          "scope": "Two contradictions in two stages of one stable process"
+        },
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C12",
+          "concepts": [
+            "principal",
+            "contradiction",
+            "stage"
+          ],
+          "expr": "a0 != b0 and a1 != b1",
+          "id": "per_stage",
+          "interpretation": "stage_indexed",
+          "role": "definition",
+          "scope": "Two contradictions in two stages of one stable process"
+        }
+      ],
+      "id": "q_633ec2fb474e9677",
+      "novelty": "unassessed",
+      "query": {
+        "case": "stage_principal",
+        "chapters": [
+          "矛盾论"
+        ],
+        "concepts": [
+          "contradiction",
+          "principal",
+          "stage"
+        ],
+        "id": "q_633ec2fb474e9677",
+        "kind": "equivalence",
+        "premises": [
+          "across_stages",
+          "per_stage"
+        ],
+        "purpose": "concept_drift",
+        "scope": "Two contradictions in two stages of one stable process",
+        "target": null
+      },
+      "scope": "Two contradictions in two stages of one stable process",
+      "solver": {
+        "assignment": {
+          "a0": false,
+          "a1": true,
+          "b0": true,
+          "b1": false
+        },
+        "calls": 5,
+        "elapsed_s": 0.002651,
+        "id": "q_633ec2fb474e9677",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "两种定义可以分离"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_8b8ec7f256622be3",
+      "claims": [
+        "MAO.PR.C08",
+        "MAO.PR.C09",
+        "MAO.PR.C10",
+        "MAO.ST.C05"
+      ],
+      "cluster": "b64ff788de7e",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C10",
+          "concepts": [
+            "truth",
+            "practice",
+            "stage"
+          ],
+          "expr": "verified0 and true0",
+          "id": "first_stage",
+          "interpretation": "phase_limited",
+          "role": "premise",
+          "scope": "Knowledge revision across two times"
+        },
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C08",
+          "concepts": [
+            "sense",
+            "reason",
+            "stage"
+          ],
+          "expr": "implies(reason0, sense0)",
+          "id": "perception_first",
+          "interpretation": "staged_dependence",
+          "role": "premise",
+          "scope": "Knowledge revision across two times"
+        },
+        {
+          "chapter": "中国革命战争的战略问题",
+          "claim_id": "MAO.ST.C05",
+          "concepts": [
+            "practice",
+            "reason",
+            "truth",
+            "objectivity",
+            "stage"
+          ],
+          "expr": "reason0 and application0 and changed",
+          "id": "review_action",
+          "interpretation": "observed_revision",
+          "role": "premise",
+          "scope": "Knowledge revision across two times"
+        },
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C09",
+          "concepts": [
+            "reason",
+            "practice",
+            "truth"
+          ],
+          "expr": "implies(reason0 and application0, verified1)",
+          "id": "tested_later",
+          "interpretation": "policy_of_retest",
+          "role": "target",
+          "scope": "Knowledge revision across two times"
+        }
+      ],
+      "id": "q_8b8ec7f256622be3",
+      "novelty": "unassessed",
+      "query": {
+        "case": "revision",
+        "chapters": [
+          "中国革命战争的战略问题",
+          "实践论"
+        ],
+        "concepts": [
+          "objectivity",
+          "practice",
+          "reason",
+          "sense",
+          "stage",
+          "truth"
+        ],
+        "id": "q_8b8ec7f256622be3",
+        "kind": "entailment",
+        "premises": [
+          "first_stage",
+          "perception_first",
+          "review_action"
+        ],
+        "purpose": "",
+        "scope": "Knowledge revision across two times",
+        "target": "tested_later"
+      },
+      "scope": "Knowledge revision across two times",
+      "solver": {
+        "assignment": {
+          "application0": true,
+          "changed": true,
+          "reason0": true,
+          "sense0": true,
+          "true0": true,
+          "verified0": true,
+          "verified1": false
+        },
+        "calls": 8,
+        "elapsed_s": 0.002893,
+        "id": "q_8b8ec7f256622be3",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_09d954bf55cc41a3",
+      "claims": [
+        "MAO.PW.C04"
+      ],
+      "cluster": "377db329382f",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C04",
+          "concepts": [
+            "objectivity",
+            "whole",
+            "possibility"
+          ],
+          "expr": "implies(minor_bad and observed_one, system_bad)",
+          "id": "bad_inference",
+          "interpretation": "false_single_factor",
+          "role": "target",
+          "scope": "Two parts of an abstract system"
+        }
+      ],
+      "id": "q_09d954bf55cc41a3",
+      "novelty": "unassessed",
+      "query": {
+        "case": "local_global",
+        "chapters": [
+          "论持久战"
+        ],
+        "concepts": [
+          "objectivity",
+          "possibility",
+          "whole"
+        ],
+        "id": "q_09d954bf55cc41a3",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "Two parts of an abstract system",
+        "target": "bad_inference"
+      },
+      "scope": "Two parts of an abstract system",
+      "solver": {
+        "assignment": {
+          "minor_bad": true,
+          "observed_one": true,
+          "system_bad": false
+        },
+        "calls": 4,
+        "elapsed_s": 0.002052,
+        "id": "q_09d954bf55cc41a3",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_78e1d65b37013b2f",
+      "claims": [
+        "MAO.PW.C01",
+        "MAO.PW.C03",
+        "MAO.ST.C01"
+      ],
+      "cluster": "1735d8f26f03",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C03",
+          "concepts": [
+            "possibility",
+            "stage",
+            "objectivity"
+          ],
+          "expr": "possibility_a and possibility_b",
+          "id": "available_alternatives",
+          "interpretation": "possibility_scope",
+          "role": "premise",
+          "scope": "Conditional historical prediction from 1938"
+        },
+        {
+          "chapter": "中国革命战争的战略问题",
+          "claim_id": "MAO.ST.C01",
+          "concepts": [
+            "general",
+            "stage",
+            "objectivity"
+          ],
+          "expr": "implies(extra_condition, not adverse_path)",
+          "id": "distinct_contexts",
+          "interpretation": "historical_scope",
+          "role": "assumption",
+          "scope": "Conditional historical prediction from 1938"
+        },
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C01",
+          "concepts": [
+            "objectivity",
+            "possibility",
+            "stage"
+          ],
+          "expr": "implies(predicted_a, not possibility_b)",
+          "id": "false_conflict",
+          "interpretation": "perspective_probe",
+          "role": "target",
+          "scope": "Conditional historical prediction from 1938"
+        }
+      ],
+      "id": "q_78e1d65b37013b2f",
+      "novelty": "unassessed",
+      "query": {
+        "case": "historical",
+        "chapters": [
+          "中国革命战争的战略问题",
+          "论持久战"
+        ],
+        "concepts": [
+          "general",
+          "objectivity",
+          "possibility",
+          "stage"
+        ],
+        "id": "q_78e1d65b37013b2f",
+        "kind": "entailment",
+        "premises": [
+          "available_alternatives",
+          "distinct_contexts"
+        ],
+        "purpose": "repair",
+        "scope": "Conditional historical prediction from 1938",
+        "target": "false_conflict"
+      },
+      "scope": "Conditional historical prediction from 1938",
+      "solver": {
+        "assignment": {
+          "adverse_path": false,
+          "extra_condition": false,
+          "possibility_a": true,
+          "possibility_b": true,
+          "predicted_a": true
+        },
+        "calls": 6,
+        "elapsed_s": 0.001688,
+        "id": "q_78e1d65b37013b2f",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "试验附加条件仍容许反例"
+    },
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_7ca18d25748c6293",
+      "claims": [
+        "MAO.CO.C15",
+        "MAO.PR.C08",
+        "MAO.PR.C09"
+      ],
+      "cluster": "fd89df6b10e1",
+      "deletion_minimal": false,
+      "evidence": "E3",
+      "groups": [
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C08",
+          "concepts": [
+            "sense",
+            "reason",
+            "stage"
+          ],
+          "expr": "formative_practice",
+          "id": "formative_practice",
+          "interpretation": "origin_dependency",
+          "role": "premise",
+          "scope": "Theory and practice, same study episode"
+        },
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C09",
+          "concepts": [
+            "reason",
+            "practice",
+            "truth"
+          ],
+          "expr": "not ordinary_context and theory_decisive",
+          "id": "theory_case",
+          "interpretation": "feedback_exception",
+          "role": "premise",
+          "scope": "Theory and practice, same study episode"
+        },
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C15",
+          "concepts": [
+            "practice",
+            "reason",
+            "aspect",
+            "stage"
+          ],
+          "expr": "implies(formative_practice, not theory_decisive)",
+          "id": "reductive_probe",
+          "interpretation": "origin_equals_priority_probe",
+          "role": "target",
+          "scope": "Theory and practice, same study episode"
+        }
+      ],
+      "id": "q_7ca18d25748c6293",
+      "novelty": "unassessed",
+      "query": {
+        "case": "practice_theory",
+        "chapters": [
+          "实践论",
+          "矛盾论"
+        ],
+        "concepts": [
+          "aspect",
+          "practice",
+          "reason",
+          "sense",
+          "stage",
+          "truth"
+        ],
+        "id": "q_7ca18d25748c6293",
+        "kind": "entailment",
+        "premises": [
+          "formative_practice",
+          "theory_case"
+        ],
+        "purpose": "",
+        "scope": "Theory and practice, same study episode",
+        "target": "reductive_probe"
+      },
+      "scope": "Theory and practice, same study episode",
+      "solver": {
+        "assignment": {
+          "formative_practice": true,
+          "ordinary_context": false,
+          "theory_decisive": true
+        },
+        "calls": 4,
+        "elapsed_s": 0.003309,
+        "id": "q_7ca18d25748c6293",
+        "status": "sat"
+      },
+      "source_review": "逆译见证：即使理论材料来自较早实践，在设定的特殊情境中，理论仍可对现在的实践起决定作用。《实践论》0023–0024 同时陈述感性到理性及回到实践两个阶段，《矛盾论》第4节 0082 明确把实践一般的主要作用与理论在一定条件下的作用区别。形式见证中 ordinary_context=false，未编码这些条件的具体实证充分性。所得关系示范两种不同问题分别涉及认识来源和当前作用，符合两篇并读。",
+      "status": "COUNTERMODEL",
+      "title": "理论来自实践与后来起决定性作用可以并存"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_372f216a42478e61",
+      "claims": [
+        "MAO.PR.C09"
+      ],
+      "cluster": "7b2b8a9f605b",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C09",
+          "concepts": [
+            "reason",
+            "practice",
+            "truth"
+          ],
+          "expr": "implies(reason0 and application0, verified1)",
+          "id": "tested_later",
+          "interpretation": "policy_of_retest",
+          "role": "target",
+          "scope": "Knowledge revision across two times"
+        }
+      ],
+      "id": "q_372f216a42478e61",
+      "novelty": "unassessed",
+      "query": {
+        "case": "revision",
+        "chapters": [
+          "实践论"
+        ],
+        "concepts": [
+          "practice",
+          "reason",
+          "truth"
+        ],
+        "id": "q_372f216a42478e61",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "Knowledge revision across two times",
+        "target": "tested_later"
+      },
+      "scope": "Knowledge revision across two times",
+      "solver": {
+        "assignment": {
+          "application0": true,
+          "reason0": true,
+          "verified1": false
+        },
+        "calls": 4,
+        "elapsed_s": 0.001878,
+        "id": "q_372f216a42478e61",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_535086e27039403c",
+      "claims": [
+        "MAO.PW.C04",
+        "MAO.ST.C02",
+        "MAO.ST.C03"
+      ],
+      "cluster": "ff8ce43e968f",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "中国革命战争的战略问题",
+          "claim_id": "MAO.ST.C03",
+          "concepts": [
+            "whole",
+            "objectivity"
+          ],
+          "expr": "minor_bad and not other_bad",
+          "id": "partial_not_whole",
+          "interpretation": "whole_part",
+          "role": "premise",
+          "scope": "Two parts of an abstract system"
+        },
+        {
+          "chapter": "中国革命战争的战略问题",
+          "claim_id": "MAO.ST.C02",
+          "concepts": [
+            "whole",
+            "stage"
+          ],
+          "expr": "iff(system_bad, minor_bad and other_bad)",
+          "id": "global_requires_both",
+          "interpretation": "illustrative_aggregation",
+          "role": "assumption",
+          "scope": "Two parts of an abstract system"
+        },
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C04",
+          "concepts": [
+            "objectivity",
+            "whole",
+            "possibility"
+          ],
+          "expr": "implies(minor_bad and observed_one, system_bad)",
+          "id": "bad_inference",
+          "interpretation": "false_single_factor",
+          "role": "target",
+          "scope": "Two parts of an abstract system"
+        }
+      ],
+      "id": "q_535086e27039403c",
+      "novelty": "unassessed",
+      "query": {
+        "case": "local_global",
+        "chapters": [
+          "中国革命战争的战略问题",
+          "论持久战"
+        ],
+        "concepts": [
+          "objectivity",
+          "possibility",
+          "stage",
+          "whole"
+        ],
+        "id": "q_535086e27039403c",
+        "kind": "entailment",
+        "premises": [
+          "partial_not_whole",
+          "global_requires_both"
+        ],
+        "purpose": "repair",
+        "scope": "Two parts of an abstract system",
+        "target": "bad_inference"
+      },
+      "scope": "Two parts of an abstract system",
+      "solver": {
+        "assignment": {
+          "minor_bad": true,
+          "observed_one": true,
+          "other_bad": false,
+          "system_bad": false
+        },
+        "calls": 5,
+        "elapsed_s": 0.003335,
+        "id": "q_535086e27039403c",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "试验附加条件仍容许反例"
+    },
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_36b438d117256062",
+      "claims": [
+        "MAO.CO.C09",
+        "MAO.CO.C12"
+      ],
+      "cluster": "617c42545d98",
+      "deletion_minimal": false,
+      "evidence": "E3",
+      "groups": [
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C09",
+          "concepts": [
+            "fundamental",
+            "contradiction",
+            "stage"
+          ],
+          "expr": "fundamental0 and fundamental1",
+          "id": "fundamental_stable",
+          "interpretation": "fundamental_continuity",
+          "role": "premise",
+          "scope": "Two contradictions in two stages of one stable process"
+        },
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C12",
+          "concepts": [
+            "principal",
+            "contradiction",
+            "stage"
+          ],
+          "expr": "a0 != b0 and a1 != b1",
+          "id": "per_stage",
+          "interpretation": "stage_indexed",
+          "role": "definition",
+          "scope": "Two contradictions in two stages of one stable process"
+        },
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C12",
+          "concepts": [
+            "principal",
+            "contradiction",
+            "stage"
+          ],
+          "expr": "a0 == a1",
+          "id": "changed_principal",
+          "interpretation": "stage_indexed",
+          "role": "target",
+          "scope": "Two contradictions in two stages of one stable process"
+        }
+      ],
+      "id": "q_36b438d117256062",
+      "novelty": "unassessed",
+      "query": {
+        "case": "stage_principal",
+        "chapters": [
+          "矛盾论"
+        ],
+        "concepts": [
+          "contradiction",
+          "fundamental",
+          "principal",
+          "stage"
+        ],
+        "id": "q_36b438d117256062",
+        "kind": "entailment",
+        "premises": [
+          "fundamental_stable",
+          "per_stage"
+        ],
+        "purpose": "",
+        "scope": "Two contradictions in two stages of one stable process",
+        "target": "changed_principal"
+      },
+      "scope": "Two contradictions in two stages of one stable process",
+      "solver": {
+        "assignment": {
+          "a0": false,
+          "a1": true,
+          "b0": true,
+          "b1": false,
+          "fundamental0": true,
+          "fundamental1": true
+        },
+        "calls": 7,
+        "elapsed_s": 0.003197,
+        "id": "q_36b438d117256062",
+        "status": "sat"
+      },
+      "source_review": "逆译 Lean 见证：两个阶段内分别只有 B、A 被列为主要，两个阶段均有同一根本矛盾。原引《矛盾论》第3节 0048–0049 把同一过程内根本矛盾的存续和阶段性区分，第4节 0068–0073 例示地位变化并将主要矛盾的唯一性限定到阶段。证书给出较窄的两个候选、两个阶段的相容见证。根本矛盾的存在量由两个布尔量表示，未指定它在候选 A、B 中的同一性或历史上的实际地位。这里的不同性质是层级与时间谓词，既不检查过程本质为何，也不把辩证矛盾翻译成逻辑否定。",
+      "status": "COUNTERMODEL",
+      "title": "根本矛盾持续与主要矛盾换位可以并存"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_7026152826309b76",
+      "claims": [
+        "MAO.PR.C04"
+      ],
+      "cluster": "d4d27718ce31",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C04",
+          "concepts": [
+            "practice",
+            "truth",
+            "objectivity"
+          ],
+          "expr": "implies(expected, validated)",
+          "id": "reversal",
+          "interpretation": "converse_probe",
+          "role": "target",
+          "scope": "Practical test with an expected outcome"
+        }
+      ],
+      "id": "q_7026152826309b76",
+      "novelty": "unassessed",
+      "query": {
+        "case": "trial",
+        "chapters": [
+          "实践论"
+        ],
+        "concepts": [
+          "objectivity",
+          "practice",
+          "truth"
+        ],
+        "id": "q_7026152826309b76",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "Practical test with an expected outcome",
+        "target": "reversal"
+      },
+      "scope": "Practical test with an expected outcome",
+      "solver": {
+        "assignment": {
+          "expected": true,
+          "validated": false
+        },
+        "calls": 3,
+        "elapsed_s": 0.001811,
+        "id": "q_7026152826309b76",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_c5b7c9b2aa554697",
+      "claims": [
+        "MAO.PW.C01",
+        "MAO.PW.C03",
+        "MAO.ST.C01"
+      ],
+      "cluster": "1735d8f26f03",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C03",
+          "concepts": [
+            "possibility",
+            "stage",
+            "objectivity"
+          ],
+          "expr": "implies(extra_condition, predicted_a)",
+          "id": "conditioned_prediction",
+          "interpretation": "possibility_scope",
+          "role": "premise",
+          "scope": "Conditional historical prediction from 1938"
+        },
+        {
+          "chapter": "中国革命战争的战略问题",
+          "claim_id": "MAO.ST.C01",
+          "concepts": [
+            "general",
+            "stage",
+            "objectivity"
+          ],
+          "expr": "implies(extra_condition, not adverse_path)",
+          "id": "distinct_contexts",
+          "interpretation": "historical_scope",
+          "role": "assumption",
+          "scope": "Conditional historical prediction from 1938"
+        },
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C01",
+          "concepts": [
+            "objectivity",
+            "possibility",
+            "stage"
+          ],
+          "expr": "implies(predicted_a, not possibility_b)",
+          "id": "false_conflict",
+          "interpretation": "perspective_probe",
+          "role": "target",
+          "scope": "Conditional historical prediction from 1938"
+        }
+      ],
+      "id": "q_c5b7c9b2aa554697",
+      "novelty": "unassessed",
+      "query": {
+        "case": "historical",
+        "chapters": [
+          "中国革命战争的战略问题",
+          "论持久战"
+        ],
+        "concepts": [
+          "general",
+          "objectivity",
+          "possibility",
+          "stage"
+        ],
+        "id": "q_c5b7c9b2aa554697",
+        "kind": "entailment",
+        "premises": [
+          "conditioned_prediction",
+          "distinct_contexts"
+        ],
+        "purpose": "repair",
+        "scope": "Conditional historical prediction from 1938",
+        "target": "false_conflict"
+      },
+      "scope": "Conditional historical prediction from 1938",
+      "solver": {
+        "assignment": {
+          "adverse_path": false,
+          "extra_condition": false,
+          "possibility_b": true,
+          "predicted_a": true
+        },
+        "calls": 5,
+        "elapsed_s": 0.002937,
+        "id": "q_c5b7c9b2aa554697",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "试验附加条件仍容许反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_6e9a66554c661ac9",
+      "claims": [
+        "MAO.CO.C16",
+        "MAO.CO.C17"
+      ],
+      "cluster": "96916b011345",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C17",
+          "concepts": [
+            "identity",
+            "contradiction"
+          ],
+          "expr": "transformation and necessary_conditions",
+          "id": "transfer",
+          "interpretation": "transformation_projection",
+          "role": "definition",
+          "scope": "Conditioned coexistence and transformation"
+        },
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C16",
+          "concepts": [
+            "identity",
+            "contradiction"
+          ],
+          "expr": "implies(coexist and necessary_conditions, numerically_same)",
+          "id": "not_equality",
+          "interpretation": "misread_as_object_equality",
+          "role": "target",
+          "scope": "Conditioned coexistence and transformation"
+        }
+      ],
+      "id": "q_6e9a66554c661ac9",
+      "novelty": "unassessed",
+      "query": {
+        "case": "identity_conditions",
+        "chapters": [
+          "矛盾论"
+        ],
+        "concepts": [
+          "contradiction",
+          "identity"
+        ],
+        "id": "q_6e9a66554c661ac9",
+        "kind": "entailment",
+        "premises": [
+          "transfer"
+        ],
+        "purpose": "",
+        "scope": "Conditioned coexistence and transformation",
+        "target": "not_equality"
+      },
+      "scope": "Conditioned coexistence and transformation",
+      "solver": {
+        "assignment": {
+          "coexist": true,
+          "necessary_conditions": true,
+          "numerically_same": false,
+          "transformation": true
+        },
+        "calls": 5,
+        "elapsed_s": 0.002127,
+        "id": "q_6e9a66554c661ac9",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_e5e08916e41f4721",
+      "claims": [
+        "MAO.CO.C12"
+      ],
+      "cluster": "888b48beb891",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C12",
+          "concepts": [
+            "principal",
+            "contradiction",
+            "stage"
+          ],
+          "expr": "a0 == a1",
+          "id": "changed_principal",
+          "interpretation": "stage_indexed",
+          "role": "target",
+          "scope": "Two contradictions in two stages of one stable process"
+        }
+      ],
+      "id": "q_e5e08916e41f4721",
+      "novelty": "unassessed",
+      "query": {
+        "case": "stage_principal",
+        "chapters": [
+          "矛盾论"
+        ],
+        "concepts": [
+          "contradiction",
+          "principal",
+          "stage"
+        ],
+        "id": "q_e5e08916e41f4721",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "Two contradictions in two stages of one stable process",
+        "target": "changed_principal"
+      },
+      "scope": "Two contradictions in two stages of one stable process",
+      "solver": {
+        "assignment": {
+          "a0": false,
+          "a1": true
+        },
+        "calls": 3,
+        "elapsed_s": 0.001836,
+        "id": "q_e5e08916e41f4721",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_91a3f86e7b84e7af",
+      "claims": [
+        "MAO.PW.C02",
+        "MAO.PW.C04",
+        "MAO.ST.C02"
+      ],
+      "cluster": "ff8ce43e968f",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C02",
+          "concepts": [
+            "objectivity",
+            "whole",
+            "general"
+          ],
+          "expr": "observed_one and not complete_scope",
+          "id": "partial_observation",
+          "interpretation": "observation_scope",
+          "role": "premise",
+          "scope": "Two parts of an abstract system"
+        },
+        {
+          "chapter": "中国革命战争的战略问题",
+          "claim_id": "MAO.ST.C02",
+          "concepts": [
+            "whole",
+            "stage"
+          ],
+          "expr": "iff(system_bad, minor_bad and other_bad)",
+          "id": "global_requires_both",
+          "interpretation": "illustrative_aggregation",
+          "role": "assumption",
+          "scope": "Two parts of an abstract system"
+        },
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C04",
+          "concepts": [
+            "objectivity",
+            "whole",
+            "possibility"
+          ],
+          "expr": "implies(minor_bad and observed_one, system_bad)",
+          "id": "bad_inference",
+          "interpretation": "false_single_factor",
+          "role": "target",
+          "scope": "Two parts of an abstract system"
+        }
+      ],
+      "id": "q_91a3f86e7b84e7af",
+      "novelty": "unassessed",
+      "query": {
+        "case": "local_global",
+        "chapters": [
+          "中国革命战争的战略问题",
+          "论持久战"
+        ],
+        "concepts": [
+          "general",
+          "objectivity",
+          "possibility",
+          "stage",
+          "whole"
+        ],
+        "id": "q_91a3f86e7b84e7af",
+        "kind": "entailment",
+        "premises": [
+          "partial_observation",
+          "global_requires_both"
+        ],
+        "purpose": "repair",
+        "scope": "Two parts of an abstract system",
+        "target": "bad_inference"
+      },
+      "scope": "Two parts of an abstract system",
+      "solver": {
+        "assignment": {
+          "complete_scope": false,
+          "minor_bad": true,
+          "observed_one": true,
+          "other_bad": false,
+          "system_bad": false
+        },
+        "calls": 6,
+        "elapsed_s": 0.003462,
+        "id": "q_91a3f86e7b84e7af",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "试验附加条件仍容许反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_300c7755481cb7b7",
+      "claims": [
+        "MAO.PW.C01",
+        "MAO.PW.C03"
+      ],
+      "cluster": "7fb70e09ecca",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C03",
+          "concepts": [
+            "possibility",
+            "stage",
+            "objectivity"
+          ],
+          "expr": "possibility_a and possibility_b",
+          "id": "available_alternatives",
+          "interpretation": "possibility_scope",
+          "role": "premise",
+          "scope": "Conditional historical prediction from 1938"
+        },
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C01",
+          "concepts": [
+            "objectivity",
+            "possibility",
+            "stage"
+          ],
+          "expr": "implies(predicted_a, not possibility_b)",
+          "id": "false_conflict",
+          "interpretation": "perspective_probe",
+          "role": "target",
+          "scope": "Conditional historical prediction from 1938"
+        }
+      ],
+      "id": "q_300c7755481cb7b7",
+      "novelty": "unassessed",
+      "query": {
+        "case": "historical",
+        "chapters": [
+          "论持久战"
+        ],
+        "concepts": [
+          "objectivity",
+          "possibility",
+          "stage"
+        ],
+        "id": "q_300c7755481cb7b7",
+        "kind": "entailment",
+        "premises": [
+          "available_alternatives"
+        ],
+        "purpose": "",
+        "scope": "Conditional historical prediction from 1938",
+        "target": "false_conflict"
+      },
+      "scope": "Conditional historical prediction from 1938",
+      "solver": {
+        "assignment": {
+          "possibility_a": true,
+          "possibility_b": true,
+          "predicted_a": true
+        },
+        "calls": 4,
+        "elapsed_s": 0.002121,
+        "id": "q_300c7755481cb7b7",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_f32131aa497454c8",
+      "claims": [
+        "MAO.PW.C01"
+      ],
+      "cluster": "be5eda54f3ef",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C01",
+          "concepts": [
+            "objectivity",
+            "possibility",
+            "stage"
+          ],
+          "expr": "implies(predicted_a, not possibility_b)",
+          "id": "false_conflict",
+          "interpretation": "perspective_probe",
+          "role": "target",
+          "scope": "Conditional historical prediction from 1938"
+        }
+      ],
+      "id": "q_f32131aa497454c8",
+      "novelty": "unassessed",
+      "query": {
+        "case": "historical",
+        "chapters": [
+          "论持久战"
+        ],
+        "concepts": [
+          "objectivity",
+          "possibility",
+          "stage"
+        ],
+        "id": "q_f32131aa497454c8",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "Conditional historical prediction from 1938",
+        "target": "false_conflict"
+      },
+      "scope": "Conditional historical prediction from 1938",
+      "solver": {
+        "assignment": {
+          "possibility_b": true,
+          "predicted_a": true
+        },
+        "calls": 3,
+        "elapsed_s": 0.00154,
+        "id": "q_f32131aa497454c8",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_d45f270ae3abd2b1",
+      "claims": [
+        "MAO.CO.C12",
+        "MAO.CO.C13"
+      ],
+      "cluster": "ad31c32caad3",
+      "deletion_minimal": false,
+      "evidence": "E3",
+      "groups": [
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C12",
+          "concepts": [
+            "principal",
+            "contradiction",
+            "stage"
+          ],
+          "expr": "kind_a_principal != kind_b_principal",
+          "id": "contradiction_order",
+          "interpretation": "one_principal",
+          "role": "premise",
+          "scope": "Two contrasts each having two sides"
+        },
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C13",
+          "concepts": [
+            "aspect",
+            "principal",
+            "contradiction",
+            "stage"
+          ],
+          "expr": "implies(aspect_left_of_a, kind_a_principal)",
+          "id": "probe_cross_order",
+          "interpretation": "compare_levels",
+          "role": "target",
+          "scope": "Two contrasts each having two sides"
+        }
+      ],
+      "id": "q_d45f270ae3abd2b1",
+      "novelty": "unassessed",
+      "query": {
+        "case": "aspect_level",
+        "chapters": [
+          "矛盾论"
+        ],
+        "concepts": [
+          "aspect",
+          "contradiction",
+          "principal",
+          "stage"
+        ],
+        "id": "q_d45f270ae3abd2b1",
+        "kind": "entailment",
+        "premises": [
+          "contradiction_order"
+        ],
+        "purpose": "",
+        "scope": "Two contrasts each having two sides",
+        "target": "probe_cross_order"
+      },
+      "scope": "Two contrasts each having two sides",
+      "solver": {
+        "assignment": {
+          "aspect_left_of_a": true,
+          "kind_a_principal": false,
+          "kind_b_principal": true
+        },
+        "calls": 4,
+        "elapsed_s": 0.002037,
+        "id": "q_d45f270ae3abd2b1",
+        "status": "sat"
+      },
+      "source_review": "逆译见证：B 在过程内是主要矛盾，A 不是，同时 A 内部的一个方面仍主导。《矛盾论》第4节 0072–0074 先比较过程内若干矛盾的地位，再明说无论一个矛盾本身主要或次要，它内部两方面仍可以分主次。证书只示范二者间不存在这里测试的跨层级推导，不验证程度、规定关系的因果性或实际案例的各方力量。",
+      "status": "COUNTERMODEL",
+      "title": "一个矛盾内有主要方面仍可处于过程次位"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_72cc0c5701489c1b",
+      "claims": [
+        "MAO.CO.C13"
+      ],
+      "cluster": "6818421eb718",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C13",
+          "concepts": [
+            "aspect",
+            "principal",
+            "contradiction",
+            "stage"
+          ],
+          "expr": "implies(aspect_left_of_a, kind_a_principal)",
+          "id": "probe_cross_order",
+          "interpretation": "compare_levels",
+          "role": "target",
+          "scope": "Two contrasts each having two sides"
+        }
+      ],
+      "id": "q_72cc0c5701489c1b",
+      "novelty": "unassessed",
+      "query": {
+        "case": "aspect_level",
+        "chapters": [
+          "矛盾论"
+        ],
+        "concepts": [
+          "aspect",
+          "contradiction",
+          "principal",
+          "stage"
+        ],
+        "id": "q_72cc0c5701489c1b",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "Two contrasts each having two sides",
+        "target": "probe_cross_order"
+      },
+      "scope": "Two contrasts each having two sides",
+      "solver": {
+        "assignment": {
+          "aspect_left_of_a": true,
+          "kind_a_principal": false
+        },
+        "calls": 3,
+        "elapsed_s": 0.001803,
+        "id": "q_72cc0c5701489c1b",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_4db18342ed307715",
+      "claims": [
+        "MAO.PR.C04",
+        "MAO.PR.C07"
+      ],
+      "cluster": "2436e81d2e78",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C07",
+          "concepts": [
+            "sense",
+            "reason",
+            "objectivity"
+          ],
+          "expr": "adequate",
+          "id": "evidence_quality",
+          "interpretation": "materials_only",
+          "role": "premise",
+          "scope": "Practical test with an expected outcome"
+        },
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C04",
+          "concepts": [
+            "practice",
+            "truth",
+            "objectivity"
+          ],
+          "expr": "implies(expected, validated)",
+          "id": "reversal",
+          "interpretation": "converse_probe",
+          "role": "target",
+          "scope": "Practical test with an expected outcome"
+        }
+      ],
+      "id": "q_4db18342ed307715",
+      "novelty": "unassessed",
+      "query": {
+        "case": "trial",
+        "chapters": [
+          "实践论"
+        ],
+        "concepts": [
+          "objectivity",
+          "practice",
+          "reason",
+          "sense",
+          "truth"
+        ],
+        "id": "q_4db18342ed307715",
+        "kind": "entailment",
+        "premises": [
+          "evidence_quality"
+        ],
+        "purpose": "",
+        "scope": "Practical test with an expected outcome",
+        "target": "reversal"
+      },
+      "scope": "Practical test with an expected outcome",
+      "solver": {
+        "assignment": {
+          "adequate": true,
+          "expected": true,
+          "validated": false
+        },
+        "calls": 4,
+        "elapsed_s": 0.001925,
+        "id": "q_4db18342ed307715",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_ee721662503cd668",
+      "claims": [
+        "MAO.CO.C15"
+      ],
+      "cluster": "bb24a3ccc176",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C15",
+          "concepts": [
+            "practice",
+            "reason",
+            "aspect",
+            "stage"
+          ],
+          "expr": "implies(formative_practice, not theory_decisive)",
+          "id": "reductive_probe",
+          "interpretation": "origin_equals_priority_probe",
+          "role": "target",
+          "scope": "Theory and practice, same study episode"
+        }
+      ],
+      "id": "q_ee721662503cd668",
+      "novelty": "unassessed",
+      "query": {
+        "case": "practice_theory",
+        "chapters": [
+          "矛盾论"
+        ],
+        "concepts": [
+          "aspect",
+          "practice",
+          "reason",
+          "stage"
+        ],
+        "id": "q_ee721662503cd668",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "Theory and practice, same study episode",
+        "target": "reductive_probe"
+      },
+      "scope": "Theory and practice, same study episode",
+      "solver": {
+        "assignment": {
+          "formative_practice": true,
+          "theory_decisive": true
+        },
+        "calls": 3,
+        "elapsed_s": 0.000888,
+        "id": "q_ee721662503cd668",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_d2a065f0ae14df0b",
+      "claims": [
+        "MAO.PW.C04",
+        "MAO.ST.C03"
+      ],
+      "cluster": "9a7f762b1514",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "中国革命战争的战略问题",
+          "claim_id": "MAO.ST.C03",
+          "concepts": [
+            "whole",
+            "objectivity"
+          ],
+          "expr": "minor_bad and not other_bad",
+          "id": "partial_not_whole",
+          "interpretation": "whole_part",
+          "role": "premise",
+          "scope": "Two parts of an abstract system"
+        },
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C04",
+          "concepts": [
+            "objectivity",
+            "whole",
+            "possibility"
+          ],
+          "expr": "implies(minor_bad and observed_one, system_bad)",
+          "id": "bad_inference",
+          "interpretation": "false_single_factor",
+          "role": "target",
+          "scope": "Two parts of an abstract system"
+        }
+      ],
+      "id": "q_d2a065f0ae14df0b",
+      "novelty": "unassessed",
+      "query": {
+        "case": "local_global",
+        "chapters": [
+          "中国革命战争的战略问题",
+          "论持久战"
+        ],
+        "concepts": [
+          "objectivity",
+          "possibility",
+          "whole"
+        ],
+        "id": "q_d2a065f0ae14df0b",
+        "kind": "entailment",
+        "premises": [
+          "partial_not_whole"
+        ],
+        "purpose": "",
+        "scope": "Two parts of an abstract system",
+        "target": "bad_inference"
+      },
+      "scope": "Two parts of an abstract system",
+      "solver": {
+        "assignment": {
+          "minor_bad": true,
+          "observed_one": true,
+          "other_bad": false,
+          "system_bad": false
+        },
+        "calls": 5,
+        "elapsed_s": 0.002207,
+        "id": "q_d2a065f0ae14df0b",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_8d9b9d09fd9205ac",
+      "claims": [
+        "MAO.PR.C10"
+      ],
+      "cluster": "dfefdc682c50",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C10",
+          "concepts": [
+            "truth",
+            "practice",
+            "stage"
+          ],
+          "expr": "implies(verified0 and changed, verified1 and true1)",
+          "id": "persistent_verification",
+          "interpretation": "validity_transfer_probe",
+          "role": "target",
+          "scope": "Knowledge revision across two times"
+        }
+      ],
+      "id": "q_8d9b9d09fd9205ac",
+      "novelty": "unassessed",
+      "query": {
+        "case": "revision",
+        "chapters": [
+          "实践论"
+        ],
+        "concepts": [
+          "practice",
+          "stage",
+          "truth"
+        ],
+        "id": "q_8d9b9d09fd9205ac",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "Knowledge revision across two times",
+        "target": "persistent_verification"
+      },
+      "scope": "Knowledge revision across two times",
+      "solver": {
+        "assignment": {
+          "changed": true,
+          "true1": false,
+          "verified0": true,
+          "verified1": false
+        },
+        "calls": 5,
+        "elapsed_s": 0.001758,
+        "id": "q_8d9b9d09fd9205ac",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_723a900f82b0153b",
+      "claims": [
+        "MAO.PR.C09",
+        "MAO.PR.C10",
+        "MAO.ST.C05"
+      ],
+      "cluster": "b64ff788de7e",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C10",
+          "concepts": [
+            "truth",
+            "practice",
+            "stage"
+          ],
+          "expr": "verified0 and true0",
+          "id": "first_stage",
+          "interpretation": "phase_limited",
+          "role": "premise",
+          "scope": "Knowledge revision across two times"
+        },
+        {
+          "chapter": "中国革命战争的战略问题",
+          "claim_id": "MAO.ST.C05",
+          "concepts": [
+            "practice",
+            "reason",
+            "truth",
+            "objectivity",
+            "stage"
+          ],
+          "expr": "reason0 and application0 and changed",
+          "id": "review_action",
+          "interpretation": "observed_revision",
+          "role": "premise",
+          "scope": "Knowledge revision across two times"
+        },
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C09",
+          "concepts": [
+            "reason",
+            "practice",
+            "truth"
+          ],
+          "expr": "implies(reason0 and application0, verified1)",
+          "id": "tested_later",
+          "interpretation": "policy_of_retest",
+          "role": "target",
+          "scope": "Knowledge revision across two times"
+        }
+      ],
+      "id": "q_723a900f82b0153b",
+      "novelty": "unassessed",
+      "query": {
+        "case": "revision",
+        "chapters": [
+          "中国革命战争的战略问题",
+          "实践论"
+        ],
+        "concepts": [
+          "objectivity",
+          "practice",
+          "reason",
+          "stage",
+          "truth"
+        ],
+        "id": "q_723a900f82b0153b",
+        "kind": "entailment",
+        "premises": [
+          "first_stage",
+          "review_action"
+        ],
+        "purpose": "",
+        "scope": "Knowledge revision across two times",
+        "target": "tested_later"
+      },
+      "scope": "Knowledge revision across two times",
+      "solver": {
+        "assignment": {
+          "application0": true,
+          "changed": true,
+          "reason0": true,
+          "true0": true,
+          "verified0": true,
+          "verified1": false
+        },
+        "calls": 7,
+        "elapsed_s": 0.002867,
+        "id": "q_723a900f82b0153b",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_06fca41cfc6f085e",
+      "claims": [
+        "MAO.CO.C15",
+        "MAO.PR.C08"
+      ],
+      "cluster": "bc9ea643d28c",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C08",
+          "concepts": [
+            "sense",
+            "reason",
+            "stage"
+          ],
+          "expr": "formative_practice",
+          "id": "formative_practice",
+          "interpretation": "origin_dependency",
+          "role": "premise",
+          "scope": "Theory and practice, same study episode"
+        },
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C15",
+          "concepts": [
+            "practice",
+            "reason",
+            "aspect",
+            "stage"
+          ],
+          "expr": "implies(formative_practice, not theory_decisive)",
+          "id": "reductive_probe",
+          "interpretation": "origin_equals_priority_probe",
+          "role": "target",
+          "scope": "Theory and practice, same study episode"
+        }
+      ],
+      "id": "q_06fca41cfc6f085e",
+      "novelty": "unassessed",
+      "query": {
+        "case": "practice_theory",
+        "chapters": [
+          "实践论",
+          "矛盾论"
+        ],
+        "concepts": [
+          "aspect",
+          "practice",
+          "reason",
+          "sense",
+          "stage"
+        ],
+        "id": "q_06fca41cfc6f085e",
+        "kind": "entailment",
+        "premises": [
+          "formative_practice"
+        ],
+        "purpose": "",
+        "scope": "Theory and practice, same study episode",
+        "target": "reductive_probe"
+      },
+      "scope": "Theory and practice, same study episode",
+      "solver": {
+        "assignment": {
+          "formative_practice": true,
+          "theory_decisive": true
+        },
+        "calls": 3,
+        "elapsed_s": 0.001843,
+        "id": "q_06fca41cfc6f085e",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_37589b0f566d3939",
+      "claims": [
+        "MAO.CO.C12"
+      ],
+      "cluster": "a0bf73119097",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C12",
+          "concepts": [
+            "principal",
+            "contradiction",
+            "stage"
+          ],
+          "expr": "a0 != b0 and a1 != b1",
+          "id": "per_stage",
+          "interpretation": "stage_indexed",
+          "role": "definition",
+          "scope": "Two contradictions in two stages of one stable process"
+        },
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C12",
+          "concepts": [
+            "principal",
+            "contradiction",
+            "stage"
+          ],
+          "expr": "a0 == a1",
+          "id": "changed_principal",
+          "interpretation": "stage_indexed",
+          "role": "target",
+          "scope": "Two contradictions in two stages of one stable process"
+        }
+      ],
+      "id": "q_37589b0f566d3939",
+      "novelty": "unassessed",
+      "query": {
+        "case": "stage_principal",
+        "chapters": [
+          "矛盾论"
+        ],
+        "concepts": [
+          "contradiction",
+          "principal",
+          "stage"
+        ],
+        "id": "q_37589b0f566d3939",
+        "kind": "entailment",
+        "premises": [
+          "per_stage"
+        ],
+        "purpose": "",
+        "scope": "Two contradictions in two stages of one stable process",
+        "target": "changed_principal"
+      },
+      "scope": "Two contradictions in two stages of one stable process",
+      "solver": {
+        "assignment": {
+          "a0": false,
+          "a1": true,
+          "b0": true,
+          "b1": false
+        },
+        "calls": 5,
+        "elapsed_s": 0.00277,
+        "id": "q_37589b0f566d3939",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F8",
+      "certificate": "certificates/BookLeanCertificates.lean#q_df2c1084ea0f8242",
+      "claims": [
+        "MAO.PW.C01",
+        "MAO.PW.C03"
+      ],
+      "cluster": "af40272ab4d0",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C03",
+          "concepts": [
+            "possibility",
+            "stage",
+            "objectivity"
+          ],
+          "expr": "implies(extra_condition, predicted_a)",
+          "id": "conditioned_prediction",
+          "interpretation": "possibility_scope",
+          "role": "premise",
+          "scope": "Conditional historical prediction from 1938"
+        },
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C01",
+          "concepts": [
+            "objectivity",
+            "possibility",
+            "stage"
+          ],
+          "expr": "implies(predicted_a, not possibility_b)",
+          "id": "false_conflict",
+          "interpretation": "perspective_probe",
+          "role": "target",
+          "scope": "Conditional historical prediction from 1938"
+        }
+      ],
+      "id": "q_df2c1084ea0f8242",
+      "novelty": "unassessed",
+      "query": {
+        "case": "historical",
+        "chapters": [
+          "论持久战"
+        ],
+        "concepts": [
+          "objectivity",
+          "possibility",
+          "stage"
+        ],
+        "id": "q_df2c1084ea0f8242",
+        "kind": "entailment",
+        "premises": [
+          "conditioned_prediction"
+        ],
+        "purpose": "",
+        "scope": "Conditional historical prediction from 1938",
+        "target": "false_conflict"
+      },
+      "scope": "Conditional historical prediction from 1938",
+      "solver": {
+        "assignment": {
+          "extra_condition": false,
+          "possibility_b": true,
+          "predicted_a": true
+        },
+        "calls": 4,
+        "elapsed_s": 0.002656,
+        "id": "q_df2c1084ea0f8242",
+        "status": "sat"
+      },
+      "source_review": "Lean 见证将 extra_condition 取 false，故条件预测前提自动成立，同时 predicted_a 被单独设为真。原引《论持久战》0056–0059 同时讨论若干前途及有利条件下的预测。这个实际赋值未使原文的有利情境成立，也未区分可能、预测和事后实际发生。保留为量词与模态抽象须改进的练习，排除出著作问题。",
+      "status": "COUNTERMODEL",
+      "title": "历史条件为假的赋值无法检验条件式预测"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_9b9be7e63dab84fd",
+      "claims": [
+        "MAO.PW.C02",
+        "MAO.PW.C04"
+      ],
+      "cluster": "9a7f762b1514",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C02",
+          "concepts": [
+            "objectivity",
+            "whole",
+            "general"
+          ],
+          "expr": "observed_one and not complete_scope",
+          "id": "partial_observation",
+          "interpretation": "observation_scope",
+          "role": "premise",
+          "scope": "Two parts of an abstract system"
+        },
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C04",
+          "concepts": [
+            "objectivity",
+            "whole",
+            "possibility"
+          ],
+          "expr": "implies(minor_bad and observed_one, system_bad)",
+          "id": "bad_inference",
+          "interpretation": "false_single_factor",
+          "role": "target",
+          "scope": "Two parts of an abstract system"
+        }
+      ],
+      "id": "q_9b9be7e63dab84fd",
+      "novelty": "unassessed",
+      "query": {
+        "case": "local_global",
+        "chapters": [
+          "论持久战"
+        ],
+        "concepts": [
+          "general",
+          "objectivity",
+          "possibility",
+          "whole"
+        ],
+        "id": "q_9b9be7e63dab84fd",
+        "kind": "entailment",
+        "premises": [
+          "partial_observation"
+        ],
+        "purpose": "",
+        "scope": "Two parts of an abstract system",
+        "target": "bad_inference"
+      },
+      "scope": "Two parts of an abstract system",
+      "solver": {
+        "assignment": {
+          "complete_scope": false,
+          "minor_bad": true,
+          "observed_one": true,
+          "system_bad": false
+        },
+        "calls": 5,
+        "elapsed_s": 0.002253,
+        "id": "q_9b9be7e63dab84fd",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_5183ec898adc50d2",
+      "claims": [
+        "MAO.PR.C08",
+        "MAO.PR.C09",
+        "MAO.ST.C05"
+      ],
+      "cluster": "b64ff788de7e",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C08",
+          "concepts": [
+            "sense",
+            "reason",
+            "stage"
+          ],
+          "expr": "implies(reason0, sense0)",
+          "id": "perception_first",
+          "interpretation": "staged_dependence",
+          "role": "premise",
+          "scope": "Knowledge revision across two times"
+        },
+        {
+          "chapter": "中国革命战争的战略问题",
+          "claim_id": "MAO.ST.C05",
+          "concepts": [
+            "practice",
+            "reason",
+            "truth",
+            "objectivity",
+            "stage"
+          ],
+          "expr": "reason0 and application0 and changed",
+          "id": "review_action",
+          "interpretation": "observed_revision",
+          "role": "premise",
+          "scope": "Knowledge revision across two times"
+        },
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C09",
+          "concepts": [
+            "reason",
+            "practice",
+            "truth"
+          ],
+          "expr": "implies(reason0 and application0, verified1)",
+          "id": "tested_later",
+          "interpretation": "policy_of_retest",
+          "role": "target",
+          "scope": "Knowledge revision across two times"
+        }
+      ],
+      "id": "q_5183ec898adc50d2",
+      "novelty": "unassessed",
+      "query": {
+        "case": "revision",
+        "chapters": [
+          "中国革命战争的战略问题",
+          "实践论"
+        ],
+        "concepts": [
+          "objectivity",
+          "practice",
+          "reason",
+          "sense",
+          "stage",
+          "truth"
+        ],
+        "id": "q_5183ec898adc50d2",
+        "kind": "entailment",
+        "premises": [
+          "perception_first",
+          "review_action"
+        ],
+        "purpose": "",
+        "scope": "Knowledge revision across two times",
+        "target": "tested_later"
+      },
+      "scope": "Knowledge revision across two times",
+      "solver": {
+        "assignment": {
+          "application0": true,
+          "changed": true,
+          "reason0": true,
+          "sense0": true,
+          "verified1": false
+        },
+        "calls": 6,
+        "elapsed_s": 0.003285,
+        "id": "q_5183ec898adc50d2",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_49f88e61ac599583",
+      "claims": [
+        "MAO.CO.C15",
+        "MAO.PR.C09"
+      ],
+      "cluster": "bc9ea643d28c",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C09",
+          "concepts": [
+            "reason",
+            "practice",
+            "truth"
+          ],
+          "expr": "not ordinary_context and theory_decisive",
+          "id": "theory_case",
+          "interpretation": "feedback_exception",
+          "role": "premise",
+          "scope": "Theory and practice, same study episode"
+        },
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C15",
+          "concepts": [
+            "practice",
+            "reason",
+            "aspect",
+            "stage"
+          ],
+          "expr": "implies(formative_practice, not theory_decisive)",
+          "id": "reductive_probe",
+          "interpretation": "origin_equals_priority_probe",
+          "role": "target",
+          "scope": "Theory and practice, same study episode"
+        }
+      ],
+      "id": "q_49f88e61ac599583",
+      "novelty": "unassessed",
+      "query": {
+        "case": "practice_theory",
+        "chapters": [
+          "实践论",
+          "矛盾论"
+        ],
+        "concepts": [
+          "aspect",
+          "practice",
+          "reason",
+          "stage",
+          "truth"
+        ],
+        "id": "q_49f88e61ac599583",
+        "kind": "entailment",
+        "premises": [
+          "theory_case"
+        ],
+        "purpose": "",
+        "scope": "Theory and practice, same study episode",
+        "target": "reductive_probe"
+      },
+      "scope": "Theory and practice, same study episode",
+      "solver": {
+        "assignment": {
+          "formative_practice": true,
+          "ordinary_context": false,
+          "theory_decisive": true
+        },
+        "calls": 4,
+        "elapsed_s": 0.001921,
+        "id": "q_49f88e61ac599583",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_4a0e5ce64e9527cb",
+      "claims": [
+        "MAO.CO.C09",
+        "MAO.CO.C12"
+      ],
+      "cluster": "a0bf73119097",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C09",
+          "concepts": [
+            "fundamental",
+            "contradiction",
+            "stage"
+          ],
+          "expr": "fundamental0 and fundamental1",
+          "id": "fundamental_stable",
+          "interpretation": "fundamental_continuity",
+          "role": "premise",
+          "scope": "Two contradictions in two stages of one stable process"
+        },
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C12",
+          "concepts": [
+            "principal",
+            "contradiction",
+            "stage"
+          ],
+          "expr": "a0 == a1",
+          "id": "changed_principal",
+          "interpretation": "stage_indexed",
+          "role": "target",
+          "scope": "Two contradictions in two stages of one stable process"
+        }
+      ],
+      "id": "q_4a0e5ce64e9527cb",
+      "novelty": "unassessed",
+      "query": {
+        "case": "stage_principal",
+        "chapters": [
+          "矛盾论"
+        ],
+        "concepts": [
+          "contradiction",
+          "fundamental",
+          "principal",
+          "stage"
+        ],
+        "id": "q_4a0e5ce64e9527cb",
+        "kind": "entailment",
+        "premises": [
+          "fundamental_stable"
+        ],
+        "purpose": "",
+        "scope": "Two contradictions in two stages of one stable process",
+        "target": "changed_principal"
+      },
+      "scope": "Two contradictions in two stages of one stable process",
+      "solver": {
+        "assignment": {
+          "a0": false,
+          "a1": true,
+          "fundamental0": true,
+          "fundamental1": true
+        },
+        "calls": 5,
+        "elapsed_s": 0.003035,
+        "id": "q_4a0e5ce64e9527cb",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_93796fed3aa69fef",
+      "claims": [
+        "MAO.PR.C08",
+        "MAO.PR.C10",
+        "MAO.ST.C05"
+      ],
+      "cluster": "8aad07035cad",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C08",
+          "concepts": [
+            "sense",
+            "reason",
+            "stage"
+          ],
+          "expr": "implies(reason0, sense0)",
+          "id": "perception_first",
+          "interpretation": "staged_dependence",
+          "role": "premise",
+          "scope": "Knowledge revision across two times"
+        },
+        {
+          "chapter": "中国革命战争的战略问题",
+          "claim_id": "MAO.ST.C05",
+          "concepts": [
+            "practice",
+            "reason",
+            "truth",
+            "objectivity",
+            "stage"
+          ],
+          "expr": "reason0 and application0 and changed",
+          "id": "review_action",
+          "interpretation": "observed_revision",
+          "role": "premise",
+          "scope": "Knowledge revision across two times"
+        },
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C10",
+          "concepts": [
+            "truth",
+            "practice",
+            "stage"
+          ],
+          "expr": "implies(verified0 and changed, verified1 and true1)",
+          "id": "persistent_verification",
+          "interpretation": "validity_transfer_probe",
+          "role": "target",
+          "scope": "Knowledge revision across two times"
+        }
+      ],
+      "id": "q_93796fed3aa69fef",
+      "novelty": "unassessed",
+      "query": {
+        "case": "revision",
+        "chapters": [
+          "中国革命战争的战略问题",
+          "实践论"
+        ],
+        "concepts": [
+          "objectivity",
+          "practice",
+          "reason",
+          "sense",
+          "stage",
+          "truth"
+        ],
+        "id": "q_93796fed3aa69fef",
+        "kind": "entailment",
+        "premises": [
+          "perception_first",
+          "review_action"
+        ],
+        "purpose": "",
+        "scope": "Knowledge revision across two times",
+        "target": "persistent_verification"
+      },
+      "scope": "Knowledge revision across two times",
+      "solver": {
+        "assignment": {
+          "application0": true,
+          "changed": true,
+          "reason0": true,
+          "sense0": true,
+          "true1": false,
+          "verified0": true,
+          "verified1": false
+        },
+        "calls": 8,
+        "elapsed_s": 0.003572,
+        "id": "q_93796fed3aa69fef",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_0d62b7c6d976ae56",
+      "claims": [
+        "MAO.PR.C09",
+        "MAO.ST.C05"
+      ],
+      "cluster": "b64ff788de7e",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "中国革命战争的战略问题",
+          "claim_id": "MAO.ST.C05",
+          "concepts": [
+            "practice",
+            "reason",
+            "truth",
+            "objectivity",
+            "stage"
+          ],
+          "expr": "reason0 and application0 and changed",
+          "id": "review_action",
+          "interpretation": "observed_revision",
+          "role": "premise",
+          "scope": "Knowledge revision across two times"
+        },
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C09",
+          "concepts": [
+            "reason",
+            "practice",
+            "truth"
+          ],
+          "expr": "implies(reason0 and application0, verified1)",
+          "id": "tested_later",
+          "interpretation": "policy_of_retest",
+          "role": "target",
+          "scope": "Knowledge revision across two times"
+        }
+      ],
+      "id": "q_0d62b7c6d976ae56",
+      "novelty": "unassessed",
+      "query": {
+        "case": "revision",
+        "chapters": [
+          "中国革命战争的战略问题",
+          "实践论"
+        ],
+        "concepts": [
+          "objectivity",
+          "practice",
+          "reason",
+          "stage",
+          "truth"
+        ],
+        "id": "q_0d62b7c6d976ae56",
+        "kind": "entailment",
+        "premises": [
+          "review_action"
+        ],
+        "purpose": "",
+        "scope": "Knowledge revision across two times",
+        "target": "tested_later"
+      },
+      "scope": "Knowledge revision across two times",
+      "solver": {
+        "assignment": {
+          "application0": true,
+          "changed": true,
+          "reason0": true,
+          "verified1": false
+        },
+        "calls": 5,
+        "elapsed_s": 0.00214,
+        "id": "q_0d62b7c6d976ae56",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_c761f2f3b51fe141",
+      "claims": [
+        "MAO.PR.C10",
+        "MAO.ST.C05"
+      ],
+      "cluster": "8aad07035cad",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "中国革命战争的战略问题",
+          "claim_id": "MAO.ST.C05",
+          "concepts": [
+            "practice",
+            "reason",
+            "truth",
+            "objectivity",
+            "stage"
+          ],
+          "expr": "reason0 and application0 and changed",
+          "id": "review_action",
+          "interpretation": "observed_revision",
+          "role": "premise",
+          "scope": "Knowledge revision across two times"
+        },
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C10",
+          "concepts": [
+            "truth",
+            "practice",
+            "stage"
+          ],
+          "expr": "implies(verified0 and changed, verified1 and true1)",
+          "id": "persistent_verification",
+          "interpretation": "validity_transfer_probe",
+          "role": "target",
+          "scope": "Knowledge revision across two times"
+        }
+      ],
+      "id": "q_c761f2f3b51fe141",
+      "novelty": "unassessed",
+      "query": {
+        "case": "revision",
+        "chapters": [
+          "中国革命战争的战略问题",
+          "实践论"
+        ],
+        "concepts": [
+          "objectivity",
+          "practice",
+          "reason",
+          "stage",
+          "truth"
+        ],
+        "id": "q_c761f2f3b51fe141",
+        "kind": "entailment",
+        "premises": [
+          "review_action"
+        ],
+        "purpose": "",
+        "scope": "Knowledge revision across two times",
+        "target": "persistent_verification"
+      },
+      "scope": "Knowledge revision across two times",
+      "solver": {
+        "assignment": {
+          "application0": true,
+          "changed": true,
+          "reason0": true,
+          "true1": false,
+          "verified0": true,
+          "verified1": false
+        },
+        "calls": 7,
+        "elapsed_s": 0.00305,
+        "id": "q_c761f2f3b51fe141",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_0153b38ff221a330",
+      "claims": [
+        "MAO.PR.C08",
+        "MAO.PR.C09",
+        "MAO.PR.C10"
+      ],
+      "cluster": "b64ff788de7e",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C10",
+          "concepts": [
+            "truth",
+            "practice",
+            "stage"
+          ],
+          "expr": "verified0 and true0",
+          "id": "first_stage",
+          "interpretation": "phase_limited",
+          "role": "premise",
+          "scope": "Knowledge revision across two times"
+        },
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C08",
+          "concepts": [
+            "sense",
+            "reason",
+            "stage"
+          ],
+          "expr": "implies(reason0, sense0)",
+          "id": "perception_first",
+          "interpretation": "staged_dependence",
+          "role": "premise",
+          "scope": "Knowledge revision across two times"
+        },
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C09",
+          "concepts": [
+            "reason",
+            "practice",
+            "truth"
+          ],
+          "expr": "implies(reason0 and application0, verified1)",
+          "id": "tested_later",
+          "interpretation": "policy_of_retest",
+          "role": "target",
+          "scope": "Knowledge revision across two times"
+        }
+      ],
+      "id": "q_0153b38ff221a330",
+      "novelty": "unassessed",
+      "query": {
+        "case": "revision",
+        "chapters": [
+          "实践论"
+        ],
+        "concepts": [
+          "practice",
+          "reason",
+          "sense",
+          "stage",
+          "truth"
+        ],
+        "id": "q_0153b38ff221a330",
+        "kind": "entailment",
+        "premises": [
+          "first_stage",
+          "perception_first"
+        ],
+        "purpose": "",
+        "scope": "Knowledge revision across two times",
+        "target": "tested_later"
+      },
+      "scope": "Knowledge revision across two times",
+      "solver": {
+        "assignment": {
+          "application0": true,
+          "reason0": true,
+          "sense0": true,
+          "true0": true,
+          "verified0": true,
+          "verified1": false
+        },
+        "calls": 7,
+        "elapsed_s": 0.002498,
+        "id": "q_0153b38ff221a330",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_486615dbc8b3e22c",
+      "claims": [
+        "MAO.PR.C09",
+        "MAO.PR.C10"
+      ],
+      "cluster": "b64ff788de7e",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C10",
+          "concepts": [
+            "truth",
+            "practice",
+            "stage"
+          ],
+          "expr": "verified0 and true0",
+          "id": "first_stage",
+          "interpretation": "phase_limited",
+          "role": "premise",
+          "scope": "Knowledge revision across two times"
+        },
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C09",
+          "concepts": [
+            "reason",
+            "practice",
+            "truth"
+          ],
+          "expr": "implies(reason0 and application0, verified1)",
+          "id": "tested_later",
+          "interpretation": "policy_of_retest",
+          "role": "target",
+          "scope": "Knowledge revision across two times"
+        }
+      ],
+      "id": "q_486615dbc8b3e22c",
+      "novelty": "unassessed",
+      "query": {
+        "case": "revision",
+        "chapters": [
+          "实践论"
+        ],
+        "concepts": [
+          "practice",
+          "reason",
+          "stage",
+          "truth"
+        ],
+        "id": "q_486615dbc8b3e22c",
+        "kind": "entailment",
+        "premises": [
+          "first_stage"
+        ],
+        "purpose": "",
+        "scope": "Knowledge revision across two times",
+        "target": "tested_later"
+      },
+      "scope": "Knowledge revision across two times",
+      "solver": {
+        "assignment": {
+          "application0": true,
+          "reason0": true,
+          "true0": true,
+          "verified0": true,
+          "verified1": false
+        },
+        "calls": 6,
+        "elapsed_s": 0.002253,
+        "id": "q_486615dbc8b3e22c",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_4ba69395ecaebdb0",
+      "claims": [
+        "MAO.PR.C08",
+        "MAO.PR.C10"
+      ],
+      "cluster": "8aad07035cad",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C08",
+          "concepts": [
+            "sense",
+            "reason",
+            "stage"
+          ],
+          "expr": "implies(reason0, sense0)",
+          "id": "perception_first",
+          "interpretation": "staged_dependence",
+          "role": "premise",
+          "scope": "Knowledge revision across two times"
+        },
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C10",
+          "concepts": [
+            "truth",
+            "practice",
+            "stage"
+          ],
+          "expr": "implies(verified0 and changed, verified1 and true1)",
+          "id": "persistent_verification",
+          "interpretation": "validity_transfer_probe",
+          "role": "target",
+          "scope": "Knowledge revision across two times"
+        }
+      ],
+      "id": "q_4ba69395ecaebdb0",
+      "novelty": "unassessed",
+      "query": {
+        "case": "revision",
+        "chapters": [
+          "实践论"
+        ],
+        "concepts": [
+          "practice",
+          "reason",
+          "sense",
+          "stage",
+          "truth"
+        ],
+        "id": "q_4ba69395ecaebdb0",
+        "kind": "entailment",
+        "premises": [
+          "perception_first"
+        ],
+        "purpose": "",
+        "scope": "Knowledge revision across two times",
+        "target": "persistent_verification"
+      },
+      "scope": "Knowledge revision across two times",
+      "solver": {
+        "assignment": {
+          "changed": true,
+          "reason0": false,
+          "sense0": false,
+          "true1": false,
+          "verified0": true,
+          "verified1": false
+        },
+        "calls": 7,
+        "elapsed_s": 0.00295,
+        "id": "q_4ba69395ecaebdb0",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_d9c683d7cc7225b8",
+      "claims": [
+        "MAO.PR.C08",
+        "MAO.PR.C09"
+      ],
+      "cluster": "b64ff788de7e",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C08",
+          "concepts": [
+            "sense",
+            "reason",
+            "stage"
+          ],
+          "expr": "implies(reason0, sense0)",
+          "id": "perception_first",
+          "interpretation": "staged_dependence",
+          "role": "premise",
+          "scope": "Knowledge revision across two times"
+        },
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C09",
+          "concepts": [
+            "reason",
+            "practice",
+            "truth"
+          ],
+          "expr": "implies(reason0 and application0, verified1)",
+          "id": "tested_later",
+          "interpretation": "policy_of_retest",
+          "role": "target",
+          "scope": "Knowledge revision across two times"
+        }
+      ],
+      "id": "q_d9c683d7cc7225b8",
+      "novelty": "unassessed",
+      "query": {
+        "case": "revision",
+        "chapters": [
+          "实践论"
+        ],
+        "concepts": [
+          "practice",
+          "reason",
+          "sense",
+          "stage",
+          "truth"
+        ],
+        "id": "q_d9c683d7cc7225b8",
+        "kind": "entailment",
+        "premises": [
+          "perception_first"
+        ],
+        "purpose": "",
+        "scope": "Knowledge revision across two times",
+        "target": "tested_later"
+      },
+      "scope": "Knowledge revision across two times",
+      "solver": {
+        "assignment": {
+          "application0": true,
+          "reason0": true,
+          "sense0": true,
+          "verified1": false
+        },
+        "calls": 5,
+        "elapsed_s": 0.002749,
+        "id": "q_d9c683d7cc7225b8",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "MAO.PR.C01"
+      ],
+      "cluster": "31c8912e8099",
+      "evidence": "E0",
+      "id": "emp_31c8912e8099",
+      "novelty": "unassessed",
+      "scope": "社会性认识的来源",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "MAO.PR.C03"
+      ],
+      "cluster": "4435184fb151",
+      "evidence": "E0",
+      "id": "emp_4435184fb151",
+      "novelty": "unassessed",
+      "scope": "长时段的人类认识发展",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "MAO.PR.C12"
+      ],
+      "cluster": "74d493aa3006",
+      "evidence": "E0",
+      "id": "emp_74d493aa3006",
+      "novelty": "unassessed",
+      "scope": "发展中具体过程的真理含义",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "MAO.PR.C13"
+      ],
+      "cluster": "7d5a8e3aca6c",
+      "evidence": "E0",
+      "id": "emp_7d5a8e3aca6c",
+      "novelty": "unassessed",
+      "scope": "认识与实践的循环总体",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "MAO.CO.C02"
+      ],
+      "cluster": "ddf080f042bf",
+      "evidence": "E0",
+      "id": "emp_ddf080f042bf",
+      "novelty": "unassessed",
+      "scope": "事物内部发展及外部关系",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "MAO.PW.C01"
+      ],
+      "cluster": "bbbf68a6cde3",
+      "evidence": "E0",
+      "id": "emp_bbbf68a6cde3",
+      "novelty": "unassessed",
+      "scope": "1938文章对抗战初期论点的评价",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "MAO.PW.C05"
+      ],
+      "cluster": "f196ceb008d5",
+      "evidence": "E0",
+      "id": "emp_f196ceb008d5",
+      "novelty": "unassessed",
+      "scope": "1938对中日战争预计的历史分期",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    }
+  ],
+  "stats": {
+    "attempted_claims": 19,
+    "claim_types": {
+      "analogy": 2,
+      "causal": 2,
+      "conditional": 16,
+      "definition": 6,
+      "empirical": 2,
+      "existential": 3,
+      "normative": 4,
+      "tendency": 4,
+      "universal": 2
+    },
+    "claims": 41,
+    "compiled_claims": 19,
+    "concepts": 15,
+    "coverage": {
+      "basis": "19/19 目标目录章/篇的 HTML 已获取并建立 DOM 文本索引；4 章/篇至少一处正文进行了语义登记。部分 HTML 图片公式、排版及版本异本仅保留定位，覆盖率为章节索引比例。",
+      "read_chapters": 4,
+      "scanned_fraction": 1.0,
+      "total_chapters": 19
+    },
+    "eligible_claims": 25,
+    "enumerated_queries": 55,
+    "finding_clusters_by_evidence": {
+      "E0": 7,
+      "E2": 22,
+      "E3": 4
+    },
+    "formalization_errors": 2,
+    "known_disputes": 0,
+    "lean_issue_clusters": 9,
+    "lean_seconds": 1.695,
+    "new_inference_clusters": 0,
+    "novelty_candidates": 0,
+    "potential_issue_clusters": 9,
+    "query_count": 55,
+    "query_statuses": {
+      "COMPATIBLE": 15,
+      "COUNTERMODEL": 40
+    },
+    "reviewed_issue_clusters": 0,
+    "solver_calls": 277,
+    "solver_seconds": 0.149,
+    "source_reviewed_claims": 9,
+    "unresolved": 18,
+    "verified_inference_clusters": 4,
+    "verified_queries": 55
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "pdf_url": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf",
+  "author_page": "https://web.stanford.edu/~boyd/cvxbook/",
+  "edition": "Cambridge University Press (2004), Stanford author-hosted PDF",
+  "rights": "Cambridge University Press owns copyright and has permitted author-hosted web availability.",
+  "original_pdf_pages": 714,
+  "original_pdf_sha256": "40d976c83c18cce1900eff8c41bd5ad408c102b813af39d05ff85678ccf8d76e",
+  "subset_pdf_sha256": "2e7861773804a6cea049b92f5226c8fdcc18af1fee9e42e7398a78fcc470314b",
+  "extraction": "pypdf 6.20.1, BookLean ingest.py and segment.py, physical one-based PDF pages 153 through 154",
+  "crop_pages_phys": [
+    153,
+    154
+  ],
+  "printed_pages": [
+    139,
+    140
+  ],
+  "blocks": [
+    {
+      "id": "0f490f1a0e95a257306b3dfd",
+      "locator": "pdf-page:1",
+      "kind": "page",
+      "quality": "review layout, formulae and annotations; page contains annotations",
+      "characters": 2103
+    },
+    {
+      "id": "5f32503c176e6ca59aefc67b",
+      "locator": "pdf-page:2",
+      "kind": "page",
+      "quality": "review layout, formulae and annotations; page contains annotations",
+      "characters": 3312
+    }
+  ],
+  "segments": [
+    {
+      "id": "dfcacb8d947387c9ed1e027d",
+      "headings": []
+    },
+    {
+      "id": "c09f4fafb3fbd16f3f2ef971",
+      "headings": []
+    }
+  ],
+  "rendering": "Poppler pdftoppm at 105 DPI; inspected both local images for labels, Eq. 4.20–4.22 and Fig. 4.2.",
+  "ingest_seconds": 0.4951851,
+  "segment_seconds": 0.1050548
+}

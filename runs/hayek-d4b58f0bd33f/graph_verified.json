@@ -1,0 +1,1346 @@
+{
+  "argument_cycles": [],
+  "claims": [
+    "HAYEK.Intro.01",
+    "HAYEK.Intro.02",
+    "HAYEK.Power.01",
+    "HAYEK.Power.02",
+    "HAYEK.Power.03",
+    "HAYEK.Power.04",
+    "HAYEK.Background.01",
+    "HAYEK.Background.02",
+    "HAYEK.Background.03",
+    "HAYEK.Liberal.01",
+    "HAYEK.Liberal.02",
+    "HAYEK.Liberal.03",
+    "HAYEK.Liberal.04",
+    "HAYEK.Utopia.01",
+    "HAYEK.Utopia.02",
+    "HAYEK.Utopia.03",
+    "HAYEK.Utopia.04",
+    "HAYEK.Selection.01",
+    "HAYEK.Selection.02",
+    "HAYEK.Selection.03",
+    "HAYEK.Law.01",
+    "HAYEK.Law.02",
+    "HAYEK.Law.03",
+    "HAYEK.Inevitability.01",
+    "HAYEK.Inevitability.02",
+    "HAYEK.Choice.01",
+    "HAYEK.Choice.02",
+    "HAYEK.Choice.03",
+    "HAYEK.Choice.04",
+    "HAYEK.Security.01",
+    "HAYEK.Security.02",
+    "HAYEK.Security.03",
+    "HAYEK.Security.04",
+    "HAYEK.Security.05",
+    "HAYEK.Better.01",
+    "HAYEK.Ch06.01",
+    "HAYEK.Ch06.02",
+    "HAYEK.Ch06.03",
+    "HAYEK.Ch06.04",
+    "HAYEK.Ch06.05"
+  ],
+  "concept_index": {
+    "central": [
+      "HAYEK.Power.01",
+      "HAYEK.Power.02",
+      "HAYEK.Liberal.01",
+      "HAYEK.Liberal.04",
+      "HAYEK.Utopia.02",
+      "HAYEK.Utopia.03",
+      "HAYEK.Utopia.04",
+      "HAYEK.Selection.01",
+      "HAYEK.Selection.03",
+      "HAYEK.Law.02",
+      "HAYEK.Inevitability.01",
+      "HAYEK.Choice.02",
+      "HAYEK.Ch06.02",
+      "HAYEK.Ch06.03"
+    ],
+    "choice": [
+      "HAYEK.Power.03",
+      "HAYEK.Power.04",
+      "HAYEK.Background.01",
+      "HAYEK.Background.02",
+      "HAYEK.Liberal.02",
+      "HAYEK.Utopia.01",
+      "HAYEK.Law.01",
+      "HAYEK.Choice.01",
+      "HAYEK.Choice.02",
+      "HAYEK.Choice.03",
+      "HAYEK.Choice.04",
+      "HAYEK.Security.01",
+      "HAYEK.Security.02",
+      "HAYEK.Security.03",
+      "HAYEK.Better.01",
+      "HAYEK.Ch06.01"
+    ],
+    "coercion": [
+      "HAYEK.Intro.02",
+      "HAYEK.Power.01",
+      "HAYEK.Power.02",
+      "HAYEK.Power.03",
+      "HAYEK.Utopia.01",
+      "HAYEK.Selection.02",
+      "HAYEK.Choice.04"
+    ],
+    "democracy": [
+      "HAYEK.Power.01",
+      "HAYEK.Utopia.03",
+      "HAYEK.Utopia.04",
+      "HAYEK.Law.03",
+      "HAYEK.Ch06.05"
+    ],
+    "direction": [
+      "HAYEK.Intro.01",
+      "HAYEK.Intro.02",
+      "HAYEK.Background.03",
+      "HAYEK.Liberal.01",
+      "HAYEK.Liberal.04",
+      "HAYEK.Better.01"
+    ],
+    "discretion": [
+      "HAYEK.Utopia.04",
+      "HAYEK.Law.01",
+      "HAYEK.Law.02",
+      "HAYEK.Law.03",
+      "HAYEK.Ch06.01",
+      "HAYEK.Ch06.02",
+      "HAYEK.Ch06.04",
+      "HAYEK.Ch06.05"
+    ],
+    "history": [
+      "HAYEK.Intro.01",
+      "HAYEK.Intro.02",
+      "HAYEK.Power.04",
+      "HAYEK.Background.02",
+      "HAYEK.Background.03",
+      "HAYEK.Utopia.02",
+      "HAYEK.Inevitability.02"
+    ],
+    "individual": [
+      "HAYEK.Background.01",
+      "HAYEK.Better.01"
+    ],
+    "information": [
+      "HAYEK.Background.02",
+      "HAYEK.Selection.03",
+      "HAYEK.Inevitability.01"
+    ],
+    "intervention": [
+      "HAYEK.Liberal.03",
+      "HAYEK.Inevitability.02",
+      "HAYEK.Security.02",
+      "HAYEK.Ch06.03",
+      "HAYEK.Ch06.04"
+    ],
+    "law": [
+      "HAYEK.Law.01",
+      "HAYEK.Law.02",
+      "HAYEK.Law.03",
+      "HAYEK.Ch06.01",
+      "HAYEK.Ch06.02",
+      "HAYEK.Ch06.04",
+      "HAYEK.Ch06.05"
+    ],
+    "legality": [
+      "HAYEK.Law.03",
+      "HAYEK.Ch06.05"
+    ],
+    "market": [
+      "HAYEK.Power.03",
+      "HAYEK.Liberal.02",
+      "HAYEK.Liberal.03",
+      "HAYEK.Liberal.04",
+      "HAYEK.Utopia.02",
+      "HAYEK.Inevitability.01",
+      "HAYEK.Choice.03",
+      "HAYEK.Security.02",
+      "HAYEK.Security.03",
+      "HAYEK.Security.05"
+    ],
+    "money": [
+      "HAYEK.Choice.01",
+      "HAYEK.Choice.02"
+    ],
+    "monopoly": [
+      "HAYEK.Power.02",
+      "HAYEK.Inevitability.02",
+      "HAYEK.Choice.02",
+      "HAYEK.Choice.03"
+    ],
+    "necessity": [
+      "HAYEK.Utopia.01",
+      "HAYEK.Choice.01",
+      "HAYEK.Choice.04"
+    ],
+    "priorities": [
+      "HAYEK.Utopia.03",
+      "HAYEK.Utopia.04",
+      "HAYEK.Selection.01",
+      "HAYEK.Selection.02",
+      "HAYEK.Ch06.03"
+    ],
+    "procompetition": [
+      "HAYEK.Liberal.01",
+      "HAYEK.Liberal.02",
+      "HAYEK.Liberal.03",
+      "HAYEK.Liberal.04"
+    ],
+    "risk": [
+      "HAYEK.Security.04"
+    ],
+    "security_floor": [
+      "HAYEK.Security.01",
+      "HAYEK.Security.02",
+      "HAYEK.Security.05"
+    ],
+    "security_rank": [
+      "HAYEK.Security.01",
+      "HAYEK.Security.03",
+      "HAYEK.Security.04",
+      "HAYEK.Security.05"
+    ],
+    "selection": [
+      "HAYEK.Selection.01",
+      "HAYEK.Selection.02",
+      "HAYEK.Selection.03"
+    ]
+  },
+  "edges": [
+    {
+      "from": "HAYEK.Liberal.04",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "HAYEK.Liberal.01"
+    },
+    {
+      "from": "HAYEK.Utopia.04",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "HAYEK.Utopia.03"
+    },
+    {
+      "from": "HAYEK.Law.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "HAYEK.Law.01"
+    },
+    {
+      "from": "HAYEK.Law.03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "HAYEK.Law.01"
+    },
+    {
+      "from": "HAYEK.Choice.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "HAYEK.Choice.01"
+    },
+    {
+      "from": "HAYEK.Choice.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "HAYEK.Power.02"
+    },
+    {
+      "from": "HAYEK.Choice.03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "HAYEK.Power.03"
+    },
+    {
+      "from": "HAYEK.Choice.04",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "HAYEK.Utopia.01"
+    },
+    {
+      "from": "HAYEK.Security.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "HAYEK.Security.01"
+    },
+    {
+      "from": "HAYEK.Security.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "HAYEK.Liberal.03"
+    },
+    {
+      "from": "HAYEK.Security.03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "HAYEK.Security.01"
+    },
+    {
+      "from": "HAYEK.Security.05",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "HAYEK.Security.02"
+    },
+    {
+      "from": "HAYEK.Security.05",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "HAYEK.Security.03"
+    },
+    {
+      "from": "HAYEK.Better.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "HAYEK.Background.01"
+    },
+    {
+      "from": "HAYEK.Better.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "HAYEK.Liberal.01"
+    },
+    {
+      "from": "HAYEK.Ch06.05",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "HAYEK.Ch06.01"
+    }
+  ],
+  "possible_definition_changes": [
+    {
+      "concept": "central",
+      "definition_a": {
+        "level": "经济整体",
+        "meaning": "一个中央权威按统一计划具体决定经济资源的配置",
+        "source_id": "HAYEK.RD.Liberal",
+        "source_span": "印页 45，第1段",
+        "unit": "制度类别"
+      },
+      "definition_b": {
+        "level": "法律行政",
+        "meaning": "不断按具体情境选择受益者和资源用途的指挥权",
+        "source_id": "HAYEK.RD.Law",
+        "source_span": "印页 57–58，资源分配与规则对比诸段",
+        "unit": "制度类别"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "central",
+      "definition_a": {
+        "level": "经济整体",
+        "meaning": "一个中央权威按统一计划具体决定经济资源的配置",
+        "source_id": "HAYEK.RD.Liberal",
+        "source_span": "印页 45，第1段",
+        "unit": "制度类别"
+      },
+      "definition_b": {
+        "level": "供给侧",
+        "meaning": "用既有权威控制整个可供商品和条件",
+        "source_id": "HAYEK.RD.Choice",
+        "source_span": "印页 63，nominally free to spend 段和随后两段",
+        "unit": "制度类别"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "central",
+      "definition_a": {
+        "level": "法律行政",
+        "meaning": "不断按具体情境选择受益者和资源用途的指挥权",
+        "source_id": "HAYEK.RD.Law",
+        "source_span": "印页 57–58，资源分配与规则对比诸段",
+        "unit": "制度类别"
+      },
+      "definition_b": {
+        "level": "供给侧",
+        "meaning": "用既有权威控制整个可供商品和条件",
+        "source_id": "HAYEK.RD.Choice",
+        "source_span": "印页 63，nominally free to spend 段和随后两段",
+        "unit": "制度类别"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "direction",
+      "definition_a": {
+        "level": "制度设计",
+        "meaning": "有前瞻性的制度安排与全面结果指挥是不同用法",
+        "source_id": "HAYEK.RD.Liberal",
+        "source_span": "印页 45，第1段",
+        "unit": "制度类别"
+      },
+      "definition_b": {
+        "level": "规范政策",
+        "meaning": "创造能自发进步的条件与指定进步路径",
+        "source_id": "HAYEK.RD.Better",
+        "source_span": "印页 70，Toward a better world 全节",
+        "unit": "政策类别"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "democracy",
+      "definition_a": {
+        "level": "政治程序",
+        "meaning": "对计划者扩权过程形成限制的程序",
+        "source_id": "HAYEK.RD.Power",
+        "source_span": "印页 40，Planning and power 第1段",
+        "unit": "制度属性"
+      },
+      "definition_b": {
+        "level": "政治授权",
+        "meaning": "可以投票或依法授权的程序来源，不保证授权后权力仍受限",
+        "source_id": "HAYEK.RD.Law",
+        "source_span": "印页 58，授权规划机构讨论",
+        "unit": "制度属性"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "coercion",
+      "definition_a": {
+        "level": "个人",
+        "meaning": "由他人的任意权力限制选择",
+        "source_id": "HAYEK.RD.Utopia",
+        "source_span": "印页 47 末至 48 首，“new freedom”语义讨论",
+        "unit": "自由维度"
+      },
+      "definition_b": {
+        "level": "政府",
+        "meaning": "行政机关动用政府权力的行为及边界",
+        "source_id": "HAYEK.RD.Law",
+        "source_span": "印页 57，Planning vs. the Rule of Law 首段",
+        "unit": "制度属性"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "monopoly",
+      "definition_a": {
+        "level": "整体经济",
+        "meaning": "权力兼具集中和广覆盖",
+        "source_id": "HAYEK.RD.Power",
+        "source_span": "印页 40 段尾–41 第2段",
+        "unit": "制度类别"
+      },
+      "definition_b": {
+        "level": "个体交易",
+        "meaning": "特定选择问题不存在同类竞争提供者",
+        "source_id": "HAYEK.RD.Choice",
+        "source_span": "印页 63，Our freedom of choice 段",
+        "unit": "数量／可达性"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "market",
+      "definition_a": {
+        "level": "市场",
+        "meaning": "具有适用前提的分散协调机制",
+        "source_id": "HAYEK.RD.Liberal",
+        "source_span": "印页 45 中段至 46 首段",
+        "unit": "制度类别"
+      },
+      "definition_b": {
+        "level": "交易",
+        "meaning": "存在可用替代供给方的局部退出条件",
+        "source_id": "HAYEK.RD.Choice",
+        "source_span": "印页 63，Our freedom of choice 段",
+        "unit": "供给者可达性"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "choice",
+      "definition_a": {
+        "level": "个人",
+        "meaning": "可以拒绝某个经济控制者而选择另一方",
+        "source_id": "HAYEK.RD.Power",
+        "source_span": "印页 41，谈私有财产段至 42 开头",
+        "unit": "选项可达性"
+      },
+      "definition_b": {
+        "level": "消费者",
+        "meaning": "即使形式权利存在，商品和交易条件也可能受单一方控制",
+        "source_id": "HAYEK.RD.Choice",
+        "source_span": "印页 63，nominally free to spend 段和随后两段",
+        "unit": "选项可达性"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "choice",
+      "definition_a": {
+        "level": "个人",
+        "meaning": "可以拒绝某个经济控制者而选择另一方",
+        "source_id": "HAYEK.RD.Power",
+        "source_span": "印页 41，谈私有财产段至 42 开头",
+        "unit": "选项可达性"
+      },
+      "definition_b": {
+        "level": "个人与政府",
+        "meaning": "能够把可预期政府行为纳入私人计划",
+        "source_id": "HAYEK.ASPEN.06",
+        "source_span": "Aspen 转载 pp. 1–2，开头两段",
+        "unit": "制度条件"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "choice",
+      "definition_a": {
+        "level": "消费者",
+        "meaning": "即使形式权利存在，商品和交易条件也可能受单一方控制",
+        "source_id": "HAYEK.RD.Choice",
+        "source_span": "印页 63，nominally free to spend 段和随后两段",
+        "unit": "选项可达性"
+      },
+      "definition_b": {
+        "level": "个人与政府",
+        "meaning": "能够把可预期政府行为纳入私人计划",
+        "source_id": "HAYEK.ASPEN.06",
+        "source_span": "Aspen 转载 pp. 1–2，开头两段",
+        "unit": "制度条件"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "intervention",
+      "definition_a": {
+        "level": "行业与社会政策",
+        "meaning": "可符合竞争条件的劳工、卫生及服务政策等",
+        "source_id": "HAYEK.RD.Liberal",
+        "source_span": "印页 46，The successful use of competition 段",
+        "unit": "政策类别"
+      },
+      "definition_b": {
+        "level": "法治",
+        "meaning": "一般规则型公权力行动与指挥性行动不同",
+        "source_id": "HAYEK.ASPEN.06",
+        "source_span": "Aspen 转载 p. 6，weights and measures、factory laws 和后段短期影响",
+        "unit": "政策类别"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "priorities",
+      "definition_a": {
+        "level": "集体协商",
+        "meaning": "对不同社会目的的相对优先次序，从一般口号无法推得",
+        "source_id": "HAYEK.RD.Utopia",
+        "source_span": "印页 49，general welfare 段",
+        "unit": "排序"
+      },
+      "definition_b": {
+        "level": "跨行业",
+        "meaning": "行业内部的排序可能遗漏行业外的利益",
+        "source_id": "HAYEK.ASPEN.06",
+        "source_span": "Aspen 转载 p. 4，行业内对公平的意见和资本劳动例",
+        "unit": "排序"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "information",
+      "definition_a": {
+        "level": "经济协调",
+        "meaning": "快速变化的局部生产和需求知识由价格信号传递",
+        "source_id": "HAYEK.RD.Inevitability",
+        "source_span": "印页 59，现代复杂性和价格信号论证",
+        "unit": "机制"
+      },
+      "definition_b": {
+        "level": "公共讨论",
+        "meaning": "公众接触的政治和公共信息可能受一方控制",
+        "source_id": "HAYEK.RD.Selection",
+        "source_span": "印页 54–56，信息控制与自由研究讨论",
+        "unit": "机制"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "law",
+      "definition_a": {
+        "level": "政府与个人",
+        "meaning": "公共强制限于可预见的一般规则",
+        "source_id": "HAYEK.RD.Law",
+        "source_span": "印页 57，Planning vs. the Rule of Law 首段",
+        "unit": "制度属性"
+      },
+      "definition_b": {
+        "level": "行政",
+        "meaning": "行政裁量尽量压缩且实际实现可有不完美",
+        "source_id": "HAYEK.ASPEN.06",
+        "source_span": "Aspen 转载 pp. 1–2，开头两段",
+        "unit": "制度理型"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "law",
+      "definition_a": {
+        "level": "政府与个人",
+        "meaning": "公共强制限于可预见的一般规则",
+        "source_id": "HAYEK.RD.Law",
+        "source_span": "印页 57，Planning vs. the Rule of Law 首段",
+        "unit": "制度属性"
+      },
+      "definition_b": {
+        "level": "政治程序",
+        "meaning": "区别于命令经程序成立的法律效力",
+        "source_id": "HAYEK.ASPEN.06",
+        "source_span": "Aspen 转载 p. 7 及 p. 8 注 3，legal 与 Rule of Law 区分",
+        "unit": "制度属性"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "law",
+      "definition_a": {
+        "level": "行政",
+        "meaning": "行政裁量尽量压缩且实际实现可有不完美",
+        "source_id": "HAYEK.ASPEN.06",
+        "source_span": "Aspen 转载 pp. 1–2，开头两段",
+        "unit": "制度理型"
+      },
+      "definition_b": {
+        "level": "政治程序",
+        "meaning": "区别于命令经程序成立的法律效力",
+        "source_id": "HAYEK.ASPEN.06",
+        "source_span": "Aspen 转载 p. 7 及 p. 8 注 3，legal 与 Rule of Law 区分",
+        "unit": "制度属性"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    }
+  ],
+  "verified_hyperedges": [
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Liberal.02",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_65f0da1d43a4d49c",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Liberal.02",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "to": "HAYEK.Choice.02",
+      "relation": "entails",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_0d8fbf71c714e691",
+      "evidence": "E2"
+    },
+    {
+      "from": [],
+      "to": "HAYEK.Security.04",
+      "relation": "entails",
+      "status": "verified_model",
+      "scope": "fixed allocation",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_b09ef156b93f3e69",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Power.02",
+        "HAYEK.Power.03",
+        "HAYEK.Security.02",
+        "HAYEK.Security.02"
+      ],
+      "to": "HAYEK.Choice.02",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_072a921b5008fd80",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Liberal.04",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_102b16c9780522d7",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Liberal.02",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "to": "HAYEK.Choice.02",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_1b1dba5696d27fd4",
+      "evidence": "E2"
+    },
+    {
+      "from": [],
+      "to": "HAYEK.Ch06.03",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "collective agreement",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_bf2923d5c85e9950",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Utopia.03"
+      ],
+      "to": "HAYEK.Ch06.03",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "collective agreement",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_3251bd3e5bfeb112",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03",
+        "HAYEK.Security.02"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_35c062850ce15d2b",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Liberal.02",
+        "HAYEK.Liberal.04",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "to": "HAYEK.Choice.02",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_00ec90c57e8a0b9e",
+      "evidence": "E2"
+    },
+    {
+      "from": [],
+      "to": "HAYEK.Law.02",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_e96259fb75dffc16",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Security.04"
+      ],
+      "to": "HAYEK.Security.04",
+      "relation": "entails",
+      "status": "verified_model",
+      "scope": "fixed allocation",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_815c1fec6471d059",
+      "evidence": "E3"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_59c1aa6db30958d6",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Law.02",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "to": "HAYEK.Choice.02",
+      "relation": "entails",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_01d6098a8a7f8ee7",
+      "evidence": "E2"
+    },
+    {
+      "from": [],
+      "to": "HAYEK.Utopia.03",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "collective agreement",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_c9c9a03f057f0288",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Liberal.02",
+        "HAYEK.Security.02",
+        "HAYEK.Security.02"
+      ],
+      "to": "HAYEK.Choice.02",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_13b400123421c1bb",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Liberal.02",
+        "HAYEK.Liberal.04",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_6565a34636b9c3d0",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Law.01",
+        "HAYEK.Law.02",
+        "HAYEK.Power.03"
+      ],
+      "to": "HAYEK.Choice.02",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_1953ff4d393c8694",
+      "evidence": "E2"
+    },
+    {
+      "from": [],
+      "to": "HAYEK.Law.03",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_6e952155611cbd3f",
+      "evidence": "E3"
+    },
+    {
+      "from": [
+        "HAYEK.Ch06.03"
+      ],
+      "to": "HAYEK.Utopia.03",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "collective agreement",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_f337570c35734fb5",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Law.01",
+        "HAYEK.Law.02",
+        "HAYEK.Liberal.02"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_68a06d8d8fccc996",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Law.01",
+        "HAYEK.Law.02",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "to": "HAYEK.Choice.02",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_20a5d2eaeedbb703",
+      "evidence": "E2"
+    },
+    {
+      "from": [],
+      "to": "HAYEK.Choice.02",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_9e27aaef95c422e3",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Power.03",
+        "HAYEK.Security.02",
+        "HAYEK.Security.02"
+      ],
+      "to": "HAYEK.Choice.02",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_201b9c08bd031e30",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Law.01",
+        "HAYEK.Law.02",
+        "HAYEK.Power.03"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_6a10810788cdd229",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Liberal.02",
+        "HAYEK.Liberal.04",
+        "HAYEK.Power.02"
+      ],
+      "to": "HAYEK.Choice.02",
+      "relation": "entails",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_25b21498f9a96167",
+      "evidence": "E2"
+    },
+    {
+      "from": [],
+      "to": "HAYEK.Choice.02",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_bec4ee1b900cbc80",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Ch06.03"
+      ],
+      "to": "HAYEK.Ch06.03",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "collective agreement",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_1397e713e0b40e5e",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Law.01",
+        "HAYEK.Law.02",
+        "HAYEK.Liberal.02",
+        "HAYEK.Liberal.04"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_6af9266b71e47c91",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "to": "HAYEK.Choice.02",
+      "relation": "entails",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_344adc68e87a5e3c",
+      "evidence": "E3"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03",
+        "HAYEK.Security.02"
+      ],
+      "to": "HAYEK.Choice.02",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_404b6d675e4e674c",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Law.01",
+        "HAYEK.Law.02",
+        "HAYEK.Power.02"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_6b3c21396a8a9aba",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Liberal.04",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "to": "HAYEK.Choice.02",
+      "relation": "entails",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_38b49a8e8b305a2f",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Utopia.03"
+      ],
+      "to": "HAYEK.Utopia.03",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "collective agreement",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_e4ff2b0a5fc4c511",
+      "evidence": "E3"
+    },
+    {
+      "from": [
+        "HAYEK.Law.01",
+        "HAYEK.Law.02",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_7ed687859799e9dd",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Law.01",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "to": "HAYEK.Choice.02",
+      "relation": "entails",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_54d458d74740d366",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Power.02",
+        "HAYEK.Security.02",
+        "HAYEK.Security.02"
+      ],
+      "to": "HAYEK.Choice.02",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_7b1e5be1dfbd89b2",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Law.01",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_906f01870af8eaf3",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Law.01",
+        "HAYEK.Law.02",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "to": "HAYEK.Choice.02",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_68ff26b6b309ecae",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03",
+        "HAYEK.Security.02"
+      ],
+      "to": "HAYEK.Choice.02",
+      "relation": "entails",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_99be0407c6d22b3e",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Liberal.02",
+        "HAYEK.Liberal.04",
+        "HAYEK.Power.02"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_972d1c61b201546d",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03",
+        "HAYEK.Security.02"
+      ],
+      "to": "HAYEK.Choice.02",
+      "relation": "entails",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_6ee626c7648e2a4d",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Power.02",
+        "HAYEK.Power.03",
+        "HAYEK.Security.02",
+        "HAYEK.Security.02"
+      ],
+      "to": "HAYEK.Choice.02",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_a5c3d85d24f99a66",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Liberal.02",
+        "HAYEK.Liberal.04",
+        "HAYEK.Power.03"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_a051f2d0716db873",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Choice.03",
+        "HAYEK.Liberal.02",
+        "HAYEK.Liberal.04",
+        "HAYEK.Power.02"
+      ],
+      "to": "HAYEK.Choice.02",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_71a4295dd17601dc",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "HAYEK.Law.01",
+        "HAYEK.Law.02",
+        "HAYEK.Power.02",
+        "HAYEK.Law.03"
+      ],
+      "to": "HAYEK.Law.02",
+      "relation": "entails",
+      "status": "verified_model",
+      "scope": "institutions",
+      "case": "default",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_aa27daf131263a8e",
+      "evidence": "E2"
+    }
+  ]
+}

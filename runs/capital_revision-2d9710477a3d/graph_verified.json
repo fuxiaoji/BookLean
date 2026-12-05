@@ -1,0 +1,1210 @@
+{
+  "argument_cycles": [],
+  "claims": [
+    "CAP.V1.C01.01",
+    "CAP.V1.C01.02",
+    "CAP.V1.C01.03",
+    "CAP.V1.C01.04",
+    "CAP.V1.C01.05",
+    "CAP.V1.C01.06",
+    "CAP.V1.C01.07",
+    "CAP.V1.C03.01",
+    "CAP.V1.C03.02",
+    "CAP.V1.C05.01",
+    "CAP.V1.C05.02",
+    "CAP.V1.C06.01",
+    "CAP.V1.C06.02",
+    "CAP.V1.C07.01",
+    "CAP.V1.C08.01",
+    "CAP.V1.C09.01",
+    "CAP.V1.C10.01",
+    "CAP.V1.C11.01",
+    "CAP.V1.C12.01",
+    "CAP.V1.C12.02",
+    "CAP.V1.C15.01",
+    "CAP.V1.C16.01",
+    "CAP.V1.C17.01",
+    "CAP.V1.C19.01",
+    "CAP.V1.C23.01",
+    "CAP.V1.C24.01",
+    "CAP.V1.C25.01",
+    "CAP.V1.C25.02",
+    "CAP.V1.C32.01",
+    "CAP.V2.C02.01",
+    "CAP.V2.C05.01",
+    "CAP.V2.C07.01",
+    "CAP.V2.C08.01",
+    "CAP.V2.C16.01",
+    "CAP.V2.C20.01",
+    "CAP.V2.C20.02",
+    "CAP.V2.C20.03",
+    "CAP.V2.C21.01",
+    "CAP.V3.C01.01",
+    "CAP.V3.C02.01",
+    "CAP.V3.C09.01",
+    "CAP.V3.C09.02",
+    "CAP.V3.C09.03",
+    "CAP.V3.C10.01",
+    "CAP.V3.C13.01",
+    "CAP.V3.C14.01",
+    "CAP.V3.C15.01",
+    "CAP.V3.C52.01"
+  ],
+  "concept_index": {
+    "accumulation": [
+      "CAP.V1.C23.01",
+      "CAP.V1.C24.01",
+      "CAP.V1.C25.02",
+      "CAP.V1.C32.01",
+      "CAP.V2.C21.01"
+    ],
+    "class": [
+      "CAP.V1.C32.01",
+      "CAP.V3.C52.01"
+    ],
+    "commodity": [
+      "CAP.V1.C01.01",
+      "CAP.V1.C01.02",
+      "CAP.V1.C01.04",
+      "CAP.V1.C01.06",
+      "CAP.V1.C01.07",
+      "CAP.V1.C06.01"
+    ],
+    "competition": [
+      "CAP.V3.C10.01"
+    ],
+    "composition": [
+      "CAP.V1.C25.01",
+      "CAP.V1.C25.02",
+      "CAP.V3.C09.01",
+      "CAP.V3.C13.01",
+      "CAP.V3.C15.01"
+    ],
+    "constant": [
+      "CAP.V1.C08.01",
+      "CAP.V1.C15.01",
+      "CAP.V1.C25.01",
+      "CAP.V2.C08.01",
+      "CAP.V2.C20.02",
+      "CAP.V2.C20.03",
+      "CAP.V3.C01.01",
+      "CAP.V3.C02.01",
+      "CAP.V3.C09.01",
+      "CAP.V3.C13.01",
+      "CAP.V3.C14.01"
+    ],
+    "cost": [
+      "CAP.V3.C01.01",
+      "CAP.V3.C09.01",
+      "CAP.V3.C09.02",
+      "CAP.V3.C09.03"
+    ],
+    "departments": [
+      "CAP.V2.C20.02",
+      "CAP.V2.C20.03",
+      "CAP.V2.C21.01"
+    ],
+    "exchange": [
+      "CAP.V1.C01.02",
+      "CAP.V1.C05.01",
+      "CAP.V1.C05.02",
+      "CAP.V2.C20.01"
+    ],
+    "fixed": [
+      "CAP.V1.C15.01",
+      "CAP.V2.C08.01"
+    ],
+    "labour": [
+      "CAP.V1.C01.03",
+      "CAP.V1.C01.06",
+      "CAP.V1.C01.07",
+      "CAP.V1.C07.01",
+      "CAP.V1.C19.01"
+    ],
+    "labour_power": [
+      "CAP.V1.C06.01",
+      "CAP.V1.C06.02",
+      "CAP.V1.C07.01",
+      "CAP.V1.C12.02",
+      "CAP.V1.C17.01",
+      "CAP.V1.C19.01"
+    ],
+    "money": [
+      "CAP.V1.C03.01",
+      "CAP.V1.C03.02"
+    ],
+    "price": [
+      "CAP.V1.C03.01",
+      "CAP.V1.C03.02",
+      "CAP.V1.C19.01",
+      "CAP.V3.C09.02",
+      "CAP.V3.C09.03",
+      "CAP.V3.C10.01"
+    ],
+    "productivity": [
+      "CAP.V1.C01.05",
+      "CAP.V1.C12.01",
+      "CAP.V1.C12.02",
+      "CAP.V1.C16.01",
+      "CAP.V1.C17.01",
+      "CAP.V3.C14.01"
+    ],
+    "profit": [
+      "CAP.V3.C02.01",
+      "CAP.V3.C09.01",
+      "CAP.V3.C09.02",
+      "CAP.V3.C09.03",
+      "CAP.V3.C10.01",
+      "CAP.V3.C13.01",
+      "CAP.V3.C14.01",
+      "CAP.V3.C15.01"
+    ],
+    "reproduction": [
+      "CAP.V1.C23.01",
+      "CAP.V1.C24.01",
+      "CAP.V2.C02.01",
+      "CAP.V2.C20.01",
+      "CAP.V2.C20.02",
+      "CAP.V2.C20.03",
+      "CAP.V2.C21.01"
+    ],
+    "social_time": [
+      "CAP.V1.C01.03",
+      "CAP.V1.C01.04",
+      "CAP.V1.C01.05"
+    ],
+    "surplus": [
+      "CAP.V1.C05.02",
+      "CAP.V1.C07.01",
+      "CAP.V1.C09.01",
+      "CAP.V1.C10.01",
+      "CAP.V1.C11.01",
+      "CAP.V1.C12.01",
+      "CAP.V1.C12.02",
+      "CAP.V1.C16.01",
+      "CAP.V1.C17.01",
+      "CAP.V1.C23.01",
+      "CAP.V1.C24.01",
+      "CAP.V2.C02.01",
+      "CAP.V2.C05.01",
+      "CAP.V2.C16.01",
+      "CAP.V2.C20.02",
+      "CAP.V2.C20.03",
+      "CAP.V3.C01.01",
+      "CAP.V3.C02.01",
+      "CAP.V3.C09.01",
+      "CAP.V3.C09.02",
+      "CAP.V3.C13.01",
+      "CAP.V3.C14.01",
+      "CAP.V3.C15.01"
+    ],
+    "turnover": [
+      "CAP.V2.C05.01",
+      "CAP.V2.C07.01",
+      "CAP.V2.C16.01"
+    ],
+    "use_value": [
+      "CAP.V1.C01.01",
+      "CAP.V1.C01.06",
+      "CAP.V2.C20.01"
+    ],
+    "value": [
+      "CAP.V1.C01.02",
+      "CAP.V1.C01.04",
+      "CAP.V1.C01.05",
+      "CAP.V1.C01.06",
+      "CAP.V1.C03.01",
+      "CAP.V1.C03.02",
+      "CAP.V1.C05.01",
+      "CAP.V1.C05.02",
+      "CAP.V1.C06.02",
+      "CAP.V1.C07.01",
+      "CAP.V1.C08.01",
+      "CAP.V1.C15.01",
+      "CAP.V2.C20.01",
+      "CAP.V2.C20.02",
+      "CAP.V3.C01.01",
+      "CAP.V3.C09.03"
+    ],
+    "variable": [
+      "CAP.V1.C08.01",
+      "CAP.V1.C09.01",
+      "CAP.V1.C11.01",
+      "CAP.V1.C25.01",
+      "CAP.V1.C25.02",
+      "CAP.V2.C08.01",
+      "CAP.V2.C16.01",
+      "CAP.V2.C20.02",
+      "CAP.V2.C20.03",
+      "CAP.V3.C01.01",
+      "CAP.V3.C02.01",
+      "CAP.V3.C13.01"
+    ],
+    "workday": [
+      "CAP.V1.C09.01",
+      "CAP.V1.C10.01",
+      "CAP.V1.C11.01",
+      "CAP.V1.C12.01",
+      "CAP.V1.C16.01",
+      "CAP.V1.C17.01"
+    ]
+  },
+  "edges": [
+    {
+      "from": "CAP.V1.C01.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C01.01"
+    },
+    {
+      "from": "CAP.V1.C01.04",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C01.03"
+    },
+    {
+      "from": "CAP.V1.C01.05",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C01.04"
+    },
+    {
+      "from": "CAP.V1.C01.06",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C01.01"
+    },
+    {
+      "from": "CAP.V1.C01.06",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C01.04"
+    },
+    {
+      "from": "CAP.V1.C01.07",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C01.01"
+    },
+    {
+      "from": "CAP.V1.C03.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C01.04"
+    },
+    {
+      "from": "CAP.V1.C03.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C03.01"
+    },
+    {
+      "from": "CAP.V1.C05.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C01.02"
+    },
+    {
+      "from": "CAP.V1.C05.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C03.02"
+    },
+    {
+      "from": "CAP.V1.C05.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C05.01"
+    },
+    {
+      "from": "CAP.V1.C06.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C05.02"
+    },
+    {
+      "from": "CAP.V1.C06.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C06.01"
+    },
+    {
+      "from": "CAP.V1.C07.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C05.01"
+    },
+    {
+      "from": "CAP.V1.C07.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C06.02"
+    },
+    {
+      "from": "CAP.V1.C08.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C07.01"
+    },
+    {
+      "from": "CAP.V1.C09.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C07.01"
+    },
+    {
+      "from": "CAP.V1.C09.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C08.01"
+    },
+    {
+      "from": "CAP.V1.C10.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C09.01"
+    },
+    {
+      "from": "CAP.V1.C11.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C09.01"
+    },
+    {
+      "from": "CAP.V1.C12.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C09.01"
+    },
+    {
+      "from": "CAP.V1.C12.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C06.02"
+    },
+    {
+      "from": "CAP.V1.C12.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C12.01"
+    },
+    {
+      "from": "CAP.V1.C15.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C08.01"
+    },
+    {
+      "from": "CAP.V1.C16.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C12.01"
+    },
+    {
+      "from": "CAP.V1.C17.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C01.05"
+    },
+    {
+      "from": "CAP.V1.C17.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C12.01"
+    },
+    {
+      "from": "CAP.V1.C19.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C06.02"
+    },
+    {
+      "from": "CAP.V1.C19.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C07.01"
+    },
+    {
+      "from": "CAP.V1.C23.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C07.01"
+    },
+    {
+      "from": "CAP.V1.C24.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C23.01"
+    },
+    {
+      "from": "CAP.V1.C25.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C08.01"
+    },
+    {
+      "from": "CAP.V1.C25.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C24.01"
+    },
+    {
+      "from": "CAP.V1.C25.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C25.01"
+    },
+    {
+      "from": "CAP.V1.C32.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C25.02"
+    },
+    {
+      "from": "CAP.V2.C02.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C23.01"
+    },
+    {
+      "from": "CAP.V2.C07.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V2.C05.01"
+    },
+    {
+      "from": "CAP.V2.C08.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C08.01"
+    },
+    {
+      "from": "CAP.V2.C08.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C15.01"
+    },
+    {
+      "from": "CAP.V2.C16.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C09.01"
+    },
+    {
+      "from": "CAP.V2.C16.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V2.C07.01"
+    },
+    {
+      "from": "CAP.V2.C20.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C23.01"
+    },
+    {
+      "from": "CAP.V2.C20.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V2.C02.01"
+    },
+    {
+      "from": "CAP.V2.C20.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C08.01"
+    },
+    {
+      "from": "CAP.V2.C20.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V2.C08.01"
+    },
+    {
+      "from": "CAP.V2.C20.03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V2.C20.01"
+    },
+    {
+      "from": "CAP.V2.C20.03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V2.C20.02"
+    },
+    {
+      "from": "CAP.V2.C21.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C24.01"
+    },
+    {
+      "from": "CAP.V2.C21.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V2.C20.03"
+    },
+    {
+      "from": "CAP.V3.C01.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C08.01"
+    },
+    {
+      "from": "CAP.V3.C01.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V2.C20.02"
+    },
+    {
+      "from": "CAP.V3.C02.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C09.01"
+    },
+    {
+      "from": "CAP.V3.C02.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V3.C01.01"
+    },
+    {
+      "from": "CAP.V3.C09.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C15.01"
+    },
+    {
+      "from": "CAP.V3.C09.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V3.C01.01"
+    },
+    {
+      "from": "CAP.V3.C09.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V3.C02.01"
+    },
+    {
+      "from": "CAP.V3.C09.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V3.C01.01"
+    },
+    {
+      "from": "CAP.V3.C09.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V3.C02.01"
+    },
+    {
+      "from": "CAP.V3.C09.03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V3.C09.02"
+    },
+    {
+      "from": "CAP.V3.C10.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V3.C09.02"
+    },
+    {
+      "from": "CAP.V3.C13.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V3.C02.01"
+    },
+    {
+      "from": "CAP.V3.C13.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C25.01"
+    },
+    {
+      "from": "CAP.V3.C14.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V3.C13.01"
+    },
+    {
+      "from": "CAP.V3.C14.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V1.C12.02"
+    },
+    {
+      "from": "CAP.V3.C15.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V3.C02.01"
+    },
+    {
+      "from": "CAP.V3.C15.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "CAP.V3.C13.01"
+    }
+  ],
+  "possible_definition_changes": [
+    {
+      "concept": "value",
+      "definition_a": {
+        "level": "商品",
+        "meaning": "在所述分析层次按社会必要抽象劳动时间衡量商品价值量",
+        "source_id": "CAP.V1.C01",
+        "source_span": "V1 Ch01, BookLean DOM blocks 0032–0035, anchors 035 to 039",
+        "unit": "社会劳动时间或价值量"
+      },
+      "definition_b": {
+        "level": "部门",
+        "meaning": "部门年产品价值表含耗用常量资本与新增价值，和实物补偿须同时追踪",
+        "source_id": "CAP.V2.C20.01",
+        "source_span": "V2 Ch20, BookLean DOM blocks 0020–0022",
+        "unit": "年度价值量"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "price",
+      "definition_a": {
+        "level": "商品",
+        "meaning": "货币形式允许价格与价值量在数量上偏离",
+        "source_id": "CAP.V1.C03",
+        "source_span": "V1 Ch03, BookLean DOM blocks 0026–0029, anchors a14 to a15",
+        "unit": "货币单位"
+      },
+      "definition_b": {
+        "level": "部门",
+        "meaning": "生产价格为部门耗用成本加按总预付资本分摊的平均利润",
+        "source_id": "CAP.V3.C09",
+        "source_span": "V3 Ch09, BookLean DOM blocks 0013–0015",
+        "unit": "货币单位"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "labour_power",
+      "definition_a": {
+        "level": "劳动者",
+        "meaning": "人的体力智力能力，作为商品出现要有双重自由条件",
+        "source_id": "CAP.V1.C06",
+        "source_span": "V1 Ch06, BookLean DOM blocks 0004–0008",
+        "unit": "能力／期间"
+      },
+      "definition_b": {
+        "level": "劳动者",
+        "meaning": "劳动力价值由维持和再生产劳动者所需的生活资料价值决定，含历史和道德因素",
+        "source_id": "CAP.V1.C06",
+        "source_span": "V1 Ch06, BookLean DOM blocks 0012–0015",
+        "unit": "价值量／期间"
+      },
+      "dimensions": [
+        "unit"
+      ]
+    },
+    {
+      "concept": "surplus",
+      "definition_a": {
+        "level": "生产期",
+        "meaning": "新价值中超出补偿可变资本的部分，其率以可变资本为分母",
+        "source_id": "CAP.V1.C09",
+        "source_span": "V1 Ch09, BookLean DOM blocks 0014–0019",
+        "unit": "价值量或比率"
+      },
+      "definition_b": {
+        "level": "周转",
+        "meaning": "年剩余价值率以年内生产的剩余价值为分子、预付可变资本为分母",
+        "source_id": "CAP.V2.C16",
+        "source_span": "V2 Ch16, BookLean DOM blocks 0010–0018",
+        "unit": "比率／年度"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "surplus",
+      "definition_a": {
+        "level": "生产期",
+        "meaning": "新价值中超出补偿可变资本的部分，其率以可变资本为分母",
+        "source_id": "CAP.V1.C09",
+        "source_span": "V1 Ch09, BookLean DOM blocks 0014–0019",
+        "unit": "价值量或比率"
+      },
+      "definition_b": {
+        "level": "社会总量及部门",
+        "meaning": "社会总剩余价值在利润率均等化后按预付资本分配，局部利润不必等于局部生产的剩余价值",
+        "source_id": "CAP.V3.C09",
+        "source_span": "V3 Ch09, BookLean DOM blocks 0013–0017",
+        "unit": "价值量"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "surplus",
+      "definition_a": {
+        "level": "周转",
+        "meaning": "年剩余价值率以年内生产的剩余价值为分子、预付可变资本为分母",
+        "source_id": "CAP.V2.C16",
+        "source_span": "V2 Ch16, BookLean DOM blocks 0010–0018",
+        "unit": "比率／年度"
+      },
+      "definition_b": {
+        "level": "社会总量及部门",
+        "meaning": "社会总剩余价值在利润率均等化后按预付资本分配，局部利润不必等于局部生产的剩余价值",
+        "source_id": "CAP.V3.C09",
+        "source_span": "V3 Ch09, BookLean DOM blocks 0013–0017",
+        "unit": "价值量"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "constant",
+      "definition_a": {
+        "level": "生产",
+        "meaning": "转入生产资料的价值，在生产中不增殖，按耗用再现旧价值",
+        "source_id": "CAP.V1.C08",
+        "source_span": "V1 Ch08, BookLean DOM blocks 0018–0024, anchors 6a to 8a",
+        "unit": "价值量"
+      },
+      "definition_b": {
+        "level": "社会再生产",
+        "meaning": "年度产品价值式中的 c 指耗用并转移到该年产品的不变资本，和实际使用存量不同",
+        "source_id": "CAP.V2.C20.01",
+        "source_span": "V2 Ch20, BookLean DOM blocks 0018–0022",
+        "unit": "年度价值量"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "constant",
+      "definition_a": {
+        "level": "生产",
+        "meaning": "转入生产资料的价值，在生产中不增殖，按耗用再现旧价值",
+        "source_id": "CAP.V1.C08",
+        "source_span": "V1 Ch08, BookLean DOM blocks 0018–0024, anchors 6a to 8a",
+        "unit": "价值量"
+      },
+      "definition_b": {
+        "level": "部门",
+        "meaning": "利润率计算关联总预付资本，不能用当年耗用的固定资本部分代替",
+        "source_id": "CAP.V3.C09",
+        "source_span": "V3 Ch09, BookLean DOM blocks 0008–0012",
+        "unit": "期初价值存量"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "constant",
+      "definition_a": {
+        "level": "社会再生产",
+        "meaning": "年度产品价值式中的 c 指耗用并转移到该年产品的不变资本，和实际使用存量不同",
+        "source_id": "CAP.V2.C20.01",
+        "source_span": "V2 Ch20, BookLean DOM blocks 0018–0022",
+        "unit": "年度价值量"
+      },
+      "definition_b": {
+        "level": "部门",
+        "meaning": "利润率计算关联总预付资本，不能用当年耗用的固定资本部分代替",
+        "source_id": "CAP.V3.C09",
+        "source_span": "V3 Ch09, BookLean DOM blocks 0008–0012",
+        "unit": "期初价值存量"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "variable",
+      "definition_a": {
+        "level": "生产",
+        "meaning": "转成劳动力的资本价值，生产中被再生产且形成剩余价值",
+        "source_id": "CAP.V1.C08",
+        "source_span": "V1 Ch08, BookLean DOM blocks 0022–0026",
+        "unit": "价值量"
+      },
+      "definition_b": {
+        "level": "周转",
+        "meaning": "年度率的分母对应预付而非年度累计耗用的可变资本",
+        "source_id": "CAP.V2.C16",
+        "source_span": "V2 Ch16, BookLean DOM blocks 0010–0017",
+        "unit": "价值量"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "accumulation",
+      "definition_a": {
+        "level": "企业",
+        "meaning": "将剩余价值转成新增资本",
+        "source_id": "CAP.V1.C24",
+        "source_span": "V1 Ch24, BookLean DOM blocks 0005–0008",
+        "unit": "追加价值量"
+      },
+      "definition_b": {
+        "level": "部门",
+        "meaning": "扩大再生产包含两个部类材料用途及追加资本的联立约束",
+        "source_id": "CAP.V2.C21.01",
+        "source_span": "V2 Ch21, BookLean DOM blocks 0007–0011",
+        "unit": "年度价值量／实物"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "reproduction",
+      "definition_a": {
+        "level": "个别资本",
+        "meaning": "个别资本连续重复其生产过程，消费全部剩余价值的简单情形",
+        "source_id": "CAP.V1.C23",
+        "source_span": "V1 Ch23, BookLean DOM blocks 0009–0014",
+        "unit": "周期"
+      },
+      "definition_b": {
+        "level": "社会总量",
+        "meaning": "社会年产品的价值补偿与物质替换皆须满足",
+        "source_id": "CAP.V2.C20.01",
+        "source_span": "V2 Ch20, BookLean DOM blocks 0006–0015",
+        "unit": "年度价值／实物量"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "profit",
+      "definition_a": {
+        "level": "资本",
+        "meaning": "剩余价值相对总预付资本考察时的表现，其率与剩余价值率分母有别",
+        "source_id": "CAP.V3.C02",
+        "source_span": "V3 Ch02, BookLean DOM blocks 0005–0008",
+        "unit": "价值量或比率"
+      },
+      "definition_b": {
+        "level": "部门，社会总量",
+        "meaning": "均等化后部门获得的平均利润按预付资本计算，社会总利润等于总剩余价值",
+        "source_id": "CAP.V3.C09",
+        "source_span": "V3 Ch09, BookLean DOM blocks 0014–0017",
+        "unit": "价值量"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    }
+  ],
+  "verified_hyperedges": [
+    {
+      "from": [
+        "CAP.V3.C01.01",
+        "CAP.V3.C02.01"
+      ],
+      "to": null,
+      "relation": "distinguishable",
+      "status": "verified_model",
+      "scope": "Used capital and capital advanced, accounting period",
+      "case": "capital_bases",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_b4a64c1c39531edf",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "CAP.V3.C01.01",
+        "CAP.V3.C02.01"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "Used capital and capital advanced, accounting period",
+      "case": "capital_bases",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_88ab8a95ebaf6e36",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "CAP.V3.C01.01",
+        "CAP.V2.C20.02",
+        "CAP.V3.C02.01"
+      ],
+      "to": "CAP.V3.C09.01",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "Used capital and capital advanced, accounting period",
+      "case": "capital_bases",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_23ab8c97e5e90f27",
+      "evidence": "E2"
+    },
+    {
+      "from": [],
+      "to": "CAP.V3.C09.02",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "Two sectors, annual closed accounts",
+      "case": "aggregation",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_652142f0512e8812",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "CAP.V3.C09.02",
+        "CAP.V3.C01.01",
+        "CAP.V3.C09.03"
+      ],
+      "to": "CAP.V3.C09.02",
+      "relation": "entails",
+      "status": "verified_model",
+      "scope": "Two sectors, annual closed accounts",
+      "case": "aggregation",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_045397c88598f87e",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "CAP.V3.C09.02",
+        "CAP.V3.C01.01"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "Two sectors, annual closed accounts",
+      "case": "aggregation",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_b97c721b401ce77b",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "CAP.V3.C09.02",
+        "CAP.V3.C01.01"
+      ],
+      "to": "CAP.V3.C09.02",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "Two sectors, annual closed accounts",
+      "case": "aggregation",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_2dd6cf27d492c904",
+      "evidence": "E2"
+    },
+    {
+      "from": [],
+      "to": "CAP.V3.C09.01",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "Used capital and capital advanced, accounting period",
+      "case": "capital_bases",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_8b1cdf48df2cf215",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "CAP.V3.C01.01",
+        "CAP.V3.C09.03"
+      ],
+      "to": "CAP.V3.C09.02",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "Two sectors, annual closed accounts",
+      "case": "aggregation",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_0f945a0cf15ab1ff",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "CAP.V3.C01.01",
+        "CAP.V2.C20.02",
+        "CAP.V3.C02.01"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "Used capital and capital advanced, accounting period",
+      "case": "capital_bases",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_d7ca180374739c1e",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "CAP.V3.C01.01",
+        "CAP.V3.C02.01"
+      ],
+      "to": "CAP.V3.C09.01",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "Used capital and capital advanced, accounting period",
+      "case": "capital_bases",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_2f7b625b4ac42432",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "CAP.V3.C09.02",
+        "CAP.V3.C09.03"
+      ],
+      "to": "CAP.V3.C09.02",
+      "relation": "entails",
+      "status": "verified_model",
+      "scope": "Two sectors, annual closed accounts",
+      "case": "aggregation",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_6ddaf8c38a7c2dd9",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "CAP.V2.C20.02",
+        "CAP.V3.C02.01"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "Used capital and capital advanced, accounting period",
+      "case": "capital_bases",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_60bdd576793c9625",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "CAP.V3.C01.01"
+      ],
+      "to": "CAP.V3.C09.02",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "Two sectors, annual closed accounts",
+      "case": "aggregation",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_7cc29ca638b24144",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "CAP.V3.C01.01",
+        "CAP.V2.C20.02"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "Used capital and capital advanced, accounting period",
+      "case": "capital_bases",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_a0303b22b467d22f",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "CAP.V3.C02.01"
+      ],
+      "to": "CAP.V3.C09.01",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "Used capital and capital advanced, accounting period",
+      "case": "capital_bases",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_47e2e957e7b7d9cd",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "CAP.V3.C09.02"
+      ],
+      "to": "CAP.V3.C09.02",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "Two sectors, annual closed accounts",
+      "case": "aggregation",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_20177249bd161dc2",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "CAP.V3.C01.01",
+        "CAP.V2.C20.02"
+      ],
+      "to": "CAP.V3.C09.01",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "Used capital and capital advanced, accounting period",
+      "case": "capital_bases",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_8fd1f622d8573233",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "CAP.V2.C20.02",
+        "CAP.V3.C02.01"
+      ],
+      "to": "CAP.V3.C09.01",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "Used capital and capital advanced, accounting period",
+      "case": "capital_bases",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_9840fc79fae2cb95",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "CAP.V3.C01.01"
+      ],
+      "to": "CAP.V3.C09.01",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "Used capital and capital advanced, accounting period",
+      "case": "capital_bases",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_9b5c2437c6da8536",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "CAP.V2.C20.02"
+      ],
+      "to": "CAP.V3.C09.01",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "Used capital and capital advanced, accounting period",
+      "case": "capital_bases",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_7b21ebe32a9687f8",
+      "evidence": "E2"
+    }
+  ]
+}

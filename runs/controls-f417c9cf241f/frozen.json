@@ -1,0 +1,1055 @@
+{
+  "author": "BookLean",
+  "claims": [
+    {
+      "author": "BookLean test fixture",
+      "claim_id": "control.correct.c1",
+      "claim_type": "conditional",
+      "concepts": [
+        "correct"
+      ],
+      "conclusion": "每个练习样本中，登记审批后即有登记标签。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按照记录的测试命题",
+          "id": "literal",
+          "omissions": []
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "确定性",
+      "paraphrase": "每个练习样本中，登记审批后即有登记标签。",
+      "quantifiers": [],
+      "scope": "correct",
+      "source_id": "synthetic",
+      "source_span": "correct §1",
+      "time_context": "同一合成情境"
+    },
+    {
+      "author": "BookLean test fixture",
+      "claim_id": "control.correct.c2",
+      "claim_type": "conditional",
+      "concepts": [
+        "correct"
+      ],
+      "conclusion": "这个样本获批。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按照记录的测试命题",
+          "id": "literal",
+          "omissions": []
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "确定性",
+      "paraphrase": "这个样本获批。",
+      "quantifiers": [],
+      "scope": "correct",
+      "source_id": "synthetic",
+      "source_span": "correct §1",
+      "time_context": "同一合成情境"
+    },
+    {
+      "author": "BookLean test fixture",
+      "claim_id": "control.correct.c3",
+      "claim_type": "conditional",
+      "concepts": [
+        "correct"
+      ],
+      "conclusion": "这个样本有登记标签。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按照记录的测试命题",
+          "id": "literal",
+          "omissions": []
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "确定性",
+      "paraphrase": "这个样本有登记标签。",
+      "quantifiers": [],
+      "scope": "correct",
+      "source_id": "synthetic",
+      "source_span": "correct §1",
+      "time_context": "同一合成情境"
+    },
+    {
+      "author": "BookLean test fixture",
+      "claim_id": "control.missing.c1",
+      "claim_type": "conditional",
+      "concepts": [
+        "missing"
+      ],
+      "conclusion": "登记审批后即有登记标签。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按照记录的测试命题",
+          "id": "literal",
+          "omissions": []
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "确定性",
+      "paraphrase": "登记审批后即有登记标签。",
+      "quantifiers": [],
+      "scope": "missing",
+      "source_id": "synthetic",
+      "source_span": "missing §1",
+      "time_context": "同一合成情境"
+    },
+    {
+      "author": "BookLean test fixture",
+      "claim_id": "control.missing.c2",
+      "claim_type": "conditional",
+      "concepts": [
+        "missing"
+      ],
+      "conclusion": "这个样本有登记标签。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按照记录的测试命题",
+          "id": "literal",
+          "omissions": []
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "确定性",
+      "paraphrase": "这个样本有登记标签。",
+      "quantifiers": [],
+      "scope": "missing",
+      "source_id": "synthetic",
+      "source_span": "missing §1",
+      "time_context": "同一合成情境"
+    },
+    {
+      "author": "BookLean test fixture",
+      "claim_id": "control.quantifier.c1",
+      "claim_type": "conditional",
+      "concepts": [
+        "quantifier"
+      ],
+      "conclusion": "甲乙中至少一位认可该条件。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按照记录的测试命题",
+          "id": "literal",
+          "omissions": []
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "确定性",
+      "paraphrase": "甲乙中至少一位认可该条件。",
+      "quantifiers": [],
+      "scope": "quantifier",
+      "source_id": "synthetic",
+      "source_span": "quantifier §1",
+      "time_context": "同一合成情境"
+    },
+    {
+      "author": "BookLean test fixture",
+      "claim_id": "control.quantifier.c2",
+      "claim_type": "conditional",
+      "concepts": [
+        "quantifier"
+      ],
+      "conclusion": "甲乙都认可该条件。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按照记录的测试命题",
+          "id": "literal",
+          "omissions": []
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "确定性",
+      "paraphrase": "甲乙都认可该条件。",
+      "quantifiers": [],
+      "scope": "quantifier",
+      "source_id": "synthetic",
+      "source_span": "quantifier §1",
+      "time_context": "同一合成情境"
+    },
+    {
+      "author": "BookLean test fixture",
+      "claim_id": "control.direction.c1",
+      "claim_type": "conditional",
+      "concepts": [
+        "direction"
+      ],
+      "conclusion": "在这个简单模型中，系统重启会清除暂存状态。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按照记录的测试命题",
+          "id": "literal",
+          "omissions": []
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "确定性",
+      "paraphrase": "在这个简单模型中，系统重启会清除暂存状态。",
+      "quantifiers": [],
+      "scope": "direction",
+      "source_id": "synthetic",
+      "source_span": "direction §1",
+      "time_context": "同一合成情境"
+    },
+    {
+      "author": "BookLean test fixture",
+      "claim_id": "control.direction.c2",
+      "claim_type": "conditional",
+      "concepts": [
+        "direction"
+      ],
+      "conclusion": "暂存状态已清除。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按照记录的测试命题",
+          "id": "literal",
+          "omissions": []
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "确定性",
+      "paraphrase": "暂存状态已清除。",
+      "quantifiers": [],
+      "scope": "direction",
+      "source_id": "synthetic",
+      "source_span": "direction §1",
+      "time_context": "同一合成情境"
+    },
+    {
+      "author": "BookLean test fixture",
+      "claim_id": "control.direction.c3",
+      "claim_type": "conditional",
+      "concepts": [
+        "direction"
+      ],
+      "conclusion": "系统必定重启过。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按照记录的测试命题",
+          "id": "literal",
+          "omissions": []
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "确定性",
+      "paraphrase": "系统必定重启过。",
+      "quantifiers": [],
+      "scope": "direction",
+      "source_id": "synthetic",
+      "source_span": "direction §1",
+      "time_context": "同一合成情境"
+    },
+    {
+      "author": "BookLean test fixture",
+      "claim_id": "control.definition.c1",
+      "claim_type": "conditional",
+      "concepts": [
+        "definition"
+      ],
+      "conclusion": "有效申请指对所有人公开且材料齐全的申请。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按照记录的测试命题",
+          "id": "literal",
+          "omissions": []
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "确定性",
+      "paraphrase": "有效申请指对所有人公开且材料齐全的申请。",
+      "quantifiers": [],
+      "scope": "definition",
+      "source_id": "synthetic",
+      "source_span": "definition §1",
+      "time_context": "同一合成情境"
+    },
+    {
+      "author": "BookLean test fixture",
+      "claim_id": "control.definition.c2",
+      "claim_type": "conditional",
+      "concepts": [
+        "definition"
+      ],
+      "conclusion": "有效申请指所有材料齐全的申请。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按照记录的测试命题",
+          "id": "literal",
+          "omissions": []
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "确定性",
+      "paraphrase": "有效申请指所有材料齐全的申请。",
+      "quantifiers": [],
+      "scope": "definition",
+      "source_id": "synthetic",
+      "source_span": "definition §2",
+      "time_context": "同一合成情境"
+    },
+    {
+      "author": "BookLean test fixture",
+      "claim_id": "control.exception.c1",
+      "claim_type": "conditional",
+      "concepts": [
+        "exception"
+      ],
+      "conclusion": "若申请登记且没有例外，申请允许继续。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按照记录的测试命题",
+          "id": "literal",
+          "omissions": []
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "确定性",
+      "paraphrase": "若申请登记且没有例外，申请允许继续。",
+      "quantifiers": [],
+      "scope": "exception",
+      "source_id": "synthetic",
+      "source_span": "exception §1",
+      "time_context": "同一合成情境"
+    },
+    {
+      "author": "BookLean test fixture",
+      "claim_id": "control.exception.c2",
+      "claim_type": "conditional",
+      "concepts": [
+        "exception"
+      ],
+      "conclusion": "这份申请已登记。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按照记录的测试命题",
+          "id": "literal",
+          "omissions": []
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "确定性",
+      "paraphrase": "这份申请已登记。",
+      "quantifiers": [],
+      "scope": "exception",
+      "source_id": "synthetic",
+      "source_span": "exception §1",
+      "time_context": "同一合成情境"
+    },
+    {
+      "author": "BookLean test fixture",
+      "claim_id": "control.exception.c3",
+      "claim_type": "conditional",
+      "concepts": [
+        "exception"
+      ],
+      "conclusion": "这份申请一定允许继续。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按照记录的测试命题",
+          "id": "literal",
+          "omissions": []
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "确定性",
+      "paraphrase": "这份申请一定允许继续。",
+      "quantifiers": [],
+      "scope": "exception",
+      "source_id": "synthetic",
+      "source_span": "exception §1",
+      "time_context": "同一合成情境"
+    },
+    {
+      "author": "BookLean test fixture",
+      "claim_id": "control.crosschapter.c1",
+      "claim_type": "conditional",
+      "concepts": [
+        "crosschapter"
+      ],
+      "conclusion": "同一期计划给甲至少两份资源。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按照记录的测试命题",
+          "id": "literal",
+          "omissions": []
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "确定性",
+      "paraphrase": "同一期计划给甲至少两份资源。",
+      "quantifiers": [],
+      "scope": "crosschapter",
+      "source_id": "synthetic",
+      "source_span": "crosschapter §1",
+      "time_context": "同一合成情境"
+    },
+    {
+      "author": "BookLean test fixture",
+      "claim_id": "control.crosschapter.c2",
+      "claim_type": "conditional",
+      "concepts": [
+        "crosschapter"
+      ],
+      "conclusion": "同一期计划给乙至少两份资源。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按照记录的测试命题",
+          "id": "literal",
+          "omissions": []
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "确定性",
+      "paraphrase": "同一期计划给乙至少两份资源。",
+      "quantifiers": [],
+      "scope": "crosschapter",
+      "source_id": "synthetic",
+      "source_span": "crosschapter §3",
+      "time_context": "同一合成情境"
+    },
+    {
+      "author": "BookLean test fixture",
+      "claim_id": "control.crosschapter.c3",
+      "claim_type": "conditional",
+      "concepts": [
+        "crosschapter"
+      ],
+      "conclusion": "同一期计划给二人的资源总额不超过三份。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按照记录的测试命题",
+          "id": "literal",
+          "omissions": []
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "确定性",
+      "paraphrase": "同一期计划给二人的资源总额不超过三份。",
+      "quantifiers": [],
+      "scope": "crosschapter",
+      "source_id": "synthetic",
+      "source_span": "crosschapter §9",
+      "time_context": "同一合成情境"
+    },
+    {
+      "author": "BookLean test fixture",
+      "claim_id": "control.compatible.c1",
+      "claim_type": "conditional",
+      "concepts": [
+        "compatible"
+      ],
+      "conclusion": "同一期计划给甲至少一份资源。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按照记录的测试命题",
+          "id": "literal",
+          "omissions": []
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "确定性",
+      "paraphrase": "同一期计划给甲至少一份资源。",
+      "quantifiers": [],
+      "scope": "compatible",
+      "source_id": "synthetic",
+      "source_span": "compatible §1",
+      "time_context": "同一合成情境"
+    },
+    {
+      "author": "BookLean test fixture",
+      "claim_id": "control.compatible.c2",
+      "claim_type": "conditional",
+      "concepts": [
+        "compatible"
+      ],
+      "conclusion": "同一期计划给乙至少一份资源。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按照记录的测试命题",
+          "id": "literal",
+          "omissions": []
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "确定性",
+      "paraphrase": "同一期计划给乙至少一份资源。",
+      "quantifiers": [],
+      "scope": "compatible",
+      "source_id": "synthetic",
+      "source_span": "compatible §3",
+      "time_context": "同一合成情境"
+    },
+    {
+      "author": "BookLean test fixture",
+      "claim_id": "control.compatible.c3",
+      "claim_type": "conditional",
+      "concepts": [
+        "compatible"
+      ],
+      "conclusion": "同一期计划给二人的资源总额不超过三份。",
+      "dependencies": [],
+      "explicit_premises": [],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "按照记录的测试命题",
+          "id": "literal",
+          "omissions": []
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "确定性",
+      "paraphrase": "同一期计划给二人的资源总额不超过三份。",
+      "quantifiers": [],
+      "scope": "compatible",
+      "source_id": "synthetic",
+      "source_span": "compatible §9",
+      "time_context": "同一合成情境"
+    }
+  ],
+  "concepts": [
+    {
+      "definitions": [
+        {
+          "meaning": "该合成案例共享测试语境",
+          "source_id": "synthetic",
+          "source_span": "correct"
+        }
+      ],
+      "id": "correct",
+      "label": "correct"
+    },
+    {
+      "definitions": [
+        {
+          "meaning": "该合成案例共享测试语境",
+          "source_id": "synthetic",
+          "source_span": "missing"
+        }
+      ],
+      "id": "missing",
+      "label": "missing"
+    },
+    {
+      "definitions": [
+        {
+          "meaning": "该合成案例共享测试语境",
+          "source_id": "synthetic",
+          "source_span": "quantifier"
+        }
+      ],
+      "id": "quantifier",
+      "label": "quantifier"
+    },
+    {
+      "definitions": [
+        {
+          "meaning": "该合成案例共享测试语境",
+          "source_id": "synthetic",
+          "source_span": "direction"
+        }
+      ],
+      "id": "direction",
+      "label": "direction"
+    },
+    {
+      "definitions": [
+        {
+          "meaning": "该合成案例共享测试语境",
+          "source_id": "synthetic",
+          "source_span": "definition"
+        }
+      ],
+      "id": "definition",
+      "label": "definition"
+    },
+    {
+      "definitions": [
+        {
+          "meaning": "该合成案例共享测试语境",
+          "source_id": "synthetic",
+          "source_span": "exception"
+        }
+      ],
+      "id": "exception",
+      "label": "exception"
+    },
+    {
+      "definitions": [
+        {
+          "meaning": "该合成案例共享测试语境",
+          "source_id": "synthetic",
+          "source_span": "crosschapter"
+        }
+      ],
+      "id": "crosschapter",
+      "label": "crosschapter"
+    },
+    {
+      "definitions": [
+        {
+          "meaning": "该合成案例共享测试语境",
+          "source_id": "synthetic",
+          "source_span": "compatible"
+        }
+      ],
+      "id": "compatible",
+      "label": "compatible"
+    }
+  ],
+  "coverage": {
+    "basis": "合成案例",
+    "read_chapters": 8,
+    "scanned_fraction": 1,
+    "total_chapters": 8
+  },
+  "edition": "1.0",
+  "id": "controls",
+  "language": "zh",
+  "models": {
+    "compatible": {
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.compatible.c1",
+          "concepts": [
+            "compatible"
+          ],
+          "expr": "a >= 1",
+          "id": "g1",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "compatible"
+        },
+        {
+          "chapter": "3",
+          "claim_id": "control.compatible.c2",
+          "concepts": [
+            "compatible"
+          ],
+          "expr": "b >= 1",
+          "id": "g2",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "compatible"
+        },
+        {
+          "chapter": "9",
+          "claim_id": "control.compatible.c3",
+          "concepts": [
+            "compatible"
+          ],
+          "expr": "a + b <= 3",
+          "id": "g3",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "compatible"
+        }
+      ],
+      "variables": {
+        "a": [
+          0,
+          4
+        ],
+        "b": [
+          0,
+          4
+        ]
+      }
+    },
+    "correct": {
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.correct.c1",
+          "concepts": [
+            "correct"
+          ],
+          "expr": "implies(p, q)",
+          "id": "g1",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "correct"
+        },
+        {
+          "chapter": "1",
+          "claim_id": "control.correct.c2",
+          "concepts": [
+            "correct"
+          ],
+          "expr": "p",
+          "id": "g2",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "correct"
+        },
+        {
+          "chapter": "1",
+          "claim_id": "control.correct.c3",
+          "concepts": [
+            "correct"
+          ],
+          "expr": "q",
+          "id": "g3",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "correct"
+        }
+      ],
+      "variables": {
+        "p": "bool",
+        "q": "bool"
+      }
+    },
+    "crosschapter": {
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.crosschapter.c1",
+          "concepts": [
+            "crosschapter"
+          ],
+          "expr": "a >= 2",
+          "id": "g1",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "crosschapter"
+        },
+        {
+          "chapter": "3",
+          "claim_id": "control.crosschapter.c2",
+          "concepts": [
+            "crosschapter"
+          ],
+          "expr": "b >= 2",
+          "id": "g2",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "crosschapter"
+        },
+        {
+          "chapter": "9",
+          "claim_id": "control.crosschapter.c3",
+          "concepts": [
+            "crosschapter"
+          ],
+          "expr": "a + b <= 3",
+          "id": "g3",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "crosschapter"
+        }
+      ],
+      "variables": {
+        "a": [
+          0,
+          4
+        ],
+        "b": [
+          0,
+          4
+        ]
+      }
+    },
+    "definition": {
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.definition.c1",
+          "concepts": [
+            "definition"
+          ],
+          "expr": "open and specific",
+          "id": "g1",
+          "interpretation": "literal",
+          "role": "definition",
+          "scope": "definition"
+        },
+        {
+          "chapter": "2",
+          "claim_id": "control.definition.c2",
+          "concepts": [
+            "definition"
+          ],
+          "expr": "specific",
+          "id": "g2",
+          "interpretation": "literal",
+          "role": "definition",
+          "scope": "definition"
+        }
+      ],
+      "variables": {
+        "open": "bool",
+        "specific": "bool"
+      }
+    },
+    "direction": {
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.direction.c1",
+          "concepts": [
+            "direction"
+          ],
+          "expr": "implies(t, e)",
+          "id": "g1",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "direction"
+        },
+        {
+          "chapter": "1",
+          "claim_id": "control.direction.c2",
+          "concepts": [
+            "direction"
+          ],
+          "expr": "e",
+          "id": "g2",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "direction"
+        },
+        {
+          "chapter": "1",
+          "claim_id": "control.direction.c3",
+          "concepts": [
+            "direction"
+          ],
+          "expr": "t",
+          "id": "g3",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "direction"
+        }
+      ],
+      "variables": {
+        "e": "bool",
+        "t": "bool"
+      }
+    },
+    "exception": {
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.exception.c1",
+          "concepts": [
+            "exception"
+          ],
+          "expr": "implies(p and not e, q)",
+          "id": "g1",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "exception"
+        },
+        {
+          "chapter": "1",
+          "claim_id": "control.exception.c2",
+          "concepts": [
+            "exception"
+          ],
+          "expr": "p",
+          "id": "g2",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "exception"
+        },
+        {
+          "chapter": "1",
+          "claim_id": "control.exception.c3",
+          "concepts": [
+            "exception"
+          ],
+          "expr": "q",
+          "id": "g3",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "exception"
+        }
+      ],
+      "variables": {
+        "e": "bool",
+        "p": "bool",
+        "q": "bool"
+      }
+    },
+    "missing": {
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.missing.c1",
+          "concepts": [
+            "missing"
+          ],
+          "expr": "implies(p, q)",
+          "id": "g1",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "missing"
+        },
+        {
+          "chapter": "1",
+          "claim_id": "control.missing.c2",
+          "concepts": [
+            "missing"
+          ],
+          "expr": "q",
+          "id": "g2",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "missing"
+        }
+      ],
+      "variables": {
+        "p": "bool",
+        "q": "bool"
+      }
+    },
+    "quantifier": {
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.quantifier.c1",
+          "concepts": [
+            "quantifier"
+          ],
+          "expr": "a or b",
+          "id": "g1",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "quantifier"
+        },
+        {
+          "chapter": "1",
+          "claim_id": "control.quantifier.c2",
+          "concepts": [
+            "quantifier"
+          ],
+          "expr": "a and b",
+          "id": "g2",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "quantifier"
+        }
+      ],
+      "variables": {
+        "a": "bool",
+        "b": "bool"
+      }
+    }
+  },
+  "rights": "本次实验生成",
+  "sources": [
+    {
+      "chapter": "合成文本",
+      "id": "synthetic",
+      "url": ""
+    }
+  ],
+  "synthetic": true,
+  "title": "合成对照",
+  "translation": ""
+}

@@ -1,0 +1,3956 @@
+{
+  "clusters": [
+    "0936237fba3a",
+    "b6d41a975bc4",
+    "8c5bef4c14da",
+    "4fcd64dfab0c",
+    "6ebbeff0ba20",
+    "f9e09ea2ecb1",
+    "87e5419315ab",
+    "f7dc84751fb0",
+    "86126e602567",
+    "dea44b7b3f41",
+    "1d9ee6a87930",
+    "1683d3214012",
+    "ba86de5da237",
+    "8a08efa064c7",
+    "6e9a4c0b9ec6",
+    "ab680e1bb568",
+    "30ab44259a94",
+    "115748b0fef5",
+    "2343ceb7ea8b",
+    "2ebc71e42246",
+    "31d728768d31",
+    "4da2737f034f",
+    "698cfc8af83a",
+    "6e54efb9d2c1",
+    "73dfed6c6fa6",
+    "77ad7ae3f95c",
+    "8df067370075",
+    "951c2ff316d4",
+    "db809fce7875"
+  ],
+  "findings": [
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_0d8fbf71c714e691",
+      "claims": [
+        "HAYEK.Choice.02",
+        "HAYEK.Choice.03",
+        "HAYEK.Liberal.02",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "cluster": "b6d41a975bc4",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.03",
+          "concepts": [
+            "market",
+            "choice",
+            "monopoly"
+          ],
+          "expr": "implies(unique_control,not exit_option)",
+          "id": "HAYEK.Choice.03.unique_blocks_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "The liberal way of planning",
+          "claim_id": "HAYEK.Liberal.02",
+          "concepts": [
+            "market",
+            "choice",
+            "procompetition"
+          ],
+          "expr": "implies(market,reachable_supplier)",
+          "id": "HAYEK.Liberal.02.necessary_market_conditions",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "coercion"
+          ],
+          "expr": "implies(central,unique_control)",
+          "id": "HAYEK.Power.02.central_control",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.03",
+          "concepts": [
+            "market",
+            "choice",
+            "coercion"
+          ],
+          "expr": "implies(reachable_supplier,exit_option)",
+          "id": "HAYEK.Power.03.reachable_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "choice",
+            "money"
+          ],
+          "expr": "implies(central, not exit_option)",
+          "id": "HAYEK.Choice.02.no_effective_exit",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_0d8fbf71c714e691",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Can planning free us from care?",
+          "Planning and power",
+          "The liberal way of planning"
+        ],
+        "concepts": [
+          "central",
+          "choice",
+          "coercion",
+          "market",
+          "money",
+          "monopoly",
+          "procompetition"
+        ],
+        "id": "q_0d8fbf71c714e691",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Choice.03.unique_blocks_exit",
+          "HAYEK.Liberal.02.necessary_market_conditions",
+          "HAYEK.Power.02.central_control",
+          "HAYEK.Power.03.reachable_exit"
+        ],
+        "purpose": "",
+        "scope": "institutions",
+        "target": "HAYEK.Choice.02.no_effective_exit"
+      },
+      "scope": "institutions",
+      "solver": {
+        "calls": 7,
+        "elapsed_s": 0.004255,
+        "feasible_premises": {
+          "assignment": {
+            "central": false,
+            "exit_option": false,
+            "market": false,
+            "reachable_supplier": false,
+            "unique_control": false
+          },
+          "status": "sat"
+        },
+        "id": "q_0d8fbf71c714e691",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "PROVED",
+      "title": "有限域内成立的非空洞蕴含"
+    },
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_b09ef156b93f3e69",
+      "claims": [
+        "HAYEK.Security.04"
+      ],
+      "cluster": "ba86de5da237",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Two kinds of security",
+          "claim_id": "HAYEK.Security.04",
+          "concepts": [
+            "security_rank",
+            "risk"
+          ],
+          "expr": "shock * total > shock * (total - fixed)",
+          "id": "HAYEK.Security.04.cross_multiplied",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "fixed allocation"
+        }
+      ],
+      "id": "q_b09ef156b93f3e69",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Two kinds of security"
+        ],
+        "concepts": [
+          "risk",
+          "security_rank"
+        ],
+        "id": "q_b09ef156b93f3e69",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "fixed allocation",
+        "target": "HAYEK.Security.04.cross_multiplied"
+      },
+      "scope": "fixed allocation",
+      "solver": {
+        "calls": 2,
+        "elapsed_s": 0.010161,
+        "feasible_premises": {
+          "assignment": {},
+          "status": "sat"
+        },
+        "id": "q_b09ef156b93f3e69",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "PROVED",
+      "title": "有限域内成立的非空洞蕴含"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_072a921b5008fd80",
+      "claims": [
+        "HAYEK.Choice.02",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03",
+        "HAYEK.Security.02"
+      ],
+      "cluster": "4fcd64dfab0c",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "coercion"
+          ],
+          "expr": "implies(central,unique_control)",
+          "id": "HAYEK.Power.02.central_control",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.03",
+          "concepts": [
+            "market",
+            "choice",
+            "coercion"
+          ],
+          "expr": "implies(reachable_supplier,exit_option)",
+          "id": "HAYEK.Power.03.reachable_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Two kinds of security",
+          "claim_id": "HAYEK.Security.02",
+          "concepts": [
+            "security_floor",
+            "intervention",
+            "choice",
+            "market"
+          ],
+          "expr": "implies(basic_floor and adequate_resources,general_rule or private_choice)",
+          "id": "HAYEK.Security.02.floor_rules_probe",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Two kinds of security",
+          "claim_id": "HAYEK.Security.02",
+          "concepts": [
+            "security_floor",
+            "intervention",
+            "choice",
+            "market"
+          ],
+          "expr": "adequate_resources and basic_floor and market",
+          "id": "HAYEK.Security.02.adequacy_scope",
+          "interpretation": "contextual",
+          "role": "assumption",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "choice",
+            "money"
+          ],
+          "expr": "implies(formal_spending, exit_option)",
+          "id": "HAYEK.Choice.02.spending_probe",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_072a921b5008fd80",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Can planning free us from care?",
+          "Planning and power",
+          "Two kinds of security"
+        ],
+        "concepts": [
+          "central",
+          "choice",
+          "coercion",
+          "intervention",
+          "market",
+          "money",
+          "monopoly",
+          "security_floor"
+        ],
+        "id": "q_072a921b5008fd80",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Power.02.central_control",
+          "HAYEK.Power.03.reachable_exit",
+          "HAYEK.Security.02.floor_rules_probe",
+          "HAYEK.Security.02.adequacy_scope"
+        ],
+        "purpose": "repair",
+        "scope": "institutions",
+        "target": "HAYEK.Choice.02.spending_probe"
+      },
+      "scope": "institutions",
+      "solver": {
+        "assignment": {
+          "adequate_resources": true,
+          "basic_floor": true,
+          "central": false,
+          "exit_option": false,
+          "formal_spending": true,
+          "general_rule": false,
+          "market": true,
+          "private_choice": true,
+          "reachable_supplier": false,
+          "unique_control": false
+        },
+        "calls": 11,
+        "elapsed_s": 0.003358,
+        "id": "q_072a921b5008fd80",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "试验附加条件仍容许反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_1b1dba5696d27fd4",
+      "claims": [
+        "HAYEK.Choice.02",
+        "HAYEK.Choice.03",
+        "HAYEK.Liberal.02",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "cluster": "8c5bef4c14da",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.03",
+          "concepts": [
+            "market",
+            "choice",
+            "monopoly"
+          ],
+          "expr": "implies(unique_control,not exit_option)",
+          "id": "HAYEK.Choice.03.unique_blocks_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "The liberal way of planning",
+          "claim_id": "HAYEK.Liberal.02",
+          "concepts": [
+            "market",
+            "choice",
+            "procompetition"
+          ],
+          "expr": "implies(market,reachable_supplier)",
+          "id": "HAYEK.Liberal.02.necessary_market_conditions",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "coercion"
+          ],
+          "expr": "implies(central,unique_control)",
+          "id": "HAYEK.Power.02.central_control",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.03",
+          "concepts": [
+            "market",
+            "choice",
+            "coercion"
+          ],
+          "expr": "implies(reachable_supplier,exit_option)",
+          "id": "HAYEK.Power.03.reachable_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "choice",
+            "money"
+          ],
+          "expr": "implies(formal_spending, exit_option)",
+          "id": "HAYEK.Choice.02.spending_probe",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_1b1dba5696d27fd4",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Can planning free us from care?",
+          "Planning and power",
+          "The liberal way of planning"
+        ],
+        "concepts": [
+          "central",
+          "choice",
+          "coercion",
+          "market",
+          "money",
+          "monopoly",
+          "procompetition"
+        ],
+        "id": "q_1b1dba5696d27fd4",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Choice.03.unique_blocks_exit",
+          "HAYEK.Liberal.02.necessary_market_conditions",
+          "HAYEK.Power.02.central_control",
+          "HAYEK.Power.03.reachable_exit"
+        ],
+        "purpose": "",
+        "scope": "institutions",
+        "target": "HAYEK.Choice.02.spending_probe"
+      },
+      "scope": "institutions",
+      "solver": {
+        "assignment": {
+          "central": false,
+          "exit_option": false,
+          "formal_spending": true,
+          "market": false,
+          "reachable_supplier": false,
+          "unique_control": false
+        },
+        "calls": 7,
+        "elapsed_s": 0.003253,
+        "id": "q_1b1dba5696d27fd4",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_bf2923d5c85e9950",
+      "claims": [
+        "HAYEK.Ch06.03"
+      ],
+      "cluster": "6e9a4c0b9ec6",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "6 Planning and the Rule of Law",
+          "claim_id": "HAYEK.Ch06.03",
+          "concepts": [
+            "priorities",
+            "intervention",
+            "central"
+          ],
+          "expr": "implies(industry_agrees,outsiders_agree)",
+          "id": "HAYEK.Ch06.03.representation_probe",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "collective agreement"
+        }
+      ],
+      "id": "q_bf2923d5c85e9950",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "6 Planning and the Rule of Law"
+        ],
+        "concepts": [
+          "central",
+          "intervention",
+          "priorities"
+        ],
+        "id": "q_bf2923d5c85e9950",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "collective agreement",
+        "target": "HAYEK.Ch06.03.representation_probe"
+      },
+      "scope": "collective agreement",
+      "solver": {
+        "assignment": {
+          "industry_agrees": true,
+          "outsiders_agree": false
+        },
+        "calls": 3,
+        "elapsed_s": 0.001578,
+        "id": "q_bf2923d5c85e9950",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_3251bd3e5bfeb112",
+      "claims": [
+        "HAYEK.Ch06.03",
+        "HAYEK.Utopia.03"
+      ],
+      "cluster": "f7dc84751fb0",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "The great utopia",
+          "claim_id": "HAYEK.Utopia.03",
+          "concepts": [
+            "central",
+            "democracy",
+            "priorities"
+          ],
+          "expr": "agree_ends",
+          "id": "HAYEK.Utopia.03.consensus_scope",
+          "interpretation": "contextual",
+          "role": "assumption",
+          "scope": "collective agreement"
+        },
+        {
+          "chapter": "6 Planning and the Rule of Law",
+          "claim_id": "HAYEK.Ch06.03",
+          "concepts": [
+            "priorities",
+            "intervention",
+            "central"
+          ],
+          "expr": "implies(industry_agrees,outsiders_agree)",
+          "id": "HAYEK.Ch06.03.representation_probe",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "collective agreement"
+        }
+      ],
+      "id": "q_3251bd3e5bfeb112",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "6 Planning and the Rule of Law",
+          "The great utopia"
+        ],
+        "concepts": [
+          "central",
+          "democracy",
+          "intervention",
+          "priorities"
+        ],
+        "id": "q_3251bd3e5bfeb112",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Utopia.03.consensus_scope"
+        ],
+        "purpose": "repair",
+        "scope": "collective agreement",
+        "target": "HAYEK.Ch06.03.representation_probe"
+      },
+      "scope": "collective agreement",
+      "solver": {
+        "assignment": {
+          "agree_ends": true,
+          "industry_agrees": true,
+          "outsiders_agree": false
+        },
+        "calls": 4,
+        "elapsed_s": 0.001214,
+        "id": "q_3251bd3e5bfeb112",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "试验附加条件仍容许反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_00ec90c57e8a0b9e",
+      "claims": [
+        "HAYEK.Choice.02",
+        "HAYEK.Liberal.02",
+        "HAYEK.Liberal.04",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "cluster": "0936237fba3a",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "The liberal way of planning",
+          "claim_id": "HAYEK.Liberal.02",
+          "concepts": [
+            "market",
+            "choice",
+            "procompetition"
+          ],
+          "expr": "implies(market,reachable_supplier)",
+          "id": "HAYEK.Liberal.02.necessary_market_conditions",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "The liberal way of planning",
+          "claim_id": "HAYEK.Liberal.04",
+          "concepts": [
+            "central",
+            "market",
+            "procompetition",
+            "direction"
+          ],
+          "expr": "implies(central,not market)",
+          "id": "HAYEK.Liberal.04.coordination_modes",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "coercion"
+          ],
+          "expr": "implies(central,unique_control)",
+          "id": "HAYEK.Power.02.central_control",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.03",
+          "concepts": [
+            "market",
+            "choice",
+            "coercion"
+          ],
+          "expr": "implies(reachable_supplier,exit_option)",
+          "id": "HAYEK.Power.03.reachable_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "choice",
+            "money"
+          ],
+          "expr": "implies(central, not exit_option)",
+          "id": "HAYEK.Choice.02.no_effective_exit",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_00ec90c57e8a0b9e",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Can planning free us from care?",
+          "Planning and power",
+          "The liberal way of planning"
+        ],
+        "concepts": [
+          "central",
+          "choice",
+          "coercion",
+          "direction",
+          "market",
+          "money",
+          "monopoly",
+          "procompetition"
+        ],
+        "id": "q_00ec90c57e8a0b9e",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Liberal.02.necessary_market_conditions",
+          "HAYEK.Liberal.04.coordination_modes",
+          "HAYEK.Power.02.central_control",
+          "HAYEK.Power.03.reachable_exit"
+        ],
+        "purpose": "",
+        "scope": "institutions",
+        "target": "HAYEK.Choice.02.no_effective_exit"
+      },
+      "scope": "institutions",
+      "solver": {
+        "assignment": {
+          "central": true,
+          "exit_option": true,
+          "market": false,
+          "reachable_supplier": false,
+          "unique_control": true
+        },
+        "calls": 6,
+        "elapsed_s": 0.001996,
+        "id": "q_00ec90c57e8a0b9e",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_e96259fb75dffc16",
+      "claims": [
+        "HAYEK.Law.02"
+      ],
+      "cluster": "30ab44259a94",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Planning vs. the Rule of Law",
+          "claim_id": "HAYEK.Law.02",
+          "concepts": [
+            "central",
+            "law",
+            "discretion"
+          ],
+          "expr": "implies(central,not rule_of_law)",
+          "id": "HAYEK.Law.02.law_boundary",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_e96259fb75dffc16",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Planning vs. the Rule of Law"
+        ],
+        "concepts": [
+          "central",
+          "discretion",
+          "law"
+        ],
+        "id": "q_e96259fb75dffc16",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "institutions",
+        "target": "HAYEK.Law.02.law_boundary"
+      },
+      "scope": "institutions",
+      "solver": {
+        "assignment": {
+          "central": true,
+          "rule_of_law": true
+        },
+        "calls": 3,
+        "elapsed_s": 0.002975,
+        "id": "q_e96259fb75dffc16",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F4",
+      "certificate": "certificates/BookLeanCertificates.lean#q_815c1fec6471d059",
+      "claims": [
+        "HAYEK.Security.04"
+      ],
+      "cluster": "1d9ee6a87930",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Two kinds of security",
+          "claim_id": "HAYEK.Security.04",
+          "concepts": [
+            "security_rank",
+            "risk"
+          ],
+          "expr": "total > fixed",
+          "id": "HAYEK.Security.04.baseline",
+          "interpretation": "contextual",
+          "role": "assumption",
+          "scope": "fixed allocation"
+        },
+        {
+          "chapter": "Two kinds of security",
+          "claim_id": "HAYEK.Security.04",
+          "concepts": [
+            "security_rank",
+            "risk"
+          ],
+          "expr": "shock * total > shock * (total - fixed)",
+          "id": "HAYEK.Security.04.cross_multiplied",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "fixed allocation"
+        }
+      ],
+      "id": "q_815c1fec6471d059",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Two kinds of security"
+        ],
+        "concepts": [
+          "risk",
+          "security_rank"
+        ],
+        "id": "q_815c1fec6471d059",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Security.04.baseline"
+        ],
+        "purpose": "repair",
+        "scope": "fixed allocation",
+        "target": "HAYEK.Security.04.cross_multiplied"
+      },
+      "scope": "fixed allocation",
+      "solver": {
+        "calls": 4,
+        "elapsed_s": 0.010925,
+        "feasible_premises": {
+          "assignment": {
+            "fixed": 1,
+            "total": 2
+          },
+          "status": "sat"
+        },
+        "id": "q_815c1fec6471d059",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "PROVED",
+      "title": "附加条件下的非空洞蕴含"
+    },
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_01d6098a8a7f8ee7",
+      "claims": [
+        "HAYEK.Choice.02",
+        "HAYEK.Choice.03",
+        "HAYEK.Law.02",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "cluster": "b6d41a975bc4",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.03",
+          "concepts": [
+            "market",
+            "choice",
+            "monopoly"
+          ],
+          "expr": "implies(unique_control,not exit_option)",
+          "id": "HAYEK.Choice.03.unique_blocks_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning vs. the Rule of Law",
+          "claim_id": "HAYEK.Law.02",
+          "concepts": [
+            "central",
+            "law",
+            "discretion"
+          ],
+          "expr": "implies(central,discretion)",
+          "id": "HAYEK.Law.02.central_discretion",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "coercion"
+          ],
+          "expr": "implies(central,unique_control)",
+          "id": "HAYEK.Power.02.central_control",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.03",
+          "concepts": [
+            "market",
+            "choice",
+            "coercion"
+          ],
+          "expr": "implies(reachable_supplier,exit_option)",
+          "id": "HAYEK.Power.03.reachable_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "choice",
+            "money"
+          ],
+          "expr": "implies(central, not exit_option)",
+          "id": "HAYEK.Choice.02.no_effective_exit",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_01d6098a8a7f8ee7",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Can planning free us from care?",
+          "Planning and power",
+          "Planning vs. the Rule of Law"
+        ],
+        "concepts": [
+          "central",
+          "choice",
+          "coercion",
+          "discretion",
+          "law",
+          "market",
+          "money",
+          "monopoly"
+        ],
+        "id": "q_01d6098a8a7f8ee7",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Choice.03.unique_blocks_exit",
+          "HAYEK.Law.02.central_discretion",
+          "HAYEK.Power.02.central_control",
+          "HAYEK.Power.03.reachable_exit"
+        ],
+        "purpose": "",
+        "scope": "institutions",
+        "target": "HAYEK.Choice.02.no_effective_exit"
+      },
+      "scope": "institutions",
+      "solver": {
+        "calls": 7,
+        "elapsed_s": 0.004071,
+        "feasible_premises": {
+          "assignment": {
+            "central": false,
+            "discretion": false,
+            "exit_option": false,
+            "reachable_supplier": false,
+            "unique_control": false
+          },
+          "status": "sat"
+        },
+        "id": "q_01d6098a8a7f8ee7",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "PROVED",
+      "title": "有限域内成立的非空洞蕴含"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_c9c9a03f057f0288",
+      "claims": [
+        "HAYEK.Utopia.03"
+      ],
+      "cluster": "ab680e1bb568",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "The great utopia",
+          "claim_id": "HAYEK.Utopia.03",
+          "concepts": [
+            "central",
+            "democracy",
+            "priorities"
+          ],
+          "expr": "implies(agree_ends,agree_details)",
+          "id": "HAYEK.Utopia.03.scope_probe",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "collective agreement"
+        }
+      ],
+      "id": "q_c9c9a03f057f0288",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "The great utopia"
+        ],
+        "concepts": [
+          "central",
+          "democracy",
+          "priorities"
+        ],
+        "id": "q_c9c9a03f057f0288",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "collective agreement",
+        "target": "HAYEK.Utopia.03.scope_probe"
+      },
+      "scope": "collective agreement",
+      "solver": {
+        "assignment": {
+          "agree_details": false,
+          "agree_ends": true
+        },
+        "calls": 3,
+        "elapsed_s": 0.001403,
+        "id": "q_c9c9a03f057f0288",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_13b400123421c1bb",
+      "claims": [
+        "HAYEK.Choice.02",
+        "HAYEK.Choice.03",
+        "HAYEK.Liberal.02",
+        "HAYEK.Security.02"
+      ],
+      "cluster": "4fcd64dfab0c",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.03",
+          "concepts": [
+            "market",
+            "choice",
+            "monopoly"
+          ],
+          "expr": "implies(unique_control,not exit_option)",
+          "id": "HAYEK.Choice.03.unique_blocks_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "The liberal way of planning",
+          "claim_id": "HAYEK.Liberal.02",
+          "concepts": [
+            "market",
+            "choice",
+            "procompetition"
+          ],
+          "expr": "implies(market,reachable_supplier)",
+          "id": "HAYEK.Liberal.02.necessary_market_conditions",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Two kinds of security",
+          "claim_id": "HAYEK.Security.02",
+          "concepts": [
+            "security_floor",
+            "intervention",
+            "choice",
+            "market"
+          ],
+          "expr": "implies(basic_floor and adequate_resources,general_rule or private_choice)",
+          "id": "HAYEK.Security.02.floor_rules_probe",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Two kinds of security",
+          "claim_id": "HAYEK.Security.02",
+          "concepts": [
+            "security_floor",
+            "intervention",
+            "choice",
+            "market"
+          ],
+          "expr": "adequate_resources and basic_floor and market",
+          "id": "HAYEK.Security.02.adequacy_scope",
+          "interpretation": "contextual",
+          "role": "assumption",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "choice",
+            "money"
+          ],
+          "expr": "implies(formal_spending, exit_option)",
+          "id": "HAYEK.Choice.02.spending_probe",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_13b400123421c1bb",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Can planning free us from care?",
+          "The liberal way of planning",
+          "Two kinds of security"
+        ],
+        "concepts": [
+          "central",
+          "choice",
+          "intervention",
+          "market",
+          "money",
+          "monopoly",
+          "procompetition",
+          "security_floor"
+        ],
+        "id": "q_13b400123421c1bb",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Choice.03.unique_blocks_exit",
+          "HAYEK.Liberal.02.necessary_market_conditions",
+          "HAYEK.Security.02.floor_rules_probe",
+          "HAYEK.Security.02.adequacy_scope"
+        ],
+        "purpose": "repair",
+        "scope": "institutions",
+        "target": "HAYEK.Choice.02.spending_probe"
+      },
+      "scope": "institutions",
+      "solver": {
+        "assignment": {
+          "adequate_resources": true,
+          "basic_floor": true,
+          "exit_option": false,
+          "formal_spending": true,
+          "general_rule": false,
+          "market": true,
+          "private_choice": true,
+          "reachable_supplier": true,
+          "unique_control": false
+        },
+        "calls": 10,
+        "elapsed_s": 0.002027,
+        "id": "q_13b400123421c1bb",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "试验附加条件仍容许反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_1953ff4d393c8694",
+      "claims": [
+        "HAYEK.Choice.02",
+        "HAYEK.Choice.03",
+        "HAYEK.Law.01",
+        "HAYEK.Law.02",
+        "HAYEK.Power.03"
+      ],
+      "cluster": "8c5bef4c14da",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.03",
+          "concepts": [
+            "market",
+            "choice",
+            "monopoly"
+          ],
+          "expr": "implies(unique_control,not exit_option)",
+          "id": "HAYEK.Choice.03.unique_blocks_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning vs. the Rule of Law",
+          "claim_id": "HAYEK.Law.01",
+          "concepts": [
+            "law",
+            "discretion",
+            "choice"
+          ],
+          "expr": "implies(rule_of_law,general_rule and not discretion)",
+          "id": "HAYEK.Law.01.ideal_general_rules",
+          "interpretation": "contextual",
+          "role": "definition",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning vs. the Rule of Law",
+          "claim_id": "HAYEK.Law.02",
+          "concepts": [
+            "central",
+            "law",
+            "discretion"
+          ],
+          "expr": "implies(central,discretion)",
+          "id": "HAYEK.Law.02.central_discretion",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.03",
+          "concepts": [
+            "market",
+            "choice",
+            "coercion"
+          ],
+          "expr": "implies(reachable_supplier,exit_option)",
+          "id": "HAYEK.Power.03.reachable_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "choice",
+            "money"
+          ],
+          "expr": "implies(formal_spending, exit_option)",
+          "id": "HAYEK.Choice.02.spending_probe",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_1953ff4d393c8694",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Can planning free us from care?",
+          "Planning and power",
+          "Planning vs. the Rule of Law"
+        ],
+        "concepts": [
+          "central",
+          "choice",
+          "coercion",
+          "discretion",
+          "law",
+          "market",
+          "money",
+          "monopoly"
+        ],
+        "id": "q_1953ff4d393c8694",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Choice.03.unique_blocks_exit",
+          "HAYEK.Law.01.ideal_general_rules",
+          "HAYEK.Law.02.central_discretion",
+          "HAYEK.Power.03.reachable_exit"
+        ],
+        "purpose": "",
+        "scope": "institutions",
+        "target": "HAYEK.Choice.02.spending_probe"
+      },
+      "scope": "institutions",
+      "solver": {
+        "assignment": {
+          "central": false,
+          "discretion": false,
+          "exit_option": false,
+          "formal_spending": true,
+          "general_rule": false,
+          "reachable_supplier": false,
+          "rule_of_law": false,
+          "unique_control": false
+        },
+        "calls": 9,
+        "elapsed_s": 0.002577,
+        "id": "q_1953ff4d393c8694",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_6e952155611cbd3f",
+      "claims": [
+        "HAYEK.Law.03"
+      ],
+      "cluster": "dea44b7b3f41",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Planning vs. the Rule of Law",
+          "claim_id": "HAYEK.Law.03",
+          "concepts": [
+            "legality",
+            "law",
+            "discretion",
+            "democracy"
+          ],
+          "expr": "implies(legal_delegation,rule_of_law)",
+          "id": "HAYEK.Law.03.legal_vs_law",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_6e952155611cbd3f",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Planning vs. the Rule of Law"
+        ],
+        "concepts": [
+          "democracy",
+          "discretion",
+          "law",
+          "legality"
+        ],
+        "id": "q_6e952155611cbd3f",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "institutions",
+        "target": "HAYEK.Law.03.legal_vs_law"
+      },
+      "scope": "institutions",
+      "solver": {
+        "assignment": {
+          "legal_delegation": true,
+          "rule_of_law": false
+        },
+        "calls": 3,
+        "elapsed_s": 0.001922,
+        "id": "q_6e952155611cbd3f",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_f337570c35734fb5",
+      "claims": [
+        "HAYEK.Ch06.03",
+        "HAYEK.Utopia.03"
+      ],
+      "cluster": "86126e602567",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "6 Planning and the Rule of Law",
+          "claim_id": "HAYEK.Ch06.03",
+          "concepts": [
+            "priorities",
+            "intervention",
+            "central"
+          ],
+          "expr": "industry_agrees",
+          "id": "HAYEK.Ch06.03.industry_scope",
+          "interpretation": "contextual",
+          "role": "assumption",
+          "scope": "collective agreement"
+        },
+        {
+          "chapter": "The great utopia",
+          "claim_id": "HAYEK.Utopia.03",
+          "concepts": [
+            "central",
+            "democracy",
+            "priorities"
+          ],
+          "expr": "implies(agree_ends,agree_details)",
+          "id": "HAYEK.Utopia.03.scope_probe",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "collective agreement"
+        }
+      ],
+      "id": "q_f337570c35734fb5",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "6 Planning and the Rule of Law",
+          "The great utopia"
+        ],
+        "concepts": [
+          "central",
+          "democracy",
+          "intervention",
+          "priorities"
+        ],
+        "id": "q_f337570c35734fb5",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Ch06.03.industry_scope"
+        ],
+        "purpose": "repair",
+        "scope": "collective agreement",
+        "target": "HAYEK.Utopia.03.scope_probe"
+      },
+      "scope": "collective agreement",
+      "solver": {
+        "assignment": {
+          "agree_details": false,
+          "agree_ends": true,
+          "industry_agrees": true
+        },
+        "calls": 4,
+        "elapsed_s": 0.001083,
+        "id": "q_f337570c35734fb5",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "试验附加条件仍容许反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_20a5d2eaeedbb703",
+      "claims": [
+        "HAYEK.Choice.02",
+        "HAYEK.Law.01",
+        "HAYEK.Law.02",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "cluster": "8c5bef4c14da",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Planning vs. the Rule of Law",
+          "claim_id": "HAYEK.Law.01",
+          "concepts": [
+            "law",
+            "discretion",
+            "choice"
+          ],
+          "expr": "implies(rule_of_law,general_rule and not discretion)",
+          "id": "HAYEK.Law.01.ideal_general_rules",
+          "interpretation": "contextual",
+          "role": "definition",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning vs. the Rule of Law",
+          "claim_id": "HAYEK.Law.02",
+          "concepts": [
+            "central",
+            "law",
+            "discretion"
+          ],
+          "expr": "implies(central,discretion)",
+          "id": "HAYEK.Law.02.central_discretion",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "coercion"
+          ],
+          "expr": "implies(central,unique_control)",
+          "id": "HAYEK.Power.02.central_control",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.03",
+          "concepts": [
+            "market",
+            "choice",
+            "coercion"
+          ],
+          "expr": "implies(reachable_supplier,exit_option)",
+          "id": "HAYEK.Power.03.reachable_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "choice",
+            "money"
+          ],
+          "expr": "implies(formal_spending, exit_option)",
+          "id": "HAYEK.Choice.02.spending_probe",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_20a5d2eaeedbb703",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Can planning free us from care?",
+          "Planning and power",
+          "Planning vs. the Rule of Law"
+        ],
+        "concepts": [
+          "central",
+          "choice",
+          "coercion",
+          "discretion",
+          "law",
+          "market",
+          "money",
+          "monopoly"
+        ],
+        "id": "q_20a5d2eaeedbb703",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Law.01.ideal_general_rules",
+          "HAYEK.Law.02.central_discretion",
+          "HAYEK.Power.02.central_control",
+          "HAYEK.Power.03.reachable_exit"
+        ],
+        "purpose": "",
+        "scope": "institutions",
+        "target": "HAYEK.Choice.02.spending_probe"
+      },
+      "scope": "institutions",
+      "solver": {
+        "assignment": {
+          "central": false,
+          "discretion": false,
+          "exit_option": false,
+          "formal_spending": true,
+          "general_rule": false,
+          "reachable_supplier": false,
+          "rule_of_law": false,
+          "unique_control": false
+        },
+        "calls": 9,
+        "elapsed_s": 0.002257,
+        "id": "q_20a5d2eaeedbb703",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_9e27aaef95c422e3",
+      "claims": [
+        "HAYEK.Choice.02"
+      ],
+      "cluster": "1683d3214012",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "choice",
+            "money"
+          ],
+          "expr": "implies(central, not exit_option)",
+          "id": "HAYEK.Choice.02.no_effective_exit",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_9e27aaef95c422e3",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Can planning free us from care?"
+        ],
+        "concepts": [
+          "central",
+          "choice",
+          "money",
+          "monopoly"
+        ],
+        "id": "q_9e27aaef95c422e3",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "institutions",
+        "target": "HAYEK.Choice.02.no_effective_exit"
+      },
+      "scope": "institutions",
+      "solver": {
+        "assignment": {
+          "central": true,
+          "exit_option": true
+        },
+        "calls": 3,
+        "elapsed_s": 0.00131,
+        "id": "q_9e27aaef95c422e3",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_201b9c08bd031e30",
+      "claims": [
+        "HAYEK.Choice.02",
+        "HAYEK.Choice.03",
+        "HAYEK.Power.03",
+        "HAYEK.Security.02"
+      ],
+      "cluster": "4fcd64dfab0c",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.03",
+          "concepts": [
+            "market",
+            "choice",
+            "monopoly"
+          ],
+          "expr": "implies(unique_control,not exit_option)",
+          "id": "HAYEK.Choice.03.unique_blocks_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.03",
+          "concepts": [
+            "market",
+            "choice",
+            "coercion"
+          ],
+          "expr": "implies(reachable_supplier,exit_option)",
+          "id": "HAYEK.Power.03.reachable_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Two kinds of security",
+          "claim_id": "HAYEK.Security.02",
+          "concepts": [
+            "security_floor",
+            "intervention",
+            "choice",
+            "market"
+          ],
+          "expr": "implies(basic_floor and adequate_resources,general_rule or private_choice)",
+          "id": "HAYEK.Security.02.floor_rules_probe",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Two kinds of security",
+          "claim_id": "HAYEK.Security.02",
+          "concepts": [
+            "security_floor",
+            "intervention",
+            "choice",
+            "market"
+          ],
+          "expr": "adequate_resources and basic_floor and market",
+          "id": "HAYEK.Security.02.adequacy_scope",
+          "interpretation": "contextual",
+          "role": "assumption",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "choice",
+            "money"
+          ],
+          "expr": "implies(formal_spending, exit_option)",
+          "id": "HAYEK.Choice.02.spending_probe",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_201b9c08bd031e30",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Can planning free us from care?",
+          "Planning and power",
+          "Two kinds of security"
+        ],
+        "concepts": [
+          "central",
+          "choice",
+          "coercion",
+          "intervention",
+          "market",
+          "money",
+          "monopoly",
+          "security_floor"
+        ],
+        "id": "q_201b9c08bd031e30",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Choice.03.unique_blocks_exit",
+          "HAYEK.Power.03.reachable_exit",
+          "HAYEK.Security.02.floor_rules_probe",
+          "HAYEK.Security.02.adequacy_scope"
+        ],
+        "purpose": "repair",
+        "scope": "institutions",
+        "target": "HAYEK.Choice.02.spending_probe"
+      },
+      "scope": "institutions",
+      "solver": {
+        "assignment": {
+          "adequate_resources": true,
+          "basic_floor": true,
+          "exit_option": false,
+          "formal_spending": true,
+          "general_rule": false,
+          "market": true,
+          "private_choice": true,
+          "reachable_supplier": false,
+          "unique_control": false
+        },
+        "calls": 10,
+        "elapsed_s": 0.002435,
+        "id": "q_201b9c08bd031e30",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "试验附加条件仍容许反例"
+    },
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_25b21498f9a96167",
+      "claims": [
+        "HAYEK.Choice.02",
+        "HAYEK.Choice.03",
+        "HAYEK.Liberal.02",
+        "HAYEK.Liberal.04",
+        "HAYEK.Power.02"
+      ],
+      "cluster": "b6d41a975bc4",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.03",
+          "concepts": [
+            "market",
+            "choice",
+            "monopoly"
+          ],
+          "expr": "implies(unique_control,not exit_option)",
+          "id": "HAYEK.Choice.03.unique_blocks_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "The liberal way of planning",
+          "claim_id": "HAYEK.Liberal.02",
+          "concepts": [
+            "market",
+            "choice",
+            "procompetition"
+          ],
+          "expr": "implies(market,reachable_supplier)",
+          "id": "HAYEK.Liberal.02.necessary_market_conditions",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "The liberal way of planning",
+          "claim_id": "HAYEK.Liberal.04",
+          "concepts": [
+            "central",
+            "market",
+            "procompetition",
+            "direction"
+          ],
+          "expr": "implies(central,not market)",
+          "id": "HAYEK.Liberal.04.coordination_modes",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "coercion"
+          ],
+          "expr": "implies(central,unique_control)",
+          "id": "HAYEK.Power.02.central_control",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "choice",
+            "money"
+          ],
+          "expr": "implies(central, not exit_option)",
+          "id": "HAYEK.Choice.02.no_effective_exit",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_25b21498f9a96167",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Can planning free us from care?",
+          "Planning and power",
+          "The liberal way of planning"
+        ],
+        "concepts": [
+          "central",
+          "choice",
+          "coercion",
+          "direction",
+          "market",
+          "money",
+          "monopoly",
+          "procompetition"
+        ],
+        "id": "q_25b21498f9a96167",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Choice.03.unique_blocks_exit",
+          "HAYEK.Liberal.02.necessary_market_conditions",
+          "HAYEK.Liberal.04.coordination_modes",
+          "HAYEK.Power.02.central_control"
+        ],
+        "purpose": "",
+        "scope": "institutions",
+        "target": "HAYEK.Choice.02.no_effective_exit"
+      },
+      "scope": "institutions",
+      "solver": {
+        "calls": 7,
+        "elapsed_s": 0.004465,
+        "feasible_premises": {
+          "assignment": {
+            "central": false,
+            "exit_option": false,
+            "market": false,
+            "reachable_supplier": false,
+            "unique_control": false
+          },
+          "status": "sat"
+        },
+        "id": "q_25b21498f9a96167",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "PROVED",
+      "title": "有限域内成立的非空洞蕴含"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_bec4ee1b900cbc80",
+      "claims": [
+        "HAYEK.Choice.02"
+      ],
+      "cluster": "8a08efa064c7",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "choice",
+            "money"
+          ],
+          "expr": "implies(formal_spending, exit_option)",
+          "id": "HAYEK.Choice.02.spending_probe",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_bec4ee1b900cbc80",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Can planning free us from care?"
+        ],
+        "concepts": [
+          "central",
+          "choice",
+          "money",
+          "monopoly"
+        ],
+        "id": "q_bec4ee1b900cbc80",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "institutions",
+        "target": "HAYEK.Choice.02.spending_probe"
+      },
+      "scope": "institutions",
+      "solver": {
+        "assignment": {
+          "exit_option": false,
+          "formal_spending": true
+        },
+        "calls": 3,
+        "elapsed_s": 0.001721,
+        "id": "q_bec4ee1b900cbc80",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_1397e713e0b40e5e",
+      "claims": [
+        "HAYEK.Ch06.03"
+      ],
+      "cluster": "f7dc84751fb0",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "6 Planning and the Rule of Law",
+          "claim_id": "HAYEK.Ch06.03",
+          "concepts": [
+            "priorities",
+            "intervention",
+            "central"
+          ],
+          "expr": "industry_agrees",
+          "id": "HAYEK.Ch06.03.industry_scope",
+          "interpretation": "contextual",
+          "role": "assumption",
+          "scope": "collective agreement"
+        },
+        {
+          "chapter": "6 Planning and the Rule of Law",
+          "claim_id": "HAYEK.Ch06.03",
+          "concepts": [
+            "priorities",
+            "intervention",
+            "central"
+          ],
+          "expr": "implies(industry_agrees,outsiders_agree)",
+          "id": "HAYEK.Ch06.03.representation_probe",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "collective agreement"
+        }
+      ],
+      "id": "q_1397e713e0b40e5e",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "6 Planning and the Rule of Law"
+        ],
+        "concepts": [
+          "central",
+          "intervention",
+          "priorities"
+        ],
+        "id": "q_1397e713e0b40e5e",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Ch06.03.industry_scope"
+        ],
+        "purpose": "repair",
+        "scope": "collective agreement",
+        "target": "HAYEK.Ch06.03.representation_probe"
+      },
+      "scope": "collective agreement",
+      "solver": {
+        "assignment": {
+          "industry_agrees": true,
+          "outsiders_agree": false
+        },
+        "calls": 3,
+        "elapsed_s": 0.001555,
+        "id": "q_1397e713e0b40e5e",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "试验附加条件仍容许反例"
+    },
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_344adc68e87a5e3c",
+      "claims": [
+        "HAYEK.Choice.02",
+        "HAYEK.Choice.03",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "cluster": "b6d41a975bc4",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.03",
+          "concepts": [
+            "market",
+            "choice",
+            "monopoly"
+          ],
+          "expr": "implies(unique_control,not exit_option)",
+          "id": "HAYEK.Choice.03.unique_blocks_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "coercion"
+          ],
+          "expr": "implies(central,unique_control)",
+          "id": "HAYEK.Power.02.central_control",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.03",
+          "concepts": [
+            "market",
+            "choice",
+            "coercion"
+          ],
+          "expr": "implies(reachable_supplier,exit_option)",
+          "id": "HAYEK.Power.03.reachable_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "choice",
+            "money"
+          ],
+          "expr": "implies(central, not exit_option)",
+          "id": "HAYEK.Choice.02.no_effective_exit",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_344adc68e87a5e3c",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Can planning free us from care?",
+          "Planning and power"
+        ],
+        "concepts": [
+          "central",
+          "choice",
+          "coercion",
+          "market",
+          "money",
+          "monopoly"
+        ],
+        "id": "q_344adc68e87a5e3c",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Choice.03.unique_blocks_exit",
+          "HAYEK.Power.02.central_control",
+          "HAYEK.Power.03.reachable_exit"
+        ],
+        "purpose": "",
+        "scope": "institutions",
+        "target": "HAYEK.Choice.02.no_effective_exit"
+      },
+      "scope": "institutions",
+      "solver": {
+        "calls": 6,
+        "elapsed_s": 0.002614,
+        "feasible_premises": {
+          "assignment": {
+            "central": false,
+            "exit_option": false,
+            "reachable_supplier": false,
+            "unique_control": false
+          },
+          "status": "sat"
+        },
+        "id": "q_344adc68e87a5e3c",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "PROVED",
+      "title": "有限域内成立的非空洞蕴含"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_404b6d675e4e674c",
+      "claims": [
+        "HAYEK.Choice.02",
+        "HAYEK.Choice.03",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03",
+        "HAYEK.Security.02"
+      ],
+      "cluster": "4fcd64dfab0c",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.03",
+          "concepts": [
+            "market",
+            "choice",
+            "monopoly"
+          ],
+          "expr": "implies(unique_control,not exit_option)",
+          "id": "HAYEK.Choice.03.unique_blocks_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "coercion"
+          ],
+          "expr": "implies(central,unique_control)",
+          "id": "HAYEK.Power.02.central_control",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.03",
+          "concepts": [
+            "market",
+            "choice",
+            "coercion"
+          ],
+          "expr": "implies(reachable_supplier,exit_option)",
+          "id": "HAYEK.Power.03.reachable_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Two kinds of security",
+          "claim_id": "HAYEK.Security.02",
+          "concepts": [
+            "security_floor",
+            "intervention",
+            "choice",
+            "market"
+          ],
+          "expr": "adequate_resources and basic_floor and market",
+          "id": "HAYEK.Security.02.adequacy_scope",
+          "interpretation": "contextual",
+          "role": "assumption",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "choice",
+            "money"
+          ],
+          "expr": "implies(formal_spending, exit_option)",
+          "id": "HAYEK.Choice.02.spending_probe",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_404b6d675e4e674c",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Can planning free us from care?",
+          "Planning and power",
+          "Two kinds of security"
+        ],
+        "concepts": [
+          "central",
+          "choice",
+          "coercion",
+          "intervention",
+          "market",
+          "money",
+          "monopoly",
+          "security_floor"
+        ],
+        "id": "q_404b6d675e4e674c",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Choice.03.unique_blocks_exit",
+          "HAYEK.Power.02.central_control",
+          "HAYEK.Power.03.reachable_exit",
+          "HAYEK.Security.02.adequacy_scope"
+        ],
+        "purpose": "repair",
+        "scope": "institutions",
+        "target": "HAYEK.Choice.02.spending_probe"
+      },
+      "scope": "institutions",
+      "solver": {
+        "assignment": {
+          "adequate_resources": true,
+          "basic_floor": true,
+          "central": false,
+          "exit_option": false,
+          "formal_spending": true,
+          "market": true,
+          "reachable_supplier": false,
+          "unique_control": false
+        },
+        "calls": 9,
+        "elapsed_s": 0.003321,
+        "id": "q_404b6d675e4e674c",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "试验附加条件仍容许反例"
+    },
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_38b49a8e8b305a2f",
+      "claims": [
+        "HAYEK.Choice.02",
+        "HAYEK.Choice.03",
+        "HAYEK.Liberal.04",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "cluster": "b6d41a975bc4",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.03",
+          "concepts": [
+            "market",
+            "choice",
+            "monopoly"
+          ],
+          "expr": "implies(unique_control,not exit_option)",
+          "id": "HAYEK.Choice.03.unique_blocks_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "The liberal way of planning",
+          "claim_id": "HAYEK.Liberal.04",
+          "concepts": [
+            "central",
+            "market",
+            "procompetition",
+            "direction"
+          ],
+          "expr": "implies(central,not market)",
+          "id": "HAYEK.Liberal.04.coordination_modes",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "coercion"
+          ],
+          "expr": "implies(central,unique_control)",
+          "id": "HAYEK.Power.02.central_control",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.03",
+          "concepts": [
+            "market",
+            "choice",
+            "coercion"
+          ],
+          "expr": "implies(reachable_supplier,exit_option)",
+          "id": "HAYEK.Power.03.reachable_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "choice",
+            "money"
+          ],
+          "expr": "implies(central, not exit_option)",
+          "id": "HAYEK.Choice.02.no_effective_exit",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_38b49a8e8b305a2f",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Can planning free us from care?",
+          "Planning and power",
+          "The liberal way of planning"
+        ],
+        "concepts": [
+          "central",
+          "choice",
+          "coercion",
+          "direction",
+          "market",
+          "money",
+          "monopoly",
+          "procompetition"
+        ],
+        "id": "q_38b49a8e8b305a2f",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Choice.03.unique_blocks_exit",
+          "HAYEK.Liberal.04.coordination_modes",
+          "HAYEK.Power.02.central_control",
+          "HAYEK.Power.03.reachable_exit"
+        ],
+        "purpose": "",
+        "scope": "institutions",
+        "target": "HAYEK.Choice.02.no_effective_exit"
+      },
+      "scope": "institutions",
+      "solver": {
+        "calls": 7,
+        "elapsed_s": 0.003609,
+        "feasible_premises": {
+          "assignment": {
+            "central": false,
+            "exit_option": false,
+            "market": false,
+            "reachable_supplier": false,
+            "unique_control": false
+          },
+          "status": "sat"
+        },
+        "id": "q_38b49a8e8b305a2f",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "PROVED",
+      "title": "有限域内成立的非空洞蕴含"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_e4ff2b0a5fc4c511",
+      "claims": [
+        "HAYEK.Utopia.03"
+      ],
+      "cluster": "86126e602567",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "The great utopia",
+          "claim_id": "HAYEK.Utopia.03",
+          "concepts": [
+            "central",
+            "democracy",
+            "priorities"
+          ],
+          "expr": "agree_ends",
+          "id": "HAYEK.Utopia.03.consensus_scope",
+          "interpretation": "contextual",
+          "role": "assumption",
+          "scope": "collective agreement"
+        },
+        {
+          "chapter": "The great utopia",
+          "claim_id": "HAYEK.Utopia.03",
+          "concepts": [
+            "central",
+            "democracy",
+            "priorities"
+          ],
+          "expr": "implies(agree_ends,agree_details)",
+          "id": "HAYEK.Utopia.03.scope_probe",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "collective agreement"
+        }
+      ],
+      "id": "q_e4ff2b0a5fc4c511",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "The great utopia"
+        ],
+        "concepts": [
+          "central",
+          "democracy",
+          "priorities"
+        ],
+        "id": "q_e4ff2b0a5fc4c511",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Utopia.03.consensus_scope"
+        ],
+        "purpose": "repair",
+        "scope": "collective agreement",
+        "target": "HAYEK.Utopia.03.scope_probe"
+      },
+      "scope": "collective agreement",
+      "solver": {
+        "assignment": {
+          "agree_details": false,
+          "agree_ends": true
+        },
+        "calls": 3,
+        "elapsed_s": 0.001386,
+        "id": "q_e4ff2b0a5fc4c511",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "试验附加条件仍容许反例"
+    },
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_54d458d74740d366",
+      "claims": [
+        "HAYEK.Choice.02",
+        "HAYEK.Choice.03",
+        "HAYEK.Law.01",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "cluster": "b6d41a975bc4",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.03",
+          "concepts": [
+            "market",
+            "choice",
+            "monopoly"
+          ],
+          "expr": "implies(unique_control,not exit_option)",
+          "id": "HAYEK.Choice.03.unique_blocks_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning vs. the Rule of Law",
+          "claim_id": "HAYEK.Law.01",
+          "concepts": [
+            "law",
+            "discretion",
+            "choice"
+          ],
+          "expr": "implies(rule_of_law,general_rule and not discretion)",
+          "id": "HAYEK.Law.01.ideal_general_rules",
+          "interpretation": "contextual",
+          "role": "definition",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "coercion"
+          ],
+          "expr": "implies(central,unique_control)",
+          "id": "HAYEK.Power.02.central_control",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.03",
+          "concepts": [
+            "market",
+            "choice",
+            "coercion"
+          ],
+          "expr": "implies(reachable_supplier,exit_option)",
+          "id": "HAYEK.Power.03.reachable_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "choice",
+            "money"
+          ],
+          "expr": "implies(central, not exit_option)",
+          "id": "HAYEK.Choice.02.no_effective_exit",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_54d458d74740d366",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Can planning free us from care?",
+          "Planning and power",
+          "Planning vs. the Rule of Law"
+        ],
+        "concepts": [
+          "central",
+          "choice",
+          "coercion",
+          "discretion",
+          "law",
+          "market",
+          "money",
+          "monopoly"
+        ],
+        "id": "q_54d458d74740d366",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Choice.03.unique_blocks_exit",
+          "HAYEK.Law.01.ideal_general_rules",
+          "HAYEK.Power.02.central_control",
+          "HAYEK.Power.03.reachable_exit"
+        ],
+        "purpose": "",
+        "scope": "institutions",
+        "target": "HAYEK.Choice.02.no_effective_exit"
+      },
+      "scope": "institutions",
+      "solver": {
+        "calls": 9,
+        "elapsed_s": 0.003383,
+        "feasible_premises": {
+          "assignment": {
+            "central": false,
+            "discretion": false,
+            "exit_option": false,
+            "general_rule": false,
+            "reachable_supplier": false,
+            "rule_of_law": false,
+            "unique_control": false
+          },
+          "status": "sat"
+        },
+        "id": "q_54d458d74740d366",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "PROVED",
+      "title": "有限域内成立的非空洞蕴含"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_7b1e5be1dfbd89b2",
+      "claims": [
+        "HAYEK.Choice.02",
+        "HAYEK.Choice.03",
+        "HAYEK.Power.02",
+        "HAYEK.Security.02"
+      ],
+      "cluster": "4fcd64dfab0c",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.03",
+          "concepts": [
+            "market",
+            "choice",
+            "monopoly"
+          ],
+          "expr": "implies(unique_control,not exit_option)",
+          "id": "HAYEK.Choice.03.unique_blocks_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "coercion"
+          ],
+          "expr": "implies(central,unique_control)",
+          "id": "HAYEK.Power.02.central_control",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Two kinds of security",
+          "claim_id": "HAYEK.Security.02",
+          "concepts": [
+            "security_floor",
+            "intervention",
+            "choice",
+            "market"
+          ],
+          "expr": "implies(basic_floor and adequate_resources,general_rule or private_choice)",
+          "id": "HAYEK.Security.02.floor_rules_probe",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Two kinds of security",
+          "claim_id": "HAYEK.Security.02",
+          "concepts": [
+            "security_floor",
+            "intervention",
+            "choice",
+            "market"
+          ],
+          "expr": "adequate_resources and basic_floor and market",
+          "id": "HAYEK.Security.02.adequacy_scope",
+          "interpretation": "contextual",
+          "role": "assumption",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "choice",
+            "money"
+          ],
+          "expr": "implies(formal_spending, exit_option)",
+          "id": "HAYEK.Choice.02.spending_probe",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_7b1e5be1dfbd89b2",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Can planning free us from care?",
+          "Planning and power",
+          "Two kinds of security"
+        ],
+        "concepts": [
+          "central",
+          "choice",
+          "coercion",
+          "intervention",
+          "market",
+          "money",
+          "monopoly",
+          "security_floor"
+        ],
+        "id": "q_7b1e5be1dfbd89b2",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Choice.03.unique_blocks_exit",
+          "HAYEK.Power.02.central_control",
+          "HAYEK.Security.02.floor_rules_probe",
+          "HAYEK.Security.02.adequacy_scope"
+        ],
+        "purpose": "repair",
+        "scope": "institutions",
+        "target": "HAYEK.Choice.02.spending_probe"
+      },
+      "scope": "institutions",
+      "solver": {
+        "assignment": {
+          "adequate_resources": true,
+          "basic_floor": true,
+          "central": false,
+          "exit_option": false,
+          "formal_spending": true,
+          "general_rule": false,
+          "market": true,
+          "private_choice": true,
+          "unique_control": false
+        },
+        "calls": 10,
+        "elapsed_s": 0.003808,
+        "id": "q_7b1e5be1dfbd89b2",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "试验附加条件仍容许反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_68ff26b6b309ecae",
+      "claims": [
+        "HAYEK.Choice.02",
+        "HAYEK.Law.01",
+        "HAYEK.Law.02",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03"
+      ],
+      "cluster": "0936237fba3a",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Planning vs. the Rule of Law",
+          "claim_id": "HAYEK.Law.01",
+          "concepts": [
+            "law",
+            "discretion",
+            "choice"
+          ],
+          "expr": "implies(rule_of_law,general_rule and not discretion)",
+          "id": "HAYEK.Law.01.ideal_general_rules",
+          "interpretation": "contextual",
+          "role": "definition",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning vs. the Rule of Law",
+          "claim_id": "HAYEK.Law.02",
+          "concepts": [
+            "central",
+            "law",
+            "discretion"
+          ],
+          "expr": "implies(central,discretion)",
+          "id": "HAYEK.Law.02.central_discretion",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "coercion"
+          ],
+          "expr": "implies(central,unique_control)",
+          "id": "HAYEK.Power.02.central_control",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.03",
+          "concepts": [
+            "market",
+            "choice",
+            "coercion"
+          ],
+          "expr": "implies(reachable_supplier,exit_option)",
+          "id": "HAYEK.Power.03.reachable_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "choice",
+            "money"
+          ],
+          "expr": "implies(central, not exit_option)",
+          "id": "HAYEK.Choice.02.no_effective_exit",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_68ff26b6b309ecae",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Can planning free us from care?",
+          "Planning and power",
+          "Planning vs. the Rule of Law"
+        ],
+        "concepts": [
+          "central",
+          "choice",
+          "coercion",
+          "discretion",
+          "law",
+          "market",
+          "money",
+          "monopoly"
+        ],
+        "id": "q_68ff26b6b309ecae",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Law.01.ideal_general_rules",
+          "HAYEK.Law.02.central_discretion",
+          "HAYEK.Power.02.central_control",
+          "HAYEK.Power.03.reachable_exit"
+        ],
+        "purpose": "",
+        "scope": "institutions",
+        "target": "HAYEK.Choice.02.no_effective_exit"
+      },
+      "scope": "institutions",
+      "solver": {
+        "assignment": {
+          "central": true,
+          "discretion": true,
+          "exit_option": true,
+          "general_rule": false,
+          "reachable_supplier": false,
+          "rule_of_law": false,
+          "unique_control": true
+        },
+        "calls": 8,
+        "elapsed_s": 0.002411,
+        "id": "q_68ff26b6b309ecae",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F4",
+      "certificate": "certificates/BookLeanCertificates.lean#q_99be0407c6d22b3e",
+      "claims": [
+        "HAYEK.Choice.02",
+        "HAYEK.Choice.03",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03",
+        "HAYEK.Security.02"
+      ],
+      "cluster": "6ebbeff0ba20",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.03",
+          "concepts": [
+            "market",
+            "choice",
+            "monopoly"
+          ],
+          "expr": "implies(unique_control,not exit_option)",
+          "id": "HAYEK.Choice.03.unique_blocks_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "coercion"
+          ],
+          "expr": "implies(central,unique_control)",
+          "id": "HAYEK.Power.02.central_control",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.03",
+          "concepts": [
+            "market",
+            "choice",
+            "coercion"
+          ],
+          "expr": "implies(reachable_supplier,exit_option)",
+          "id": "HAYEK.Power.03.reachable_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Two kinds of security",
+          "claim_id": "HAYEK.Security.02",
+          "concepts": [
+            "security_floor",
+            "intervention",
+            "choice",
+            "market"
+          ],
+          "expr": "adequate_resources and basic_floor and market",
+          "id": "HAYEK.Security.02.adequacy_scope",
+          "interpretation": "contextual",
+          "role": "assumption",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "choice",
+            "money"
+          ],
+          "expr": "implies(central, not exit_option)",
+          "id": "HAYEK.Choice.02.no_effective_exit",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_99be0407c6d22b3e",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Can planning free us from care?",
+          "Planning and power",
+          "Two kinds of security"
+        ],
+        "concepts": [
+          "central",
+          "choice",
+          "coercion",
+          "intervention",
+          "market",
+          "money",
+          "monopoly",
+          "security_floor"
+        ],
+        "id": "q_99be0407c6d22b3e",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Choice.03.unique_blocks_exit",
+          "HAYEK.Power.02.central_control",
+          "HAYEK.Power.03.reachable_exit",
+          "HAYEK.Security.02.adequacy_scope"
+        ],
+        "purpose": "repair",
+        "scope": "institutions",
+        "target": "HAYEK.Choice.02.no_effective_exit"
+      },
+      "scope": "institutions",
+      "solver": {
+        "calls": 9,
+        "elapsed_s": 0.00268,
+        "feasible_premises": {
+          "assignment": {
+            "adequate_resources": true,
+            "basic_floor": true,
+            "central": false,
+            "exit_option": false,
+            "market": true,
+            "reachable_supplier": false,
+            "unique_control": false
+          },
+          "status": "sat"
+        },
+        "id": "q_99be0407c6d22b3e",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "PROVED",
+      "title": "附加条件下的非空洞蕴含"
+    },
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_6ee626c7648e2a4d",
+      "claims": [
+        "HAYEK.Choice.02",
+        "HAYEK.Choice.03",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03",
+        "HAYEK.Security.02"
+      ],
+      "cluster": "b6d41a975bc4",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.03",
+          "concepts": [
+            "market",
+            "choice",
+            "monopoly"
+          ],
+          "expr": "implies(unique_control,not exit_option)",
+          "id": "HAYEK.Choice.03.unique_blocks_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "coercion"
+          ],
+          "expr": "implies(central,unique_control)",
+          "id": "HAYEK.Power.02.central_control",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.03",
+          "concepts": [
+            "market",
+            "choice",
+            "coercion"
+          ],
+          "expr": "implies(reachable_supplier,exit_option)",
+          "id": "HAYEK.Power.03.reachable_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Two kinds of security",
+          "claim_id": "HAYEK.Security.02",
+          "concepts": [
+            "security_floor",
+            "intervention",
+            "choice",
+            "market"
+          ],
+          "expr": "implies(basic_floor and adequate_resources,general_rule or private_choice)",
+          "id": "HAYEK.Security.02.floor_rules_probe",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "choice",
+            "money"
+          ],
+          "expr": "implies(central, not exit_option)",
+          "id": "HAYEK.Choice.02.no_effective_exit",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_6ee626c7648e2a4d",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Can planning free us from care?",
+          "Planning and power",
+          "Two kinds of security"
+        ],
+        "concepts": [
+          "central",
+          "choice",
+          "coercion",
+          "intervention",
+          "market",
+          "money",
+          "monopoly",
+          "security_floor"
+        ],
+        "id": "q_6ee626c7648e2a4d",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Choice.03.unique_blocks_exit",
+          "HAYEK.Power.02.central_control",
+          "HAYEK.Power.03.reachable_exit",
+          "HAYEK.Security.02.floor_rules_probe"
+        ],
+        "purpose": "",
+        "scope": "institutions",
+        "target": "HAYEK.Choice.02.no_effective_exit"
+      },
+      "scope": "institutions",
+      "solver": {
+        "calls": 10,
+        "elapsed_s": 0.00598,
+        "feasible_premises": {
+          "assignment": {
+            "adequate_resources": false,
+            "basic_floor": false,
+            "central": false,
+            "exit_option": false,
+            "general_rule": false,
+            "private_choice": false,
+            "reachable_supplier": false,
+            "unique_control": false
+          },
+          "status": "sat"
+        },
+        "id": "q_6ee626c7648e2a4d",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "PROVED",
+      "title": "有限域内成立的非空洞蕴含"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_a5c3d85d24f99a66",
+      "claims": [
+        "HAYEK.Choice.02",
+        "HAYEK.Power.02",
+        "HAYEK.Power.03",
+        "HAYEK.Security.02"
+      ],
+      "cluster": "f9e09ea2ecb1",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "coercion"
+          ],
+          "expr": "implies(central,unique_control)",
+          "id": "HAYEK.Power.02.central_control",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.03",
+          "concepts": [
+            "market",
+            "choice",
+            "coercion"
+          ],
+          "expr": "implies(reachable_supplier,exit_option)",
+          "id": "HAYEK.Power.03.reachable_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Two kinds of security",
+          "claim_id": "HAYEK.Security.02",
+          "concepts": [
+            "security_floor",
+            "intervention",
+            "choice",
+            "market"
+          ],
+          "expr": "implies(basic_floor and adequate_resources,general_rule or private_choice)",
+          "id": "HAYEK.Security.02.floor_rules_probe",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Two kinds of security",
+          "claim_id": "HAYEK.Security.02",
+          "concepts": [
+            "security_floor",
+            "intervention",
+            "choice",
+            "market"
+          ],
+          "expr": "adequate_resources and basic_floor and market",
+          "id": "HAYEK.Security.02.adequacy_scope",
+          "interpretation": "contextual",
+          "role": "assumption",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "choice",
+            "money"
+          ],
+          "expr": "implies(central, not exit_option)",
+          "id": "HAYEK.Choice.02.no_effective_exit",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_a5c3d85d24f99a66",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Can planning free us from care?",
+          "Planning and power",
+          "Two kinds of security"
+        ],
+        "concepts": [
+          "central",
+          "choice",
+          "coercion",
+          "intervention",
+          "market",
+          "money",
+          "monopoly",
+          "security_floor"
+        ],
+        "id": "q_a5c3d85d24f99a66",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Power.02.central_control",
+          "HAYEK.Power.03.reachable_exit",
+          "HAYEK.Security.02.floor_rules_probe",
+          "HAYEK.Security.02.adequacy_scope"
+        ],
+        "purpose": "repair",
+        "scope": "institutions",
+        "target": "HAYEK.Choice.02.no_effective_exit"
+      },
+      "scope": "institutions",
+      "solver": {
+        "assignment": {
+          "adequate_resources": true,
+          "basic_floor": true,
+          "central": true,
+          "exit_option": true,
+          "general_rule": false,
+          "market": true,
+          "private_choice": true,
+          "reachable_supplier": false,
+          "unique_control": true
+        },
+        "calls": 10,
+        "elapsed_s": 0.003292,
+        "id": "q_a5c3d85d24f99a66",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "试验附加条件仍容许反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_71a4295dd17601dc",
+      "claims": [
+        "HAYEK.Choice.02",
+        "HAYEK.Choice.03",
+        "HAYEK.Liberal.02",
+        "HAYEK.Liberal.04",
+        "HAYEK.Power.02"
+      ],
+      "cluster": "8c5bef4c14da",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.03",
+          "concepts": [
+            "market",
+            "choice",
+            "monopoly"
+          ],
+          "expr": "implies(unique_control,not exit_option)",
+          "id": "HAYEK.Choice.03.unique_blocks_exit",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "The liberal way of planning",
+          "claim_id": "HAYEK.Liberal.02",
+          "concepts": [
+            "market",
+            "choice",
+            "procompetition"
+          ],
+          "expr": "implies(market,reachable_supplier)",
+          "id": "HAYEK.Liberal.02.necessary_market_conditions",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "The liberal way of planning",
+          "claim_id": "HAYEK.Liberal.04",
+          "concepts": [
+            "central",
+            "market",
+            "procompetition",
+            "direction"
+          ],
+          "expr": "implies(central,not market)",
+          "id": "HAYEK.Liberal.04.coordination_modes",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "coercion"
+          ],
+          "expr": "implies(central,unique_control)",
+          "id": "HAYEK.Power.02.central_control",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Can planning free us from care?",
+          "claim_id": "HAYEK.Choice.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "choice",
+            "money"
+          ],
+          "expr": "implies(formal_spending, exit_option)",
+          "id": "HAYEK.Choice.02.spending_probe",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_71a4295dd17601dc",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Can planning free us from care?",
+          "Planning and power",
+          "The liberal way of planning"
+        ],
+        "concepts": [
+          "central",
+          "choice",
+          "coercion",
+          "direction",
+          "market",
+          "money",
+          "monopoly",
+          "procompetition"
+        ],
+        "id": "q_71a4295dd17601dc",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Choice.03.unique_blocks_exit",
+          "HAYEK.Liberal.02.necessary_market_conditions",
+          "HAYEK.Liberal.04.coordination_modes",
+          "HAYEK.Power.02.central_control"
+        ],
+        "purpose": "",
+        "scope": "institutions",
+        "target": "HAYEK.Choice.02.spending_probe"
+      },
+      "scope": "institutions",
+      "solver": {
+        "assignment": {
+          "central": false,
+          "exit_option": false,
+          "formal_spending": true,
+          "market": false,
+          "reachable_supplier": false,
+          "unique_control": false
+        },
+        "calls": 7,
+        "elapsed_s": 0.002197,
+        "id": "q_71a4295dd17601dc",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F4",
+      "certificate": "certificates/BookLeanCertificates.lean#q_aa27daf131263a8e",
+      "claims": [
+        "HAYEK.Law.01",
+        "HAYEK.Law.02",
+        "HAYEK.Law.03",
+        "HAYEK.Power.02"
+      ],
+      "cluster": "87e5419315ab",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "Planning vs. the Rule of Law",
+          "claim_id": "HAYEK.Law.01",
+          "concepts": [
+            "law",
+            "discretion",
+            "choice"
+          ],
+          "expr": "implies(rule_of_law,general_rule and not discretion)",
+          "id": "HAYEK.Law.01.ideal_general_rules",
+          "interpretation": "contextual",
+          "role": "definition",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning vs. the Rule of Law",
+          "claim_id": "HAYEK.Law.02",
+          "concepts": [
+            "central",
+            "law",
+            "discretion"
+          ],
+          "expr": "implies(central,discretion)",
+          "id": "HAYEK.Law.02.central_discretion",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning and power",
+          "claim_id": "HAYEK.Power.02",
+          "concepts": [
+            "central",
+            "monopoly",
+            "coercion"
+          ],
+          "expr": "implies(central,unique_control)",
+          "id": "HAYEK.Power.02.central_control",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning vs. the Rule of Law",
+          "claim_id": "HAYEK.Law.03",
+          "concepts": [
+            "legality",
+            "law",
+            "discretion",
+            "democracy"
+          ],
+          "expr": "legal_delegation and discretion",
+          "id": "HAYEK.Law.03.authorization_scenario",
+          "interpretation": "contextual",
+          "role": "assumption",
+          "scope": "institutions"
+        },
+        {
+          "chapter": "Planning vs. the Rule of Law",
+          "claim_id": "HAYEK.Law.02",
+          "concepts": [
+            "central",
+            "law",
+            "discretion"
+          ],
+          "expr": "implies(central,not rule_of_law)",
+          "id": "HAYEK.Law.02.law_boundary",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "institutions"
+        }
+      ],
+      "id": "q_aa27daf131263a8e",
+      "novelty": "unassessed",
+      "query": {
+        "case": "default",
+        "chapters": [
+          "Planning and power",
+          "Planning vs. the Rule of Law"
+        ],
+        "concepts": [
+          "central",
+          "choice",
+          "coercion",
+          "democracy",
+          "discretion",
+          "law",
+          "legality",
+          "monopoly"
+        ],
+        "id": "q_aa27daf131263a8e",
+        "kind": "entailment",
+        "premises": [
+          "HAYEK.Law.01.ideal_general_rules",
+          "HAYEK.Law.02.central_discretion",
+          "HAYEK.Power.02.central_control",
+          "HAYEK.Law.03.authorization_scenario"
+        ],
+        "purpose": "repair",
+        "scope": "institutions",
+        "target": "HAYEK.Law.02.law_boundary"
+      },
+      "scope": "institutions",
+      "solver": {
+        "calls": 8,
+        "elapsed_s": 0.003531,
+        "feasible_premises": {
+          "assignment": {
+            "central": false,
+            "discretion": true,
+            "general_rule": false,
+            "legal_delegation": true,
+            "rule_of_law": false,
+            "unique_control": false
+          },
+          "status": "sat"
+        },
+        "id": "q_aa27daf131263a8e",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "PROVED",
+      "title": "附加条件下的非空洞蕴含"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "HAYEK.Intro.01"
+      ],
+      "cluster": "31d728768d31",
+      "evidence": "E0",
+      "id": "emp_31d728768d31",
+      "novelty": "unassessed",
+      "scope": "1940 年代英美与战前德国",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "HAYEK.Intro.02"
+      ],
+      "cluster": "2343ceb7ea8b",
+      "evidence": "E0",
+      "id": "emp_2343ceb7ea8b",
+      "novelty": "unassessed",
+      "scope": "战前德国的历史机制",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "HAYEK.Power.01"
+      ],
+      "cluster": "db809fce7875",
+      "evidence": "E0",
+      "id": "emp_db809fce7875",
+      "novelty": "unassessed",
+      "scope": "全面中央计划与民主程序",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "HAYEK.Power.04"
+      ],
+      "cluster": "4da2737f034f",
+      "evidence": "E0",
+      "id": "emp_4da2737f034f",
+      "novelty": "unassessed",
+      "scope": "所举时期与制度对照例",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "HAYEK.Background.02"
+      ],
+      "cluster": "77ad7ae3f95c",
+      "evidence": "E0",
+      "id": "emp_77ad7ae3f95c",
+      "novelty": "unassessed",
+      "scope": "近代以来的欧洲与工业发展",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "HAYEK.Background.03"
+      ],
+      "cluster": "698cfc8af83a",
+      "evidence": "E0",
+      "id": "emp_698cfc8af83a",
+      "novelty": "unassessed",
+      "scope": "十九世纪晚期至二十世纪早期德国",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "HAYEK.Utopia.02"
+      ],
+      "cluster": "73dfed6c6fa6",
+      "evidence": "E0",
+      "id": "emp_73dfed6c6fa6",
+      "novelty": "unassessed",
+      "scope": "当时讨论的竞争和计划经济产量比较",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "HAYEK.Selection.01"
+      ],
+      "cluster": "8df067370075",
+      "evidence": "E0",
+      "id": "emp_8df067370075",
+      "novelty": "unassessed",
+      "scope": "已朝集权方向发展的组织",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "HAYEK.Selection.02"
+      ],
+      "cluster": "2ebc71e42246",
+      "evidence": "E0",
+      "id": "emp_2ebc71e42246",
+      "novelty": "unassessed",
+      "scope": "作者所述的集权型组织与晋升机制",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "HAYEK.Selection.03"
+      ],
+      "cluster": "951c2ff316d4",
+      "evidence": "E0",
+      "id": "emp_951c2ff316d4",
+      "novelty": "unassessed",
+      "scope": "政治制度中文化与信息控制的历史论证",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "HAYEK.Inevitability.01"
+      ],
+      "cluster": "6e54efb9d2c1",
+      "evidence": "E0",
+      "id": "emp_6e54efb9d2c1",
+      "novelty": "unassessed",
+      "scope": "分散市场信息与调整机制",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "HAYEK.Inevitability.02"
+      ],
+      "cluster": "115748b0fef5",
+      "evidence": "E0",
+      "id": "emp_115748b0fef5",
+      "novelty": "unassessed",
+      "scope": "举例的美德历史与若干具体产业",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    }
+  ],
+  "stats": {
+    "attempted_claims": 13,
+    "claim_types": {
+      "causal": 6,
+      "conditional": 13,
+      "definition": 7,
+      "empirical": 5,
+      "existential": 5,
+      "normative": 2,
+      "tendency": 2
+    },
+    "claims": 40,
+    "compiled_claims": 13,
+    "concepts": 22,
+    "coverage": {
+      "abridgment_read_sections": 10,
+      "abridgment_scanned_fraction": 1.0,
+      "abridgment_total_sections": 10,
+      "basis": "定本目录为 16 章，只有第 6 章有判明获许可的原书选载（带尾部省略号，完整原书正文比例未知）；另独立扫描 2005 IEA 版 Reader’s Digest 节本完整正文印页 39–70，10/10 标题节及开篇，版权材料和后附漫画单列。单章有文本层核读，节本双页按列检读。",
+      "read_chapters": 1,
+      "scanned_fraction": null,
+      "total_chapters": 16
+    },
+    "eligible_claims": 26,
+    "enumerated_queries": 683,
+    "finding_clusters_by_evidence": {
+      "E0": 12,
+      "E2": 17
+    },
+    "formalization_errors": 0,
+    "known_disputes": 0,
+    "lean_issue_clusters": 5,
+    "lean_seconds": 83.899,
+    "new_inference_clusters": 0,
+    "novelty_candidates": 0,
+    "potential_issue_clusters": 5,
+    "query_count": 46,
+    "query_statuses": {
+      "COMPATIBLE": 13,
+      "COUNTERMODEL": 22,
+      "PROVED": 11
+    },
+    "reviewed_issue_clusters": 0,
+    "solver_calls": 305,
+    "solver_seconds": 0.194,
+    "source_reviewed_claims": 0,
+    "unresolved": 22,
+    "verified_queries": 46
+  }
+}

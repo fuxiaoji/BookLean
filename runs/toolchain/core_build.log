@@ -1,0 +1,7 @@
+Lake version 5.0.0-src+98dc76e (Lean version 4.29.0)
+ℹ [3/5] Built BookLean.CostCalibration (1.7s)
+info: BookLean/CostCalibration.lean:15:0: 'BookLean.OpenStax.firstUnitEquality_iff_zeroFixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BookLean/CostCalibration.lean:16:0: 'BookLean.OpenStax.firstUnitPositiveFixedWitness' does not depend on any axioms
+✔ [4/5] Built BookLean (1.6s)
+Build completed successfully (5 jobs).
+core_kernel_exit=0

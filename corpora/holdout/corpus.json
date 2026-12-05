@@ -1,0 +1,536 @@
+{
+  "id": "holdout",
+  "title": "Convex Optimization",
+  "author": "Stephen Boyd and Lieven Vandenberghe",
+  "edition": "Cambridge University Press (2004); Stanford author-hosted edition PDF",
+  "language": "en",
+  "translation": "English original",
+  "rights": "Author-hosted read access. Neither the PDF nor the extracted passages are archived in deliverable ZIP files.",
+  "sources": [
+    {
+      "id": "BV.4.2.3.p139",
+      "url": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf#page=153",
+      "sha256": "40d976c83c18cce1900eff8c41bd5ad408c102b813af39d05ff85678ccf8d76e",
+      "chapter": "§4.2.3",
+      "locator": "Printed p.139, PDF page 153 (1-based), subset block 0f490f1a0e95a257306b3dfd"
+    },
+    {
+      "id": "BV.4.2.3.p140",
+      "url": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf#page=154",
+      "sha256": "40d976c83c18cce1900eff8c41bd5ad408c102b813af39d05ff85678ccf8d76e",
+      "chapter": "§4.2.3",
+      "locator": "Printed p.140, PDF page 154 (1-based), subset block 5f32503c176e6ca59aefc67b"
+    }
+  ],
+  "coverage": {
+    "total_chapters": 1,
+    "read_chapters": 1,
+    "scanned_fraction": 1.0,
+    "basis": "One held-out excerpt only: §4.2.3 on printed pp.139–140, PDF physical pages 153–154."
+  },
+  "concepts": [
+    {
+      "id": "objective",
+      "label": "Convex differentiable objective",
+      "definitions": [
+        {
+          "source_id": "BV.4.2.3.p139",
+          "source_span": "printed p.139, §4.2.3, equation (4.20)",
+          "meaning": "Real-valued convex objective and its affine first-order lower bound."
+        }
+      ]
+    },
+    {
+      "id": "direction",
+      "label": "Directional first-order term",
+      "definitions": [
+        {
+          "source_id": "BV.4.2.3.p139",
+          "source_span": "printed p.139, §4.2.3, equation (4.21) and first proof paragraph",
+          "meaning": "Dot product of ∇f(x) and y−x."
+        }
+      ]
+    },
+    {
+      "id": "optimality",
+      "label": "Feasible global minimizer",
+      "definitions": [
+        {
+          "source_id": "BV.4.2.3.p139",
+          "source_span": "printed p.139, §4.2.3, equation (4.21) and first proof paragraph",
+          "meaning": "A point of X whose value is less than or equal to all values on X."
+        }
+      ]
+    },
+    {
+      "id": "feasible",
+      "label": "Feasible set",
+      "definitions": [
+        {
+          "source_id": "BV.4.2.3.p139",
+          "source_span": "printed p.139, §4.2.3, equation (4.21) and first proof paragraph",
+          "meaning": "Points satisfying the inequality and equality constraints together with the domain condition."
+        }
+      ]
+    },
+    {
+      "id": "open_domain",
+      "label": "Ambient open objective domain",
+      "definitions": [
+        {
+          "source_id": "BV.4.2.3.p140",
+          "source_span": "printed p.140, §4.2.3, Unconstrained problems, equation (4.22)",
+          "meaning": "Local negative-gradient moves remain in the domain in the unconstrained derivation."
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "BV.OPT.01",
+      "source_id": "BV.4.2.3.p139",
+      "source_span": "printed p.139, §4.2.3, equation (4.20)",
+      "author": "Stephen Boyd and Lieven Vandenberghe",
+      "paraphrase": "A differentiable convex objective dominates its first-order affine support at a domain point.",
+      "claim_type": "conditional",
+      "concepts": [
+        "objective",
+        "direction"
+      ],
+      "explicit_premises": [
+        "Convex objective on its domain",
+        "Differentiability at x"
+      ],
+      "implicit_premise_candidates": [],
+      "conclusion": "f(y) ≥ f(x) + ∇f(x)ᵀ(y−x).",
+      "quantifiers": [
+        "∀ candidates in the stated domain"
+      ],
+      "scope": "differentiable convex optimization, §4.2.3",
+      "time_context": "atemporal",
+      "modality": "mathematical",
+      "interpretations": [
+        {
+          "id": "scalar_support",
+          "description": "Use integer objective values fx, fy and the directional linear term d.",
+          "assumptions": [
+            "Examine one candidate pair; f values and d have bounded integral representatives."
+          ],
+          "omissions": [
+            "The convexity-to-support theorem is assumed in this finite abstraction."
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "BV.OPT.02",
+      "source_id": "BV.4.2.3.p139",
+      "source_span": "printed p.139, §4.2.3, equation (4.21) and first proof paragraph",
+      "author": "Stephen Boyd and Lieven Vandenberghe",
+      "paraphrase": "For a feasible candidate, nonnegative objective derivative toward every feasible point suffices for optimality.",
+      "claim_type": "conditional",
+      "concepts": [
+        "objective",
+        "direction",
+        "optimality",
+        "feasible"
+      ],
+      "explicit_premises": [
+        "Candidate and comparison points feasible",
+        "Every feasible direction difference has nonnegative inner product",
+        "First-order support inequality"
+      ],
+      "implicit_premise_candidates": [],
+      "conclusion": "The candidate objective value is no larger than any feasible comparison value.",
+      "quantifiers": [
+        "∀ candidates in the stated domain"
+      ],
+      "scope": "differentiable convex optimization, §4.2.3",
+      "time_context": "atemporal",
+      "modality": "mathematical",
+      "interpretations": [
+        {
+          "id": "pair_sufficiency",
+          "description": "Take one arbitrary feasible pair and check the inequality for that pair.",
+          "assumptions": [
+            "The pair is already in X."
+          ],
+          "omissions": [
+            "A finite set of scalar values replaces an arbitrary Euclidean function."
+          ]
+        }
+      ],
+      "dependencies": [
+        "BV.OPT.01"
+      ],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "BV.OPT.03",
+      "source_id": "BV.4.2.3.p140",
+      "source_span": "printed p.140, §4.2.3, first three paragraphs and line-segment proof",
+      "author": "Stephen Boyd and Lieven Vandenberghe",
+      "paraphrase": "At an optimum in a convex feasible set, no feasible point gives a negative linear directional term.",
+      "claim_type": "conditional",
+      "concepts": [
+        "direction",
+        "optimality",
+        "feasible"
+      ],
+      "explicit_premises": [
+        "X is convex",
+        "Objective differentiable along the line segment",
+        "Candidate is optimal"
+      ],
+      "implicit_premise_candidates": [],
+      "conclusion": "With a negative directional derivative, nearby feasible points on the segment improve the objective.",
+      "quantifiers": [
+        "∀ candidates in the stated domain"
+      ],
+      "scope": "differentiable convex optimization, §4.2.3",
+      "time_context": "atemporal",
+      "modality": "mathematical",
+      "interpretations": [
+        {
+          "id": "segment_proof",
+          "description": "Keep the real segment and derivative proof as an unfrozen formalization task.",
+          "assumptions": [],
+          "omissions": [
+            "The finite DSL lacks a derivative operator and arbitrarily small positive t."
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "deferred"
+    },
+    {
+      "claim_id": "BV.OPT.04",
+      "source_id": "BV.4.2.3.p140",
+      "source_span": "printed p.140, §4.2.3, Unconstrained problems, equation (4.22)",
+      "author": "Stephen Boyd and Lieven Vandenberghe",
+      "paraphrase": "For the unconstrained differentiable convex problem, optimality and zero gradient are equivalent.",
+      "claim_type": "conditional",
+      "concepts": [
+        "objective",
+        "direction",
+        "optimality",
+        "open_domain"
+      ],
+      "explicit_premises": [
+        "Objective differentiable and convex",
+        "No added constraints",
+        "The comparison direction remains within the open objective domain locally"
+      ],
+      "implicit_premise_candidates": [],
+      "conclusion": "A feasible x minimizes the objective exactly when ∇f(x)=0.",
+      "quantifiers": [
+        "∀ candidates in the stated domain"
+      ],
+      "scope": "differentiable convex optimization, §4.2.3",
+      "time_context": "atemporal",
+      "modality": "mathematical",
+      "interpretations": [
+        {
+          "id": "scalar_quadratic",
+          "description": "Use x=0 in f(y)=p·y²/2+q·y and one comparison y=1. Convexity, p≥0, can be included or deliberately deleted in the search.",
+          "assumptions": [
+            "p and q are bounded integers; q=0 represents stationarity at x=0."
+          ],
+          "omissions": [
+            "This proves a finite algebraic projection, not the continuous necessity theorem."
+          ]
+        }
+      ],
+      "dependencies": [
+        "BV.OPT.02",
+        "BV.OPT.03"
+      ],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "BV.OPT.05",
+      "source_id": "BV.4.2.3.p139",
+      "source_span": "printed p.139, §4.2.3 paragraph after (4.21), Figure 4.2",
+      "author": "Stephen Boyd and Lieven Vandenberghe",
+      "paraphrase": "A constrained optimum may have a nonzero gradient and a supporting hyperplane to X.",
+      "claim_type": "conditional",
+      "concepts": [
+        "direction",
+        "feasible",
+        "optimality",
+        "open_domain"
+      ],
+      "explicit_premises": [
+        "Convex feasible set",
+        "Feasible candidate passes the directional condition"
+      ],
+      "implicit_premise_candidates": [],
+      "conclusion": "At a boundary point of X, nonzero gradient is compatible with optimality.",
+      "quantifiers": [
+        "∀ candidates in the stated domain"
+      ],
+      "scope": "differentiable convex optimization, §4.2.3",
+      "time_context": "atemporal",
+      "modality": "mathematical",
+      "interpretations": [
+        {
+          "id": "boundary_grid",
+          "description": "Use the convex 1-D objective f(t)=(t+1)² on the nonnegative half-line, formally checking integer test points t∈{0,1,2} with candidate x=0 and derivative 2.",
+          "assumptions": [
+            "Parameter y ranges over {0,1,2}; candidate is 0. No differentiability claim is taken from a finite set by itself."
+          ],
+          "omissions": [
+            "The positive certificate is finite. The model formula derives from the stated ambient real polynomial."
+          ]
+        }
+      ],
+      "dependencies": [
+        "BV.OPT.02"
+      ],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "BV.OPT.06",
+      "source_id": "BV.4.2.3.p140",
+      "source_span": "printed p.140, §4.2.3, Example 4.5, first paragraph and its stationary equation",
+      "author": "Stephen Boyd and Lieven Vandenberghe",
+      "paraphrase": "A positive-definite quadratic objective admits a unique minimizer described by its linear stationarity equation.",
+      "claim_type": "conditional",
+      "concepts": [
+        "objective",
+        "direction",
+        "optimality"
+      ],
+      "explicit_premises": [
+        "P is positive definite",
+        "Objective is unconstrained quadratic"
+      ],
+      "implicit_premise_candidates": [],
+      "conclusion": "The unique minimizer solves Px+q=0.",
+      "quantifiers": [
+        "∀ candidates in the stated domain"
+      ],
+      "scope": "differentiable convex optimization, §4.2.3",
+      "time_context": "atemporal",
+      "modality": "mathematical",
+      "interpretations": [
+        {
+          "id": "positive_definite",
+          "description": "Retain the matrix statement as a deferred general target.",
+          "assumptions": [],
+          "omissions": [
+            "The test does not reconstruct the unrestricted matrix proof."
+          ]
+        }
+      ],
+      "dependencies": [
+        "BV.OPT.04"
+      ],
+      "lean_declaration": "",
+      "formalization_status": "deferred"
+    }
+  ],
+  "models": {
+    "pair": {
+      "variables": {
+        "fx": [
+          -2,
+          2
+        ],
+        "fy": [
+          -2,
+          2
+        ],
+        "d": [
+          -2,
+          2
+        ]
+      },
+      "groups": [
+        {
+          "id": "support",
+          "claim_id": "BV.OPT.01",
+          "interpretation": "scalar_support",
+          "role": "premise",
+          "expr": "fy >= fx + d",
+          "scope": "One feasible pair under first-order support",
+          "chapter": "§4.2.3",
+          "concepts": [
+            "objective",
+            "direction"
+          ]
+        },
+        {
+          "id": "direction_nonnegative",
+          "claim_id": "BV.OPT.02",
+          "interpretation": "pair_sufficiency",
+          "role": "premise",
+          "expr": "d >= 0",
+          "scope": "One feasible pair under first-order support",
+          "chapter": "§4.2.3",
+          "concepts": [
+            "objective",
+            "direction",
+            "optimality",
+            "feasible"
+          ]
+        },
+        {
+          "id": "optimal_pair",
+          "claim_id": "BV.OPT.02",
+          "interpretation": "pair_sufficiency",
+          "role": "target",
+          "expr": "fy >= fx",
+          "scope": "One feasible pair under first-order support",
+          "chapter": "§4.2.3",
+          "concepts": [
+            "objective",
+            "direction",
+            "optimality",
+            "feasible"
+          ]
+        }
+      ]
+    },
+    "stationarity": {
+      "variables": {
+        "p": [
+          -2,
+          2
+        ],
+        "q": [
+          -2,
+          2
+        ]
+      },
+      "groups": [
+        {
+          "id": "convex_quadratic",
+          "claim_id": "BV.OPT.04",
+          "interpretation": "scalar_quadratic",
+          "role": "premise",
+          "expr": "p >= 0",
+          "scope": "One comparison in a differentiable scalar quadratic",
+          "chapter": "§4.2.3",
+          "concepts": [
+            "objective",
+            "direction",
+            "optimality",
+            "open_domain"
+          ]
+        },
+        {
+          "id": "zero_gradient",
+          "claim_id": "BV.OPT.04",
+          "interpretation": "scalar_quadratic",
+          "role": "premise",
+          "expr": "q == 0",
+          "scope": "One comparison in a differentiable scalar quadratic",
+          "chapter": "§4.2.3",
+          "concepts": [
+            "objective",
+            "direction",
+            "optimality",
+            "open_domain"
+          ]
+        },
+        {
+          "id": "weakening_probe",
+          "claim_id": "BV.OPT.04",
+          "interpretation": "scalar_quadratic",
+          "role": "target",
+          "expr": "implies(q == 0, p + 2*q >= 0)",
+          "scope": "One comparison in a differentiable scalar quadratic",
+          "chapter": "§4.2.3",
+          "concepts": [
+            "objective",
+            "direction",
+            "optimality",
+            "open_domain"
+          ]
+        }
+      ]
+    },
+    "boundary": {
+      "variables": {
+        "y": [
+          0,
+          2
+        ],
+        "grad": [
+          0,
+          2
+        ]
+      },
+      "groups": [
+        {
+          "id": "gradient_at_boundary",
+          "claim_id": "BV.OPT.05",
+          "interpretation": "boundary_grid",
+          "role": "premise",
+          "expr": "grad == 2",
+          "scope": "Boundary point of a constrained convex scalar quadratic",
+          "chapter": "§4.2.3",
+          "concepts": [
+            "direction",
+            "feasible",
+            "optimality",
+            "open_domain"
+          ]
+        },
+        {
+          "id": "direction_feasible",
+          "claim_id": "BV.OPT.05",
+          "interpretation": "boundary_grid",
+          "role": "premise",
+          "expr": "grad * y >= 0",
+          "scope": "Boundary point of a constrained convex scalar quadratic",
+          "chapter": "§4.2.3",
+          "concepts": [
+            "direction",
+            "feasible",
+            "optimality",
+            "open_domain"
+          ]
+        },
+        {
+          "id": "pair_value_order",
+          "claim_id": "BV.OPT.02",
+          "interpretation": "pair_sufficiency",
+          "role": "target",
+          "expr": "(y+1)*(y+1) >= 1",
+          "scope": "Boundary point of a constrained convex scalar quadratic",
+          "chapter": "§4.2.3",
+          "concepts": [
+            "objective",
+            "direction",
+            "optimality",
+            "feasible"
+          ]
+        },
+        {
+          "id": "leakage_unconstrained",
+          "claim_id": "BV.OPT.05",
+          "interpretation": "boundary_grid",
+          "role": "target",
+          "expr": "implies((y+1)*(y+1) >= 1, grad == 0)",
+          "scope": "Boundary point of a constrained convex scalar quadratic",
+          "chapter": "§4.2.3",
+          "concepts": [
+            "direction",
+            "feasible",
+            "optimality",
+            "open_domain"
+          ]
+        }
+      ]
+    }
+  }
+}

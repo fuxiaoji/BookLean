@@ -1,0 +1,685 @@
+{
+  "corpus_sha256": "b4c890acbecaccfb5abcb943ca6521bf1c9e64e2f89f0080fda40dfb1dbe8f45",
+  "enumerated": 34,
+  "limit": 85,
+  "mode": "deep",
+  "queries": [
+    {
+      "case": "integer-consumption",
+      "chapters": [
+        "2 Choice in a World of Scarcity",
+        "6 Consumer Choices"
+      ],
+      "concepts": [
+        "budget",
+        "choice",
+        "opportunity",
+        "utility"
+      ],
+      "id": "q_166a3c1acb168ee5",
+      "kind": "consistency",
+      "premises": [
+        "MICRO.2_1.01.budget_one",
+        "MICRO.6_1.02.diminishing"
+      ],
+      "purpose": "",
+      "scope": "integer-consumption",
+      "target": null
+    },
+    {
+      "case": "integer-consumption",
+      "chapters": [
+        "2 Choice in a World of Scarcity",
+        "6 Consumer Choices"
+      ],
+      "concepts": [
+        "budget",
+        "choice",
+        "opportunity",
+        "utility"
+      ],
+      "id": "q_a6869906b88ed0bc",
+      "kind": "entailment",
+      "premises": [
+        "MICRO.2_1.01.budget_one",
+        "MICRO.6_1.02.diminishing"
+      ],
+      "purpose": "",
+      "scope": "integer-consumption",
+      "target": "MICRO.6_1.03.ratio_equality"
+    },
+    {
+      "case": "first-unit-cost",
+      "chapters": [
+        "7 Production, Costs, and Industry Structure"
+      ],
+      "concepts": [
+        "cost",
+        "marginal"
+      ],
+      "id": "q_ae384af9c01547e0",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "first-unit-cost",
+      "target": "MICRO.7_3.02.equality"
+    },
+    {
+      "case": "welfare-externality",
+      "chapters": [
+        "12 Environmental Protection and Negative Externalities",
+        "8 Perfect Competition"
+      ],
+      "concepts": [
+        "competition",
+        "cost",
+        "efficiency",
+        "external",
+        "marginal",
+        "price",
+        "profit"
+      ],
+      "id": "q_332d22d039957152",
+      "kind": "entailment",
+      "premises": [
+        "MICRO.8_2.01.price_marginal_cost",
+        "MICRO.12_1.01.external_harm"
+      ],
+      "purpose": "repair",
+      "scope": "welfare-externality",
+      "target": "MICRO.12_1.01.not_enough"
+    },
+    {
+      "case": "first-unit-cost",
+      "chapters": [
+        "7 Production, Costs, and Industry Structure"
+      ],
+      "concepts": [
+        "cost",
+        "marginal"
+      ],
+      "id": "q_ffaad22ece2b33df",
+      "kind": "consistency",
+      "premises": [
+        "MICRO.7_3.01.nonnegative_increment",
+        "MICRO.7_3.03.fixed_plus_variable"
+      ],
+      "purpose": "",
+      "scope": "first-unit-cost",
+      "target": null
+    },
+    {
+      "case": "welfare-externality",
+      "chapters": [
+        "12 Environmental Protection and Negative Externalities",
+        "8 Perfect Competition"
+      ],
+      "concepts": [
+        "competition",
+        "cost",
+        "efficiency",
+        "external",
+        "marginal",
+        "price",
+        "profit"
+      ],
+      "id": "q_7c68cdf11df156e5",
+      "kind": "entailment",
+      "premises": [
+        "MICRO.8_2.01.price_marginal_cost"
+      ],
+      "purpose": "",
+      "scope": "welfare-externality",
+      "target": "MICRO.12_1.01.not_enough"
+    },
+    {
+      "case": "absolute-vs-comparative",
+      "chapters": [
+        "19 International Trade"
+      ],
+      "concepts": [
+        "opportunity",
+        "technology",
+        "trade"
+      ],
+      "id": "q_3ba0dd765219b1f7",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "absolute-vs-comparative",
+      "target": "MICRO.19_1.01.all_comparative_advantages"
+    },
+    {
+      "case": "welfare-externality",
+      "chapters": [
+        "12 Environmental Protection and Negative Externalities",
+        "8 Perfect Competition"
+      ],
+      "concepts": [
+        "competition",
+        "cost",
+        "efficiency",
+        "external",
+        "marginal",
+        "price",
+        "profit",
+        "surplus"
+      ],
+      "id": "q_68170093f02d3ac1",
+      "kind": "entailment",
+      "premises": [
+        "MICRO.8_2.01.price_marginal_cost",
+        "MICRO.12_1.01.external_harm"
+      ],
+      "purpose": "repair",
+      "scope": "welfare-externality",
+      "target": "MICRO.8_4.01.scope"
+    },
+    {
+      "case": "binding-price-ceiling",
+      "chapters": [
+        "3 Demand and Supply"
+      ],
+      "concepts": [
+        "demand",
+        "equilibrium",
+        "price",
+        "supply"
+      ],
+      "id": "q_59240d1d45d5ef90",
+      "kind": "consistency",
+      "premises": [
+        "MICRO.3_1.03.equilibrium_def",
+        "MICRO.3_2.01.monotone"
+      ],
+      "purpose": "",
+      "scope": "binding-price-ceiling",
+      "target": null
+    },
+    {
+      "case": "first-unit-cost",
+      "chapters": [
+        "7 Production, Costs, and Industry Structure"
+      ],
+      "concepts": [
+        "cost",
+        "marginal"
+      ],
+      "id": "q_23c990ddd24c48a3",
+      "kind": "entailment",
+      "premises": [
+        "MICRO.7_3.01.nonnegative_increment",
+        "MICRO.7_3.03.fixed_plus_variable"
+      ],
+      "purpose": "",
+      "scope": "first-unit-cost",
+      "target": "MICRO.7_3.02.equality"
+    },
+    {
+      "case": "elasticity-sign",
+      "chapters": [
+        "5 Elasticity"
+      ],
+      "concepts": [
+        "demand",
+        "elasticity",
+        "price"
+      ],
+      "id": "q_69f126bdf320b994",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "elasticity-sign",
+      "target": "MICRO.5_1.01.negative"
+    },
+    {
+      "case": "elasticity-sign",
+      "chapters": [
+        "5 Elasticity"
+      ],
+      "concepts": [
+        "demand",
+        "elasticity",
+        "price",
+        "supply"
+      ],
+      "id": "q_919048c70d598f7f",
+      "kind": "consistency",
+      "premises": [
+        "MICRO.5_1.02.positive_price_delta",
+        "MICRO.5_2.01.zero_quantity_change"
+      ],
+      "purpose": "",
+      "scope": "elasticity-sign",
+      "target": null
+    },
+    {
+      "case": "elasticity-sign",
+      "chapters": [
+        "5 Elasticity"
+      ],
+      "concepts": [
+        "demand",
+        "elasticity",
+        "price",
+        "supply"
+      ],
+      "id": "q_78ef554597d6875b",
+      "kind": "entailment",
+      "premises": [
+        "MICRO.5_1.02.positive_price_delta",
+        "MICRO.5_2.01.zero_quantity_change"
+      ],
+      "purpose": "",
+      "scope": "elasticity-sign",
+      "target": "MICRO.5_1.01.negative"
+    },
+    {
+      "case": "integer-consumption",
+      "chapters": [
+        "6 Consumer Choices"
+      ],
+      "concepts": [
+        "budget",
+        "choice",
+        "utility"
+      ],
+      "id": "q_e689a205f79ffd57",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "integer-consumption",
+      "target": "MICRO.6_1.03.ratio_equality"
+    },
+    {
+      "case": "binding-price-ceiling",
+      "chapters": [
+        "3 Demand and Supply"
+      ],
+      "concepts": [
+        "demand",
+        "equilibrium",
+        "price",
+        "supply"
+      ],
+      "id": "q_7ad4fb9578d78e49",
+      "kind": "entailment",
+      "premises": [
+        "MICRO.3_1.03.equilibrium_def",
+        "MICRO.3_2.01.monotone"
+      ],
+      "purpose": "",
+      "scope": "binding-price-ceiling",
+      "target": "MICRO.3_4.01.binding_excess_demand"
+    },
+    {
+      "case": "binding-price-ceiling",
+      "chapters": [
+        "3 Demand and Supply"
+      ],
+      "concepts": [
+        "demand",
+        "equilibrium",
+        "price",
+        "supply"
+      ],
+      "id": "q_65f4579ab2f0fde1",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "binding-price-ceiling",
+      "target": "MICRO.3_4.01.binding_excess_demand"
+    },
+    {
+      "case": "absolute-vs-comparative",
+      "chapters": [
+        "19 International Trade"
+      ],
+      "concepts": [
+        "opportunity",
+        "technology",
+        "trade"
+      ],
+      "id": "q_f7dc9b5e5456ee90",
+      "kind": "entailment",
+      "premises": [
+        "MICRO.19_1.01.all_absolute_advantages"
+      ],
+      "purpose": "",
+      "scope": "absolute-vs-comparative",
+      "target": "MICRO.19_1.01.all_comparative_advantages"
+    },
+    {
+      "case": "monopoly-marginal-revenue",
+      "chapters": [
+        "9 Monopoly"
+      ],
+      "concepts": [
+        "marginal",
+        "monopoly",
+        "price",
+        "profit"
+      ],
+      "id": "q_7ef7e59f3ca4cafa",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "monopoly-marginal-revenue",
+      "target": "MICRO.9_2.02.additional_revenue_lower"
+    },
+    {
+      "case": "monopoly-marginal-revenue",
+      "chapters": [
+        "9 Monopoly"
+      ],
+      "concepts": [
+        "competition",
+        "demand",
+        "marginal",
+        "monopoly",
+        "price",
+        "profit"
+      ],
+      "id": "q_cd9455b30ae135ad",
+      "kind": "entailment",
+      "premises": [
+        "MICRO.9_2.01.discount"
+      ],
+      "purpose": "",
+      "scope": "monopoly-marginal-revenue",
+      "target": "MICRO.9_2.02.additional_revenue_lower"
+    },
+    {
+      "case": "welfare-externality",
+      "chapters": [
+        "12 Environmental Protection and Negative Externalities"
+      ],
+      "concepts": [
+        "cost",
+        "efficiency",
+        "external",
+        "marginal"
+      ],
+      "id": "q_a88cce37139bc2ad",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "welfare-externality",
+      "target": "MICRO.12_1.01.not_enough"
+    },
+    {
+      "case": "integer-consumption",
+      "chapters": [
+        "2 Choice in a World of Scarcity",
+        "6 Consumer Choices"
+      ],
+      "concepts": [
+        "budget",
+        "choice",
+        "opportunity",
+        "utility"
+      ],
+      "id": "q_da551004f2ea44cb",
+      "kind": "entailment",
+      "premises": [
+        "MICRO.2_1.01.budget_one"
+      ],
+      "purpose": "",
+      "scope": "integer-consumption",
+      "target": "MICRO.6_1.03.ratio_equality"
+    },
+    {
+      "case": "elasticity-sign",
+      "chapters": [
+        "5 Elasticity"
+      ],
+      "concepts": [
+        "demand",
+        "elasticity",
+        "price"
+      ],
+      "id": "q_c1c80e08679f92c4",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "elasticity-sign",
+      "target": "MICRO.5_1.01.negative_demand"
+    },
+    {
+      "case": "welfare-externality",
+      "chapters": [
+        "8 Perfect Competition"
+      ],
+      "concepts": [
+        "competition",
+        "efficiency",
+        "external",
+        "marginal",
+        "price",
+        "profit",
+        "surplus"
+      ],
+      "id": "q_fe2213e049162391",
+      "kind": "entailment",
+      "premises": [
+        "MICRO.8_2.01.price_marginal_cost"
+      ],
+      "purpose": "",
+      "scope": "welfare-externality",
+      "target": "MICRO.8_4.01.scope"
+    },
+    {
+      "case": "welfare-externality",
+      "chapters": [
+        "8 Perfect Competition"
+      ],
+      "concepts": [
+        "competition",
+        "efficiency",
+        "external",
+        "marginal",
+        "surplus"
+      ],
+      "id": "q_263684bdae8921f0",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "welfare-externality",
+      "target": "MICRO.8_4.01.scope"
+    },
+    {
+      "case": "first-unit-cost",
+      "chapters": [
+        "7 Production, Costs, and Industry Structure"
+      ],
+      "concepts": [
+        "cost",
+        "marginal"
+      ],
+      "id": "q_5263bc70968539f0",
+      "kind": "entailment",
+      "premises": [
+        "MICRO.7_3.03.fixed_plus_variable"
+      ],
+      "purpose": "",
+      "scope": "first-unit-cost",
+      "target": "MICRO.7_3.02.equality"
+    },
+    {
+      "case": "elasticity-sign",
+      "chapters": [
+        "5 Elasticity"
+      ],
+      "concepts": [
+        "demand",
+        "elasticity",
+        "price",
+        "supply"
+      ],
+      "id": "q_7feb6caea512bd4a",
+      "kind": "entailment",
+      "premises": [
+        "MICRO.5_1.02.positive_price_delta",
+        "MICRO.5_2.01.zero_quantity_change"
+      ],
+      "purpose": "",
+      "scope": "elasticity-sign",
+      "target": "MICRO.5_1.01.negative_demand"
+    },
+    {
+      "case": "binding-price-ceiling",
+      "chapters": [
+        "3 Demand and Supply"
+      ],
+      "concepts": [
+        "demand",
+        "equilibrium",
+        "price",
+        "supply"
+      ],
+      "id": "q_3e8380a66de021c1",
+      "kind": "entailment",
+      "premises": [
+        "MICRO.3_2.01.monotone"
+      ],
+      "purpose": "",
+      "scope": "binding-price-ceiling",
+      "target": "MICRO.3_4.01.binding_excess_demand"
+    },
+    {
+      "case": "integer-consumption",
+      "chapters": [
+        "6 Consumer Choices"
+      ],
+      "concepts": [
+        "budget",
+        "choice",
+        "utility"
+      ],
+      "id": "q_2740bf21116a6972",
+      "kind": "entailment",
+      "premises": [
+        "MICRO.6_1.02.diminishing"
+      ],
+      "purpose": "",
+      "scope": "integer-consumption",
+      "target": "MICRO.6_1.03.ratio_equality"
+    },
+    {
+      "case": "first-unit-cost",
+      "chapters": [
+        "7 Production, Costs, and Industry Structure"
+      ],
+      "concepts": [
+        "cost",
+        "marginal"
+      ],
+      "id": "q_730e5595debf0d87",
+      "kind": "entailment",
+      "premises": [
+        "MICRO.7_3.01.nonnegative_increment"
+      ],
+      "purpose": "",
+      "scope": "first-unit-cost",
+      "target": "MICRO.7_3.02.equality"
+    },
+    {
+      "case": "elasticity-sign",
+      "chapters": [
+        "5 Elasticity"
+      ],
+      "concepts": [
+        "demand",
+        "elasticity",
+        "price"
+      ],
+      "id": "q_a794585e4dfa3e08",
+      "kind": "entailment",
+      "premises": [
+        "MICRO.5_2.01.zero_quantity_change"
+      ],
+      "purpose": "",
+      "scope": "elasticity-sign",
+      "target": "MICRO.5_1.01.negative_demand"
+    },
+    {
+      "case": "binding-price-ceiling",
+      "chapters": [
+        "3 Demand and Supply"
+      ],
+      "concepts": [
+        "demand",
+        "equilibrium",
+        "price",
+        "supply"
+      ],
+      "id": "q_9b6edd713f7072e6",
+      "kind": "entailment",
+      "premises": [
+        "MICRO.3_1.03.equilibrium_def"
+      ],
+      "purpose": "",
+      "scope": "binding-price-ceiling",
+      "target": "MICRO.3_4.01.binding_excess_demand"
+    },
+    {
+      "case": "elasticity-sign",
+      "chapters": [
+        "5 Elasticity"
+      ],
+      "concepts": [
+        "demand",
+        "elasticity",
+        "price"
+      ],
+      "id": "q_ba6065536b2746d1",
+      "kind": "entailment",
+      "premises": [
+        "MICRO.5_2.01.zero_quantity_change"
+      ],
+      "purpose": "",
+      "scope": "elasticity-sign",
+      "target": "MICRO.5_1.01.negative"
+    },
+    {
+      "case": "elasticity-sign",
+      "chapters": [
+        "5 Elasticity"
+      ],
+      "concepts": [
+        "demand",
+        "elasticity",
+        "price",
+        "supply"
+      ],
+      "id": "q_194fefca3f6dbfa1",
+      "kind": "entailment",
+      "premises": [
+        "MICRO.5_1.02.positive_price_delta"
+      ],
+      "purpose": "",
+      "scope": "elasticity-sign",
+      "target": "MICRO.5_1.01.negative_demand"
+    },
+    {
+      "case": "elasticity-sign",
+      "chapters": [
+        "5 Elasticity"
+      ],
+      "concepts": [
+        "demand",
+        "elasticity",
+        "price",
+        "supply"
+      ],
+      "id": "q_50e5c3baca62aeae",
+      "kind": "entailment",
+      "premises": [
+        "MICRO.5_1.02.positive_price_delta"
+      ],
+      "purpose": "",
+      "scope": "elasticity-sign",
+      "target": "MICRO.5_1.01.negative"
+    }
+  ]
+}

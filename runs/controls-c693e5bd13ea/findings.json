@@ -1,0 +1,1333 @@
+{
+  "clusters": [
+    "87bce787a9bd",
+    "a79b10a5726a",
+    "b10fee357c7b",
+    "effe980e56b5",
+    "181552d3f9dd",
+    "9ce314cd61a4",
+    "c542039e6ed4",
+    "89184b988976",
+    "e9a259794f72",
+    "1ed5c33dc3a8",
+    "a7b1481e4ca3",
+    "193682ebfa55",
+    "1cecaf8385dc"
+  ],
+  "findings": [
+    {
+      "category": "F5",
+      "certificate": "certificates/BookLeanCertificates.lean#q_daa973dc537317ce",
+      "claims": [
+        "control.definition.c1",
+        "control.definition.c2"
+      ],
+      "cluster": "89184b988976",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.definition.c1",
+          "concepts": [
+            "definition"
+          ],
+          "expr": "open and specific",
+          "id": "g1",
+          "interpretation": "literal",
+          "role": "definition",
+          "scope": "definition"
+        },
+        {
+          "chapter": "2",
+          "claim_id": "control.definition.c2",
+          "concepts": [
+            "definition"
+          ],
+          "expr": "specific",
+          "id": "g2",
+          "interpretation": "literal",
+          "role": "definition",
+          "scope": "definition"
+        }
+      ],
+      "id": "q_daa973dc537317ce",
+      "novelty": "synthetic",
+      "query": {
+        "case": "definition",
+        "chapters": [
+          "1",
+          "2"
+        ],
+        "concepts": [
+          "definition"
+        ],
+        "id": "q_daa973dc537317ce",
+        "kind": "equivalence",
+        "premises": [
+          "g1",
+          "g2"
+        ],
+        "purpose": "concept_drift",
+        "scope": "definition",
+        "target": null
+      },
+      "scope": "definition",
+      "solver": {
+        "assignment": {
+          "open": false,
+          "specific": true
+        },
+        "calls": 3,
+        "elapsed_s": 0.006754,
+        "id": "q_daa973dc537317ce",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "两种定义可以分离"
+    },
+    {
+      "category": "F1",
+      "certificate": "certificates/BookLeanCertificates.lean#q_1a51ec6b9eeae769",
+      "claims": [
+        "control.crosschapter.c1",
+        "control.crosschapter.c2",
+        "control.crosschapter.c3"
+      ],
+      "cluster": "87bce787a9bd",
+      "deletion_minimal": true,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.crosschapter.c1",
+          "concepts": [
+            "crosschapter"
+          ],
+          "expr": "a >= 2",
+          "id": "g1",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "crosschapter"
+        },
+        {
+          "chapter": "3",
+          "claim_id": "control.crosschapter.c2",
+          "concepts": [
+            "crosschapter"
+          ],
+          "expr": "b >= 2",
+          "id": "g2",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "crosschapter"
+        },
+        {
+          "chapter": "9",
+          "claim_id": "control.crosschapter.c3",
+          "concepts": [
+            "crosschapter"
+          ],
+          "expr": "a + b <= 3",
+          "id": "g3",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "crosschapter"
+        }
+      ],
+      "id": "q_1a51ec6b9eeae769",
+      "novelty": "synthetic",
+      "query": {
+        "case": "crosschapter",
+        "chapters": [
+          "1",
+          "3",
+          "9"
+        ],
+        "concepts": [
+          "crosschapter"
+        ],
+        "id": "q_1a51ec6b9eeae769",
+        "kind": "consistency",
+        "premises": [
+          "g1",
+          "g2",
+          "g3"
+        ],
+        "purpose": "",
+        "scope": "crosschapter",
+        "target": null
+      },
+      "scope": "crosschapter",
+      "solver": {
+        "calls": 35,
+        "core": [
+          "g1",
+          "g2",
+          "g3"
+        ],
+        "deletions": {
+          "g1": {
+            "assignment": {
+              "a": 0,
+              "b": 2
+            },
+            "status": "sat"
+          },
+          "g2": {
+            "assignment": {
+              "a": 2,
+              "b": 0
+            },
+            "status": "sat"
+          },
+          "g3": {
+            "assignment": {
+              "a": 2,
+              "b": 2
+            },
+            "status": "sat"
+          }
+        },
+        "elapsed_s": 0.036478,
+        "id": "q_1a51ec6b9eeae769",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "INCONSISTENT",
+      "title": "有限域冲突候选"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_a68ad11780ade2c2",
+      "claims": [
+        "control.exception.c1",
+        "control.exception.c2",
+        "control.exception.c3"
+      ],
+      "cluster": "a79b10a5726a",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.exception.c1",
+          "concepts": [
+            "exception"
+          ],
+          "expr": "implies(p and not e, q)",
+          "id": "g1",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "exception"
+        },
+        {
+          "chapter": "1",
+          "claim_id": "control.exception.c2",
+          "concepts": [
+            "exception"
+          ],
+          "expr": "p",
+          "id": "g2",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "exception"
+        },
+        {
+          "chapter": "1",
+          "claim_id": "control.exception.c3",
+          "concepts": [
+            "exception"
+          ],
+          "expr": "q",
+          "id": "g3",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "exception"
+        }
+      ],
+      "id": "q_a68ad11780ade2c2",
+      "novelty": "synthetic",
+      "query": {
+        "case": "exception",
+        "chapters": [
+          "1"
+        ],
+        "concepts": [
+          "exception"
+        ],
+        "id": "q_a68ad11780ade2c2",
+        "kind": "entailment",
+        "premises": [
+          "g1",
+          "g2"
+        ],
+        "purpose": "",
+        "scope": "exception",
+        "target": "g3"
+      },
+      "scope": "exception",
+      "solver": {
+        "assignment": {
+          "e": true,
+          "p": true,
+          "q": false
+        },
+        "calls": 4,
+        "elapsed_s": 0.00196,
+        "id": "q_a68ad11780ade2c2",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_2444888da24bb0c3",
+      "claims": [
+        "control.direction.c3"
+      ],
+      "cluster": "e9a259794f72",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.direction.c3",
+          "concepts": [
+            "direction"
+          ],
+          "expr": "t",
+          "id": "g3",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "direction"
+        }
+      ],
+      "id": "q_2444888da24bb0c3",
+      "novelty": "synthetic",
+      "query": {
+        "case": "direction",
+        "chapters": [
+          "1"
+        ],
+        "concepts": [
+          "direction"
+        ],
+        "id": "q_2444888da24bb0c3",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "direction",
+        "target": "g3"
+      },
+      "scope": "direction",
+      "solver": {
+        "assignment": {
+          "t": false
+        },
+        "calls": 2,
+        "elapsed_s": 0.001163,
+        "id": "q_2444888da24bb0c3",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_ae38cc86d32e3220",
+      "claims": [
+        "control.correct.c1",
+        "control.correct.c2",
+        "control.correct.c3"
+      ],
+      "cluster": "b10fee357c7b",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.correct.c1",
+          "concepts": [
+            "correct"
+          ],
+          "expr": "implies(p, q)",
+          "id": "g1",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "correct"
+        },
+        {
+          "chapter": "1",
+          "claim_id": "control.correct.c2",
+          "concepts": [
+            "correct"
+          ],
+          "expr": "p",
+          "id": "g2",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "correct"
+        },
+        {
+          "chapter": "1",
+          "claim_id": "control.correct.c3",
+          "concepts": [
+            "correct"
+          ],
+          "expr": "q",
+          "id": "g3",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "correct"
+        }
+      ],
+      "id": "q_ae38cc86d32e3220",
+      "novelty": "synthetic",
+      "query": {
+        "case": "correct",
+        "chapters": [
+          "1"
+        ],
+        "concepts": [
+          "correct"
+        ],
+        "id": "q_ae38cc86d32e3220",
+        "kind": "entailment",
+        "premises": [
+          "g1",
+          "g2"
+        ],
+        "purpose": "",
+        "scope": "correct",
+        "target": "g3"
+      },
+      "scope": "correct",
+      "solver": {
+        "activation_checks": [
+          {
+            "assignment": {
+              "p": true,
+              "q": true
+            },
+            "status": "sat"
+          }
+        ],
+        "calls": 4,
+        "elapsed_s": 0.001767,
+        "id": "q_ae38cc86d32e3220",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "PROVED",
+      "title": "有限域内成立的非空洞蕴含"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_2fb96ce823c84ac6",
+      "claims": [
+        "control.exception.c3"
+      ],
+      "cluster": "1ed5c33dc3a8",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.exception.c3",
+          "concepts": [
+            "exception"
+          ],
+          "expr": "q",
+          "id": "g3",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "exception"
+        }
+      ],
+      "id": "q_2fb96ce823c84ac6",
+      "novelty": "synthetic",
+      "query": {
+        "case": "exception",
+        "chapters": [
+          "1"
+        ],
+        "concepts": [
+          "exception"
+        ],
+        "id": "q_2fb96ce823c84ac6",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "exception",
+        "target": "g3"
+      },
+      "scope": "exception",
+      "solver": {
+        "assignment": {
+          "q": false
+        },
+        "calls": 2,
+        "elapsed_s": 0.001159,
+        "id": "q_2fb96ce823c84ac6",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_f4a917a084686e1d",
+      "claims": [
+        "control.direction.c1",
+        "control.direction.c2",
+        "control.direction.c3"
+      ],
+      "cluster": "effe980e56b5",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.direction.c1",
+          "concepts": [
+            "direction"
+          ],
+          "expr": "implies(t, e)",
+          "id": "g1",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "direction"
+        },
+        {
+          "chapter": "1",
+          "claim_id": "control.direction.c2",
+          "concepts": [
+            "direction"
+          ],
+          "expr": "e",
+          "id": "g2",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "direction"
+        },
+        {
+          "chapter": "1",
+          "claim_id": "control.direction.c3",
+          "concepts": [
+            "direction"
+          ],
+          "expr": "t",
+          "id": "g3",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "direction"
+        }
+      ],
+      "id": "q_f4a917a084686e1d",
+      "novelty": "synthetic",
+      "query": {
+        "case": "direction",
+        "chapters": [
+          "1"
+        ],
+        "concepts": [
+          "direction"
+        ],
+        "id": "q_f4a917a084686e1d",
+        "kind": "entailment",
+        "premises": [
+          "g1",
+          "g2"
+        ],
+        "purpose": "",
+        "scope": "direction",
+        "target": "g3"
+      },
+      "scope": "direction",
+      "solver": {
+        "assignment": {
+          "e": true,
+          "t": false
+        },
+        "calls": 3,
+        "elapsed_s": 0.000956,
+        "id": "q_f4a917a084686e1d",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_81f13bafbe481435",
+      "claims": [
+        "control.missing.c2"
+      ],
+      "cluster": "a7b1481e4ca3",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.missing.c2",
+          "concepts": [
+            "missing"
+          ],
+          "expr": "q",
+          "id": "g2",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "missing"
+        }
+      ],
+      "id": "q_81f13bafbe481435",
+      "novelty": "synthetic",
+      "query": {
+        "case": "missing",
+        "chapters": [
+          "1"
+        ],
+        "concepts": [
+          "missing"
+        ],
+        "id": "q_81f13bafbe481435",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "missing",
+        "target": "g2"
+      },
+      "scope": "missing",
+      "solver": {
+        "assignment": {
+          "q": false
+        },
+        "calls": 2,
+        "elapsed_s": 0.000825,
+        "id": "q_81f13bafbe481435",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_73b9833378381998",
+      "claims": [
+        "control.missing.c1",
+        "control.missing.c2"
+      ],
+      "cluster": "9ce314cd61a4",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.missing.c1",
+          "concepts": [
+            "missing"
+          ],
+          "expr": "implies(p, q)",
+          "id": "g1",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "missing"
+        },
+        {
+          "chapter": "1",
+          "claim_id": "control.missing.c2",
+          "concepts": [
+            "missing"
+          ],
+          "expr": "q",
+          "id": "g2",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "missing"
+        }
+      ],
+      "id": "q_73b9833378381998",
+      "novelty": "synthetic",
+      "query": {
+        "case": "missing",
+        "chapters": [
+          "1"
+        ],
+        "concepts": [
+          "missing"
+        ],
+        "id": "q_73b9833378381998",
+        "kind": "entailment",
+        "premises": [
+          "g1"
+        ],
+        "purpose": "",
+        "scope": "missing",
+        "target": "g2"
+      },
+      "scope": "missing",
+      "solver": {
+        "assignment": {
+          "p": false,
+          "q": false
+        },
+        "calls": 3,
+        "elapsed_s": 0.000908,
+        "id": "q_73b9833378381998",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_a33543ceccd052f3",
+      "claims": [
+        "control.quantifier.c2"
+      ],
+      "cluster": "193682ebfa55",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.quantifier.c2",
+          "concepts": [
+            "quantifier"
+          ],
+          "expr": "a and b",
+          "id": "g2",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "quantifier"
+        }
+      ],
+      "id": "q_a33543ceccd052f3",
+      "novelty": "synthetic",
+      "query": {
+        "case": "quantifier",
+        "chapters": [
+          "1"
+        ],
+        "concepts": [
+          "quantifier"
+        ],
+        "id": "q_a33543ceccd052f3",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "quantifier",
+        "target": "g2"
+      },
+      "scope": "quantifier",
+      "solver": {
+        "assignment": {
+          "a": false,
+          "b": false
+        },
+        "calls": 3,
+        "elapsed_s": 0.001041,
+        "id": "q_a33543ceccd052f3",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_d5326c1d35dab0a6",
+      "claims": [
+        "control.quantifier.c1",
+        "control.quantifier.c2"
+      ],
+      "cluster": "c542039e6ed4",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.quantifier.c1",
+          "concepts": [
+            "quantifier"
+          ],
+          "expr": "a or b",
+          "id": "g1",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "quantifier"
+        },
+        {
+          "chapter": "1",
+          "claim_id": "control.quantifier.c2",
+          "concepts": [
+            "quantifier"
+          ],
+          "expr": "a and b",
+          "id": "g2",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "quantifier"
+        }
+      ],
+      "id": "q_d5326c1d35dab0a6",
+      "novelty": "synthetic",
+      "query": {
+        "case": "quantifier",
+        "chapters": [
+          "1"
+        ],
+        "concepts": [
+          "quantifier"
+        ],
+        "id": "q_d5326c1d35dab0a6",
+        "kind": "entailment",
+        "premises": [
+          "g1"
+        ],
+        "purpose": "",
+        "scope": "quantifier",
+        "target": "g2"
+      },
+      "scope": "quantifier",
+      "solver": {
+        "assignment": {
+          "a": false,
+          "b": true
+        },
+        "calls": 3,
+        "elapsed_s": 0.000987,
+        "id": "q_d5326c1d35dab0a6",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_f85bb7274a173339",
+      "claims": [
+        "control.correct.c3"
+      ],
+      "cluster": "1cecaf8385dc",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.correct.c3",
+          "concepts": [
+            "correct"
+          ],
+          "expr": "q",
+          "id": "g3",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "correct"
+        }
+      ],
+      "id": "q_f85bb7274a173339",
+      "novelty": "synthetic",
+      "query": {
+        "case": "correct",
+        "chapters": [
+          "1"
+        ],
+        "concepts": [
+          "correct"
+        ],
+        "id": "q_f85bb7274a173339",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "correct",
+        "target": "g3"
+      },
+      "scope": "correct",
+      "solver": {
+        "assignment": {
+          "q": false
+        },
+        "calls": 2,
+        "elapsed_s": 0.000852,
+        "id": "q_f85bb7274a173339",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_1250ba209cb6efc9",
+      "claims": [
+        "control.exception.c1",
+        "control.exception.c3"
+      ],
+      "cluster": "a79b10a5726a",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.exception.c1",
+          "concepts": [
+            "exception"
+          ],
+          "expr": "implies(p and not e, q)",
+          "id": "g1",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "exception"
+        },
+        {
+          "chapter": "1",
+          "claim_id": "control.exception.c3",
+          "concepts": [
+            "exception"
+          ],
+          "expr": "q",
+          "id": "g3",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "exception"
+        }
+      ],
+      "id": "q_1250ba209cb6efc9",
+      "novelty": "synthetic",
+      "query": {
+        "case": "exception",
+        "chapters": [
+          "1"
+        ],
+        "concepts": [
+          "exception"
+        ],
+        "id": "q_1250ba209cb6efc9",
+        "kind": "entailment",
+        "premises": [
+          "g1"
+        ],
+        "purpose": "",
+        "scope": "exception",
+        "target": "g3"
+      },
+      "scope": "exception",
+      "solver": {
+        "assignment": {
+          "e": false,
+          "p": false,
+          "q": false
+        },
+        "calls": 4,
+        "elapsed_s": 0.002966,
+        "id": "q_1250ba209cb6efc9",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_08f072104c24ca5b",
+      "claims": [
+        "control.correct.c1",
+        "control.correct.c3"
+      ],
+      "cluster": "181552d3f9dd",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.correct.c1",
+          "concepts": [
+            "correct"
+          ],
+          "expr": "implies(p, q)",
+          "id": "g1",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "correct"
+        },
+        {
+          "chapter": "1",
+          "claim_id": "control.correct.c3",
+          "concepts": [
+            "correct"
+          ],
+          "expr": "q",
+          "id": "g3",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "correct"
+        }
+      ],
+      "id": "q_08f072104c24ca5b",
+      "novelty": "synthetic",
+      "query": {
+        "case": "correct",
+        "chapters": [
+          "1"
+        ],
+        "concepts": [
+          "correct"
+        ],
+        "id": "q_08f072104c24ca5b",
+        "kind": "entailment",
+        "premises": [
+          "g1"
+        ],
+        "purpose": "",
+        "scope": "correct",
+        "target": "g3"
+      },
+      "scope": "correct",
+      "solver": {
+        "assignment": {
+          "p": false,
+          "q": false
+        },
+        "calls": 3,
+        "elapsed_s": 0.001477,
+        "id": "q_08f072104c24ca5b",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_0b5bb7546d2fd136",
+      "claims": [
+        "control.direction.c2",
+        "control.direction.c3"
+      ],
+      "cluster": "effe980e56b5",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.direction.c2",
+          "concepts": [
+            "direction"
+          ],
+          "expr": "e",
+          "id": "g2",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "direction"
+        },
+        {
+          "chapter": "1",
+          "claim_id": "control.direction.c3",
+          "concepts": [
+            "direction"
+          ],
+          "expr": "t",
+          "id": "g3",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "direction"
+        }
+      ],
+      "id": "q_0b5bb7546d2fd136",
+      "novelty": "synthetic",
+      "query": {
+        "case": "direction",
+        "chapters": [
+          "1"
+        ],
+        "concepts": [
+          "direction"
+        ],
+        "id": "q_0b5bb7546d2fd136",
+        "kind": "entailment",
+        "premises": [
+          "g2"
+        ],
+        "purpose": "",
+        "scope": "direction",
+        "target": "g3"
+      },
+      "scope": "direction",
+      "solver": {
+        "assignment": {
+          "e": true,
+          "t": false
+        },
+        "calls": 3,
+        "elapsed_s": 0.000963,
+        "id": "q_0b5bb7546d2fd136",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_949f6b77a34e174d",
+      "claims": [
+        "control.exception.c2",
+        "control.exception.c3"
+      ],
+      "cluster": "a79b10a5726a",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.exception.c2",
+          "concepts": [
+            "exception"
+          ],
+          "expr": "p",
+          "id": "g2",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "exception"
+        },
+        {
+          "chapter": "1",
+          "claim_id": "control.exception.c3",
+          "concepts": [
+            "exception"
+          ],
+          "expr": "q",
+          "id": "g3",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "exception"
+        }
+      ],
+      "id": "q_949f6b77a34e174d",
+      "novelty": "synthetic",
+      "query": {
+        "case": "exception",
+        "chapters": [
+          "1"
+        ],
+        "concepts": [
+          "exception"
+        ],
+        "id": "q_949f6b77a34e174d",
+        "kind": "entailment",
+        "premises": [
+          "g2"
+        ],
+        "purpose": "",
+        "scope": "exception",
+        "target": "g3"
+      },
+      "scope": "exception",
+      "solver": {
+        "assignment": {
+          "p": true,
+          "q": false
+        },
+        "calls": 3,
+        "elapsed_s": 0.000935,
+        "id": "q_949f6b77a34e174d",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_cc673d3176590310",
+      "claims": [
+        "control.correct.c2",
+        "control.correct.c3"
+      ],
+      "cluster": "181552d3f9dd",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.correct.c2",
+          "concepts": [
+            "correct"
+          ],
+          "expr": "p",
+          "id": "g2",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "correct"
+        },
+        {
+          "chapter": "1",
+          "claim_id": "control.correct.c3",
+          "concepts": [
+            "correct"
+          ],
+          "expr": "q",
+          "id": "g3",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "correct"
+        }
+      ],
+      "id": "q_cc673d3176590310",
+      "novelty": "synthetic",
+      "query": {
+        "case": "correct",
+        "chapters": [
+          "1"
+        ],
+        "concepts": [
+          "correct"
+        ],
+        "id": "q_cc673d3176590310",
+        "kind": "entailment",
+        "premises": [
+          "g2"
+        ],
+        "purpose": "",
+        "scope": "correct",
+        "target": "g3"
+      },
+      "scope": "correct",
+      "solver": {
+        "assignment": {
+          "p": true,
+          "q": false
+        },
+        "calls": 3,
+        "elapsed_s": 0.001441,
+        "id": "q_cc673d3176590310",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_7f50dd241145e2a7",
+      "claims": [
+        "control.direction.c1",
+        "control.direction.c3"
+      ],
+      "cluster": "effe980e56b5",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "1",
+          "claim_id": "control.direction.c1",
+          "concepts": [
+            "direction"
+          ],
+          "expr": "implies(t, e)",
+          "id": "g1",
+          "interpretation": "literal",
+          "role": "premise",
+          "scope": "direction"
+        },
+        {
+          "chapter": "1",
+          "claim_id": "control.direction.c3",
+          "concepts": [
+            "direction"
+          ],
+          "expr": "t",
+          "id": "g3",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "direction"
+        }
+      ],
+      "id": "q_7f50dd241145e2a7",
+      "novelty": "synthetic",
+      "query": {
+        "case": "direction",
+        "chapters": [
+          "1"
+        ],
+        "concepts": [
+          "direction"
+        ],
+        "id": "q_7f50dd241145e2a7",
+        "kind": "entailment",
+        "premises": [
+          "g1"
+        ],
+        "purpose": "",
+        "scope": "direction",
+        "target": "g3"
+      },
+      "scope": "direction",
+      "solver": {
+        "assignment": {
+          "e": false,
+          "t": false
+        },
+        "calls": 3,
+        "elapsed_s": 0.002249,
+        "id": "q_7f50dd241145e2a7",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    }
+  ],
+  "stats": {
+    "attempted_claims": 21,
+    "claim_types": {
+      "conditional": 21
+    },
+    "claims": 21,
+    "compiled_claims": 21,
+    "concepts": 8,
+    "coverage": {
+      "basis": "合成案例",
+      "read_chapters": 8,
+      "scanned_fraction": 1,
+      "total_chapters": 8
+    },
+    "eligible_claims": 21,
+    "enumerated_queries": 29,
+    "finding_clusters_by_evidence": {
+      "E2": 13
+    },
+    "formalization_errors": 0,
+    "known_disputes": 0,
+    "lean_issue_clusters": 7,
+    "lean_seconds": 4.548,
+    "new_inference_clusters": 0,
+    "novelty_candidates": 0,
+    "potential_issue_clusters": 7,
+    "query_count": 29,
+    "query_statuses": {
+      "COMPATIBLE": 11,
+      "COUNTERMODEL": 16,
+      "INCONSISTENT": 1,
+      "PROVED": 1
+    },
+    "reviewed_issue_clusters": 0,
+    "solver_calls": 133,
+    "solver_seconds": 0.092,
+    "source_reviewed_claims": 0,
+    "unresolved": 5,
+    "verified_inference_clusters": 0,
+    "verified_queries": 29
+  }
+}

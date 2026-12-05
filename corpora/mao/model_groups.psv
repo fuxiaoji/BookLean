@@ -1,0 +1,32 @@
+# case | group | claim | interpretation | scope | role | expression | reading | assumptions
+stage_principal | per_stage | MAO.CO.C12 | stage_indexed | Two contradictions in two stages of one stable process | definition | a0 != b0 and a1 != b1 | 每个阶段仅在A、B两种候选中存在唯一主要矛盾，可以换位。 | 只有两个阶段；只跟踪两个候选
+stage_principal | across_stages | MAO.CO.C12 | process_wide_misreading | Two contradictions in two stages of one stable process | definition | a0 != b0 and a1 != b1 and a0 == a1 | 强解探针：要求同一个主要矛盾贯穿两个阶段。第4节写的是逐阶段唯一，故强解不是同等有力的原文解释。 | 作为量词次序的扰动对照
+stage_principal | fundamental_stable | MAO.CO.C09 | fundamental_continuity | Two contradictions in two stages of one stable process | premise | fundamental0 and fundamental1 | 将同一根本矛盾在两阶段持续存在作为模型前提。 | 变量记录根本矛盾是否继续存在；不规定它在该阶段都是主要的
+stage_principal | changed_principal | MAO.CO.C12 | stage_indexed | Two contradictions in two stages of one stable process | target | a0 == a1 | 探针：逐阶段唯一性与过程内持续性是否迫使主要矛盾不变。 | 编码只记录一个候选在各阶段的主要地位；其他阶段不作外推
+aspect_level | contradiction_order | MAO.CO.C12 | one_principal | Two contrasts each having two sides | premise | kind_a_principal != kind_b_principal | 假设A和B概括一个阶段中所有待比较的矛盾。 | 布尔值刻画主要地位
+aspect_level | aspect_order | MAO.CO.C13 | independent_levels | Two contrasts each having two sides | premise | aspect_left_of_a and not aspect_left_of_b | 每个矛盾内部单独选定主方面，示例把A的左方与B的右方置为主。 | 左右纯为标识，取值不代表社会立场
+aspect_level | probe_cross_order | MAO.CO.C13 | compare_levels | Two contrasts each having two sides | target | implies(aspect_left_of_a, kind_a_principal) | 探针：只知A的某侧在A内部主要，能否推出A在过程层面主要。原文区分两个关系。 | 无跨层级桥接规则
+trial | evidence | MAO.PR.C04 | necessary_signal | Practical test with an expected outcome | premise | implies(validated, expected) | 把《实践论》在此处使用的“只有……才……”写为必要条件。 | validated 仅读为该试验路径的证实，不是全称真理
+trial | evidence_quality | MAO.PR.C07 | materials_only | Practical test with an expected outcome | premise | adequate | 用足够且符合实际的材料作正面控制。 | 材料充足与是否能够识别另一解释是不同指标
+trial | reversal | MAO.PR.C04 | converse_probe | Practical test with an expected outcome | target | implies(expected, validated) | 互换证实条件方向的扰动。源文的可能强读还须回读和对照其他段落。 | 只给一个测试事件，未定义统计意义
+trial | explanation_test | MAO.PR.C04 | controlled_test | Practical test with an expected outcome | assumption | independent and implies(expected and adequate and independent, validated) | 在模型中提供独立鉴别测试并引入明确的验收规则。 | 这是方法学桥接，不归给原著；实证研究仍须检验充分性
+revision | perception_first | MAO.PR.C08 | staged_dependence | Knowledge revision across two times | premise | implies(reason0, sense0) | 采用同一对象的早期感性材料作为后来理性认识的必要输入。 | sense0 与 reason0的下标标记同一研究轮次，内部先后在释义限定
+revision | review_action | MAO.ST.C05 | observed_revision | Knowledge revision across two times | premise | reason0 and application0 and changed | 用先有理解并实行、随后条件改变的抽象轨迹作为候选。 | 仅记录认知阶段和条件变动；不编码历史案例的行动细节
+revision | first_stage | MAO.PR.C10 | phase_limited | Knowledge revision across two times | premise | verified0 and true0 | 第一阶段的此项认识在相应条件下通过检验。 | 第二阶段应单独考虑，其真值和已作检验各有变量
+revision | persistent_verification | MAO.PR.C10 | validity_transfer_probe | Knowledge revision across two times | target | implies(verified0 and changed, verified1 and true1) | 探针：旧阶段已验证在条件改变时能否自动迁移到新阶段。文章安排持续再检验。 | 不给验证成功和真值跨阶段的桥接假设
+revision | tested_later | MAO.PR.C09 | policy_of_retest | Knowledge revision across two times | target | implies(reason0 and application0, verified1) | 探针：有应用便足以确保后期已经完成检验这一过强读法。 | 规定一个有限时点，检验延迟和未完成被允许
+local_global | partial_not_whole | MAO.ST.C03 | whole_part | Two parts of an abstract system | premise | minor_bad and not other_bad | 非决定性子部分异常的抽象情形。 | 两个子部分是简化，不指定总体函数
+local_global | partial_observation | MAO.PW.C02 | observation_scope | Two parts of an abstract system | premise | observed_one and not complete_scope | 仅观察一处而没有检查完整范围。 | 历史文本的认识论结构，抽象掉具体历史对象
+local_global | bad_inference | MAO.PW.C04 | false_single_factor | Two parts of an abstract system | target | implies(minor_bad and observed_one, system_bad) | 用一个局部的已观察异常推出总体异常的扰动推理。 | 主体、尺度一致，缺失总体响应规则
+local_global | global_requires_both | MAO.ST.C02 | illustrative_aggregation | Two parts of an abstract system | assumption | iff(system_bad, minor_bad and other_bad) | 示例总体规则：两处同时异常才触发整体异常，用于刻画一个原义允许的情况。 | 这是人为选择的聚合函数，原著没有给出
+practice_theory | formative_practice | MAO.PR.C08 | origin_dependency | Theory and practice, same study episode | premise | formative_practice | 理论的认识材料来自早先实践。 | 早先材料与现在何者决定行动分开
+practice_theory | usual_role | MAO.CO.C15 | enabled_exception | Theory and practice, same study episode | premise | implies(ordinary_context, practice_primary) | 只把实践作为通常条件中的主要方面。 | 普通条件和例外均为有限标注
+practice_theory | theory_case | MAO.PR.C09 | feedback_exception | Theory and practice, same study episode | premise | not ordinary_context and theory_decisive | 拟写一处理论成果对当前实践起明显指导作用的例外状态。 | 作者明确论及相反地位的条件在《矛盾论》§4，借《实践论》提供时序反馈方向
+practice_theory | reductive_probe | MAO.CO.C15 | origin_equals_priority_probe | Theory and practice, same study episode | target | implies(formative_practice, not theory_decisive) | 探针：从材料来自实践是否可推出理论在后期不能起决定作用。强读把不同层次合并。 | 没有给出跨时间或跨层级的排斥规则
+identity_conditions | coexist | MAO.CO.C16 | codependence_projection | Conditioned coexistence and transformation | definition | coexist and necessary_conditions | 仅记录有条件的共存这一面。 | 不将共同存在直接写成两个对象相等
+identity_conditions | transfer | MAO.CO.C17 | transformation_projection | Conditioned coexistence and transformation | definition | transformation and necessary_conditions | 另记录条件下出现的可达转换。 | 未编码实际因果机制
+identity_conditions | not_equality | MAO.CO.C16 | misread_as_object_equality | Conditioned coexistence and transformation | target | implies(coexist and necessary_conditions, numerically_same) | 探针：把相互依存误读为两项相等。 | numerically_same是人为对比的另一谓词
+historical | available_alternatives | MAO.PW.C03 | possibility_scope | Conditional historical prediction from 1938 | premise | possibility_a and possibility_b | 文章承认两个结果在不同条件下是可能走向。 | 两布尔量表达可能性而非同时实际发生
+historical | conditioned_prediction | MAO.PW.C03 | possibility_scope | Conditional historical prediction from 1938 | premise | implies(extra_condition, predicted_a) | 用显式条件记录作者讨论的有利情境下的预测。 | 布尔表达只记录论证结构；历史前因和结果强度需要外部证据
+historical | false_conflict | MAO.PW.C01 | perspective_probe | Conditional historical prediction from 1938 | target | implies(predicted_a, not possibility_b) | 探针：有利条件下的预测会否排除其他条件下的不利可能性。 | 强读与原文承认另有可能走向分开。没有实际军事机制
+historical | distinct_contexts | MAO.ST.C01 | historical_scope | Conditional historical prediction from 1938 | assumption | implies(extra_condition, not adverse_path) | 用另一谓词表示有利条件下没有走向不利路径的范围假设。 | 行为含义未编码，只用于区分条件和结果

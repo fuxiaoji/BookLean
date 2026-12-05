@@ -1,0 +1,2854 @@
+{
+  "author": "毛泽东",
+  "claims": [
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.PR.C01",
+      "claim_type": "causal",
+      "concepts": [
+        "practice",
+        "truth"
+      ],
+      "conclusion": "生产实践是认识发展的基本来源，其他社会实践也提供认识材料。",
+      "dependencies": [],
+      "explicit_premises": [
+        "认识发生在社会关系及历史发展之中。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "区分基本来源与唯一来源。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "生产活动决定其他活动的命题需要独立解释和经验依据。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "proposed causal account",
+      "paraphrase": "生产实践是认识发展的基本来源，其他社会实践也提供认识材料。",
+      "quantifiers": [],
+      "scope": "社会性认识的来源",
+      "source_id": "MAO.practice",
+      "source_span": "实践论, BookLean DOM blocks 0006–0008",
+      "time_context": "人类实践发展中"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.PR.C02",
+      "claim_type": "definition",
+      "concepts": [
+        "practice"
+      ],
+      "conclusion": "社会实践涵盖生产之外的科学、艺术等社会活动。",
+      "dependencies": [
+        "MAO.PR.C01"
+      ],
+      "explicit_premises": [
+        "对实践作社会尺度分析。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "明确实践与纯思辨的边界。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "不把单一实践类别作为全部活动代表。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "stipulative",
+      "paraphrase": "社会实践涵盖生产之外的科学、艺术等社会活动。",
+      "quantifiers": [],
+      "scope": "社会实践的外延",
+      "source_id": "MAO.practice",
+      "source_span": "实践论, BookLean DOM blocks 0008",
+      "time_context": "社会活动时"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.PR.C03",
+      "claim_type": "tendency",
+      "concepts": [
+        "practice",
+        "truth",
+        "stage"
+      ],
+      "conclusion": "作者把社会生产的发展和认识从较片面到较丰富的趋向联系起来。",
+      "dependencies": [
+        "MAO.PR.C01"
+      ],
+      "explicit_premises": [
+        "社会生产活动可逐步发展",
+        "认识受历史条件影响。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "对广度与准确性分别给出度量。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "趋向不等于每一认识事件都变好。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "tendency with possible exceptions",
+      "paraphrase": "作者把社会生产的发展和认识从较片面到较丰富的趋向联系起来。",
+      "quantifiers": [],
+      "scope": "长时段的人类认识发展",
+      "source_id": "MAO.practice",
+      "source_span": "实践论, BookLean DOM blocks 0009",
+      "time_context": "跨历史时期"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.PR.C04",
+      "claim_type": "conditional",
+      "concepts": [
+        "practice",
+        "truth",
+        "objectivity"
+      ],
+      "conclusion": "认识通过社会实践检验；达到预想结果被列为得到证实的必要条件。",
+      "dependencies": [
+        "MAO.PR.C01"
+      ],
+      "explicit_premises": [
+        "认识具有外部对象",
+        "预想结果可以在实践中检验。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "预想结果能区分备选解释",
+        "证实不一定是逻辑演绎。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "暂无概率化证据理论",
+            "不把任意成功当成唯一解释。"
+          ]
+        },
+        {
+          "assumptions": [
+            "validated 仅读为该试验路径的证实，不是全称真理",
+            "整数或布尔量限制在模型 trial 登记的取值域。"
+          ],
+          "description": "把《实践论》在此处使用的“只有……才……”写为必要条件。",
+          "id": "necessary_signal",
+          "omissions": [
+            "暂无概率化证据理论",
+            "不把任意成功当成唯一解释。"
+          ]
+        },
+        {
+          "assumptions": [
+            "只给一个测试事件，未定义统计意义",
+            "整数或布尔量限制在模型 trial 登记的取值域。"
+          ],
+          "description": "互换证实条件方向的扰动。源文的可能强读还须回读和对照其他段落。",
+          "id": "converse_probe",
+          "omissions": [
+            "暂无概率化证据理论",
+            "不把任意成功当成唯一解释。"
+          ]
+        },
+        {
+          "assumptions": [
+            "这是方法学桥接，不归给原著",
+            "实证研究仍须检验充分性",
+            "整数或布尔量限制在模型 trial 登记的取值域。"
+          ],
+          "description": "在模型中提供独立鉴别测试并引入明确的验收规则。",
+          "id": "controlled_test",
+          "omissions": [
+            "暂无概率化证据理论",
+            "不把任意成功当成唯一解释。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "认识通过社会实践检验；达到预想结果被列为得到证实的必要条件。",
+      "quantifiers": [],
+      "scope": "以社会实践证实外部认识",
+      "source_id": "MAO.practice",
+      "source_span": "实践论, BookLean DOM blocks 0010",
+      "time_context": "一次被诉诸的验证及复查"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.PR.C05",
+      "claim_type": "definition",
+      "concepts": [
+        "sense",
+        "practice"
+      ],
+      "conclusion": "初步实践产生对现象、片段和外部联系的感性认识。",
+      "dependencies": [
+        "MAO.PR.C01"
+      ],
+      "explicit_premises": [
+        "主体与外界对象发生实际接触。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "有阶段边界，不要求严格离散。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "感知误差及材料质量另行进入模型。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "stipulative",
+      "paraphrase": "初步实践产生对现象、片段和外部联系的感性认识。",
+      "quantifiers": [],
+      "scope": "认识从实践开始的感性阶段",
+      "source_id": "MAO.practice",
+      "source_span": "实践论, BookLean DOM blocks 0012",
+      "time_context": "同一对象的早期认识"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.PR.C06",
+      "claim_type": "conditional",
+      "concepts": [
+        "sense",
+        "reason",
+        "practice",
+        "stage"
+      ],
+      "conclusion": "随实践反复，感性材料可经认识飞跃形成把握内部联系的概念及推理。",
+      "dependencies": [
+        "MAO.PR.C05"
+      ],
+      "explicit_premises": [
+        "实践持续并积累材料。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "原文的认识飞跃需与材料本身的充分性区分。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "不为重复次数设置任意统一阈值。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "随实践反复，感性材料可经认识飞跃形成把握内部联系的概念及推理。",
+      "quantifiers": [],
+      "scope": "感性到理性的认识发展",
+      "source_id": "MAO.practice",
+      "source_span": "实践论, BookLean DOM blocks 0013–0014",
+      "time_context": "实践重复和材料整理后"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.PR.C07",
+      "claim_type": "conditional",
+      "concepts": [
+        "sense",
+        "reason",
+        "objectivity"
+      ],
+      "conclusion": "从此类材料形成正确概念需要材料充分而合实际，然后需加以整理。",
+      "dependencies": [
+        "MAO.PR.C05",
+        "MAO.PR.C06"
+      ],
+      "explicit_premises": [
+        "对所论对象具备可用感觉材料。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "信息的充足和推理正确性可分别变化。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "条件的必要性不能读作对所有推理的充分性。"
+          ]
+        },
+        {
+          "assumptions": [
+            "材料充足与是否能够识别另一解释是不同指标",
+            "整数或布尔量限制在模型 trial 登记的取值域。"
+          ],
+          "description": "用足够且符合实际的材料作正面控制。",
+          "id": "materials_only",
+          "omissions": [
+            "条件的必要性不能读作对所有推理的充分性。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "从此类材料形成正确概念需要材料充分而合实际，然后需加以整理。",
+      "quantifiers": [],
+      "scope": "从经验形成正确概念的条件",
+      "source_id": "MAO.practice",
+      "source_span": "实践论, BookLean DOM blocks 0019–0021",
+      "time_context": "形成理性判断之前"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.PR.C08",
+      "claim_type": "conditional",
+      "concepts": [
+        "sense",
+        "reason",
+        "stage"
+      ],
+      "conclusion": "理性认识依赖感性认识，感性认识有待进一步发展到理性阶段。",
+      "dependencies": [
+        "MAO.PR.C05",
+        "MAO.PR.C06"
+      ],
+      "explicit_premises": [
+        "区分材料来源和理论整合两个环节。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "依赖按认识过程或社会知识传递理解。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "有待发展表示应进一步处理，未承诺任一感知必达理性。"
+          ]
+        },
+        {
+          "assumptions": [
+            "sense0 与 reason0的下标标记同一研究轮次，内部先后在释义限定",
+            "整数或布尔量限制在模型 revision 登记的取值域。"
+          ],
+          "description": "采用同一对象的早期感性材料作为后来理性认识的必要输入。",
+          "id": "staged_dependence",
+          "omissions": [
+            "有待发展表示应进一步处理，未承诺任一感知必达理性。"
+          ]
+        },
+        {
+          "assumptions": [
+            "早先材料与现在何者决定行动分开",
+            "整数或布尔量限制在模型 practice_theory 登记的取值域。"
+          ],
+          "description": "理论的认识材料来自早先实践。",
+          "id": "origin_dependency",
+          "omissions": [
+            "有待发展表示应进一步处理，未承诺任一感知必达理性。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "理性认识依赖感性认识，感性认识有待进一步发展到理性阶段。",
+      "quantifiers": [],
+      "scope": "感性与理性在认识链条中的先后依赖",
+      "source_id": "MAO.practice",
+      "source_span": "实践论, BookLean DOM blocks 0021–0023",
+      "time_context": "同一对象的认识形成"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.PR.C09",
+      "claim_type": "normative",
+      "concepts": [
+        "reason",
+        "practice",
+        "truth"
+      ],
+      "conclusion": "理性认识用于实践并接受检验才完成文章要求的认识运动第二段。",
+      "dependencies": [
+        "MAO.PR.C04",
+        "MAO.PR.C08"
+      ],
+      "explicit_premises": [
+        "已经历从实践到感性和理性的第一段。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "着眼于可应用和可检验的认识。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "所有学科是否共享具体的检验程序尚需解释。"
+          ]
+        },
+        {
+          "assumptions": [
+            "规定一个有限时点，检验延迟和未完成被允许",
+            "整数或布尔量限制在模型 revision 登记的取值域。"
+          ],
+          "description": "探针：有应用便足以确保后期已经完成检验这一过强读法。",
+          "id": "policy_of_retest",
+          "omissions": [
+            "所有学科是否共享具体的检验程序尚需解释。"
+          ]
+        },
+        {
+          "assumptions": [
+            "作者明确论及相反地位的条件在《矛盾论》§4，借《实践论》提供时序反馈方向",
+            "整数或布尔量限制在模型 practice_theory 登记的取值域。"
+          ],
+          "description": "拟写一处理论成果对当前实践起明显指导作用的例外状态。",
+          "id": "feedback_exception",
+          "omissions": [
+            "所有学科是否共享具体的检验程序尚需解释。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "methodological or normative",
+      "paraphrase": "理性认识用于实践并接受检验才完成文章要求的认识运动第二段。",
+      "quantifiers": [],
+      "scope": "认识论的回到实践环节",
+      "source_id": "MAO.practice",
+      "source_span": "实践论, BookLean DOM blocks 0024",
+      "time_context": "形成理性认识之后"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.PR.C10",
+      "claim_type": "conditional",
+      "concepts": [
+        "truth",
+        "practice",
+        "stage"
+      ],
+      "conclusion": "既定阶段的实践检验可使该阶段认识告一段落，过程发展后则需继续认识。",
+      "dependencies": [
+        "MAO.PR.C04",
+        "MAO.PR.C09"
+      ],
+      "explicit_premises": [
+        "在相应阶段内将预想付诸实践",
+        "客观进程继续。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "把阶段完结和对整个过程有终局认识分别编码。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "一些计划在实施中就会修改，不能强制每期均已证实。"
+          ]
+        },
+        {
+          "assumptions": [
+            "第二阶段应单独考虑，其真值和已作检验各有变量",
+            "整数或布尔量限制在模型 revision 登记的取值域。"
+          ],
+          "description": "第一阶段的此项认识在相应条件下通过检验。",
+          "id": "phase_limited",
+          "omissions": [
+            "一些计划在实施中就会修改，不能强制每期均已证实。"
+          ]
+        },
+        {
+          "assumptions": [
+            "不给验证成功和真值跨阶段的桥接假设",
+            "整数或布尔量限制在模型 revision 登记的取值域。"
+          ],
+          "description": "探针：旧阶段已验证在条件改变时能否自动迁移到新阶段。文章安排持续再检验。",
+          "id": "validity_transfer_probe",
+          "omissions": [
+            "一些计划在实施中就会修改，不能强制每期均已证实。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "既定阶段的实践检验可使该阶段认识告一段落，过程发展后则需继续认识。",
+      "quantifiers": [],
+      "scope": "一具体过程的发展阶段",
+      "source_id": "MAO.practice",
+      "source_span": "实践论, BookLean DOM blocks 0025–0026",
+      "time_context": "检验时点及过程后继阶段"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.PR.C11",
+      "claim_type": "conditional",
+      "concepts": [
+        "stage",
+        "reason",
+        "objectivity"
+      ],
+      "conclusion": "思想既可能落后于已变的现实，也可能超前把未来的可能性误用于现在。",
+      "dependencies": [
+        "MAO.PR.C10"
+      ],
+      "explicit_premises": [
+        "实际过程变化，认识受社会条件约束。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "区分理论可用阶段和事件实际阶段。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "两类政策标签的时代语境不泛化。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "思想既可能落后于已变的现实，也可能超前把未来的可能性误用于现在。",
+      "quantifiers": [],
+      "scope": "理论与现实的历史适配",
+      "source_id": "MAO.practice",
+      "source_span": "实践论, BookLean DOM blocks 0027–0028",
+      "time_context": "实际阶段变化时"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.PR.C12",
+      "claim_type": "tendency",
+      "concepts": [
+        "truth",
+        "stage"
+      ],
+      "conclusion": "作者区分具体阶段真理的相对性与长进程真理积累的设想。",
+      "dependencies": [
+        "MAO.PR.C10"
+      ],
+      "explicit_premises": [
+        "各个具体过程的发展是相对的。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "需要规定相对真理的部分顺序以及知识保留。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "哲学绝对真理概念未形式化。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "tendency with possible exceptions",
+      "paraphrase": "作者区分具体阶段真理的相对性与长进程真理积累的设想。",
+      "quantifiers": [],
+      "scope": "发展中具体过程的真理含义",
+      "source_id": "MAO.practice",
+      "source_span": "实践论, BookLean DOM blocks 0029",
+      "time_context": "过程和认识随历史发展"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.PR.C13",
+      "claim_type": "tendency",
+      "concepts": [
+        "practice",
+        "sense",
+        "reason",
+        "truth",
+        "stage"
+      ],
+      "conclusion": "文末把认识和实践描述为循环发展，并把每轮内容描述为提升。",
+      "dependencies": [
+        "MAO.PR.C08",
+        "MAO.PR.C09",
+        "MAO.PR.C10"
+      ],
+      "explicit_premises": [
+        "认识可以回到实践，再从实践生出认识。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "需明确提升尺度及失败试验如何算入理想过程。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "过程理想与每一实际情形的区分仍需复核。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "tendency with possible exceptions",
+      "paraphrase": "文末把认识和实践描述为循环发展，并把每轮内容描述为提升。",
+      "quantifiers": [],
+      "scope": "认识与实践的循环总体",
+      "source_id": "MAO.practice",
+      "source_span": "实践论, BookLean DOM blocks 0031",
+      "time_context": "相继循环"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.CO.C01",
+      "claim_type": "definition",
+      "concepts": [
+        "contradiction",
+        "general"
+      ],
+      "conclusion": "文章把事物矛盾法则表述为对立统一法则。",
+      "dependencies": [],
+      "explicit_premises": [
+        "审计对象是文中的辩证概念。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "关系的两个方面不直接译成同一命题及其否定。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "形上学主张不能按经典逻辑矛盾处置。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "stipulative",
+      "paraphrase": "文章把事物矛盾法则表述为对立统一法则。",
+      "quantifiers": [],
+      "scope": "唯物辩证法中的基本法则",
+      "source_id": "MAO.contradiction",
+      "source_span": "矛盾论, BookLean DOM blocks 0005",
+      "time_context": "概念分析"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.CO.C02",
+      "claim_type": "causal",
+      "concepts": [
+        "contradiction",
+        "stage"
+      ],
+      "conclusion": "事物发展以内部矛盾为根据，外部条件可经内部根据发挥作用。",
+      "dependencies": [
+        "MAO.CO.C01"
+      ],
+      "explicit_premises": [
+        "事物同周围事物互相影响。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "若要验证因果方向，需要外部干预和内部状态表示。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "内部和外部的划分随系统边界而变。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "proposed causal account",
+      "paraphrase": "事物发展以内部矛盾为根据，外部条件可经内部根据发挥作用。",
+      "quantifiers": [],
+      "scope": "事物内部发展及外部关系",
+      "source_id": "MAO.contradiction",
+      "source_span": "矛盾论, BookLean DOM blocks 0010–0013",
+      "time_context": "过程发生和发展中"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.CO.C03",
+      "claim_type": "universal",
+      "concepts": [
+        "contradiction",
+        "general",
+        "stage"
+      ],
+      "conclusion": "普遍性同时指每一发展过程存在矛盾，而且矛盾运动贯穿每一过程始终。",
+      "dependencies": [
+        "MAO.CO.C01"
+      ],
+      "explicit_premises": [
+        "讨论事物的发展过程。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "需要区分逐阶段存在与同一个矛盾持续存在。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "不把两个不同量词次序视为相同。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "universal within scope",
+      "paraphrase": "普遍性同时指每一发展过程存在矛盾，而且矛盾运动贯穿每一过程始终。",
+      "quantifiers": [
+        "∀ object or stage in the registered scope"
+      ],
+      "scope": "事物发展过程的适用范围",
+      "source_id": "MAO.contradiction",
+      "source_span": "矛盾论, BookLean DOM blocks 0015–0018",
+      "time_context": "每一过程各阶段"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.CO.C04",
+      "claim_type": "analogy",
+      "concepts": [
+        "contradiction",
+        "general"
+      ],
+      "conclusion": "文中引用来自不同领域的对立例子以说明普遍性。",
+      "dependencies": [
+        "MAO.CO.C03"
+      ],
+      "explicit_premises": [
+        "各学科有相互对立的一对概念或作用。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "这些例子各自含有不同的关系结构。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "不足以按单一数学语义处理全部例证。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "illustrative analogy",
+      "paraphrase": "文中引用来自不同领域的对立例子以说明普遍性。",
+      "quantifiers": [],
+      "scope": "跨领域的辩证例示",
+      "source_id": "MAO.contradiction",
+      "source_span": "矛盾论, BookLean DOM blocks 0019–0026",
+      "time_context": "举例"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.CO.C05",
+      "claim_type": "conditional",
+      "concepts": [
+        "contradiction",
+        "stage"
+      ],
+      "conclusion": "旧过程结束让位于新过程时，新过程有自己的新矛盾；初期不被排除。",
+      "dependencies": [
+        "MAO.CO.C03"
+      ],
+      "explicit_premises": [
+        "按旧统一让位于新统一界分过程。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "过程边界的独立识别标准。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "对起点的认识可能依赖研究尺度。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "旧过程结束让位于新过程时，新过程有自己的新矛盾；初期不被排除。",
+      "quantifiers": [],
+      "scope": "新旧过程的区分",
+      "source_id": "MAO.contradiction",
+      "source_span": "矛盾论, BookLean DOM blocks 0030–0033",
+      "time_context": "过程终止及另一个开始"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.CO.C06",
+      "claim_type": "analogy",
+      "concepts": [
+        "contradiction",
+        "general"
+      ],
+      "conclusion": "文中引用列宁对《资本论》的阅读，示例由简单的商品交换关系向复杂社会展开。",
+      "dependencies": [
+        "MAO.CO.C03"
+      ],
+      "explicit_premises": [
+        "将示例作为研究及叙述方法。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "不能从案例引用推出两部著作的每一项经济陈述相同。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "此处属于有标明的引文和方法评论。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "illustrative analogy",
+      "paraphrase": "文中引用列宁对《资本论》的阅读，示例由简单的商品交换关系向复杂社会展开。",
+      "quantifiers": [],
+      "scope": "辩证分析的展示方法",
+      "source_id": "MAO.contradiction",
+      "source_span": "矛盾论, BookLean DOM blocks 0033–0035",
+      "time_context": "对《资本论》的引用"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.CO.C07",
+      "claim_type": "conditional",
+      "concepts": [
+        "contradiction",
+        "general",
+        "stage"
+      ],
+      "conclusion": "各种运动形式和过程中可见各自特殊的矛盾，具体表现有别。",
+      "dependencies": [
+        "MAO.CO.C03"
+      ],
+      "explicit_premises": [
+        "比较对象可划分为不同过程和阶段。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "可对每个范围给出比较的特征标准。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "不能假定过程的本质只含一个可测维度。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "各种运动形式和过程中可见各自特殊的矛盾，具体表现有别。",
+      "quantifiers": [],
+      "scope": "各种运动形式及其阶段的研究",
+      "source_id": "MAO.contradiction",
+      "source_span": "矛盾论, BookLean DOM blocks 0040–0043",
+      "time_context": "同类及跨类比较"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.CO.C08",
+      "claim_type": "normative",
+      "concepts": [
+        "contradiction",
+        "objectivity",
+        "general",
+        "practice"
+      ],
+      "conclusion": "研究要求考察各方面并避免主观、片面和表面；作者明确援引《实践论》。",
+      "dependencies": [
+        "MAO.PR.C07",
+        "MAO.CO.C07"
+      ],
+      "explicit_premises": [
+        "对复杂过程存在多个相关方面。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "规定何谓相关证据与充分覆盖。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "不等于收集所有可能的材料无成本。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "methodological or normative",
+      "paraphrase": "研究要求考察各方面并避免主观、片面和表面；作者明确援引《实践论》。",
+      "quantifiers": [],
+      "scope": "复杂问题的认识原则",
+      "source_id": "MAO.contradiction",
+      "source_span": "矛盾论, BookLean DOM blocks 0046–0047",
+      "time_context": "研究时"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.CO.C09",
+      "claim_type": "conditional",
+      "concepts": [
+        "fundamental",
+        "contradiction",
+        "stage"
+      ],
+      "conclusion": "根本矛盾在同一过程终结以前仍然存在，但其他矛盾、激化程度和阶段性质可变化。",
+      "dependencies": [
+        "MAO.CO.C03",
+        "MAO.CO.C05"
+      ],
+      "explicit_premises": [
+        "同一过程边界固定",
+        "区分根本矛盾和阶段中的其他矛盾。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "不把根本矛盾自动等同于每阶段的主要矛盾。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "根本性的判准需要解释。"
+          ]
+        },
+        {
+          "assumptions": [
+            "变量记录根本矛盾是否继续存在",
+            "不规定它在该阶段都是主要的",
+            "整数或布尔量限制在模型 stage_principal 登记的取值域。"
+          ],
+          "description": "将同一根本矛盾在两阶段持续存在作为模型前提。",
+          "id": "fundamental_continuity",
+          "omissions": [
+            "根本性的判准需要解释。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "根本矛盾在同一过程终结以前仍然存在，但其他矛盾、激化程度和阶段性质可变化。",
+      "quantifiers": [],
+      "scope": "同一长过程内部",
+      "source_id": "MAO.contradiction",
+      "source_span": "矛盾论, BookLean DOM blocks 0048–0050",
+      "time_context": "直到该过程结束"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.CO.C10",
+      "claim_type": "conditional",
+      "concepts": [
+        "general",
+        "contradiction",
+        "stage"
+      ],
+      "conclusion": "相同属性在不同对象范围内可分别被视作普遍或特殊，两者依范围联结。",
+      "dependencies": [
+        "MAO.CO.C03",
+        "MAO.CO.C07"
+      ],
+      "explicit_premises": [
+        "当前范围已明确。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "普遍与特殊按参照集重新判断。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "不是同一范围中同时既普遍又非普遍。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "相同属性在不同对象范围内可分别被视作普遍或特殊，两者依范围联结。",
+      "quantifiers": [],
+      "scope": "相对于考察的过程集合",
+      "source_id": "MAO.contradiction",
+      "source_span": "矛盾论, BookLean DOM blocks 0058–0062",
+      "time_context": "变更分类范围时"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.CO.C11",
+      "claim_type": "existential",
+      "concepts": [
+        "principal",
+        "contradiction",
+        "stage"
+      ],
+      "conclusion": "复杂过程的多个矛盾中存在起领导作用的一个主要矛盾，其发展影响其余矛盾。",
+      "dependencies": [
+        "MAO.CO.C03",
+        "MAO.CO.C07"
+      ],
+      "explicit_premises": [
+        "过程包含多个彼此不同的矛盾。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "领导作用与一般影响的区别应可判定。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "文中说明作用，但未定义数量化权重。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "existence within scope",
+      "paraphrase": "复杂过程的多个矛盾中存在起领导作用的一个主要矛盾，其发展影响其余矛盾。",
+      "quantifiers": [
+        "∃ object in the registered scope"
+      ],
+      "scope": "有多个矛盾的复杂过程",
+      "source_id": "MAO.contradiction",
+      "source_span": "矛盾论, BookLean DOM blocks 0064–0066",
+      "time_context": "当前分析阶段"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.CO.C12",
+      "claim_type": "universal",
+      "concepts": [
+        "principal",
+        "contradiction",
+        "stage"
+      ],
+      "conclusion": "每个语境充分限定的阶段中，主要矛盾只有一个，而且不同阶段的主要矛盾可改变。",
+      "dependencies": [
+        "MAO.CO.C09",
+        "MAO.CO.C11"
+      ],
+      "explicit_premises": [
+        "阶段与过程固定后识别领导作用。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "阶段边界及并列判断标准需要显式",
+        "量词次序为每阶段存在唯一。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "无跨全部阶段唯一不变的主矛盾承诺。"
+          ]
+        },
+        {
+          "assumptions": [
+            "只有两个阶段",
+            "只跟踪两个候选",
+            "整数或布尔量限制在模型 stage_principal 登记的取值域。"
+          ],
+          "description": "每个阶段仅在A、B两种候选中存在唯一主要矛盾，可以换位。",
+          "id": "stage_indexed",
+          "omissions": [
+            "无跨全部阶段唯一不变的主矛盾承诺。"
+          ]
+        },
+        {
+          "assumptions": [
+            "作为量词次序的扰动对照",
+            "整数或布尔量限制在模型 stage_principal 登记的取值域。"
+          ],
+          "description": "强解探针：要求同一个主要矛盾贯穿两个阶段。第4节写的是逐阶段唯一，故强解不是同等有力的原文解释。",
+          "id": "process_wide_misreading",
+          "omissions": [
+            "无跨全部阶段唯一不变的主矛盾承诺。"
+          ]
+        },
+        {
+          "assumptions": [
+            "布尔值刻画主要地位",
+            "整数或布尔量限制在模型 aspect_level 登记的取值域。"
+          ],
+          "description": "假设A和B概括一个阶段中所有待比较的矛盾。",
+          "id": "one_principal",
+          "omissions": [
+            "无跨全部阶段唯一不变的主矛盾承诺。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "universal within scope",
+      "paraphrase": "每个语境充分限定的阶段中，主要矛盾只有一个，而且不同阶段的主要矛盾可改变。",
+      "quantifiers": [
+        "∀ object or stage in the registered scope"
+      ],
+      "scope": "有多个矛盾的同一个复杂过程",
+      "source_id": "MAO.contradiction",
+      "source_span": "矛盾论, BookLean DOM blocks 0068–0072",
+      "time_context": "各个被区分的阶段"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.CO.C13",
+      "claim_type": "definition",
+      "concepts": [
+        "aspect",
+        "principal",
+        "contradiction",
+        "stage"
+      ],
+      "conclusion": "主要方面在任何一个具体矛盾的两个方面内比较；主要矛盾在过程中诸矛盾之间比较。",
+      "dependencies": [
+        "MAO.CO.C11",
+        "MAO.CO.C12"
+      ],
+      "explicit_premises": [
+        "区分比较对象是整个矛盾或其方面。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "需要明确矛盾识别标识及其所属的方面。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "两层序关系不能无桥接规则混合。"
+          ]
+        },
+        {
+          "assumptions": [
+            "左右纯为标识，取值不代表社会立场",
+            "整数或布尔量限制在模型 aspect_level 登记的取值域。"
+          ],
+          "description": "每个矛盾内部单独选定主方面，示例把A的左方与B的右方置为主。",
+          "id": "independent_levels",
+          "omissions": [
+            "两层序关系不能无桥接规则混合。"
+          ]
+        },
+        {
+          "assumptions": [
+            "无跨层级桥接规则",
+            "整数或布尔量限制在模型 aspect_level 登记的取值域。"
+          ],
+          "description": "探针：只知A的某侧在A内部主要，能否推出A在过程层面主要。原文区分两个关系。",
+          "id": "compare_levels",
+          "omissions": [
+            "两层序关系不能无桥接规则混合。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "stipulative",
+      "paraphrase": "主要方面在任何一个具体矛盾的两个方面内比较；主要矛盾在过程中诸矛盾之间比较。",
+      "quantifiers": [],
+      "scope": "主要或非主要矛盾内部的方面",
+      "source_id": "MAO.contradiction",
+      "source_span": "矛盾论, BookLean DOM blocks 0073–0074",
+      "time_context": "当前矛盾的当前阶段"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.CO.C14",
+      "claim_type": "existential",
+      "concepts": [
+        "aspect",
+        "contradiction",
+        "stage"
+      ],
+      "conclusion": "在条件变化的不同阶段，某矛盾的主要方面可以换到对立一方，事物性质也随之变化。",
+      "dependencies": [
+        "MAO.CO.C13"
+      ],
+      "explicit_premises": [
+        "矛盾两方面可继续识别。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "实体、方面和作用随时间变化时需保持有意义对应。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "不是每个矛盾都在每一阶段立即互换。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "existence within scope",
+      "paraphrase": "在条件变化的不同阶段，某矛盾的主要方面可以换到对立一方，事物性质也随之变化。",
+      "quantifiers": [
+        "∃ object in the registered scope"
+      ],
+      "scope": "同一个矛盾内主次的变化",
+      "source_id": "MAO.contradiction",
+      "source_span": "矛盾论, BookLean DOM blocks 0074–0076",
+      "time_context": "跨相邻或可比较发展阶段"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.CO.C15",
+      "claim_type": "tendency",
+      "concepts": [
+        "practice",
+        "reason",
+        "aspect",
+        "stage"
+      ],
+      "conclusion": "文章把实践通常的主要地位与特定条件下理论起决定作用的判断并列。",
+      "dependencies": [
+        "MAO.PR.C08",
+        "MAO.PR.C09",
+        "MAO.CO.C14"
+      ],
+      "explicit_premises": [
+        "区分通常情况和理论对当前实践成为必要的情况。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "把决定性理解为一阶段或层次上的作用，并允许例外。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "不等于理论不再依赖感性认识或实践检验。"
+          ]
+        },
+        {
+          "assumptions": [
+            "普通条件和例外均为有限标注",
+            "整数或布尔量限制在模型 practice_theory 登记的取值域。"
+          ],
+          "description": "只把实践作为通常条件中的主要方面。",
+          "id": "enabled_exception",
+          "omissions": [
+            "不等于理论不再依赖感性认识或实践检验。"
+          ]
+        },
+        {
+          "assumptions": [
+            "没有给出跨时间或跨层级的排斥规则",
+            "整数或布尔量限制在模型 practice_theory 登记的取值域。"
+          ],
+          "description": "探针：从材料来自实践是否可推出理论在后期不能起决定作用。强读把不同层次合并。",
+          "id": "origin_equals_priority_probe",
+          "omissions": [
+            "不等于理论不再依赖感性认识或实践检验。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "tendency with possible exceptions",
+      "paraphrase": "文章把实践通常的主要地位与特定条件下理论起决定作用的判断并列。",
+      "quantifiers": [],
+      "scope": "实践与理论的一般地位及例外",
+      "source_id": "MAO.contradiction",
+      "source_span": "矛盾论, BookLean DOM blocks 0081–0082",
+      "time_context": "通常状态与指定条件"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.CO.C16",
+      "claim_type": "definition",
+      "concepts": [
+        "identity",
+        "contradiction"
+      ],
+      "conclusion": "矛盾同一性包含彼此依存与可在条件下转换地位两种意义。",
+      "dependencies": [
+        "MAO.CO.C01",
+        "MAO.CO.C13"
+      ],
+      "explicit_premises": [
+        "矛盾方面属于同一对象和研究层次。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "依存和转化以条件限定，不能仅用对象相等表达。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "不预设同一性意味着数值相等或同义。"
+          ]
+        },
+        {
+          "assumptions": [
+            "不将共同存在直接写成两个对象相等",
+            "整数或布尔量限制在模型 identity_conditions 登记的取值域。"
+          ],
+          "description": "仅记录有条件的共存这一面。",
+          "id": "codependence_projection",
+          "omissions": [
+            "不预设同一性意味着数值相等或同义。"
+          ]
+        },
+        {
+          "assumptions": [
+            "numerically_same是人为对比的另一谓词",
+            "整数或布尔量限制在模型 identity_conditions 登记的取值域。"
+          ],
+          "description": "探针：把相互依存误读为两项相等。",
+          "id": "misread_as_object_equality",
+          "omissions": [
+            "不预设同一性意味着数值相等或同义。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "stipulative",
+      "paraphrase": "矛盾同一性包含彼此依存与可在条件下转换地位两种意义。",
+      "quantifiers": [],
+      "scope": "同一具体矛盾内部",
+      "source_id": "MAO.contradiction",
+      "source_span": "矛盾论, BookLean DOM blocks 0086–0092",
+      "time_context": "条件给定时"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.CO.C17",
+      "claim_type": "conditional",
+      "concepts": [
+        "identity",
+        "contradiction"
+      ],
+      "conclusion": "只有在所需具体条件下才能谈论两方面的现实转化；逻辑想象不提供实际转化。",
+      "dependencies": [
+        "MAO.CO.C16"
+      ],
+      "explicit_premises": [
+        "涉及可识别的同一过程的两方面。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "区分可达性和已经发生的状态变化。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "各例的条件不一定能转为可计算变量。"
+          ]
+        },
+        {
+          "assumptions": [
+            "未编码实际因果机制",
+            "整数或布尔量限制在模型 identity_conditions 登记的取值域。"
+          ],
+          "description": "另记录条件下出现的可达转换。",
+          "id": "transformation_projection",
+          "omissions": [
+            "各例的条件不一定能转为可计算变量。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "只有在所需具体条件下才能谈论两方面的现实转化；逻辑想象不提供实际转化。",
+      "quantifiers": [],
+      "scope": "真实而具体的矛盾关系",
+      "source_id": "MAO.contradiction",
+      "source_span": "矛盾论, BookLean DOM blocks 0098–0101",
+      "time_context": "具备相应条件时"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.CO.C18",
+      "claim_type": "conditional",
+      "concepts": [
+        "identity",
+        "struggle",
+        "contradiction",
+        "stage"
+      ],
+      "conclusion": "作者把依赖条件和时期的对立统一与贯穿过程的对立趋势区分。",
+      "dependencies": [
+        "MAO.CO.C03",
+        "MAO.CO.C16"
+      ],
+      "explicit_premises": [
+        "沿用统一和斗争的限定含义。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "绝对可读为矛盾过程中持续，或更广形上学力度，须分开。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "不把相互排斥解释为物理相消或命题不可满足。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "作者把依赖条件和时期的对立统一与贯穿过程的对立趋势区分。",
+      "quantifiers": [],
+      "scope": "相对统一与绝对斗争",
+      "source_id": "MAO.contradiction",
+      "source_span": "矛盾论, BookLean DOM blocks 0103–0106",
+      "time_context": "过程存续期间"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.ST.C01",
+      "claim_type": "conditional",
+      "concepts": [
+        "general",
+        "stage",
+        "objectivity"
+      ],
+      "conclusion": "一般规律与特殊情境中的规律需要共同分析；时间、地域和性质变更限制直接移用。",
+      "dependencies": [
+        "MAO.CO.C07",
+        "MAO.CO.C10"
+      ],
+      "explicit_premises": [
+        "历史经验发生于特定时地及对象性质。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "指定域之间哪些属性相关。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "这里提取知识适用域，历史叙述中其余操作内容留在来源中。"
+          ]
+        },
+        {
+          "assumptions": [
+            "行为含义未编码，只用于区分条件和结果",
+            "整数或布尔量限制在模型 historical 登记的取值域。"
+          ],
+          "description": "用另一谓词表示有利条件下没有走向不利路径的范围假设。",
+          "id": "historical_scope",
+          "omissions": [
+            "这里提取知识适用域，历史叙述中其余操作内容留在来源中。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "一般规律与特殊情境中的规律需要共同分析；时间、地域和性质变更限制直接移用。",
+      "quantifiers": [],
+      "scope": "历史场景内的知识运用",
+      "source_id": "MAO.strategy",
+      "source_span": "中国革命战争的战略问题, BookLean DOM blocks 0010–0019",
+      "time_context": "跨时段、地域及对象种类"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.ST.C02",
+      "claim_type": "definition",
+      "concepts": [
+        "whole",
+        "stage"
+      ],
+      "conclusion": "一个需要关照其各方面和阶段的整体可充当该尺度的全局，多个全局可以嵌套。",
+      "dependencies": [],
+      "explicit_premises": [
+        "给定研究对象与尺度。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "把同一关系节点可在不同层次出现写为显式。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "分析的是形式上的部分–整体关系。"
+          ]
+        },
+        {
+          "assumptions": [
+            "这是人为选择的聚合函数，原著没有给出",
+            "整数或布尔量限制在模型 local_global 登记的取值域。"
+          ],
+          "description": "示例总体规则：两处同时异常才触发整体异常，用于刻画一个原义允许的情况。",
+          "id": "illustrative_aggregation",
+          "omissions": [
+            "分析的是形式上的部分–整体关系。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "stipulative",
+      "paraphrase": "一个需要关照其各方面和阶段的整体可充当该尺度的全局，多个全局可以嵌套。",
+      "quantifiers": [],
+      "scope": "全局与局部的对象边界",
+      "source_id": "MAO.strategy",
+      "source_span": "中国革命战争的战略问题, BookLean DOM blocks 0023–0025",
+      "time_context": "分析某对象时"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.ST.C03",
+      "claim_type": "existential",
+      "concepts": [
+        "whole",
+        "objectivity"
+      ],
+      "conclusion": "全局由局部构成；有些不具决定性的局部失败可与全局未显著恶化并存。",
+      "dependencies": [
+        "MAO.ST.C02"
+      ],
+      "explicit_premises": [
+        "区别局部的重要性",
+        "明确总体指标。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "响应函数不是每一局部失败都触发整体失败。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "不从部分–整体一概推出全局表现。"
+          ]
+        },
+        {
+          "assumptions": [
+            "两个子部分是简化，不指定总体函数",
+            "整数或布尔量限制在模型 local_global 登记的取值域。"
+          ],
+          "description": "非决定性子部分异常的抽象情形。",
+          "id": "whole_part",
+          "omissions": [
+            "不从部分–整体一概推出全局表现。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "existence within scope",
+      "paraphrase": "全局由局部构成；有些不具决定性的局部失败可与全局未显著恶化并存。",
+      "quantifiers": [
+        "∃ object in the registered scope"
+      ],
+      "scope": "全局与局部的关系",
+      "source_id": "MAO.strategy",
+      "source_span": "中国革命战争的战略问题, BookLean DOM blocks 0026–0028",
+      "time_context": "同一整体表现的比较"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.ST.C04",
+      "claim_type": "normative",
+      "concepts": [
+        "whole",
+        "reason",
+        "sense",
+        "objectivity"
+      ],
+      "conclusion": "全局规律不能凭个别经验自动得到，须经过对局部材料的思考并依具体条件确定全局的重要部分。",
+      "dependencies": [
+        "MAO.PR.C07",
+        "MAO.ST.C03"
+      ],
+      "explicit_premises": [
+        "有所涉局部的经验材料。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "需要覆盖决定因素的充分证据。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "案例操作内容未编码。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "methodological or normative",
+      "paraphrase": "全局规律不能凭个别经验自动得到，须经过对局部材料的思考并依具体条件确定全局的重要部分。",
+      "quantifiers": [],
+      "scope": "从局部经验认识全局",
+      "source_id": "MAO.strategy",
+      "source_span": "中国革命战争的战略问题, BookLean DOM blocks 0029–0030",
+      "time_context": "学习与比较时"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.ST.C05",
+      "claim_type": "conditional",
+      "concepts": [
+        "practice",
+        "reason",
+        "truth",
+        "objectivity",
+        "stage"
+      ],
+      "conclusion": "先从材料形成判断，实行后的新材料又对先前判断进行检查，必要时修改。",
+      "dependencies": [
+        "MAO.PR.C08",
+        "MAO.PR.C09",
+        "MAO.PR.C10"
+      ],
+      "explicit_premises": [
+        "判断先于第一次实行，实行产生新信息。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "前后材料需可对照。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "历史案例只抽取认识更新结构。"
+          ]
+        },
+        {
+          "assumptions": [
+            "仅记录认知阶段和条件变动",
+            "不编码历史案例的行动细节",
+            "整数或布尔量限制在模型 revision 登记的取值域。"
+          ],
+          "description": "用先有理解并实行、随后条件改变的抽象轨迹作为候选。",
+          "id": "observed_revision",
+          "omissions": [
+            "历史案例只抽取认识更新结构。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "先从材料形成判断，实行后的新材料又对先前判断进行检查，必要时修改。",
+      "quantifiers": [],
+      "scope": "实行过程中重新认识",
+      "source_id": "MAO.strategy",
+      "source_span": "中国革命战争的战略问题, BookLean DOM blocks 0039–0042",
+      "time_context": "理性判断形成前后"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.PW.C01",
+      "claim_type": "empirical",
+      "concepts": [
+        "objectivity",
+        "possibility",
+        "stage"
+      ],
+      "conclusion": "作者把早期必败与速胜两种判断批评为片面，并诉诸已有十个月的经验。",
+      "dependencies": [
+        "MAO.PR.C04"
+      ],
+      "explicit_premises": [
+        "两种判断是当时中国走向的具体预测。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "需要独立历史材料评估经验支持的强度。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "十个月经验不能直接视作后期全部证据。"
+          ]
+        },
+        {
+          "assumptions": [
+            "强读与原文承认另有可能走向分开。没有实际军事机制",
+            "整数或布尔量限制在模型 historical 登记的取值域。"
+          ],
+          "description": "探针：有利条件下的预测会否排除其他条件下的不利可能性。",
+          "id": "perspective_probe",
+          "omissions": [
+            "十个月经验不能直接视作后期全部证据。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "historical or empirical",
+      "paraphrase": "作者把早期必败与速胜两种判断批评为片面，并诉诸已有十个月的经验。",
+      "quantifiers": [],
+      "scope": "1938文章对抗战初期论点的评价",
+      "source_id": "MAO.protracted",
+      "source_span": "论持久战, BookLean DOM blocks 0007",
+      "time_context": "写作前十个月"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.PW.C02",
+      "claim_type": "normative",
+      "concepts": [
+        "objectivity",
+        "whole",
+        "general"
+      ],
+      "conclusion": "作者认为不能把问题的一侧面或一时表现当成整个问题，要求作多面具体现实判断。",
+      "dependencies": [
+        "MAO.CO.C08",
+        "MAO.ST.C03"
+      ],
+      "explicit_premises": [
+        "对象有多个作用因素和不同发展时段。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "判断所需因素的充分性须另行规定。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "原文的具体历史案例不作为一般公理。"
+          ]
+        },
+        {
+          "assumptions": [
+            "历史文本的认识论结构，抽象掉具体历史对象",
+            "整数或布尔量限制在模型 local_global 登记的取值域。"
+          ],
+          "description": "仅观察一处而没有检查完整范围。",
+          "id": "observation_scope",
+          "omissions": [
+            "原文的具体历史案例不作为一般公理。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "methodological or normative",
+      "paraphrase": "作者认为不能把问题的一侧面或一时表现当成整个问题，要求作多面具体现实判断。",
+      "quantifiers": [],
+      "scope": "从历史局部表现解释总体走向",
+      "source_id": "MAO.protracted",
+      "source_span": "论持久战, BookLean DOM blocks 0031–0035",
+      "time_context": "1938论证"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.PW.C03",
+      "claim_type": "conditional",
+      "concepts": [
+        "possibility",
+        "stage",
+        "objectivity"
+      ],
+      "conclusion": "作者承认不利前途的可能性，同时认为存在实现解放的条件并作以这些条件为背景的展望。",
+      "dependencies": [
+        "MAO.PW.C01",
+        "MAO.PW.C02"
+      ],
+      "explicit_premises": [
+        "文中并列两种走向及影响它们的背景条件。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "区分可能情景、历史判断及采取条件后的结果。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "不解读为所有路径中无条件保证同一结果。"
+          ]
+        },
+        {
+          "assumptions": [
+            "两布尔量表达可能性而非同时实际发生",
+            "整数或布尔量限制在模型 historical 登记的取值域。"
+          ],
+          "description": "文章承认两个结果在不同条件下是可能走向。",
+          "id": "possibility_scope",
+          "omissions": [
+            "不解读为所有路径中无条件保证同一结果。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "作者承认不利前途的可能性，同时认为存在实现解放的条件并作以这些条件为背景的展望。",
+      "quantifiers": [],
+      "scope": "1938对中日战争中两种可能前途的判断",
+      "source_id": "MAO.protracted",
+      "source_span": "论持久战, BookLean DOM blocks 0056–0059",
+      "time_context": "当时的前瞻性判断"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.PW.C04",
+      "claim_type": "conditional",
+      "concepts": [
+        "objectivity",
+        "whole",
+        "possibility"
+      ],
+      "conclusion": "作者反对凭任一正反因素单独解释总结果，也反对简单数因素个数推定其共同作用。",
+      "dependencies": [
+        "MAO.CO.C08",
+        "MAO.ST.C03",
+        "MAO.PW.C02"
+      ],
+      "explicit_premises": [
+        "诸因素方向、程度和发挥作用的时期不同。"
+      ],
+      "formalization_status": "eligible",
+      "implicit_premise_candidates": [
+        "若建立权重模型，权重大小及稳定性需要独立支持。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "仅形式化反对单因素或等权计数的推理形态。"
+          ]
+        },
+        {
+          "assumptions": [
+            "主体、尺度一致，缺失总体响应规则",
+            "整数或布尔量限制在模型 local_global 登记的取值域。"
+          ],
+          "description": "用一个局部的已观察异常推出总体异常的扰动推理。",
+          "id": "false_single_factor",
+          "omissions": [
+            "仅形式化反对单因素或等权计数的推理形态。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "conditional",
+      "paraphrase": "作者反对凭任一正反因素单独解释总结果，也反对简单数因素个数推定其共同作用。",
+      "quantifiers": [],
+      "scope": "具体历史结果的多因素解释",
+      "source_id": "MAO.protracted",
+      "source_span": "论持久战, BookLean DOM blocks 0060–0062",
+      "time_context": "1938论证"
+    },
+    {
+      "author": "毛泽东",
+      "claim_id": "MAO.PW.C05",
+      "claim_type": "empirical",
+      "concepts": [
+        "stage",
+        "possibility"
+      ],
+      "conclusion": "三阶段叙述以作者对过程长度和最终走向的估计为前提，属于历史预测。",
+      "dependencies": [
+        "MAO.PW.C03",
+        "MAO.PW.C04"
+      ],
+      "explicit_premises": [
+        "前述历史条件和预测方向作为背景。"
+      ],
+      "formalization_status": "deferred",
+      "implicit_premise_candidates": [
+        "需要事前独立证据及事后时间对应评价。"
+      ],
+      "interpretations": [
+        {
+          "assumptions": [],
+          "description": "源文本范围内的分析性重述。",
+          "id": "literal",
+          "omissions": [
+            "阶段预测不应当设定为超历史规律。"
+          ]
+        }
+      ],
+      "lean_declaration": "",
+      "modality": "historical or empirical",
+      "paraphrase": "三阶段叙述以作者对过程长度和最终走向的估计为前提，属于历史预测。",
+      "quantifiers": [],
+      "scope": "1938对中日战争预计的历史分期",
+      "source_id": "MAO.protracted",
+      "source_span": "论持久战, BookLean DOM blocks 0066–0067",
+      "time_context": "写作时未完全发生"
+    }
+  ],
+  "concepts": [
+    {
+      "definitions": [
+        {
+          "level": "认识主体与过程",
+          "meaning": "社会生产为基本实践，亦含科学实验等社会活动；实践是认识的来源和检验标准",
+          "source_id": "MAO.practice",
+          "source_span": "实践论, BookLean DOM blocks 0007–0010",
+          "unit": "活动或阶段"
+        },
+        {
+          "level": "历史例示",
+          "meaning": "历史案例中实践阶段提供新材料并要求重新检验既有认识",
+          "source_id": "MAO.strategy",
+          "source_span": "中国革命战争的战略问题, BookLean DOM blocks 0040–0041",
+          "unit": "活动或阶段"
+        }
+      ],
+      "id": "practice",
+      "label": "实践"
+    },
+    {
+      "definitions": [
+        {
+          "level": "主体和客观过程",
+          "meaning": "实践初段对现象、外部联系和片面感觉材料的把握",
+          "source_id": "MAO.practice",
+          "source_span": "实践论, BookLean DOM blocks 0012–0013",
+          "unit": "认识阶段"
+        }
+      ],
+      "id": "sense",
+      "label": "感性认识"
+    },
+    {
+      "definitions": [
+        {
+          "level": "主体和客观过程",
+          "meaning": "从感性材料整理形成的概念、判断和推理，试图把握事物的内部联系",
+          "source_id": "MAO.practice",
+          "source_span": "实践论, BookLean DOM blocks 0013–0014",
+          "unit": "认识阶段"
+        }
+      ],
+      "id": "reason",
+      "label": "理性认识"
+    },
+    {
+      "definitions": [
+        {
+          "level": "认识过程",
+          "meaning": "在社会实践中检验认识，达到预期是此处证实描述的一部分",
+          "source_id": "MAO.practice",
+          "source_span": "实践论, BookLean DOM blocks 0010",
+          "unit": "命题和检验"
+        },
+        {
+          "level": "带时间指标的过程",
+          "meaning": "认识作用于实践并再检验；具体阶段的完成不等于对整个进程的终局把握",
+          "source_id": "MAO.practice",
+          "source_span": "实践论, BookLean DOM blocks 0024–0029",
+          "unit": "命题和检验"
+        }
+      ],
+      "id": "truth",
+      "label": "真理及其证实"
+    },
+    {
+      "definitions": [
+        {
+          "level": "过程",
+          "meaning": "一个过程中的分期，根本矛盾可持续而各阶段的条件及其表现不同",
+          "source_id": "MAO.contradiction",
+          "source_span": "矛盾论, BookLean DOM blocks 0048–0052",
+          "unit": "时间段"
+        },
+        {
+          "level": "历史情境",
+          "meaning": "针对当时中日战争作出的三阶段假设，作为具有历史对象的预测分期",
+          "source_id": "MAO.protracted",
+          "source_span": "论持久战, BookLean DOM blocks 0066–0067",
+          "unit": "时间段"
+        }
+      ],
+      "id": "stage",
+      "label": "发展阶段"
+    },
+    {
+      "definitions": [
+        {
+          "level": "过程",
+          "meaning": "事物过程中的相互对立和联系，文本把它用于运动和发展分析",
+          "source_id": "MAO.contradiction",
+          "source_span": "矛盾论, BookLean DOM blocks 0015–0019",
+          "unit": "有关联的对立关系"
+        },
+        {
+          "level": "矛盾的两方面",
+          "meaning": "同一过程的互相排斥而又彼此依存的方面，可在条件变化时转换地位",
+          "source_id": "MAO.contradiction",
+          "source_span": "矛盾论, BookLean DOM blocks 0086–0091",
+          "unit": "关系"
+        }
+      ],
+      "id": "contradiction",
+      "label": "矛盾"
+    },
+    {
+      "definitions": [
+        {
+          "level": "过程类",
+          "meaning": "不同种类过程有自己的特殊矛盾；一般性质由特殊事例抽出",
+          "source_id": "MAO.contradiction",
+          "source_span": "矛盾论, BookLean DOM blocks 0037–0042",
+          "unit": "相对于对象范围的性质"
+        },
+        {
+          "level": "历史案例",
+          "meaning": "文中把一般规律与按性质、时段或地域限制的历史规律区别",
+          "source_id": "MAO.strategy",
+          "source_span": "中国革命战争的战略问题, BookLean DOM blocks 0010–0019",
+          "unit": "适用域"
+        }
+      ],
+      "id": "general",
+      "label": "普遍性与特殊性"
+    },
+    {
+      "definitions": [
+        {
+          "level": "过程和阶段",
+          "meaning": "同一复杂过程的阶段中起领导作用的矛盾，能够规定或影响其他矛盾的发展",
+          "source_id": "MAO.contradiction",
+          "source_span": "矛盾论, BookLean DOM blocks 0063–0072",
+          "unit": "矛盾标识"
+        }
+      ],
+      "id": "principal",
+      "label": "主要矛盾"
+    },
+    {
+      "definitions": [
+        {
+          "level": "矛盾和阶段",
+          "meaning": "同一矛盾内部起主导作用的一方面，双方主次可随阶段转化",
+          "source_id": "MAO.contradiction",
+          "source_span": "矛盾论, BookLean DOM blocks 0073–0076",
+          "unit": "方面标识"
+        }
+      ],
+      "id": "aspect",
+      "label": "主要方面"
+    },
+    {
+      "definitions": [
+        {
+          "level": "整个过程",
+          "meaning": "在同一过程终结前保存并规定过程本质的矛盾",
+          "source_id": "MAO.contradiction",
+          "source_span": "矛盾论, BookLean DOM blocks 0048–0050",
+          "unit": "矛盾标识"
+        }
+      ],
+      "id": "fundamental",
+      "label": "根本矛盾"
+    },
+    {
+      "definitions": [
+        {
+          "level": "矛盾和条件",
+          "meaning": "双方有条件地互为存在条件，并在具体条件下能够转化",
+          "source_id": "MAO.contradiction",
+          "source_span": "矛盾论, BookLean DOM blocks 0086–0098",
+          "unit": "关系"
+        }
+      ],
+      "id": "identity",
+      "label": "矛盾双方的同一性"
+    },
+    {
+      "definitions": [
+        {
+          "level": "过程",
+          "meaning": "相互排斥、对立的趋势；原文同有条件的统一对举",
+          "source_id": "MAO.contradiction",
+          "source_span": "矛盾论, BookLean DOM blocks 0103–0104",
+          "unit": "关系"
+        }
+      ],
+      "id": "struggle",
+      "label": "斗争性"
+    },
+    {
+      "definitions": [
+        {
+          "level": "系统和子系统",
+          "meaning": "全局可相对于层次选定；局部构成全局，但局部改变未必严重影响全局",
+          "source_id": "MAO.strategy",
+          "source_span": "中国革命战争的战略问题, BookLean DOM blocks 0024–0028",
+          "unit": "部分关系"
+        }
+      ],
+      "id": "whole",
+      "label": "全局和局部"
+    },
+    {
+      "definitions": [
+        {
+          "level": "认识过程",
+          "meaning": "根据丰富而合实际的材料形成认识，并回到实践检验",
+          "source_id": "MAO.practice",
+          "source_span": "实践论, BookLean DOM blocks 0019–0024",
+          "unit": "材料、命题、比对"
+        },
+        {
+          "level": "历史案例",
+          "meaning": "反对以片面特征和一时表现代表整体，要求用具体条件论证",
+          "source_id": "MAO.protracted",
+          "source_span": "论持久战, BookLean DOM blocks 0031–0035",
+          "unit": "证据和范围"
+        }
+      ],
+      "id": "objectivity",
+      "label": "主客观相符"
+    },
+    {
+      "definitions": [
+        {
+          "level": "历史语境",
+          "meaning": "历史条件下区分可能走向、判断所需条件以及不充分的单因素推理",
+          "source_id": "MAO.protracted",
+          "source_span": "论持久战, BookLean DOM blocks 0056–0062",
+          "unit": "可能走向"
+        }
+      ],
+      "id": "possibility",
+      "label": "可能性与条件"
+    }
+  ],
+  "coverage": {
+    "basis": "19/19 目标目录章/篇的 HTML 已获取并建立 DOM 文本索引；4 章/篇至少一处正文进行了语义登记。部分 HTML 图片公式、排版及版本异本仅保留定位，覆盖率为章节索引比例。",
+    "read_chapters": 4,
+    "scanned_fraction": 1.0,
+    "total_chapters": 19
+  },
+  "edition": "Marxists Internet Archive 中文马克思主义文库《毛泽东选集》在线文字版。以目录内选集正文为准，排除标为未删节本的异本；网站未标明统一纸本印次。",
+  "id": "mao",
+  "language": "zh-Hans",
+  "models": {
+    "aspect_level": {
+      "groups": [
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C12",
+          "concepts": [
+            "principal",
+            "contradiction",
+            "stage"
+          ],
+          "expr": "kind_a_principal != kind_b_principal",
+          "id": "contradiction_order",
+          "interpretation": "one_principal",
+          "role": "premise",
+          "scope": "Two contrasts each having two sides"
+        },
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C13",
+          "concepts": [
+            "aspect",
+            "principal",
+            "contradiction",
+            "stage"
+          ],
+          "expr": "aspect_left_of_a and not aspect_left_of_b",
+          "id": "aspect_order",
+          "interpretation": "independent_levels",
+          "role": "premise",
+          "scope": "Two contrasts each having two sides"
+        },
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C13",
+          "concepts": [
+            "aspect",
+            "principal",
+            "contradiction",
+            "stage"
+          ],
+          "expr": "implies(aspect_left_of_a, kind_a_principal)",
+          "id": "probe_cross_order",
+          "interpretation": "compare_levels",
+          "role": "target",
+          "scope": "Two contrasts each having two sides"
+        }
+      ],
+      "variables": {
+        "aspect_left_of_a": "bool",
+        "aspect_left_of_b": "bool",
+        "kind_a_principal": "bool",
+        "kind_b_principal": "bool"
+      }
+    },
+    "historical": {
+      "groups": [
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C03",
+          "concepts": [
+            "possibility",
+            "stage",
+            "objectivity"
+          ],
+          "expr": "possibility_a and possibility_b",
+          "id": "available_alternatives",
+          "interpretation": "possibility_scope",
+          "role": "premise",
+          "scope": "Conditional historical prediction from 1938"
+        },
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C03",
+          "concepts": [
+            "possibility",
+            "stage",
+            "objectivity"
+          ],
+          "expr": "implies(extra_condition, predicted_a)",
+          "id": "conditioned_prediction",
+          "interpretation": "possibility_scope",
+          "role": "premise",
+          "scope": "Conditional historical prediction from 1938"
+        },
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C01",
+          "concepts": [
+            "objectivity",
+            "possibility",
+            "stage"
+          ],
+          "expr": "implies(predicted_a, not possibility_b)",
+          "id": "false_conflict",
+          "interpretation": "perspective_probe",
+          "role": "target",
+          "scope": "Conditional historical prediction from 1938"
+        },
+        {
+          "chapter": "中国革命战争的战略问题",
+          "claim_id": "MAO.ST.C01",
+          "concepts": [
+            "general",
+            "stage",
+            "objectivity"
+          ],
+          "expr": "implies(extra_condition, not adverse_path)",
+          "id": "distinct_contexts",
+          "interpretation": "historical_scope",
+          "role": "assumption",
+          "scope": "Conditional historical prediction from 1938"
+        }
+      ],
+      "variables": {
+        "adverse_path": "bool",
+        "extra_condition": "bool",
+        "possibility_a": "bool",
+        "possibility_b": "bool",
+        "predicted_a": "bool"
+      }
+    },
+    "identity_conditions": {
+      "groups": [
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C16",
+          "concepts": [
+            "identity",
+            "contradiction"
+          ],
+          "expr": "coexist and necessary_conditions",
+          "id": "coexist",
+          "interpretation": "codependence_projection",
+          "role": "definition",
+          "scope": "Conditioned coexistence and transformation"
+        },
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C17",
+          "concepts": [
+            "identity",
+            "contradiction"
+          ],
+          "expr": "transformation and necessary_conditions",
+          "id": "transfer",
+          "interpretation": "transformation_projection",
+          "role": "definition",
+          "scope": "Conditioned coexistence and transformation"
+        },
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C16",
+          "concepts": [
+            "identity",
+            "contradiction"
+          ],
+          "expr": "implies(coexist and necessary_conditions, numerically_same)",
+          "id": "not_equality",
+          "interpretation": "misread_as_object_equality",
+          "role": "target",
+          "scope": "Conditioned coexistence and transformation"
+        }
+      ],
+      "variables": {
+        "coexist": "bool",
+        "necessary_conditions": "bool",
+        "numerically_same": "bool",
+        "transformation": "bool"
+      }
+    },
+    "local_global": {
+      "groups": [
+        {
+          "chapter": "中国革命战争的战略问题",
+          "claim_id": "MAO.ST.C03",
+          "concepts": [
+            "whole",
+            "objectivity"
+          ],
+          "expr": "minor_bad and not other_bad",
+          "id": "partial_not_whole",
+          "interpretation": "whole_part",
+          "role": "premise",
+          "scope": "Two parts of an abstract system"
+        },
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C02",
+          "concepts": [
+            "objectivity",
+            "whole",
+            "general"
+          ],
+          "expr": "observed_one and not complete_scope",
+          "id": "partial_observation",
+          "interpretation": "observation_scope",
+          "role": "premise",
+          "scope": "Two parts of an abstract system"
+        },
+        {
+          "chapter": "论持久战",
+          "claim_id": "MAO.PW.C04",
+          "concepts": [
+            "objectivity",
+            "whole",
+            "possibility"
+          ],
+          "expr": "implies(minor_bad and observed_one, system_bad)",
+          "id": "bad_inference",
+          "interpretation": "false_single_factor",
+          "role": "target",
+          "scope": "Two parts of an abstract system"
+        },
+        {
+          "chapter": "中国革命战争的战略问题",
+          "claim_id": "MAO.ST.C02",
+          "concepts": [
+            "whole",
+            "stage"
+          ],
+          "expr": "iff(system_bad, minor_bad and other_bad)",
+          "id": "global_requires_both",
+          "interpretation": "illustrative_aggregation",
+          "role": "assumption",
+          "scope": "Two parts of an abstract system"
+        }
+      ],
+      "variables": {
+        "complete_scope": "bool",
+        "minor_bad": "bool",
+        "observed_one": "bool",
+        "other_bad": "bool",
+        "system_bad": "bool"
+      }
+    },
+    "practice_theory": {
+      "groups": [
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C08",
+          "concepts": [
+            "sense",
+            "reason",
+            "stage"
+          ],
+          "expr": "formative_practice",
+          "id": "formative_practice",
+          "interpretation": "origin_dependency",
+          "role": "premise",
+          "scope": "Theory and practice, same study episode"
+        },
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C15",
+          "concepts": [
+            "practice",
+            "reason",
+            "aspect",
+            "stage"
+          ],
+          "expr": "implies(ordinary_context, practice_primary)",
+          "id": "usual_role",
+          "interpretation": "enabled_exception",
+          "role": "premise",
+          "scope": "Theory and practice, same study episode"
+        },
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C09",
+          "concepts": [
+            "reason",
+            "practice",
+            "truth"
+          ],
+          "expr": "not ordinary_context and theory_decisive",
+          "id": "theory_case",
+          "interpretation": "feedback_exception",
+          "role": "premise",
+          "scope": "Theory and practice, same study episode"
+        },
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C15",
+          "concepts": [
+            "practice",
+            "reason",
+            "aspect",
+            "stage"
+          ],
+          "expr": "implies(formative_practice, not theory_decisive)",
+          "id": "reductive_probe",
+          "interpretation": "origin_equals_priority_probe",
+          "role": "target",
+          "scope": "Theory and practice, same study episode"
+        }
+      ],
+      "variables": {
+        "formative_practice": "bool",
+        "ordinary_context": "bool",
+        "practice_primary": "bool",
+        "theory_decisive": "bool"
+      }
+    },
+    "revision": {
+      "groups": [
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C08",
+          "concepts": [
+            "sense",
+            "reason",
+            "stage"
+          ],
+          "expr": "implies(reason0, sense0)",
+          "id": "perception_first",
+          "interpretation": "staged_dependence",
+          "role": "premise",
+          "scope": "Knowledge revision across two times"
+        },
+        {
+          "chapter": "中国革命战争的战略问题",
+          "claim_id": "MAO.ST.C05",
+          "concepts": [
+            "practice",
+            "reason",
+            "truth",
+            "objectivity",
+            "stage"
+          ],
+          "expr": "reason0 and application0 and changed",
+          "id": "review_action",
+          "interpretation": "observed_revision",
+          "role": "premise",
+          "scope": "Knowledge revision across two times"
+        },
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C10",
+          "concepts": [
+            "truth",
+            "practice",
+            "stage"
+          ],
+          "expr": "verified0 and true0",
+          "id": "first_stage",
+          "interpretation": "phase_limited",
+          "role": "premise",
+          "scope": "Knowledge revision across two times"
+        },
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C10",
+          "concepts": [
+            "truth",
+            "practice",
+            "stage"
+          ],
+          "expr": "implies(verified0 and changed, verified1 and true1)",
+          "id": "persistent_verification",
+          "interpretation": "validity_transfer_probe",
+          "role": "target",
+          "scope": "Knowledge revision across two times"
+        },
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C09",
+          "concepts": [
+            "reason",
+            "practice",
+            "truth"
+          ],
+          "expr": "implies(reason0 and application0, verified1)",
+          "id": "tested_later",
+          "interpretation": "policy_of_retest",
+          "role": "target",
+          "scope": "Knowledge revision across two times"
+        }
+      ],
+      "variables": {
+        "application0": "bool",
+        "changed": "bool",
+        "reason0": "bool",
+        "sense0": "bool",
+        "true0": "bool",
+        "true1": "bool",
+        "verified0": "bool",
+        "verified1": "bool"
+      }
+    },
+    "stage_principal": {
+      "groups": [
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C12",
+          "concepts": [
+            "principal",
+            "contradiction",
+            "stage"
+          ],
+          "expr": "a0 != b0 and a1 != b1",
+          "id": "per_stage",
+          "interpretation": "stage_indexed",
+          "role": "definition",
+          "scope": "Two contradictions in two stages of one stable process"
+        },
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C12",
+          "concepts": [
+            "principal",
+            "contradiction",
+            "stage"
+          ],
+          "expr": "a0 != b0 and a1 != b1 and a0 == a1",
+          "id": "across_stages",
+          "interpretation": "process_wide_misreading",
+          "role": "definition",
+          "scope": "Two contradictions in two stages of one stable process"
+        },
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C09",
+          "concepts": [
+            "fundamental",
+            "contradiction",
+            "stage"
+          ],
+          "expr": "fundamental0 and fundamental1",
+          "id": "fundamental_stable",
+          "interpretation": "fundamental_continuity",
+          "role": "premise",
+          "scope": "Two contradictions in two stages of one stable process"
+        },
+        {
+          "chapter": "矛盾论",
+          "claim_id": "MAO.CO.C12",
+          "concepts": [
+            "principal",
+            "contradiction",
+            "stage"
+          ],
+          "expr": "a0 == a1",
+          "id": "changed_principal",
+          "interpretation": "stage_indexed",
+          "role": "target",
+          "scope": "Two contradictions in two stages of one stable process"
+        }
+      ],
+      "variables": {
+        "a0": "bool",
+        "a1": "bool",
+        "b0": "bool",
+        "b1": "bool",
+        "fundamental0": "bool",
+        "fundamental1": "bool"
+      }
+    },
+    "trial": {
+      "groups": [
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C04",
+          "concepts": [
+            "practice",
+            "truth",
+            "objectivity"
+          ],
+          "expr": "implies(validated, expected)",
+          "id": "evidence",
+          "interpretation": "necessary_signal",
+          "role": "premise",
+          "scope": "Practical test with an expected outcome"
+        },
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C07",
+          "concepts": [
+            "sense",
+            "reason",
+            "objectivity"
+          ],
+          "expr": "adequate",
+          "id": "evidence_quality",
+          "interpretation": "materials_only",
+          "role": "premise",
+          "scope": "Practical test with an expected outcome"
+        },
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C04",
+          "concepts": [
+            "practice",
+            "truth",
+            "objectivity"
+          ],
+          "expr": "implies(expected, validated)",
+          "id": "reversal",
+          "interpretation": "converse_probe",
+          "role": "target",
+          "scope": "Practical test with an expected outcome"
+        },
+        {
+          "chapter": "实践论",
+          "claim_id": "MAO.PR.C04",
+          "concepts": [
+            "practice",
+            "truth",
+            "objectivity"
+          ],
+          "expr": "independent and implies(expected and adequate and independent, validated)",
+          "id": "explanation_test",
+          "interpretation": "controlled_test",
+          "role": "assumption",
+          "scope": "Practical test with an expected outcome"
+        }
+      ],
+      "variables": {
+        "adequate": "bool",
+        "expected": "bool",
+        "independent": "bool",
+        "validated": "bool"
+      }
+    }
+  },
+  "rights": "Public Marxists Internet Archive pages consulted. The repository carries locators and author-independent annotations. Source snapshots are local.",
+  "sources": [
+    {
+      "chapter": "中国社会各阶级的分析",
+      "id": "MAO.V1.19251201",
+      "sha256": "5de0d8a6e43d4a87c58b7d89a903e8976ba837df7aedb86f08d341661aa384ea",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19251201.htm"
+    },
+    {
+      "chapter": "湖南农民运动考察报告",
+      "id": "MAO.V1.192703",
+      "sha256": "1c487844cc57cc3785c65132c0ee0242b69770d639ae6f001f15c9413e19afee",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-192703.htm"
+    },
+    {
+      "chapter": "中国的红色政权为什么能够存在？",
+      "id": "MAO.V1.19281005",
+      "sha256": "5d6e06462be753dc10f0e4e6c0947cb5476cfc6141d572f2c966d6277053d36d",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19281005.htm"
+    },
+    {
+      "chapter": "井冈山的斗争",
+      "id": "MAO.V1.19281125",
+      "sha256": "4eb85fee7d1a4b77cdbb4d97905ed56c6f3fcba12bf41bd5338cf16fb73fc4bb",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19281125.htm"
+    },
+    {
+      "chapter": "关于纠正党内的错误思想",
+      "id": "MAO.V1.192912",
+      "sha256": "746c6236dfd6fb100cedd3f0cba8bfe22909dc4f58cf90f6b661302236b880e5",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-192912.htm"
+    },
+    {
+      "chapter": "星星之火，可以燎原",
+      "id": "MAO.V1.19300105",
+      "sha256": "62b2a5e0702056a840673d8c6cecc9d9c3992ac22dd8ca06f766c57a1e7e4dcd",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19300105.htm"
+    },
+    {
+      "chapter": "反对本本主义",
+      "id": "MAO.V1.193005",
+      "sha256": "1f3e36c2916e84548e8f6d3d8661bad8efa088126c95717ad8c06e07519e4761",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193005.htm"
+    },
+    {
+      "chapter": "必须注意经济工作",
+      "id": "MAO.V1.19330812",
+      "sha256": "6acb7a4ddbeadf5918479652746698b6235114780df0f081f8abf2d323fb8d6d",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19330812.htm"
+    },
+    {
+      "chapter": "怎样分析农村阶级",
+      "id": "MAO.V1.193310",
+      "sha256": "ca0559ca5979ededa3395cd9776d12ef213d94af2380c1292b25b7f64c69ad1f",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193310.htm"
+    },
+    {
+      "chapter": "我们的经济政策",
+      "id": "MAO.V1.193401",
+      "sha256": "66d027fd96f759d14ce74a8ce92c168bffb8bc4684f798253b6ea2e32784cb7d",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193401.htm"
+    },
+    {
+      "chapter": "关心群众生活，注意工作方法",
+      "id": "MAO.V1.19340127",
+      "sha256": "4dbc643ff4442109cfb99a34fb475bb789fc0c9e93390d89e8f6c00a4ef1f625",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19340127.htm"
+    },
+    {
+      "chapter": "论反对日本帝国主义的策略",
+      "id": "MAO.V1.19351227",
+      "sha256": "5969bcbb5b466be5de5be2650b6b74017ed7436c346e95a818560946e22bece7",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19351227.htm"
+    },
+    {
+      "chapter": "中国革命战争的战略问题",
+      "id": "MAO.strategy",
+      "sha256": "05f0089718042138d14792d1885e4e7b76d53f8d1a0b29ce377f6363e932fe39",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193612.htm"
+    },
+    {
+      "chapter": "关于蒋介石声明的声明",
+      "id": "MAO.V1.19361228",
+      "sha256": "375373390a8a2014d76a21736263c90d0b9360846d51a687753501d6c02a8487",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19361228.htm"
+    },
+    {
+      "chapter": "中国共产党在抗日时期的任务",
+      "id": "MAO.V1.19370503",
+      "sha256": "62593b557a0d42051e93e34dbeb1acc2bdf2fbd630abd00261962a9c890da282",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19370503.htm"
+    },
+    {
+      "chapter": "为争取千百万群众进入抗日民族统一战线而斗争",
+      "id": "MAO.V1.19370508",
+      "sha256": "c72898abe2270ac5d956328ef471cba5aa10c7339a5e49d164d598f98886000f",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-19370508.htm"
+    },
+    {
+      "chapter": "实践论",
+      "id": "MAO.practice",
+      "sha256": "3dd26c15b434b5c3b9bdda28ca3834a07565729e139f2f0e2a3a6280a5d68276",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193707.htm"
+    },
+    {
+      "chapter": "矛盾论",
+      "id": "MAO.contradiction",
+      "sha256": "56568edf2048732dba89069d950a36ca403a583c5941d6d8a20c661270dfa9ef",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193708.htm"
+    },
+    {
+      "chapter": "论持久战",
+      "id": "MAO.protracted",
+      "sha256": "8ab299489137edc193b9b82d5e4b6f42186269409c0ddae6ed77f2654a9dc607",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193805b.htm"
+    }
+  ],
+  "title": "《毛泽东选集》第一卷及《论持久战》",
+  "translation": "中文原文，无翻译"
+}

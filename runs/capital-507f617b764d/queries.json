@@ -1,0 +1,1337 @@
+{
+  "corpus_sha256": "7fb6fe16634a200d1d7a8d819d4cecf3f6f272d519f2be8ebbdf0c02fa407fba",
+  "enumerated": 57,
+  "limit": 100,
+  "mode": "deep",
+  "queries": [
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V3 Ch01",
+        "V3 Ch02"
+      ],
+      "concepts": [
+        "constant",
+        "cost",
+        "profit",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_b4a64c1c39531edf",
+      "kind": "equivalence",
+      "premises": [
+        "cost_base",
+        "profit_base"
+      ],
+      "purpose": "concept_drift",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": null
+    },
+    {
+      "case": "workday",
+      "chapters": [
+        "V1 Ch09",
+        "V1 Ch12"
+      ],
+      "concepts": [
+        "labour_power",
+        "productivity",
+        "surplus",
+        "variable",
+        "workday"
+      ],
+      "id": "q_15f34f2bf796ad45",
+      "kind": "consistency",
+      "premises": [
+        "cheaper_essentials",
+        "day_split_before"
+      ],
+      "purpose": "",
+      "scope": "Relative surplus effort comparison",
+      "target": null
+    },
+    {
+      "case": "workday",
+      "chapters": [
+        "V1 Ch09",
+        "V1 Ch12"
+      ],
+      "concepts": [
+        "labour_power",
+        "productivity",
+        "surplus",
+        "variable",
+        "workday"
+      ],
+      "id": "q_93d6e1b3c9d9eb6d",
+      "kind": "entailment",
+      "premises": [
+        "cheaper_essentials",
+        "day_split_before"
+      ],
+      "purpose": "",
+      "scope": "Relative surplus effort comparison",
+      "target": "relative_target"
+    },
+    {
+      "case": "division",
+      "chapters": [
+        "V1 Ch01"
+      ],
+      "concepts": [
+        "commodity",
+        "labour"
+      ],
+      "id": "q_46d29dd8eb4d4640",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "Division of labour and commodity production",
+      "target": "converse_probe"
+    },
+    {
+      "case": "workday",
+      "chapters": [
+        "V1 Ch09",
+        "V1 Ch12",
+        "V1 Ch17"
+      ],
+      "concepts": [
+        "labour_power",
+        "productivity",
+        "surplus",
+        "variable",
+        "workday"
+      ],
+      "id": "q_a24519cb2d2cb2b3",
+      "kind": "entailment",
+      "premises": [
+        "cheaper_essentials",
+        "day_split_before",
+        "fixed_length"
+      ],
+      "purpose": "repair",
+      "scope": "Relative surplus effort comparison",
+      "target": "relative_target"
+    },
+    {
+      "case": "turnover",
+      "chapters": [
+        "V2 Ch16",
+        "V3 Ch02"
+      ],
+      "concepts": [
+        "constant",
+        "profit",
+        "surplus",
+        "turnover",
+        "variable"
+      ],
+      "id": "q_63f9b3737e9e707f",
+      "kind": "consistency",
+      "premises": [
+        "annual_rate_proj",
+        "one_cycle_order"
+      ],
+      "purpose": "",
+      "scope": "Different sector turnover with equal surplus per cycle",
+      "target": null
+    },
+    {
+      "case": "profit_trend",
+      "chapters": [
+        "V3 Ch13",
+        "V3 Ch14"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "productivity",
+        "profit",
+        "surplus",
+        "variable"
+      ],
+      "id": "q_19c6ea55f3a21d91",
+      "kind": "entailment",
+      "premises": [
+        "chap13_more_const",
+        "rising_surplus"
+      ],
+      "purpose": "",
+      "scope": "Profit trend, two periods with positive advances",
+      "target": "chap13_fall"
+    },
+    {
+      "case": "profit_trend",
+      "chapters": [
+        "V3 Ch15"
+      ],
+      "concepts": [
+        "composition",
+        "profit",
+        "surplus"
+      ],
+      "id": "q_1b995ad40b1a9067",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "Profit trend, two periods with positive advances",
+      "target": "probe_unchanged_mass"
+    },
+    {
+      "case": "aggregation",
+      "chapters": [
+        "V3 Ch01",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "constant",
+        "cost",
+        "price",
+        "profit",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_045397c88598f87e",
+      "kind": "entailment",
+      "premises": [
+        "redistributed",
+        "valuation_fixed",
+        "stable_cost"
+      ],
+      "purpose": "repair",
+      "scope": "Two sectors, annual closed accounts",
+      "target": "output_total"
+    },
+    {
+      "case": "profit_trend",
+      "chapters": [
+        "V3 Ch13",
+        "V3 Ch14"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "productivity",
+        "profit",
+        "surplus",
+        "variable"
+      ],
+      "id": "q_7a475bf6dce619e4",
+      "kind": "consistency",
+      "premises": [
+        "chap13_more_const",
+        "rising_surplus"
+      ],
+      "purpose": "",
+      "scope": "Profit trend, two periods with positive advances",
+      "target": null
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V2 Ch20",
+        "V3 Ch01",
+        "V3 Ch02",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "cost",
+        "departments",
+        "profit",
+        "reproduction",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_23ab8c97e5e90f27",
+      "kind": "entailment",
+      "premises": [
+        "cost_base",
+        "fixed_positive",
+        "profit_base"
+      ],
+      "purpose": "",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": "probe_same_base"
+    },
+    {
+      "case": "workday",
+      "chapters": [
+        "V1 Ch12"
+      ],
+      "concepts": [
+        "productivity",
+        "surplus",
+        "workday"
+      ],
+      "id": "q_72d865001942e8cc",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "Relative surplus effort comparison",
+      "target": "relative_target"
+    },
+    {
+      "case": "profit_trend",
+      "chapters": [
+        "V1 Ch09",
+        "V3 Ch13",
+        "V3 Ch14"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "productivity",
+        "profit",
+        "surplus",
+        "variable",
+        "workday"
+      ],
+      "id": "q_2373597f029bda37",
+      "kind": "entailment",
+      "premises": [
+        "chap13_more_const",
+        "rising_surplus",
+        "keep_surplus"
+      ],
+      "purpose": "repair",
+      "scope": "Profit trend, two periods with positive advances",
+      "target": "chap13_fall"
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V3 Ch01",
+        "V3 Ch02"
+      ],
+      "concepts": [
+        "constant",
+        "cost",
+        "profit",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_88ab8a95ebaf6e36",
+      "kind": "consistency",
+      "premises": [
+        "cost_base",
+        "profit_base"
+      ],
+      "purpose": "",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": null
+    },
+    {
+      "case": "aggregation",
+      "chapters": [
+        "V3 Ch01",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "constant",
+        "cost",
+        "price",
+        "profit",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_2dd6cf27d492c904",
+      "kind": "entailment",
+      "premises": [
+        "redistributed",
+        "valuation_fixed"
+      ],
+      "purpose": "",
+      "scope": "Two sectors, annual closed accounts",
+      "target": "output_total"
+    },
+    {
+      "case": "aggregation",
+      "chapters": [
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "cost",
+        "price",
+        "profit",
+        "surplus"
+      ],
+      "id": "q_652142f0512e8812",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "Two sectors, annual closed accounts",
+      "target": "output_total"
+    },
+    {
+      "case": "workday",
+      "chapters": [
+        "V1 Ch12",
+        "V1 Ch17"
+      ],
+      "concepts": [
+        "labour_power",
+        "productivity",
+        "surplus",
+        "workday"
+      ],
+      "id": "q_72b4ed6d1f26e2df",
+      "kind": "entailment",
+      "premises": [
+        "cheaper_essentials",
+        "fixed_length"
+      ],
+      "purpose": "repair",
+      "scope": "Relative surplus effort comparison",
+      "target": "relative_target"
+    },
+    {
+      "case": "aggregation",
+      "chapters": [
+        "V3 Ch01",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "constant",
+        "cost",
+        "price",
+        "profit",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_b97c721b401ce77b",
+      "kind": "consistency",
+      "premises": [
+        "redistributed",
+        "valuation_fixed"
+      ],
+      "purpose": "",
+      "scope": "Two sectors, annual closed accounts",
+      "target": null
+    },
+    {
+      "case": "turnover",
+      "chapters": [
+        "V2 Ch16",
+        "V3 Ch02",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "cost",
+        "profit",
+        "surplus",
+        "turnover",
+        "variable"
+      ],
+      "id": "q_3f0fdaed81767d68",
+      "kind": "entailment",
+      "premises": [
+        "annual_rate_proj",
+        "one_cycle_order"
+      ],
+      "purpose": "",
+      "scope": "Different sector turnover with equal surplus per cycle",
+      "target": "target_order"
+    },
+    {
+      "case": "reproduction",
+      "chapters": [
+        "V2 Ch20"
+      ],
+      "concepts": [
+        "exchange",
+        "reproduction",
+        "use_value",
+        "value"
+      ],
+      "id": "q_8a7299754e0cb521",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "Two-department annual replacement",
+      "target": "material_target"
+    },
+    {
+      "case": "aggregation",
+      "chapters": [
+        "V3 Ch01",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "constant",
+        "cost",
+        "price",
+        "profit",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_0f945a0cf15ab1ff",
+      "kind": "entailment",
+      "premises": [
+        "valuation_fixed",
+        "stable_cost"
+      ],
+      "purpose": "repair",
+      "scope": "Two sectors, annual closed accounts",
+      "target": "output_total"
+    },
+    {
+      "case": "division",
+      "chapters": [
+        "V1 Ch01"
+      ],
+      "concepts": [
+        "commodity",
+        "labour",
+        "use_value",
+        "value"
+      ],
+      "id": "q_e0f6fd75a2222fd3",
+      "kind": "consistency",
+      "premises": [
+        "local_scope",
+        "necessary_condition"
+      ],
+      "purpose": "",
+      "scope": "Division of labour and commodity production",
+      "target": null
+    },
+    {
+      "case": "division",
+      "chapters": [
+        "V1 Ch01"
+      ],
+      "concepts": [
+        "commodity",
+        "labour",
+        "use_value",
+        "value"
+      ],
+      "id": "q_3bc4d333a2036544",
+      "kind": "entailment",
+      "premises": [
+        "local_scope"
+      ],
+      "purpose": "",
+      "scope": "Division of labour and commodity production",
+      "target": "converse_probe"
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "cost",
+        "profit",
+        "surplus"
+      ],
+      "id": "q_8b1cdf48df2cf215",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": "probe_same_base"
+    },
+    {
+      "case": "profit_trend",
+      "chapters": [
+        "V1 Ch09",
+        "V3 Ch13",
+        "V3 Ch14",
+        "V3 Ch15"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "productivity",
+        "profit",
+        "surplus",
+        "variable",
+        "workday"
+      ],
+      "id": "q_a560552facbecaa9",
+      "kind": "entailment",
+      "premises": [
+        "chap13_more_const",
+        "rising_surplus",
+        "keep_surplus"
+      ],
+      "purpose": "repair",
+      "scope": "Profit trend, two periods with positive advances",
+      "target": "probe_unchanged_mass"
+    },
+    {
+      "case": "reproduction",
+      "chapters": [
+        "V2 Ch20"
+      ],
+      "concepts": [
+        "constant",
+        "departments",
+        "reproduction",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_c72cb2765ae686ce",
+      "kind": "consistency",
+      "premises": [
+        "interdept_balance",
+        "realized_amount"
+      ],
+      "purpose": "",
+      "scope": "Two-department annual replacement",
+      "target": null
+    },
+    {
+      "case": "reproduction",
+      "chapters": [
+        "V2 Ch20"
+      ],
+      "concepts": [
+        "constant",
+        "departments",
+        "exchange",
+        "reproduction",
+        "surplus",
+        "use_value",
+        "value",
+        "variable"
+      ],
+      "id": "q_b99ed34cf2544c0b",
+      "kind": "entailment",
+      "premises": [
+        "interdept_balance",
+        "realized_amount"
+      ],
+      "purpose": "",
+      "scope": "Two-department annual replacement",
+      "target": "material_target"
+    },
+    {
+      "case": "turnover",
+      "chapters": [
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "cost",
+        "profit",
+        "surplus"
+      ],
+      "id": "q_e0522c4d78b2163f",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "Different sector turnover with equal surplus per cycle",
+      "target": "target_order"
+    },
+    {
+      "case": "workday",
+      "chapters": [
+        "V1 Ch09",
+        "V1 Ch12",
+        "V1 Ch17"
+      ],
+      "concepts": [
+        "labour_power",
+        "productivity",
+        "surplus",
+        "variable",
+        "workday"
+      ],
+      "id": "q_70927bd71a7f7560",
+      "kind": "entailment",
+      "premises": [
+        "day_split_before",
+        "fixed_length"
+      ],
+      "purpose": "repair",
+      "scope": "Relative surplus effort comparison",
+      "target": "relative_target"
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V2 Ch20",
+        "V3 Ch01",
+        "V3 Ch02"
+      ],
+      "concepts": [
+        "constant",
+        "cost",
+        "departments",
+        "profit",
+        "reproduction",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_d7ca180374739c1e",
+      "kind": "consistency",
+      "premises": [
+        "cost_base",
+        "fixed_positive",
+        "profit_base"
+      ],
+      "purpose": "",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": null
+    },
+    {
+      "case": "workday",
+      "chapters": [
+        "V1 Ch09",
+        "V1 Ch12"
+      ],
+      "concepts": [
+        "productivity",
+        "surplus",
+        "variable",
+        "workday"
+      ],
+      "id": "q_68d1a0f84b8b21e5",
+      "kind": "entailment",
+      "premises": [
+        "day_split_before"
+      ],
+      "purpose": "",
+      "scope": "Relative surplus effort comparison",
+      "target": "relative_target"
+    },
+    {
+      "case": "profit_trend",
+      "chapters": [
+        "V3 Ch13"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "profit",
+        "surplus",
+        "variable"
+      ],
+      "id": "q_088fd435778db606",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "Profit trend, two periods with positive advances",
+      "target": "chap13_fall"
+    },
+    {
+      "case": "aggregation",
+      "chapters": [
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "cost",
+        "price",
+        "profit",
+        "surplus",
+        "value"
+      ],
+      "id": "q_6ddaf8c38a7c2dd9",
+      "kind": "entailment",
+      "premises": [
+        "redistributed",
+        "stable_cost"
+      ],
+      "purpose": "repair",
+      "scope": "Two sectors, annual closed accounts",
+      "target": "output_total"
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V2 Ch20",
+        "V3 Ch02"
+      ],
+      "concepts": [
+        "constant",
+        "departments",
+        "profit",
+        "reproduction",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_60bdd576793c9625",
+      "kind": "consistency",
+      "premises": [
+        "fixed_positive",
+        "profit_base"
+      ],
+      "purpose": "",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": null
+    },
+    {
+      "case": "profit_trend",
+      "chapters": [
+        "V3 Ch13",
+        "V3 Ch14",
+        "V3 Ch15"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "productivity",
+        "profit",
+        "surplus",
+        "variable"
+      ],
+      "id": "q_6873e0f402a33090",
+      "kind": "entailment",
+      "premises": [
+        "chap13_more_const",
+        "rising_surplus"
+      ],
+      "purpose": "",
+      "scope": "Profit trend, two periods with positive advances",
+      "target": "probe_unchanged_mass"
+    },
+    {
+      "case": "profit_trend",
+      "chapters": [
+        "V1 Ch09",
+        "V3 Ch13"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "profit",
+        "surplus",
+        "variable",
+        "workday"
+      ],
+      "id": "q_48ef87e193ee43d5",
+      "kind": "entailment",
+      "premises": [
+        "chap13_more_const",
+        "keep_surplus"
+      ],
+      "purpose": "repair",
+      "scope": "Profit trend, two periods with positive advances",
+      "target": "chap13_fall"
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V2 Ch20",
+        "V3 Ch01"
+      ],
+      "concepts": [
+        "constant",
+        "cost",
+        "departments",
+        "reproduction",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_a0303b22b467d22f",
+      "kind": "consistency",
+      "premises": [
+        "cost_base",
+        "fixed_positive"
+      ],
+      "purpose": "",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": null
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V3 Ch01",
+        "V3 Ch02",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "cost",
+        "profit",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_2f7b625b4ac42432",
+      "kind": "entailment",
+      "premises": [
+        "cost_base",
+        "profit_base"
+      ],
+      "purpose": "",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": "probe_same_base"
+    },
+    {
+      "case": "profit_trend",
+      "chapters": [
+        "V1 Ch09",
+        "V3 Ch13",
+        "V3 Ch15"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "profit",
+        "surplus",
+        "variable",
+        "workday"
+      ],
+      "id": "q_b3995f4156dcc827",
+      "kind": "entailment",
+      "premises": [
+        "chap13_more_const",
+        "keep_surplus"
+      ],
+      "purpose": "repair",
+      "scope": "Profit trend, two periods with positive advances",
+      "target": "probe_unchanged_mass"
+    },
+    {
+      "case": "aggregation",
+      "chapters": [
+        "V3 Ch01",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "constant",
+        "cost",
+        "price",
+        "profit",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_7cc29ca638b24144",
+      "kind": "entailment",
+      "premises": [
+        "valuation_fixed"
+      ],
+      "purpose": "",
+      "scope": "Two sectors, annual closed accounts",
+      "target": "output_total"
+    },
+    {
+      "case": "profit_trend",
+      "chapters": [
+        "V1 Ch09",
+        "V3 Ch14",
+        "V3 Ch15"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "productivity",
+        "profit",
+        "surplus",
+        "variable",
+        "workday"
+      ],
+      "id": "q_2307929637cb74c8",
+      "kind": "entailment",
+      "premises": [
+        "rising_surplus",
+        "keep_surplus"
+      ],
+      "purpose": "repair",
+      "scope": "Profit trend, two periods with positive advances",
+      "target": "probe_unchanged_mass"
+    },
+    {
+      "case": "turnover",
+      "chapters": [
+        "V3 Ch02",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "cost",
+        "profit",
+        "surplus",
+        "variable"
+      ],
+      "id": "q_2cff849861c8608d",
+      "kind": "entailment",
+      "premises": [
+        "one_cycle_order"
+      ],
+      "purpose": "",
+      "scope": "Different sector turnover with equal surplus per cycle",
+      "target": "target_order"
+    },
+    {
+      "case": "profit_trend",
+      "chapters": [
+        "V1 Ch09",
+        "V3 Ch13",
+        "V3 Ch14"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "productivity",
+        "profit",
+        "surplus",
+        "variable",
+        "workday"
+      ],
+      "id": "q_5ff0c1d29982623d",
+      "kind": "entailment",
+      "premises": [
+        "rising_surplus",
+        "keep_surplus"
+      ],
+      "purpose": "repair",
+      "scope": "Profit trend, two periods with positive advances",
+      "target": "chap13_fall"
+    },
+    {
+      "case": "reproduction",
+      "chapters": [
+        "V2 Ch20"
+      ],
+      "concepts": [
+        "constant",
+        "departments",
+        "exchange",
+        "reproduction",
+        "surplus",
+        "use_value",
+        "value",
+        "variable"
+      ],
+      "id": "q_c14e44f53a299dfe",
+      "kind": "entailment",
+      "premises": [
+        "interdept_balance"
+      ],
+      "purpose": "",
+      "scope": "Two-department annual replacement",
+      "target": "material_target"
+    },
+    {
+      "case": "workday",
+      "chapters": [
+        "V1 Ch12"
+      ],
+      "concepts": [
+        "labour_power",
+        "productivity",
+        "surplus",
+        "workday"
+      ],
+      "id": "q_4c88f8c232f88186",
+      "kind": "entailment",
+      "premises": [
+        "cheaper_essentials"
+      ],
+      "purpose": "",
+      "scope": "Relative surplus effort comparison",
+      "target": "relative_target"
+    },
+    {
+      "case": "profit_trend",
+      "chapters": [
+        "V3 Ch14",
+        "V3 Ch15"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "productivity",
+        "profit",
+        "surplus"
+      ],
+      "id": "q_1f079f46160c0691",
+      "kind": "entailment",
+      "premises": [
+        "rising_surplus"
+      ],
+      "purpose": "",
+      "scope": "Profit trend, two periods with positive advances",
+      "target": "probe_unchanged_mass"
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V3 Ch02",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "cost",
+        "profit",
+        "surplus",
+        "variable"
+      ],
+      "id": "q_47e2e957e7b7d9cd",
+      "kind": "entailment",
+      "premises": [
+        "profit_base"
+      ],
+      "purpose": "",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": "probe_same_base"
+    },
+    {
+      "case": "aggregation",
+      "chapters": [
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "cost",
+        "price",
+        "profit",
+        "surplus"
+      ],
+      "id": "q_20177249bd161dc2",
+      "kind": "entailment",
+      "premises": [
+        "redistributed"
+      ],
+      "purpose": "",
+      "scope": "Two sectors, annual closed accounts",
+      "target": "output_total"
+    },
+    {
+      "case": "turnover",
+      "chapters": [
+        "V2 Ch16",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "cost",
+        "profit",
+        "surplus",
+        "turnover",
+        "variable"
+      ],
+      "id": "q_8022b9a00b9a893a",
+      "kind": "entailment",
+      "premises": [
+        "annual_rate_proj"
+      ],
+      "purpose": "",
+      "scope": "Different sector turnover with equal surplus per cycle",
+      "target": "target_order"
+    },
+    {
+      "case": "reproduction",
+      "chapters": [
+        "V2 Ch20"
+      ],
+      "concepts": [
+        "constant",
+        "departments",
+        "exchange",
+        "reproduction",
+        "surplus",
+        "use_value",
+        "value",
+        "variable"
+      ],
+      "id": "q_c714763fceca2273",
+      "kind": "entailment",
+      "premises": [
+        "realized_amount"
+      ],
+      "purpose": "",
+      "scope": "Two-department annual replacement",
+      "target": "material_target"
+    },
+    {
+      "case": "profit_trend",
+      "chapters": [
+        "V3 Ch13",
+        "V3 Ch15"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "profit",
+        "surplus",
+        "variable"
+      ],
+      "id": "q_3e66e8938dc83f21",
+      "kind": "entailment",
+      "premises": [
+        "chap13_more_const"
+      ],
+      "purpose": "",
+      "scope": "Profit trend, two periods with positive advances",
+      "target": "probe_unchanged_mass"
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V2 Ch20",
+        "V3 Ch01",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "cost",
+        "departments",
+        "profit",
+        "reproduction",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_8fd1f622d8573233",
+      "kind": "entailment",
+      "premises": [
+        "cost_base",
+        "fixed_positive"
+      ],
+      "purpose": "",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": "probe_same_base"
+    },
+    {
+      "case": "profit_trend",
+      "chapters": [
+        "V3 Ch13",
+        "V3 Ch14"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "productivity",
+        "profit",
+        "surplus",
+        "variable"
+      ],
+      "id": "q_2f7e00c820c2133f",
+      "kind": "entailment",
+      "premises": [
+        "rising_surplus"
+      ],
+      "purpose": "",
+      "scope": "Profit trend, two periods with positive advances",
+      "target": "chap13_fall"
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V2 Ch20",
+        "V3 Ch02",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "cost",
+        "departments",
+        "profit",
+        "reproduction",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_9840fc79fae2cb95",
+      "kind": "entailment",
+      "premises": [
+        "fixed_positive",
+        "profit_base"
+      ],
+      "purpose": "",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": "probe_same_base"
+    },
+    {
+      "case": "profit_trend",
+      "chapters": [
+        "V3 Ch13"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "profit",
+        "surplus",
+        "variable"
+      ],
+      "id": "q_1974de6900f71029",
+      "kind": "entailment",
+      "premises": [
+        "chap13_more_const"
+      ],
+      "purpose": "",
+      "scope": "Profit trend, two periods with positive advances",
+      "target": "chap13_fall"
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V3 Ch01",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "cost",
+        "profit",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_9b5c2437c6da8536",
+      "kind": "entailment",
+      "premises": [
+        "cost_base"
+      ],
+      "purpose": "",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": "probe_same_base"
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V2 Ch20",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "cost",
+        "departments",
+        "profit",
+        "reproduction",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_7b21ebe32a9687f8",
+      "kind": "entailment",
+      "premises": [
+        "fixed_positive"
+      ],
+      "purpose": "",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": "probe_same_base"
+    }
+  ]
+}

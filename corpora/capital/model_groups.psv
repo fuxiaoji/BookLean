@@ -1,0 +1,29 @@
+# case | group | claim | interpretation | scope | role | expression | reading | assumptions
+profit_trend | chap13_more_const | CAP.V3.C13.01 | fixed_rate_comparison | Profit trend, two periods with positive advances | premise | c1 > c0 and v1 == v0 | 第13章对照：可变资本固定、预付不变资本增加。 | 同一期间长度；全模型分母恒正
+profit_trend | chap13_fall | CAP.V3.C13.01 | fixed_rate_comparison | Profit trend, two periods with positive advances | target | s1 * (c0 + v0) < s0 * (c1 + v1) | 第13章对照：可变资本固定、预付不变资本增加。 | 同一期间长度；全模型分母恒正
+profit_trend | keep_surplus | CAP.V1.C09.01 | preserve_exploitation | Profit trend, two periods with positive advances | assumption | s1 * v0 == s0 * v1 | 候选独立条件：两期剥削率相同。 | 同期价值口径；正可变资本
+profit_trend | rising_surplus | CAP.V3.C14.01 | counteraction | Profit trend, two periods with positive advances | premise | s1 * v0 > s0 * v1 | 将第14章所列提高剥削程度的作用单列为比较方向。 | 同期价值口径；尚未设定变化幅度
+profit_trend | probe_unchanged_mass | CAP.V3.C15.01 | distinct_rate_mass | Profit trend, two periods with positive advances | target | s1 <= s0 | 研究探针：利润率下降的条件能否单独限制利润量。原文给出可反向变动的机制。 | 同一模型以同口径剩余价值代表尚未再分配的利润量
+capital_bases | cost_base | CAP.V3.C01.01 | consumed_capital | Used capital and capital advanced, accounting period | definition | reference == consumed + variable | 本期商品成本为本期耗用不变资本加本期可变资本。 | 一次生产期，现金预付可变资本恰等于本期耗用可变资本
+capital_bases | profit_base | CAP.V3.C02.01 | advanced_capital | Used capital and capital advanced, accounting period | definition | reference == advanced + variable | 利润率分母是预付总资本。 | 分离预付不变资本与耗用量；现金预付可变资本恰等于本期耗用可变资本
+capital_bases | fixed_positive | CAP.V2.C20.02 | fixed_balance | Used capital and capital advanced, accounting period | premise | advanced > consumed | 区分留在生产中的固定资本价值和已转移价值。 | 固定资产当期尚未完全转移
+capital_bases | probe_same_base | CAP.V3.C09.01 | consumed_vs_advanced | Used capital and capital advanced, accounting period | target | advanced + variable == consumed + variable | 区分测试：将“成本”和“分母”误用作同一金额是否仍可能。原文区别两者。 | 一次生产期；审计提出的同一化测试
+turnover | annual_rate_proj | CAP.V2.C16.01 | constant_cycle_surplus | Different sector turnover with equal surplus per cycle | premise | na < nb and s > 0 | II卷的年度比例换算，模型中每轮剩余相同而B周转较快。 | 个别周转处理为整数；周转条件为研究设定
+turnover | one_cycle_order | CAP.V3.C02.01 | one_cycle_order | Different sector turnover with equal surplus per cycle | premise | s * (cb + v) > s * (ca + v) | 按单轮率定义构造A的单轮利润率高于B。 | 两部门预付可变资本相等且为正；分母都正
+turnover | target_order | CAP.V3.C09.01 | turnover_transfer_probe | Different sector turnover with equal surplus per cycle | target | s * na * (cb + v) > s * nb * (ca + v) | 审计探针：单轮排序是否能迁移到年度利润率。第9章明确暂且撇开不同周转造成的差别。 | 暂不作部门间利润均等化；使用II卷年化规则与III卷预付总资本口径
+turnover | equal_rounds | CAP.V3.C09.01 | equal_turnover_scope | Different sector turnover with equal surplus per cycle | assumption | na == nb | 第9章对照适用的周转控制条件。 | 同期比较的完成周转次数相同
+workday | day_split_before | CAP.V1.C09.01 | time_parts | Relative surplus effort comparison | premise | length0 == necessary0 + surplus0 and length1 == necessary1 + surplus1 | 以必要劳动和剩余劳动分解两期工作日。 | 时间以抽象整数单位计，忽略劳动强度变化
+workday | cheaper_essentials | CAP.V1.C12.02 | shorter_necessary | Relative surplus effort comparison | premise | necessary1 < necessary0 | 将工资品链条传导完毕后的必要劳动下降固定为对照条件。 | 工资品篮子与劳动强度保持可比，价值下降传导到必要劳动
+workday | fixed_length | CAP.V1.C17.01 | fixed_time_comparison | Relative surplus effort comparison | assumption | length0 == length1 | 单列工作日相同的比较条件。 | 两期以同一劳动时间单位和强度换算
+workday | relative_target | CAP.V1.C12.01 | unchanged_duration | Relative surplus effort comparison | target | surplus1 > surplus0 | 跟踪相对剩余部分是否增大。 | 在原义中工作日相同；删去此条件的结果是控制探针
+division | necessary_condition | CAP.V1.C01.07 | necessary_not_sufficient | Division of labour and commodity production | premise | implies(commodities, division) | 商品生产需要社会分工。 | 布尔量代表给定制度中存在该性质
+division | local_scope | CAP.V1.C01.06 | isolated_enterprise | Division of labour and commodity production | premise | internal_only and division and not commodities | 用同一生产单位内部的非市场分工构造区别案例。 | 这里的“无商品”限定在单位内部诸环节互无独立交换
+division | converse_probe | CAP.V1.C01.07 | reversed_probe | Division of labour and commodity production | target | implies(division, commodities) | 倒置必要条件方向的既知反例探针，原著明确拒绝反向。 | 用于控制组；作者归属以正向句为准
+aggregation | redistributed | CAP.V3.C09.02 | annual_totals | Two sectors, annual closed accounts | premise | p1 + p2 == s1 + s2 | 部门间重新分配的总量前提，利润总量等于剩余价值总量。 | 同一计值单位，两个部类构成闭合账户
+aggregation | valuation_fixed | CAP.V3.C01.01 | output_decomposition | Two sectors, annual closed accounts | premise | c1 >= 0 and c2 >= 0 | 以独立的基准成本写出成本加剩余价值的价值分解。 | c1、c2为非负基准成本，变量域已载明
+aggregation | stable_cost | CAP.V3.C09.03 | cost_conversion_probe | Two sectors, annual closed accounts | assumption | delta1 + delta2 == 0 | 成本从基准价值计值改为另一计值时所需的净成本抵消条件。 | 色散的总成本效应只作为一个会计量，未求解价格系统
+aggregation | output_total | CAP.V3.C09.02 | annual_totals | Two sectors, annual closed accounts | target | c1 + delta1 + p1 + c2 + delta2 + p2 == c1 + s1 + c2 + s2 | 研究探针：在允许投入成本按转换后的计值变动时检查产出总量恒等式。 | 本模型简化为两部门一期间差额会计；是否采用这一解释的价值转形是已知争论
+reproduction | interdept_balance | CAP.V2.C20.03 | two_departments_same_values | Two-department annual replacement | premise | vi + si == cii | 年度简单再生产中的价值交换量平衡。 | I为生产资料，II为消费资料；假设实现的交换按同一价值量计
+reproduction | realized_amount | CAP.V2.C20.02 | realized_capital_replacement | Two-department annual replacement | premise | replacement == cii | 只捕捉补偿所耗用不变资本的等价值额。 | 单一金额抽象，单独记录种类匹配
+reproduction | kind_assumption | CAP.V2.C20.01 | material_matching | Two-department annual replacement | assumption | implies(vi + si == cii and replacement == cii, required_kind) | 候选的价值与物质匹配桥接假设，表示平衡的金额确实带回对应投入类别。 | 这不是从价值量推导物量种类，而是模型附加约束
+reproduction | material_target | CAP.V2.C20.01 | value_is_enough_probe | Two-department annual replacement | target | required_kind | 探针：只检验价值量等式能否推出实物补偿条件。作者显式区分了价值和实物补偿。 | 原文未声称等量价值必导致实物匹配

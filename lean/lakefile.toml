@@ -1,0 +1,6 @@
+name = "BookLean"
+version = "1.0.0"
+defaultTargets = ["BookLean"]
+
+[[lean_lib]]
+name = "BookLean"

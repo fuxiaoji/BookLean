@@ -1,0 +1,326 @@
+{
+  "corpus_sha256": "7619a8f51b23ffde35afaad42f5f11349702f62e2a12cf1faa86c68449d874e3",
+  "enumerated": 16,
+  "limit": 24,
+  "mode": "quick",
+  "queries": [
+    {
+      "case": "pair",
+      "chapters": [
+        "§4.2.3"
+      ],
+      "concepts": [
+        "direction",
+        "feasible",
+        "objective",
+        "optimality"
+      ],
+      "id": "q_41b16b033278bbc0",
+      "kind": "consistency",
+      "premises": [
+        "direction_nonnegative",
+        "support"
+      ],
+      "purpose": "",
+      "scope": "One feasible pair under first-order support",
+      "target": null
+    },
+    {
+      "case": "pair",
+      "chapters": [
+        "§4.2.3"
+      ],
+      "concepts": [
+        "direction",
+        "feasible",
+        "objective",
+        "optimality"
+      ],
+      "id": "q_5f28a740319d9c0b",
+      "kind": "entailment",
+      "premises": [
+        "direction_nonnegative",
+        "support"
+      ],
+      "purpose": "",
+      "scope": "One feasible pair under first-order support",
+      "target": "optimal_pair"
+    },
+    {
+      "case": "boundary",
+      "chapters": [
+        "§4.2.3"
+      ],
+      "concepts": [
+        "direction",
+        "feasible",
+        "objective",
+        "optimality"
+      ],
+      "id": "q_2da6847efee1845b",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "Boundary point of a constrained convex scalar quadratic",
+      "target": "pair_value_order"
+    },
+    {
+      "case": "boundary",
+      "chapters": [
+        "§4.2.3"
+      ],
+      "concepts": [
+        "direction",
+        "feasible",
+        "open_domain",
+        "optimality"
+      ],
+      "id": "q_4e8d9eaa47b751ff",
+      "kind": "consistency",
+      "premises": [
+        "direction_feasible",
+        "gradient_at_boundary"
+      ],
+      "purpose": "",
+      "scope": "Boundary point of a constrained convex scalar quadratic",
+      "target": null
+    },
+    {
+      "case": "boundary",
+      "chapters": [
+        "§4.2.3"
+      ],
+      "concepts": [
+        "direction",
+        "feasible",
+        "open_domain",
+        "optimality"
+      ],
+      "id": "q_3671076ad997fade",
+      "kind": "entailment",
+      "premises": [
+        "gradient_at_boundary"
+      ],
+      "purpose": "",
+      "scope": "Boundary point of a constrained convex scalar quadratic",
+      "target": "leakage_unconstrained"
+    },
+    {
+      "case": "pair",
+      "chapters": [
+        "§4.2.3"
+      ],
+      "concepts": [
+        "direction",
+        "feasible",
+        "objective",
+        "optimality"
+      ],
+      "id": "q_40f8d87a9786f82d",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "One feasible pair under first-order support",
+      "target": "optimal_pair"
+    },
+    {
+      "case": "stationarity",
+      "chapters": [
+        "§4.2.3"
+      ],
+      "concepts": [
+        "direction",
+        "objective",
+        "open_domain",
+        "optimality"
+      ],
+      "id": "q_e7db99018260e206",
+      "kind": "consistency",
+      "premises": [
+        "convex_quadratic",
+        "zero_gradient"
+      ],
+      "purpose": "",
+      "scope": "One comparison in a differentiable scalar quadratic",
+      "target": null
+    },
+    {
+      "case": "stationarity",
+      "chapters": [
+        "§4.2.3"
+      ],
+      "concepts": [
+        "direction",
+        "objective",
+        "open_domain",
+        "optimality"
+      ],
+      "id": "q_b0a50efc4152925c",
+      "kind": "entailment",
+      "premises": [
+        "zero_gradient"
+      ],
+      "purpose": "",
+      "scope": "One comparison in a differentiable scalar quadratic",
+      "target": "weakening_probe"
+    },
+    {
+      "case": "stationarity",
+      "chapters": [
+        "§4.2.3"
+      ],
+      "concepts": [
+        "direction",
+        "objective",
+        "open_domain",
+        "optimality"
+      ],
+      "id": "q_9add6012a16594ac",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "One comparison in a differentiable scalar quadratic",
+      "target": "weakening_probe"
+    },
+    {
+      "case": "pair",
+      "chapters": [
+        "§4.2.3"
+      ],
+      "concepts": [
+        "direction",
+        "feasible",
+        "objective",
+        "optimality"
+      ],
+      "id": "q_0cade28c844f97f0",
+      "kind": "entailment",
+      "premises": [
+        "support"
+      ],
+      "purpose": "",
+      "scope": "One feasible pair under first-order support",
+      "target": "optimal_pair"
+    },
+    {
+      "case": "boundary",
+      "chapters": [
+        "§4.2.3"
+      ],
+      "concepts": [
+        "direction",
+        "feasible",
+        "open_domain",
+        "optimality"
+      ],
+      "id": "q_814103fd95954357",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "Boundary point of a constrained convex scalar quadratic",
+      "target": "leakage_unconstrained"
+    },
+    {
+      "case": "boundary",
+      "chapters": [
+        "§4.2.3"
+      ],
+      "concepts": [
+        "direction",
+        "feasible",
+        "open_domain",
+        "optimality"
+      ],
+      "id": "q_97558348b5e6f320",
+      "kind": "entailment",
+      "premises": [
+        "direction_feasible"
+      ],
+      "purpose": "",
+      "scope": "Boundary point of a constrained convex scalar quadratic",
+      "target": "leakage_unconstrained"
+    },
+    {
+      "case": "stationarity",
+      "chapters": [
+        "§4.2.3"
+      ],
+      "concepts": [
+        "direction",
+        "objective",
+        "open_domain",
+        "optimality"
+      ],
+      "id": "q_cbb790cbc15aee4a",
+      "kind": "entailment",
+      "premises": [
+        "convex_quadratic"
+      ],
+      "purpose": "",
+      "scope": "One comparison in a differentiable scalar quadratic",
+      "target": "weakening_probe"
+    },
+    {
+      "case": "pair",
+      "chapters": [
+        "§4.2.3"
+      ],
+      "concepts": [
+        "direction",
+        "feasible",
+        "objective",
+        "optimality"
+      ],
+      "id": "q_9ca9764bcd5c47a4",
+      "kind": "entailment",
+      "premises": [
+        "direction_nonnegative"
+      ],
+      "purpose": "",
+      "scope": "One feasible pair under first-order support",
+      "target": "optimal_pair"
+    },
+    {
+      "case": "boundary",
+      "chapters": [
+        "§4.2.3"
+      ],
+      "concepts": [
+        "direction",
+        "feasible",
+        "objective",
+        "open_domain",
+        "optimality"
+      ],
+      "id": "q_826e357a4c61c4dc",
+      "kind": "entailment",
+      "premises": [
+        "gradient_at_boundary"
+      ],
+      "purpose": "",
+      "scope": "Boundary point of a constrained convex scalar quadratic",
+      "target": "pair_value_order"
+    },
+    {
+      "case": "boundary",
+      "chapters": [
+        "§4.2.3"
+      ],
+      "concepts": [
+        "direction",
+        "feasible",
+        "objective",
+        "open_domain",
+        "optimality"
+      ],
+      "id": "q_ec0ecfe29807411a",
+      "kind": "entailment",
+      "premises": [
+        "direction_feasible"
+      ],
+      "purpose": "",
+      "scope": "Boundary point of a constrained convex scalar quadratic",
+      "target": "pair_value_order"
+    }
+  ]
+}

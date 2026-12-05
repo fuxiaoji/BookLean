@@ -1,0 +1,1046 @@
+{
+  "clusters": [
+    "f6006dd9f9aa",
+    "989ba28d2650",
+    "1fd979811a9f",
+    "b588e74c354f",
+    "a516c8544596",
+    "041d97d0128f",
+    "405fb0590ba1",
+    "7a29501d2e5b",
+    "8f770dba35ef",
+    "8c40fbb81a3f",
+    "4196f0009dc5"
+  ],
+  "findings": [
+    {
+      "category": "F5",
+      "certificate": "certificates/BookLeanCertificates.lean#q_5f28a740319d9c0b",
+      "claims": [
+        "BV.OPT.01",
+        "BV.OPT.02"
+      ],
+      "cluster": "f6006dd9f9aa",
+      "deletion_minimal": false,
+      "evidence": "E3",
+      "groups": [
+        {
+          "chapter": "§4.2.3",
+          "claim_id": "BV.OPT.02",
+          "concepts": [
+            "objective",
+            "direction",
+            "optimality",
+            "feasible"
+          ],
+          "expr": "d >= 0",
+          "id": "direction_nonnegative",
+          "interpretation": "pair_sufficiency",
+          "role": "premise",
+          "scope": "One feasible pair under first-order support"
+        },
+        {
+          "chapter": "§4.2.3",
+          "claim_id": "BV.OPT.01",
+          "concepts": [
+            "objective",
+            "direction"
+          ],
+          "expr": "fy >= fx + d",
+          "id": "support",
+          "interpretation": "scalar_support",
+          "role": "premise",
+          "scope": "One feasible pair under first-order support"
+        },
+        {
+          "chapter": "§4.2.3",
+          "claim_id": "BV.OPT.02",
+          "concepts": [
+            "objective",
+            "direction",
+            "optimality",
+            "feasible"
+          ],
+          "expr": "fy >= fx",
+          "id": "optimal_pair",
+          "interpretation": "pair_sufficiency",
+          "role": "target",
+          "scope": "One feasible pair under first-order support"
+        }
+      ],
+      "id": "q_5f28a740319d9c0b",
+      "novelty": "known",
+      "query": {
+        "case": "pair",
+        "chapters": [
+          "§4.2.3"
+        ],
+        "concepts": [
+          "direction",
+          "feasible",
+          "objective",
+          "optimality"
+        ],
+        "id": "q_5f28a740319d9c0b",
+        "kind": "entailment",
+        "premises": [
+          "direction_nonnegative",
+          "support"
+        ],
+        "purpose": "",
+        "scope": "One feasible pair under first-order support",
+        "target": "optimal_pair"
+      },
+      "scope": "One feasible pair under first-order support",
+      "solver": {
+        "activation_checks": [
+          {
+            "assignment": {
+              "d": 0,
+              "fx": 0,
+              "fy": 0
+            },
+            "status": "sat"
+          }
+        ],
+        "calls": 5,
+        "elapsed_s": 0.009487,
+        "id": "q_5f28a740319d9c0b",
+        "status": "unsat"
+      },
+      "source_review": "Boyd 与 Vandenberghe《Convex Optimization》§4.2.3 印页 139，(4.20)、(4.21) 及充分性第一段。Lean 逐点逆译：把每个可行点对 (x,y) 投影到 d,f(x),f(y)∈{-2,…,2}，若 f(y)≥f(x)+d 且 d≥0，则 f(y)≥f(x)。冻结证书也给该并列前提的相容实例。原文的 d 是 ∇f₀(x)ᵀ(y−x)，且 x、y 须在可行集 X 中；把不等式对所有可行 y 运用才得到全局最优。有限证书只核验充分方向的代数桥接，未证明实向量空间的一阶支持公式、必要方向或无界范围。此项为教科书校准。",
+      "status": "PROVED",
+      "title": "一阶支持与可行方向非负给出逐点最优性比较"
+    },
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_2da6847efee1845b",
+      "claims": [
+        "BV.OPT.02"
+      ],
+      "cluster": "a516c8544596",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "§4.2.3",
+          "claim_id": "BV.OPT.02",
+          "concepts": [
+            "objective",
+            "direction",
+            "optimality",
+            "feasible"
+          ],
+          "expr": "(y+1)*(y+1) >= 1",
+          "id": "pair_value_order",
+          "interpretation": "pair_sufficiency",
+          "role": "target",
+          "scope": "Boundary point of a constrained convex scalar quadratic"
+        }
+      ],
+      "id": "q_2da6847efee1845b",
+      "novelty": "unassessed",
+      "query": {
+        "case": "boundary",
+        "chapters": [
+          "§4.2.3"
+        ],
+        "concepts": [
+          "direction",
+          "feasible",
+          "objective",
+          "optimality"
+        ],
+        "id": "q_2da6847efee1845b",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "Boundary point of a constrained convex scalar quadratic",
+        "target": "pair_value_order"
+      },
+      "scope": "Boundary point of a constrained convex scalar quadratic",
+      "solver": {
+        "activation_checks": [
+          {
+            "assignment": {},
+            "status": "sat"
+          }
+        ],
+        "calls": 2,
+        "elapsed_s": 0.002466,
+        "id": "q_2da6847efee1845b",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "PROVED",
+      "title": "有限域内成立的非空洞蕴含"
+    },
+    {
+      "category": "F8",
+      "certificate": "certificates/BookLeanCertificates.lean#q_3671076ad997fade",
+      "claims": [
+        "BV.OPT.05"
+      ],
+      "cluster": "041d97d0128f",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "§4.2.3",
+          "claim_id": "BV.OPT.05",
+          "concepts": [
+            "direction",
+            "feasible",
+            "optimality",
+            "open_domain"
+          ],
+          "expr": "grad == 2",
+          "id": "gradient_at_boundary",
+          "interpretation": "boundary_grid",
+          "role": "premise",
+          "scope": "Boundary point of a constrained convex scalar quadratic"
+        },
+        {
+          "chapter": "§4.2.3",
+          "claim_id": "BV.OPT.05",
+          "concepts": [
+            "direction",
+            "feasible",
+            "optimality",
+            "open_domain"
+          ],
+          "expr": "implies((y+1)*(y+1) >= 1, grad == 0)",
+          "id": "leakage_unconstrained",
+          "interpretation": "boundary_grid",
+          "role": "target",
+          "scope": "Boundary point of a constrained convex scalar quadratic"
+        }
+      ],
+      "id": "q_3671076ad997fade",
+      "novelty": "unassessed",
+      "query": {
+        "case": "boundary",
+        "chapters": [
+          "§4.2.3"
+        ],
+        "concepts": [
+          "direction",
+          "feasible",
+          "open_domain",
+          "optimality"
+        ],
+        "id": "q_3671076ad997fade",
+        "kind": "entailment",
+        "premises": [
+          "gradient_at_boundary"
+        ],
+        "purpose": "",
+        "scope": "Boundary point of a constrained convex scalar quadratic",
+        "target": "leakage_unconstrained"
+      },
+      "scope": "Boundary point of a constrained convex scalar quadratic",
+      "solver": {
+        "assignment": {
+          "grad": 2,
+          "y": 0
+        },
+        "calls": 5,
+        "elapsed_s": 0.011468,
+        "id": "q_3671076ad997fade",
+        "status": "sat"
+      },
+      "source_review": "原文 §4.2.3 印页 139 图 4.2 和 (4.21) 比较所有可行点，允许约束最优点的梯度非零。当前有限证书只见证 grad=2、y=0，在比较点就是候选点时目标值相等。等值加非零梯度不能证明这个点在可行集内最优；须证明所有可行比较点的不等式，并把 grad 数值连到一条明确的可微凸目标。若将该证书作真实最优点的独立反例，则缺少这些语义前提。",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_40f8d87a9786f82d",
+      "claims": [
+        "BV.OPT.02"
+      ],
+      "cluster": "405fb0590ba1",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "§4.2.3",
+          "claim_id": "BV.OPT.02",
+          "concepts": [
+            "objective",
+            "direction",
+            "optimality",
+            "feasible"
+          ],
+          "expr": "fy >= fx",
+          "id": "optimal_pair",
+          "interpretation": "pair_sufficiency",
+          "role": "target",
+          "scope": "One feasible pair under first-order support"
+        }
+      ],
+      "id": "q_40f8d87a9786f82d",
+      "novelty": "unassessed",
+      "query": {
+        "case": "pair",
+        "chapters": [
+          "§4.2.3"
+        ],
+        "concepts": [
+          "direction",
+          "feasible",
+          "objective",
+          "optimality"
+        ],
+        "id": "q_40f8d87a9786f82d",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "One feasible pair under first-order support",
+        "target": "optimal_pair"
+      },
+      "scope": "One feasible pair under first-order support",
+      "solver": {
+        "assignment": {
+          "fx": 0,
+          "fy": -1
+        },
+        "calls": 4,
+        "elapsed_s": 0.003875,
+        "id": "q_40f8d87a9786f82d",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F5",
+      "certificate": "certificates/BookLeanCertificates.lean#q_b0a50efc4152925c",
+      "claims": [
+        "BV.OPT.04"
+      ],
+      "cluster": "989ba28d2650",
+      "deletion_minimal": false,
+      "evidence": "E3",
+      "groups": [
+        {
+          "chapter": "§4.2.3",
+          "claim_id": "BV.OPT.04",
+          "concepts": [
+            "objective",
+            "direction",
+            "optimality",
+            "open_domain"
+          ],
+          "expr": "q == 0",
+          "id": "zero_gradient",
+          "interpretation": "scalar_quadratic",
+          "role": "premise",
+          "scope": "One comparison in a differentiable scalar quadratic"
+        },
+        {
+          "chapter": "§4.2.3",
+          "claim_id": "BV.OPT.04",
+          "concepts": [
+            "objective",
+            "direction",
+            "optimality",
+            "open_domain"
+          ],
+          "expr": "implies(q == 0, p + 2*q >= 0)",
+          "id": "weakening_probe",
+          "interpretation": "scalar_quadratic",
+          "role": "target",
+          "scope": "One comparison in a differentiable scalar quadratic"
+        }
+      ],
+      "id": "q_b0a50efc4152925c",
+      "novelty": "known",
+      "query": {
+        "case": "stationarity",
+        "chapters": [
+          "§4.2.3"
+        ],
+        "concepts": [
+          "direction",
+          "objective",
+          "open_domain",
+          "optimality"
+        ],
+        "id": "q_b0a50efc4152925c",
+        "kind": "entailment",
+        "premises": [
+          "zero_gradient"
+        ],
+        "purpose": "",
+        "scope": "One comparison in a differentiable scalar quadratic",
+        "target": "weakening_probe"
+      },
+      "scope": "One comparison in a differentiable scalar quadratic",
+      "solver": {
+        "assignment": {
+          "p": -1,
+          "q": 0
+        },
+        "calls": 4,
+        "elapsed_s": 0.005363,
+        "id": "q_b0a50efc4152925c",
+        "status": "sat"
+      },
+      "source_review": "§4.2.3 印页 140 的 (4.22) 限于原节设定的可微凸目标和无约束问题，Example 4.5 明列 P 半正定，再以 Px+q=0 为条件。冻结证书把矩阵缩为一维，在 x=0 及比较点 y=1 上取 p=−1、q=0。按原目标式，导数在 0 为零，且 f(1)−f(0)=−1/2；Lean 对其二倍 p+2q=−1 做精确检查。该实例删除了原文明确规定的凸性，只是已知前提的消融控制，与教材的定理完全相容。",
+      "status": "COUNTERMODEL",
+      "title": "去掉凸性后零梯度不足以保证最小值"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_9add6012a16594ac",
+      "claims": [
+        "BV.OPT.04"
+      ],
+      "cluster": "8c40fbb81a3f",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "§4.2.3",
+          "claim_id": "BV.OPT.04",
+          "concepts": [
+            "objective",
+            "direction",
+            "optimality",
+            "open_domain"
+          ],
+          "expr": "implies(q == 0, p + 2*q >= 0)",
+          "id": "weakening_probe",
+          "interpretation": "scalar_quadratic",
+          "role": "target",
+          "scope": "One comparison in a differentiable scalar quadratic"
+        }
+      ],
+      "id": "q_9add6012a16594ac",
+      "novelty": "unassessed",
+      "query": {
+        "case": "stationarity",
+        "chapters": [
+          "§4.2.3"
+        ],
+        "concepts": [
+          "direction",
+          "objective",
+          "open_domain",
+          "optimality"
+        ],
+        "id": "q_9add6012a16594ac",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "One comparison in a differentiable scalar quadratic",
+        "target": "weakening_probe"
+      },
+      "scope": "One comparison in a differentiable scalar quadratic",
+      "solver": {
+        "assignment": {
+          "p": -1,
+          "q": 0
+        },
+        "calls": 4,
+        "elapsed_s": 0.003398,
+        "id": "q_9add6012a16594ac",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_0cade28c844f97f0",
+      "claims": [
+        "BV.OPT.01",
+        "BV.OPT.02"
+      ],
+      "cluster": "1fd979811a9f",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "§4.2.3",
+          "claim_id": "BV.OPT.01",
+          "concepts": [
+            "objective",
+            "direction"
+          ],
+          "expr": "fy >= fx + d",
+          "id": "support",
+          "interpretation": "scalar_support",
+          "role": "premise",
+          "scope": "One feasible pair under first-order support"
+        },
+        {
+          "chapter": "§4.2.3",
+          "claim_id": "BV.OPT.02",
+          "concepts": [
+            "objective",
+            "direction",
+            "optimality",
+            "feasible"
+          ],
+          "expr": "fy >= fx",
+          "id": "optimal_pair",
+          "interpretation": "pair_sufficiency",
+          "role": "target",
+          "scope": "One feasible pair under first-order support"
+        }
+      ],
+      "id": "q_0cade28c844f97f0",
+      "novelty": "unassessed",
+      "query": {
+        "case": "pair",
+        "chapters": [
+          "§4.2.3"
+        ],
+        "concepts": [
+          "direction",
+          "feasible",
+          "objective",
+          "optimality"
+        ],
+        "id": "q_0cade28c844f97f0",
+        "kind": "entailment",
+        "premises": [
+          "support"
+        ],
+        "purpose": "",
+        "scope": "One feasible pair under first-order support",
+        "target": "optimal_pair"
+      },
+      "scope": "One feasible pair under first-order support",
+      "solver": {
+        "assignment": {
+          "d": -1,
+          "fx": 0,
+          "fy": -1
+        },
+        "calls": 6,
+        "elapsed_s": 0.004396,
+        "id": "q_0cade28c844f97f0",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_814103fd95954357",
+      "claims": [
+        "BV.OPT.05"
+      ],
+      "cluster": "7a29501d2e5b",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "§4.2.3",
+          "claim_id": "BV.OPT.05",
+          "concepts": [
+            "direction",
+            "feasible",
+            "optimality",
+            "open_domain"
+          ],
+          "expr": "implies((y+1)*(y+1) >= 1, grad == 0)",
+          "id": "leakage_unconstrained",
+          "interpretation": "boundary_grid",
+          "role": "target",
+          "scope": "Boundary point of a constrained convex scalar quadratic"
+        }
+      ],
+      "id": "q_814103fd95954357",
+      "novelty": "unassessed",
+      "query": {
+        "case": "boundary",
+        "chapters": [
+          "§4.2.3"
+        ],
+        "concepts": [
+          "direction",
+          "feasible",
+          "open_domain",
+          "optimality"
+        ],
+        "id": "q_814103fd95954357",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "Boundary point of a constrained convex scalar quadratic",
+        "target": "leakage_unconstrained"
+      },
+      "scope": "Boundary point of a constrained convex scalar quadratic",
+      "solver": {
+        "assignment": {
+          "grad": 1,
+          "y": 0
+        },
+        "calls": 4,
+        "elapsed_s": 0.012876,
+        "id": "q_814103fd95954357",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_97558348b5e6f320",
+      "claims": [
+        "BV.OPT.05"
+      ],
+      "cluster": "8f770dba35ef",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "§4.2.3",
+          "claim_id": "BV.OPT.05",
+          "concepts": [
+            "direction",
+            "feasible",
+            "optimality",
+            "open_domain"
+          ],
+          "expr": "grad * y >= 0",
+          "id": "direction_feasible",
+          "interpretation": "boundary_grid",
+          "role": "premise",
+          "scope": "Boundary point of a constrained convex scalar quadratic"
+        },
+        {
+          "chapter": "§4.2.3",
+          "claim_id": "BV.OPT.05",
+          "concepts": [
+            "direction",
+            "feasible",
+            "optimality",
+            "open_domain"
+          ],
+          "expr": "implies((y+1)*(y+1) >= 1, grad == 0)",
+          "id": "leakage_unconstrained",
+          "interpretation": "boundary_grid",
+          "role": "target",
+          "scope": "Boundary point of a constrained convex scalar quadratic"
+        }
+      ],
+      "id": "q_97558348b5e6f320",
+      "novelty": "unassessed",
+      "query": {
+        "case": "boundary",
+        "chapters": [
+          "§4.2.3"
+        ],
+        "concepts": [
+          "direction",
+          "feasible",
+          "open_domain",
+          "optimality"
+        ],
+        "id": "q_97558348b5e6f320",
+        "kind": "entailment",
+        "premises": [
+          "direction_feasible"
+        ],
+        "purpose": "",
+        "scope": "Boundary point of a constrained convex scalar quadratic",
+        "target": "leakage_unconstrained"
+      },
+      "scope": "Boundary point of a constrained convex scalar quadratic",
+      "solver": {
+        "assignment": {
+          "grad": 1,
+          "y": 0
+        },
+        "calls": 4,
+        "elapsed_s": 0.01187,
+        "id": "q_97558348b5e6f320",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_cbb790cbc15aee4a",
+      "claims": [
+        "BV.OPT.04"
+      ],
+      "cluster": "4196f0009dc5",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "§4.2.3",
+          "claim_id": "BV.OPT.04",
+          "concepts": [
+            "objective",
+            "direction",
+            "optimality",
+            "open_domain"
+          ],
+          "expr": "p >= 0",
+          "id": "convex_quadratic",
+          "interpretation": "scalar_quadratic",
+          "role": "premise",
+          "scope": "One comparison in a differentiable scalar quadratic"
+        },
+        {
+          "chapter": "§4.2.3",
+          "claim_id": "BV.OPT.04",
+          "concepts": [
+            "objective",
+            "direction",
+            "optimality",
+            "open_domain"
+          ],
+          "expr": "implies(q == 0, p + 2*q >= 0)",
+          "id": "weakening_probe",
+          "interpretation": "scalar_quadratic",
+          "role": "target",
+          "scope": "One comparison in a differentiable scalar quadratic"
+        }
+      ],
+      "id": "q_cbb790cbc15aee4a",
+      "novelty": "unassessed",
+      "query": {
+        "case": "stationarity",
+        "chapters": [
+          "§4.2.3"
+        ],
+        "concepts": [
+          "direction",
+          "objective",
+          "open_domain",
+          "optimality"
+        ],
+        "id": "q_cbb790cbc15aee4a",
+        "kind": "entailment",
+        "premises": [
+          "convex_quadratic"
+        ],
+        "purpose": "",
+        "scope": "One comparison in a differentiable scalar quadratic",
+        "target": "weakening_probe"
+      },
+      "scope": "One comparison in a differentiable scalar quadratic",
+      "solver": {
+        "activation_checks": [
+          {
+            "assignment": {
+              "p": 0,
+              "q": 0
+            },
+            "status": "sat"
+          }
+        ],
+        "calls": 4,
+        "elapsed_s": 0.015401,
+        "id": "q_cbb790cbc15aee4a",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "PROVED",
+      "title": "有限域内成立的非空洞蕴含"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_9ca9764bcd5c47a4",
+      "claims": [
+        "BV.OPT.02"
+      ],
+      "cluster": "1fd979811a9f",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "§4.2.3",
+          "claim_id": "BV.OPT.02",
+          "concepts": [
+            "objective",
+            "direction",
+            "optimality",
+            "feasible"
+          ],
+          "expr": "d >= 0",
+          "id": "direction_nonnegative",
+          "interpretation": "pair_sufficiency",
+          "role": "premise",
+          "scope": "One feasible pair under first-order support"
+        },
+        {
+          "chapter": "§4.2.3",
+          "claim_id": "BV.OPT.02",
+          "concepts": [
+            "objective",
+            "direction",
+            "optimality",
+            "feasible"
+          ],
+          "expr": "fy >= fx",
+          "id": "optimal_pair",
+          "interpretation": "pair_sufficiency",
+          "role": "target",
+          "scope": "One feasible pair under first-order support"
+        }
+      ],
+      "id": "q_9ca9764bcd5c47a4",
+      "novelty": "unassessed",
+      "query": {
+        "case": "pair",
+        "chapters": [
+          "§4.2.3"
+        ],
+        "concepts": [
+          "direction",
+          "feasible",
+          "objective",
+          "optimality"
+        ],
+        "id": "q_9ca9764bcd5c47a4",
+        "kind": "entailment",
+        "premises": [
+          "direction_nonnegative"
+        ],
+        "purpose": "",
+        "scope": "One feasible pair under first-order support",
+        "target": "optimal_pair"
+      },
+      "scope": "One feasible pair under first-order support",
+      "solver": {
+        "assignment": {
+          "d": 0,
+          "fx": 0,
+          "fy": -1
+        },
+        "calls": 5,
+        "elapsed_s": 0.006233,
+        "id": "q_9ca9764bcd5c47a4",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_826e357a4c61c4dc",
+      "claims": [
+        "BV.OPT.02",
+        "BV.OPT.05"
+      ],
+      "cluster": "b588e74c354f",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "§4.2.3",
+          "claim_id": "BV.OPT.05",
+          "concepts": [
+            "direction",
+            "feasible",
+            "optimality",
+            "open_domain"
+          ],
+          "expr": "grad == 2",
+          "id": "gradient_at_boundary",
+          "interpretation": "boundary_grid",
+          "role": "premise",
+          "scope": "Boundary point of a constrained convex scalar quadratic"
+        },
+        {
+          "chapter": "§4.2.3",
+          "claim_id": "BV.OPT.02",
+          "concepts": [
+            "objective",
+            "direction",
+            "optimality",
+            "feasible"
+          ],
+          "expr": "(y+1)*(y+1) >= 1",
+          "id": "pair_value_order",
+          "interpretation": "pair_sufficiency",
+          "role": "target",
+          "scope": "Boundary point of a constrained convex scalar quadratic"
+        }
+      ],
+      "id": "q_826e357a4c61c4dc",
+      "novelty": "unassessed",
+      "query": {
+        "case": "boundary",
+        "chapters": [
+          "§4.2.3"
+        ],
+        "concepts": [
+          "direction",
+          "feasible",
+          "objective",
+          "open_domain",
+          "optimality"
+        ],
+        "id": "q_826e357a4c61c4dc",
+        "kind": "entailment",
+        "premises": [
+          "gradient_at_boundary"
+        ],
+        "purpose": "",
+        "scope": "Boundary point of a constrained convex scalar quadratic",
+        "target": "pair_value_order"
+      },
+      "scope": "Boundary point of a constrained convex scalar quadratic",
+      "solver": {
+        "activation_checks": [
+          {
+            "assignment": {
+              "grad": 2
+            },
+            "status": "sat"
+          }
+        ],
+        "calls": 5,
+        "elapsed_s": 0.005339,
+        "id": "q_826e357a4c61c4dc",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "PROVED",
+      "title": "有限域内成立的非空洞蕴含"
+    },
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_ec0ecfe29807411a",
+      "claims": [
+        "BV.OPT.02",
+        "BV.OPT.05"
+      ],
+      "cluster": "b588e74c354f",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "§4.2.3",
+          "claim_id": "BV.OPT.05",
+          "concepts": [
+            "direction",
+            "feasible",
+            "optimality",
+            "open_domain"
+          ],
+          "expr": "grad * y >= 0",
+          "id": "direction_feasible",
+          "interpretation": "boundary_grid",
+          "role": "premise",
+          "scope": "Boundary point of a constrained convex scalar quadratic"
+        },
+        {
+          "chapter": "§4.2.3",
+          "claim_id": "BV.OPT.02",
+          "concepts": [
+            "objective",
+            "direction",
+            "optimality",
+            "feasible"
+          ],
+          "expr": "(y+1)*(y+1) >= 1",
+          "id": "pair_value_order",
+          "interpretation": "pair_sufficiency",
+          "role": "target",
+          "scope": "Boundary point of a constrained convex scalar quadratic"
+        }
+      ],
+      "id": "q_ec0ecfe29807411a",
+      "novelty": "unassessed",
+      "query": {
+        "case": "boundary",
+        "chapters": [
+          "§4.2.3"
+        ],
+        "concepts": [
+          "direction",
+          "feasible",
+          "objective",
+          "open_domain",
+          "optimality"
+        ],
+        "id": "q_ec0ecfe29807411a",
+        "kind": "entailment",
+        "premises": [
+          "direction_feasible"
+        ],
+        "purpose": "",
+        "scope": "Boundary point of a constrained convex scalar quadratic",
+        "target": "pair_value_order"
+      },
+      "scope": "Boundary point of a constrained convex scalar quadratic",
+      "solver": {
+        "activation_checks": [
+          {
+            "assignment": {
+              "grad": 0,
+              "y": 0
+            },
+            "status": "sat"
+          }
+        ],
+        "calls": 4,
+        "elapsed_s": 0.014408,
+        "id": "q_ec0ecfe29807411a",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "PROVED",
+      "title": "有限域内成立的非空洞蕴含"
+    }
+  ],
+  "stats": {
+    "attempted_claims": 4,
+    "claim_types": {
+      "conditional": 6
+    },
+    "claims": 6,
+    "compiled_claims": 4,
+    "concepts": 5,
+    "coverage": {
+      "basis": "One held-out excerpt only: §4.2.3 on printed pp.139–140, PDF physical pages 153–154.",
+      "read_chapters": 1,
+      "scanned_fraction": 1.0,
+      "total_chapters": 1
+    },
+    "eligible_claims": 4,
+    "enumerated_queries": 16,
+    "finding_clusters_by_evidence": {
+      "E2": 9,
+      "E3": 2
+    },
+    "formalization_errors": 1,
+    "known_disputes": 2,
+    "lean_issue_clusters": 4,
+    "lean_seconds": 1.553,
+    "new_inference_clusters": 0,
+    "novelty_candidates": 0,
+    "potential_issue_clusters": 4,
+    "query_count": 16,
+    "query_statuses": {
+      "COMPATIBLE": 3,
+      "COUNTERMODEL": 8,
+      "PROVED": 5
+    },
+    "reviewed_issue_clusters": 2,
+    "solver_calls": 68,
+    "solver_seconds": 0.143,
+    "source_reviewed_claims": 3,
+    "unresolved": 3,
+    "verified_inference_clusters": 0,
+    "verified_queries": 16
+  }
+}

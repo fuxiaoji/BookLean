@@ -1,0 +1,38 @@
+{
+  "corpus_sha256": "7619a8f51b23ffde35afaad42f5f11349702f62e2a12cf1faa86c68449d874e3",
+  "queries_sha256": "3fdc0fdd25ae534fb468fc0d6e16c1bf7125407658ac2141f510513435ab65cf",
+  "lean_sha256": "72619de5877ce96592de09215c500052ba86cc635d8a5d90b5f8852aeb29e244",
+  "reviewer": "independent Codex source-review agent",
+  "independent": true,
+  "queries": {
+    "q_5f28a740319d9c0b": {
+      "accepted": true,
+      "category": "F5",
+      "title": "一阶支持与可行方向非负给出逐点最优性比较",
+      "root_cause": "HOLDOUT-convex-support-sufficiency",
+      "novelty": "known",
+      "notes": "Boyd 与 Vandenberghe《Convex Optimization》§4.2.3 印页 139，(4.20)、(4.21) 及充分性第一段。Lean 逐点逆译：把每个可行点对 (x,y) 投影到 d,f(x),f(y)∈{-2,…,2}，若 f(y)≥f(x)+d 且 d≥0，则 f(y)≥f(x)。冻结证书也给该并列前提的相容实例。原文的 d 是 ∇f₀(x)ᵀ(y−x)，且 x、y 须在可行集 X 中；把不等式对所有可行 y 运用才得到全局最优。有限证书只核验充分方向的代数桥接，未证明实向量空间的一阶支持公式、必要方向或无界范围。此项为教科书校准。"
+    },
+    "q_b0a50efc4152925c": {
+      "accepted": true,
+      "category": "F5",
+      "title": "去掉凸性后零梯度不足以保证最小值",
+      "root_cause": "HOLDOUT-stationarity-convexity-boundary",
+      "novelty": "known",
+      "notes": "§4.2.3 印页 140 的 (4.22) 限于原节设定的可微凸目标和无约束问题，Example 4.5 明列 P 半正定，再以 Px+q=0 为条件。冻结证书把矩阵缩为一维，在 x=0 及比较点 y=1 上取 p=−1、q=0。按原目标式，导数在 0 为零，且 f(1)−f(0)=−1/2；Lean 对其二倍 p+2q=−1 做精确检查。该实例删除了原文明确规定的凸性，只是已知前提的消融控制，与教材的定理完全相容。"
+    },
+    "q_3671076ad997fade": {
+      "accepted": false,
+      "category": "F8",
+      "notes": "原文 §4.2.3 印页 139 图 4.2 和 (4.21) 比较所有可行点，允许约束最优点的梯度非零。当前有限证书只见证 grad=2、y=0，在比较点就是候选点时目标值相等。等值加非零梯度不能证明这个点在可行集内最优；须证明所有可行比较点的不等式，并把 grad 数值连到一条明确的可微凸目标。若将该证书作真实最优点的独立反例，则缺少这些语义前提。"
+    }
+  },
+  "carry_forward": {
+    "from": "holdout-67648adaff9c",
+    "identical_main_statements": [
+      "q_5f28a740319d9c0b",
+      "q_b0a50efc4152925c"
+    ],
+    "removed": []
+  }
+}

@@ -1,0 +1,523 @@
+{
+  "corpus_sha256": "3995bd4cc7d80e1646e5cf55f86113b6695b6b2f7c0d7b6152cc8a58f654201a",
+  "enumerated": 21,
+  "limit": 50,
+  "mode": "deep",
+  "queries": [
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V3 Ch01",
+        "V3 Ch02"
+      ],
+      "concepts": [
+        "constant",
+        "cost",
+        "profit",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_b4a64c1c39531edf",
+      "kind": "equivalence",
+      "premises": [
+        "cost_base",
+        "profit_base"
+      ],
+      "purpose": "concept_drift",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": null
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V3 Ch01",
+        "V3 Ch02"
+      ],
+      "concepts": [
+        "constant",
+        "cost",
+        "profit",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_88ab8a95ebaf6e36",
+      "kind": "consistency",
+      "premises": [
+        "cost_base",
+        "profit_base"
+      ],
+      "purpose": "",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": null
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V2 Ch20",
+        "V3 Ch01",
+        "V3 Ch02",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "cost",
+        "departments",
+        "profit",
+        "reproduction",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_23ab8c97e5e90f27",
+      "kind": "entailment",
+      "premises": [
+        "cost_base",
+        "fixed_positive",
+        "profit_base"
+      ],
+      "purpose": "",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": "probe_same_base"
+    },
+    {
+      "case": "aggregation",
+      "chapters": [
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "cost",
+        "price",
+        "profit",
+        "surplus"
+      ],
+      "id": "q_652142f0512e8812",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "Two sectors, annual closed accounts",
+      "target": "output_total"
+    },
+    {
+      "case": "aggregation",
+      "chapters": [
+        "V3 Ch01",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "constant",
+        "cost",
+        "price",
+        "profit",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_045397c88598f87e",
+      "kind": "entailment",
+      "premises": [
+        "redistributed",
+        "valuation_fixed",
+        "stable_cost"
+      ],
+      "purpose": "repair",
+      "scope": "Two sectors, annual closed accounts",
+      "target": "output_total"
+    },
+    {
+      "case": "aggregation",
+      "chapters": [
+        "V3 Ch01",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "constant",
+        "cost",
+        "price",
+        "profit",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_b97c721b401ce77b",
+      "kind": "consistency",
+      "premises": [
+        "redistributed",
+        "valuation_fixed"
+      ],
+      "purpose": "",
+      "scope": "Two sectors, annual closed accounts",
+      "target": null
+    },
+    {
+      "case": "aggregation",
+      "chapters": [
+        "V3 Ch01",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "constant",
+        "cost",
+        "price",
+        "profit",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_2dd6cf27d492c904",
+      "kind": "entailment",
+      "premises": [
+        "redistributed",
+        "valuation_fixed"
+      ],
+      "purpose": "",
+      "scope": "Two sectors, annual closed accounts",
+      "target": "output_total"
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "cost",
+        "profit",
+        "surplus"
+      ],
+      "id": "q_8b1cdf48df2cf215",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": "probe_same_base"
+    },
+    {
+      "case": "aggregation",
+      "chapters": [
+        "V3 Ch01",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "constant",
+        "cost",
+        "price",
+        "profit",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_0f945a0cf15ab1ff",
+      "kind": "entailment",
+      "premises": [
+        "valuation_fixed",
+        "stable_cost"
+      ],
+      "purpose": "repair",
+      "scope": "Two sectors, annual closed accounts",
+      "target": "output_total"
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V2 Ch20",
+        "V3 Ch01",
+        "V3 Ch02"
+      ],
+      "concepts": [
+        "constant",
+        "cost",
+        "departments",
+        "profit",
+        "reproduction",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_d7ca180374739c1e",
+      "kind": "consistency",
+      "premises": [
+        "cost_base",
+        "fixed_positive",
+        "profit_base"
+      ],
+      "purpose": "",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": null
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V3 Ch01",
+        "V3 Ch02",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "cost",
+        "profit",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_2f7b625b4ac42432",
+      "kind": "entailment",
+      "premises": [
+        "cost_base",
+        "profit_base"
+      ],
+      "purpose": "",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": "probe_same_base"
+    },
+    {
+      "case": "aggregation",
+      "chapters": [
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "cost",
+        "price",
+        "profit",
+        "surplus",
+        "value"
+      ],
+      "id": "q_6ddaf8c38a7c2dd9",
+      "kind": "entailment",
+      "premises": [
+        "redistributed",
+        "stable_cost"
+      ],
+      "purpose": "repair",
+      "scope": "Two sectors, annual closed accounts",
+      "target": "output_total"
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V2 Ch20",
+        "V3 Ch02"
+      ],
+      "concepts": [
+        "constant",
+        "departments",
+        "profit",
+        "reproduction",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_60bdd576793c9625",
+      "kind": "consistency",
+      "premises": [
+        "fixed_positive",
+        "profit_base"
+      ],
+      "purpose": "",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": null
+    },
+    {
+      "case": "aggregation",
+      "chapters": [
+        "V3 Ch01",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "constant",
+        "cost",
+        "price",
+        "profit",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_7cc29ca638b24144",
+      "kind": "entailment",
+      "premises": [
+        "valuation_fixed"
+      ],
+      "purpose": "",
+      "scope": "Two sectors, annual closed accounts",
+      "target": "output_total"
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V2 Ch20",
+        "V3 Ch01"
+      ],
+      "concepts": [
+        "constant",
+        "cost",
+        "departments",
+        "reproduction",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_a0303b22b467d22f",
+      "kind": "consistency",
+      "premises": [
+        "cost_base",
+        "fixed_positive"
+      ],
+      "purpose": "",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": null
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V3 Ch02",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "cost",
+        "profit",
+        "surplus",
+        "variable"
+      ],
+      "id": "q_47e2e957e7b7d9cd",
+      "kind": "entailment",
+      "premises": [
+        "profit_base"
+      ],
+      "purpose": "",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": "probe_same_base"
+    },
+    {
+      "case": "aggregation",
+      "chapters": [
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "cost",
+        "price",
+        "profit",
+        "surplus"
+      ],
+      "id": "q_20177249bd161dc2",
+      "kind": "entailment",
+      "premises": [
+        "redistributed"
+      ],
+      "purpose": "",
+      "scope": "Two sectors, annual closed accounts",
+      "target": "output_total"
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V2 Ch20",
+        "V3 Ch01",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "cost",
+        "departments",
+        "profit",
+        "reproduction",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_8fd1f622d8573233",
+      "kind": "entailment",
+      "premises": [
+        "cost_base",
+        "fixed_positive"
+      ],
+      "purpose": "",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": "probe_same_base"
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V2 Ch20",
+        "V3 Ch02",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "cost",
+        "departments",
+        "profit",
+        "reproduction",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_9840fc79fae2cb95",
+      "kind": "entailment",
+      "premises": [
+        "fixed_positive",
+        "profit_base"
+      ],
+      "purpose": "",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": "probe_same_base"
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V3 Ch01",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "cost",
+        "profit",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_9b5c2437c6da8536",
+      "kind": "entailment",
+      "premises": [
+        "cost_base"
+      ],
+      "purpose": "",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": "probe_same_base"
+    },
+    {
+      "case": "capital_bases",
+      "chapters": [
+        "V2 Ch20",
+        "V3 Ch09"
+      ],
+      "concepts": [
+        "composition",
+        "constant",
+        "cost",
+        "departments",
+        "profit",
+        "reproduction",
+        "surplus",
+        "value",
+        "variable"
+      ],
+      "id": "q_7b21ebe32a9687f8",
+      "kind": "entailment",
+      "premises": [
+        "fixed_positive"
+      ],
+      "purpose": "",
+      "scope": "Used capital and capital advanced, accounting period",
+      "target": "probe_same_base"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+name = "booklean-certificates"
+defaultTargets = ["BookLeanCertificates"]
+
+[[lean_lib]]
+name = "BookLeanCertificates"

@@ -1,0 +1,10 @@
+'Legal.USTax.Retirement.direct_blocked' depends on axioms: [propext, Quot.sound]
+'Legal.USTax.Retirement.pretax_conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Legal.USTax.Retirement.no_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Legal.USTax.Retirement.income_limit_void' depends on axioms: [propext, Quot.sound]
+'Legal.USTax.Retirement.roth_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Legal.USTax.Retirement.Found.best_works' does not depend on any axioms
+'Legal.USTax.Retirement.Found.best_is_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Legal.USTax.Retirement.Found.without_roll_in' does not depend on any axioms
+'BookLean.Retirement.concrete' does not depend on any axioms
+'BookLean.Retirement.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]

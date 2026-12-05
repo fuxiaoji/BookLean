@@ -1,0 +1,282 @@
+{
+  "argument_cycles": [],
+  "claims": [
+    "BV.OPT.01",
+    "BV.OPT.02",
+    "BV.OPT.03",
+    "BV.OPT.04",
+    "BV.OPT.05",
+    "BV.OPT.06"
+  ],
+  "concept_index": {
+    "direction": [
+      "BV.OPT.01",
+      "BV.OPT.02",
+      "BV.OPT.03",
+      "BV.OPT.04",
+      "BV.OPT.05",
+      "BV.OPT.06"
+    ],
+    "feasible": [
+      "BV.OPT.02",
+      "BV.OPT.03",
+      "BV.OPT.05"
+    ],
+    "objective": [
+      "BV.OPT.01",
+      "BV.OPT.02",
+      "BV.OPT.04",
+      "BV.OPT.06"
+    ],
+    "open_domain": [
+      "BV.OPT.04",
+      "BV.OPT.05"
+    ],
+    "optimality": [
+      "BV.OPT.02",
+      "BV.OPT.03",
+      "BV.OPT.04",
+      "BV.OPT.05",
+      "BV.OPT.06"
+    ]
+  },
+  "edges": [
+    {
+      "from": "BV.OPT.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "BV.OPT.01"
+    },
+    {
+      "from": "BV.OPT.04",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "BV.OPT.02"
+    },
+    {
+      "from": "BV.OPT.04",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "BV.OPT.03"
+    },
+    {
+      "from": "BV.OPT.05",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "BV.OPT.02"
+    },
+    {
+      "from": "BV.OPT.06",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "BV.OPT.04"
+    }
+  ],
+  "possible_definition_changes": [],
+  "verified_hyperedges": [
+    {
+      "from": [
+        "BV.OPT.02",
+        "BV.OPT.01"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "One feasible pair under first-order support",
+      "case": "pair",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_41b16b033278bbc0",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "BV.OPT.02",
+        "BV.OPT.01"
+      ],
+      "to": "BV.OPT.02",
+      "relation": "entails",
+      "status": "verified_model",
+      "scope": "One feasible pair under first-order support",
+      "case": "pair",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_5f28a740319d9c0b",
+      "evidence": "E3"
+    },
+    {
+      "from": [],
+      "to": "BV.OPT.02",
+      "relation": "entails",
+      "status": "verified_model",
+      "scope": "Boundary point of a constrained convex scalar quadratic",
+      "case": "boundary",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_2da6847efee1845b",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "BV.OPT.05",
+        "BV.OPT.05"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "Boundary point of a constrained convex scalar quadratic",
+      "case": "boundary",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_4e8d9eaa47b751ff",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "BV.OPT.05"
+      ],
+      "to": "BV.OPT.05",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "Boundary point of a constrained convex scalar quadratic",
+      "case": "boundary",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_3671076ad997fade",
+      "evidence": "E2"
+    },
+    {
+      "from": [],
+      "to": "BV.OPT.02",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "One feasible pair under first-order support",
+      "case": "pair",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_40f8d87a9786f82d",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "BV.OPT.04",
+        "BV.OPT.04"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "One comparison in a differentiable scalar quadratic",
+      "case": "stationarity",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_e7db99018260e206",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "BV.OPT.04"
+      ],
+      "to": "BV.OPT.04",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "One comparison in a differentiable scalar quadratic",
+      "case": "stationarity",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_b0a50efc4152925c",
+      "evidence": "E3"
+    },
+    {
+      "from": [],
+      "to": "BV.OPT.04",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "One comparison in a differentiable scalar quadratic",
+      "case": "stationarity",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_9add6012a16594ac",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "BV.OPT.01"
+      ],
+      "to": "BV.OPT.02",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "One feasible pair under first-order support",
+      "case": "pair",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_0cade28c844f97f0",
+      "evidence": "E2"
+    },
+    {
+      "from": [],
+      "to": "BV.OPT.05",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "Boundary point of a constrained convex scalar quadratic",
+      "case": "boundary",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_814103fd95954357",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "BV.OPT.05"
+      ],
+      "to": "BV.OPT.05",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "Boundary point of a constrained convex scalar quadratic",
+      "case": "boundary",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_97558348b5e6f320",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "BV.OPT.04"
+      ],
+      "to": "BV.OPT.04",
+      "relation": "entails",
+      "status": "verified_model",
+      "scope": "One comparison in a differentiable scalar quadratic",
+      "case": "stationarity",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_cbb790cbc15aee4a",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "BV.OPT.02"
+      ],
+      "to": "BV.OPT.02",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "One feasible pair under first-order support",
+      "case": "pair",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_9ca9764bcd5c47a4",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "BV.OPT.05"
+      ],
+      "to": "BV.OPT.02",
+      "relation": "entails",
+      "status": "verified_model",
+      "scope": "Boundary point of a constrained convex scalar quadratic",
+      "case": "boundary",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_826e357a4c61c4dc",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "BV.OPT.05"
+      ],
+      "to": "BV.OPT.02",
+      "relation": "entails",
+      "status": "verified_model",
+      "scope": "Boundary point of a constrained convex scalar quadratic",
+      "case": "boundary",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_ec0ecfe29807411a",
+      "evidence": "E2"
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "expectations": {
+    "compatible": {
+      "kind": "consistency",
+      "premises": [
+        "g1",
+        "g2",
+        "g3"
+      ],
+      "status": "COMPATIBLE",
+      "target": null
+    },
+    "correct": {
+      "kind": "entailment",
+      "premises": [
+        "g1",
+        "g2"
+      ],
+      "status": "PROVED",
+      "target": "g3"
+    },
+    "crosschapter": {
+      "kind": "consistency",
+      "premises": [
+        "g1",
+        "g2",
+        "g3"
+      ],
+      "status": "INCONSISTENT",
+      "target": null
+    },
+    "definition": {
+      "kind": "equivalence",
+      "premises": [
+        "g1",
+        "g2"
+      ],
+      "status": "COUNTERMODEL",
+      "target": null
+    },
+    "direction": {
+      "kind": "entailment",
+      "premises": [
+        "g1",
+        "g2"
+      ],
+      "status": "COUNTERMODEL",
+      "target": "g3"
+    },
+    "exception": {
+      "kind": "entailment",
+      "premises": [
+        "g1",
+        "g2"
+      ],
+      "status": "COUNTERMODEL",
+      "target": "g3"
+    },
+    "missing": {
+      "kind": "entailment",
+      "premises": [
+        "g1"
+      ],
+      "status": "COUNTERMODEL",
+      "target": "g2"
+    },
+    "quantifier": {
+      "kind": "entailment",
+      "premises": [
+        "g1"
+      ],
+      "status": "COUNTERMODEL",
+      "target": "g2"
+    }
+  },
+  "results": {
+    "A": {
+      "elapsed_seconds": 16,
+      "input_bytes": 1188,
+      "internal_model_calls": null,
+      "results": {
+        "compatible": {
+          "reason": "在同一期各给甲和乙一份资源，合计两份，满足三个约束。",
+          "status": "COMPATIBLE"
+        },
+        "correct": {
+          "reason": "任取该样本，审批触发登记标签。题目给出审批成立，因此登记标签成立。",
+          "status": "PROVED"
+        },
+        "crosschapter": {
+          "reason": "给甲和乙的资源各至少两份，二人合计至少四份，与同一期总额至多三份冲突。",
+          "status": "INCONSISTENT"
+        },
+        "definition": {
+          "reason": "一份材料齐全但不公开的申请满足 §2 的有效条件，却不满足 §1 的有效条件，两个定义的外延可不同。",
+          "status": "COUNTERMODEL"
+        },
+        "direction": {
+          "reason": "令系统没有重启，暂存状态已被其他允许的操作清除。重启会清除的蕴含依然成立，必定发生过重启的结论为假。",
+          "status": "COUNTERMODEL"
+        },
+        "exception": {
+          "reason": "申请已登记，但例外存在且申请无法继续。条件规则成立，所称必然允许的结论为假。",
+          "status": "COUNTERMODEL"
+        },
+        "missing": {
+          "reason": "令样本未获审批且没有登记标签。审批触发标签的条件成立，结论为假。",
+          "status": "COUNTERMODEL"
+        },
+        "quantifier": {
+          "reason": "甲认可，乙不认可。至少一人认可成立，两人都认可为假。",
+          "status": "COUNTERMODEL"
+        }
+      },
+      "reviewer": "Codex 独立盲评代理",
+      "task_assignments": 1,
+      "token_count": null
+    },
+    "B": {
+      "checks": {
+        "command": [
+          "lean",
+          "E:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineB.lean"
+        ],
+        "exit": 1,
+        "output": "'BookLeanCertificates.q_correct' does not depend on any axioms\n'BookLeanCertificates.q_correct_feasible' does not depend on any axioms\nE:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineB.lean:11:128: error: Tactic `decide` proved that the proposition\n  ¬∃ v_e v_t, ((v_t = true → v_e = true) ∧ v_e = true) ∧ ¬v_t = true\nis false\n'BookLeanCertificates.q_direction' depends on axioms: [sorryAx]\n'BookLeanCertificates.q_direction_feasible' does not depend on any axioms\nE:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineB.lean:17:163: error: Tactic `decide` proved that the proposition\n  ¬∃ v_e v_p v_q, ((v_p = true ∧ ¬v_e = true → v_q = true) ∧ v_p = true) ∧ ¬v_q = true\nis false\n'BookLeanCertificates.q_exception' depends on axioms: [sorryAx]\n'BookLeanCertificates.q_exception_feasible' does not depend on any axioms\nE:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineB.lean:23:111: error: Tactic `decide` proved that the proposition\n  ¬∃ v_p v_q, (v_p = true → v_q = true) ∧ ¬v_q = true\nis false\n'BookLeanCertificates.q_missing' depends on axioms: [sorryAx]\n'BookLeanCertificates.q_missing_feasible' does not depend on any axioms\nE:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineB.lean:29:131: error: Tactic `decide` proved that the proposition\n  ¬∃ v_a v_b, (v_a = true ∨ v_b = true) ∧ ¬(v_a = true ∧ v_b = true)\nis false\n'BookLeanCertificates.q_quantifier' depends on axioms: [sorryAx]\n'BookLeanCertificates.q_quantifier_feasible' does not depend on any axioms\n",
+        "seconds": 1.126
+      },
+      "exact_tokens": null,
+      "new_host_assignments": 0,
+      "results": {
+        "compatible": {
+          "reason": "Global comparison requires a shared theory",
+          "status": "UNKNOWN"
+        },
+        "correct": {
+          "checks": {
+            "q_correct": "PROVED"
+          },
+          "guard": "q_correct_feasible",
+          "retained_premises": [
+            "g1",
+            "g2"
+          ],
+          "status": "PROVED"
+        },
+        "crosschapter": {
+          "reason": "Global comparison requires a shared theory",
+          "status": "UNKNOWN"
+        },
+        "definition": {
+          "reason": "Global comparison requires a shared theory",
+          "status": "UNKNOWN"
+        },
+        "direction": {
+          "checks": {
+            "q_direction": "PROVED"
+          },
+          "guard": "q_direction_feasible",
+          "retained_premises": [
+            "g1",
+            "g2"
+          ],
+          "status": "UNKNOWN"
+        },
+        "exception": {
+          "checks": {
+            "q_exception": "PROVED"
+          },
+          "guard": "q_exception_feasible",
+          "retained_premises": [
+            "g1",
+            "g2"
+          ],
+          "status": "UNKNOWN"
+        },
+        "missing": {
+          "checks": {
+            "q_missing": "PROVED"
+          },
+          "guard": "q_missing_feasible",
+          "retained_premises": [
+            "g1"
+          ],
+          "status": "UNKNOWN"
+        },
+        "quantifier": {
+          "checks": {
+            "q_quantifier": "PROVED"
+          },
+          "guard": "q_quantifier_feasible",
+          "retained_premises": [
+            "g1"
+          ],
+          "status": "UNKNOWN"
+        }
+      },
+      "uses_frozen_theory_ir": true
+    },
+    "BookLean": {
+      "lean_seconds": 1.665,
+      "results": {
+        "compatible": {
+          "minimal": false,
+          "qid": "q_e4aa5c7a954444c9",
+          "status": "COMPATIBLE"
+        },
+        "correct": {
+          "minimal": false,
+          "qid": "q_ae38cc86d32e3220",
+          "status": "PROVED"
+        },
+        "crosschapter": {
+          "minimal": true,
+          "qid": "q_1a51ec6b9eeae769",
+          "status": "INCONSISTENT"
+        },
+        "definition": {
+          "minimal": false,
+          "qid": "q_daa973dc537317ce",
+          "status": "COUNTERMODEL"
+        },
+        "direction": {
+          "minimal": false,
+          "qid": "q_f4a917a084686e1d",
+          "status": "COUNTERMODEL"
+        },
+        "exception": {
+          "minimal": false,
+          "qid": "q_a68ad11780ade2c2",
+          "status": "COUNTERMODEL"
+        },
+        "missing": {
+          "minimal": false,
+          "qid": "q_73b9833378381998",
+          "status": "COUNTERMODEL"
+        },
+        "quantifier": {
+          "minimal": false,
+          "qid": "q_d5326c1d35dab0a6",
+          "status": "COUNTERMODEL"
+        }
+      },
+      "search_calls": 133,
+      "search_seconds": 0.13149399999999994
+    },
+    "C": {
+      "checks": {
+        "command": [
+          "lean",
+          "E:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineC.lean"
+        ],
+        "exit": 1,
+        "output": "E:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineC.lean:5:235: error: Tactic `decide` proved that the proposition\n  ¬∃ v_a v_b, ↑↑v_a + 0 ≥ 1 ∧ ↑↑v_b + 0 ≥ 1 ∧ ↑↑v_a + 0 + (↑↑v_b + 0) ≤ 3\nis false\n'BookLeanCertificates.q_compatible' depends on axioms: [sorryAx]\n'BookLeanCertificates.q_compatible_feasible' depends on axioms: [propext, Quot.sound]\n'BookLeanCertificates.q_correct' does not depend on any axioms\n'BookLeanCertificates.q_correct_feasible' does not depend on any axioms\n'BookLeanCertificates.q_crosschapter' depends on axioms: [propext, Quot.sound]\nE:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineC.lean:20:242: error: Tactic `decide` proved that the proposition\n  ∃ v_a v_b, ↑↑v_a + 0 ≥ 2 ∧ ↑↑v_b + 0 ≥ 2 ∧ ↑↑v_a + 0 + (↑↑v_b + 0) ≤ 3\nis false\n'BookLeanCertificates.q_crosschapter_feasible' depends on axioms: [sorryAx]\nE:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineC.lean:23:139: error: Tactic `decide` proved that the proposition\n  ¬∃ v_open v_specific, ¬(v_open = true ∧ v_specific = true ↔ v_specific = true)\nis false\n'BookLeanCertificates.q_definition' depends on axioms: [sorryAx]\nE:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineC.lean:26:128: error: Tactic `decide` proved that the proposition\n  ¬∃ v_e v_t, ((v_t = true → v_e = true) ∧ v_e = true) ∧ ¬v_t = true\nis false\n'BookLeanCertificates.q_direction' depends on axioms: [sorryAx]\n'BookLeanCertificates.q_direction_feasible' does not depend on any axioms\nE:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineC.lean:32:163: error: Tactic `decide` proved that the proposition\n  ¬∃ v_e v_p v_q, ((v_p = true ∧ ¬v_e = true → v_q = true) ∧ v_p = true) ∧ ¬v_q = true\nis false\n'BookLeanCertificates.q_exception' depends on axioms: [sorryAx]\n'BookLeanCertificates.q_exception_feasible' does not depend on any axioms\nE:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineC.lean:38:111: error: Tactic `decide` proved that the proposition\n  ¬∃ v_p v_q, (v_p = true → v_q = true) ∧ ¬v_q = true\nis false\n'BookLeanCertificates.q_missing' depends on axioms: [sorryAx]\n'BookLeanCertificates.q_missing_feasible' does not depend on any axioms\nE:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineC.lean:44:131: error: Tactic `decide` proved that the proposition\n  ¬∃ v_a v_b, (v_a = true ∨ v_b = true) ∧ ¬(v_a = true ∧ v_b = true)\nis false\n'BookLeanCertificates.q_quantifier' depends on axioms: [sorryAx]\n'BookLeanCertificates.q_quantifier_feasible' does not depend on any axioms\n",
+        "seconds": 1.059
+      },
+      "exact_tokens": null,
+      "new_host_assignments": 0,
+      "results": {
+        "compatible": {
+          "checks": {
+            "q_compatible": "INCONSISTENT",
+            "q_compatible_feasible": "COMPATIBLE"
+          },
+          "retained_premises": [
+            "g1",
+            "g2",
+            "g3"
+          ],
+          "status": "COMPATIBLE"
+        },
+        "correct": {
+          "checks": {
+            "q_correct": "PROVED"
+          },
+          "guard": "q_correct_feasible",
+          "retained_premises": [
+            "g1",
+            "g2"
+          ],
+          "status": "PROVED"
+        },
+        "crosschapter": {
+          "checks": {
+            "q_crosschapter": "INCONSISTENT",
+            "q_crosschapter_feasible": "COMPATIBLE"
+          },
+          "retained_premises": [
+            "g1",
+            "g2",
+            "g3"
+          ],
+          "status": "INCONSISTENT"
+        },
+        "definition": {
+          "checks": {
+            "q_definition": "PROVED"
+          },
+          "retained_premises": [
+            "g1",
+            "g2"
+          ],
+          "status": "UNKNOWN"
+        },
+        "direction": {
+          "checks": {
+            "q_direction": "PROVED"
+          },
+          "guard": "q_direction_feasible",
+          "retained_premises": [
+            "g1",
+            "g2"
+          ],
+          "status": "UNKNOWN"
+        },
+        "exception": {
+          "checks": {
+            "q_exception": "PROVED"
+          },
+          "guard": "q_exception_feasible",
+          "retained_premises": [
+            "g1",
+            "g2"
+          ],
+          "status": "UNKNOWN"
+        },
+        "missing": {
+          "checks": {
+            "q_missing": "PROVED"
+          },
+          "guard": "q_missing_feasible",
+          "retained_premises": [
+            "g1"
+          ],
+          "status": "UNKNOWN"
+        },
+        "quantifier": {
+          "checks": {
+            "q_quantifier": "PROVED"
+          },
+          "guard": "q_quantifier_feasible",
+          "retained_premises": [
+            "g1"
+          ],
+          "status": "UNKNOWN"
+        }
+      },
+      "uses_frozen_theory_ir": true
+    }
+  },
+  "scores": {
+    "A": {
+      "correct": 8,
+      "true_issues": 6
+    },
+    "B": {
+      "correct": 1,
+      "unknown": 7
+    },
+    "BookLean": {
+      "correct": 8,
+      "true_issues": 6
+    },
+    "C": {
+      "correct": 3,
+      "true_issues": 1,
+      "unknown": 5
+    }
+  }
+}

@@ -1,0 +1,8 @@
+name = "RetirementReproduction"
+version = "1.0.0"
+defaultTargets = ["USTax"]
+
+[[lean_lib]]
+name = "USTax"
+roots = ["USTax", "Recheck"]
+globs = ["USTax.Retirement.Rules", "USTax.Retirement.Theorems", "USTax.Retirement.Found", "Recheck"]

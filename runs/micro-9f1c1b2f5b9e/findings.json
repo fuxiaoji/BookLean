@@ -1,0 +1,2526 @@
+{
+  "clusters": [
+    "6453506b52e6",
+    "b5ccfa518f75",
+    "4b552feaae88",
+    "c4cf4b8f7a7f",
+    "066f99062fdd",
+    "90fc68bbc44d",
+    "38d4d70ad474",
+    "084dd9fb9e69",
+    "ec3dc21bf843",
+    "d9259a1862bc",
+    "0825f4cb4840",
+    "e7b1b98419f1",
+    "ff5a6f3d79bd",
+    "65539c2e7cd4",
+    "93e770e9283e",
+    "9275933db96d",
+    "3b5e1a6fe62d",
+    "eecaab95de81",
+    "86f0f876ef45",
+    "4d2358ed2155",
+    "ebd0ba074fd0",
+    "58c25301fe0a",
+    "87e2b268a220",
+    "8b3c97114b0b",
+    "5210ba32b1a7",
+    "04b365a6f6f0",
+    "0e0856978161",
+    "1d4e882059c3",
+    "9b56f2029a34",
+    "e8b5a6dfc3a9"
+  ],
+  "findings": [
+    {
+      "category": "F8",
+      "certificate": "certificates/BookLeanCertificates.lean#q_a6869906b88ed0bc",
+      "claims": [
+        "MICRO.2_1.01",
+        "MICRO.6_1.02",
+        "MICRO.6_1.03"
+      ],
+      "cluster": "066f99062fdd",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "2 Choice in a World of Scarcity",
+          "claim_id": "MICRO.2_1.01",
+          "concepts": [
+            "budget",
+            "opportunity"
+          ],
+          "expr": "implies(chosen_a,u_a >= u_b) and implies(not chosen_a,u_b >= u_a)",
+          "id": "MICRO.2_1.01.budget_one",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "integer-consumption"
+        },
+        {
+          "chapter": "6 Consumer Choices",
+          "claim_id": "MICRO.6_1.02",
+          "concepts": [
+            "utility",
+            "choice"
+          ],
+          "expr": "u_a > u_a2 and u_b > u_b2",
+          "id": "MICRO.6_1.02.diminishing",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "integer-consumption"
+        },
+        {
+          "chapter": "6 Consumer Choices",
+          "claim_id": "MICRO.6_1.03",
+          "concepts": [
+            "utility",
+            "choice",
+            "budget"
+          ],
+          "expr": "implies(chosen_a,u_a2 == u_b) and implies(not chosen_a,u_b2 == u_a)",
+          "id": "MICRO.6_1.03.ratio_equality",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "integer-consumption"
+        }
+      ],
+      "id": "q_a6869906b88ed0bc",
+      "novelty": "unassessed",
+      "query": {
+        "case": "integer-consumption",
+        "chapters": [
+          "2 Choice in a World of Scarcity",
+          "6 Consumer Choices"
+        ],
+        "concepts": [
+          "budget",
+          "choice",
+          "opportunity",
+          "utility"
+        ],
+        "id": "q_a6869906b88ed0bc",
+        "kind": "entailment",
+        "premises": [
+          "MICRO.2_1.01.budget_one",
+          "MICRO.6_1.02.diminishing"
+        ],
+        "purpose": "",
+        "scope": "integer-consumption",
+        "target": "MICRO.6_1.03.ratio_equality"
+      },
+      "scope": "integer-consumption",
+      "solver": {
+        "assignment": {
+          "chosen_a": false,
+          "u_a": 2,
+          "u_a2": 1,
+          "u_b": 2,
+          "u_b2": 1
+        },
+        "calls": 8,
+        "elapsed_s": 0.00829,
+        "id": "q_a6869906b88ed0bc",
+        "status": "sat"
+      },
+      "source_review": "§6.1 表 6.5 及下一段明确比较两种商品各自最后一件已经购买的边际效用，并在 Work It Out 中区分不可分交易。当前冻结见证预算只能购一件，且检测的是已购商品的下一件与未购商品第一件，另一个商品的最后已购单位根本不存在。这能检验一个额外的角点边际比较设定，不能作为教材该等式的直接反例。独立补充证书另取两种商品均购、2:1 价格和预算耗尽的例子。",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_ae384af9c01547e0",
+      "claims": [
+        "MICRO.7_3.02"
+      ],
+      "cluster": "4d2358ed2155",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "7 Production, Costs, and Industry Structure",
+          "claim_id": "MICRO.7_3.02",
+          "concepts": [
+            "cost",
+            "marginal"
+          ],
+          "expr": "c1 - c0 == c1",
+          "id": "MICRO.7_3.02.equality",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "first-unit-cost"
+        }
+      ],
+      "id": "q_ae384af9c01547e0",
+      "novelty": "unassessed",
+      "query": {
+        "case": "first-unit-cost",
+        "chapters": [
+          "7 Production, Costs, and Industry Structure"
+        ],
+        "concepts": [
+          "cost",
+          "marginal"
+        ],
+        "id": "q_ae384af9c01547e0",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "first-unit-cost",
+        "target": "MICRO.7_3.02.equality"
+      },
+      "scope": "first-unit-cost",
+      "solver": {
+        "assignment": {
+          "c0": 1,
+          "c1": 0
+        },
+        "calls": 4,
+        "elapsed_s": 0.005273,
+        "id": "q_ae384af9c01547e0",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_332d22d039957152",
+      "claims": [
+        "MICRO.12_1.01",
+        "MICRO.8_2.01"
+      ],
+      "cluster": "084dd9fb9e69",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "8 Perfect Competition",
+          "claim_id": "MICRO.8_2.01",
+          "concepts": [
+            "competition",
+            "price",
+            "profit",
+            "marginal"
+          ],
+          "expr": "p == mc",
+          "id": "MICRO.8_2.01.price_marginal_cost",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "welfare-externality"
+        },
+        {
+          "chapter": "12 Environmental Protection and Negative Externalities",
+          "claim_id": "MICRO.12_1.01",
+          "concepts": [
+            "efficiency",
+            "marginal",
+            "cost",
+            "external"
+          ],
+          "expr": "external_cost > 0",
+          "id": "MICRO.12_1.01.external_harm",
+          "interpretation": "contextual",
+          "role": "assumption",
+          "scope": "welfare-externality"
+        },
+        {
+          "chapter": "12 Environmental Protection and Negative Externalities",
+          "claim_id": "MICRO.12_1.01",
+          "concepts": [
+            "efficiency",
+            "marginal",
+            "cost",
+            "external"
+          ],
+          "expr": "p == mc + external_cost",
+          "id": "MICRO.12_1.01.not_enough",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "welfare-externality"
+        }
+      ],
+      "id": "q_332d22d039957152",
+      "novelty": "unassessed",
+      "query": {
+        "case": "welfare-externality",
+        "chapters": [
+          "12 Environmental Protection and Negative Externalities",
+          "8 Perfect Competition"
+        ],
+        "concepts": [
+          "competition",
+          "cost",
+          "efficiency",
+          "external",
+          "marginal",
+          "price",
+          "profit"
+        ],
+        "id": "q_332d22d039957152",
+        "kind": "entailment",
+        "premises": [
+          "MICRO.8_2.01.price_marginal_cost",
+          "MICRO.12_1.01.external_harm"
+        ],
+        "purpose": "repair",
+        "scope": "welfare-externality",
+        "target": "MICRO.12_1.01.not_enough"
+      },
+      "scope": "welfare-externality",
+      "solver": {
+        "assignment": {
+          "external_cost": 1,
+          "mc": 1,
+          "p": 1
+        },
+        "calls": 5,
+        "elapsed_s": 0.005826,
+        "id": "q_332d22d039957152",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "试验附加条件仍容许反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_7c68cdf11df156e5",
+      "claims": [
+        "MICRO.12_1.01",
+        "MICRO.8_2.01"
+      ],
+      "cluster": "e7b1b98419f1",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "8 Perfect Competition",
+          "claim_id": "MICRO.8_2.01",
+          "concepts": [
+            "competition",
+            "price",
+            "profit",
+            "marginal"
+          ],
+          "expr": "p == mc",
+          "id": "MICRO.8_2.01.price_marginal_cost",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "welfare-externality"
+        },
+        {
+          "chapter": "12 Environmental Protection and Negative Externalities",
+          "claim_id": "MICRO.12_1.01",
+          "concepts": [
+            "efficiency",
+            "marginal",
+            "cost",
+            "external"
+          ],
+          "expr": "p == mc + external_cost",
+          "id": "MICRO.12_1.01.not_enough",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "welfare-externality"
+        }
+      ],
+      "id": "q_7c68cdf11df156e5",
+      "novelty": "unassessed",
+      "query": {
+        "case": "welfare-externality",
+        "chapters": [
+          "12 Environmental Protection and Negative Externalities",
+          "8 Perfect Competition"
+        ],
+        "concepts": [
+          "competition",
+          "cost",
+          "efficiency",
+          "external",
+          "marginal",
+          "price",
+          "profit"
+        ],
+        "id": "q_7c68cdf11df156e5",
+        "kind": "entailment",
+        "premises": [
+          "MICRO.8_2.01.price_marginal_cost"
+        ],
+        "purpose": "",
+        "scope": "welfare-externality",
+        "target": "MICRO.12_1.01.not_enough"
+      },
+      "scope": "welfare-externality",
+      "solver": {
+        "assignment": {
+          "external_cost": 1,
+          "mc": 1,
+          "p": 1
+        },
+        "calls": 5,
+        "elapsed_s": 0.004741,
+        "id": "q_7c68cdf11df156e5",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_3ba0dd765219b1f7",
+      "claims": [
+        "MICRO.19_1.01"
+      ],
+      "cluster": "93e770e9283e",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "19 International Trade",
+          "claim_id": "MICRO.19_1.01",
+          "concepts": [
+            "opportunity",
+            "trade",
+            "technology"
+          ],
+          "expr": "a*d < c*b and b*c < d*a",
+          "id": "MICRO.19_1.01.all_comparative_advantages",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "absolute-vs-comparative"
+        }
+      ],
+      "id": "q_3ba0dd765219b1f7",
+      "novelty": "unassessed",
+      "query": {
+        "case": "absolute-vs-comparative",
+        "chapters": [
+          "19 International Trade"
+        ],
+        "concepts": [
+          "opportunity",
+          "technology",
+          "trade"
+        ],
+        "id": "q_3ba0dd765219b1f7",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "absolute-vs-comparative",
+        "target": "MICRO.19_1.01.all_comparative_advantages"
+      },
+      "scope": "absolute-vs-comparative",
+      "solver": {
+        "assignment": {
+          "a": 1,
+          "b": 1,
+          "c": 1,
+          "d": 1
+        },
+        "calls": 5,
+        "elapsed_s": 0.032293,
+        "id": "q_3ba0dd765219b1f7",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F8",
+      "certificate": "",
+      "claims": [
+        "MICRO.12_1.01",
+        "MICRO.8_2.01",
+        "MICRO.8_4.01"
+      ],
+      "cluster": "8b3c97114b0b",
+      "deletion_minimal": false,
+      "evidence": "E0",
+      "groups": [
+        {
+          "chapter": "8 Perfect Competition",
+          "claim_id": "MICRO.8_2.01",
+          "concepts": [
+            "competition",
+            "price",
+            "profit",
+            "marginal"
+          ],
+          "expr": "p == mc",
+          "id": "MICRO.8_2.01.price_marginal_cost",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "welfare-externality"
+        },
+        {
+          "chapter": "12 Environmental Protection and Negative Externalities",
+          "claim_id": "MICRO.12_1.01",
+          "concepts": [
+            "efficiency",
+            "marginal",
+            "cost",
+            "external"
+          ],
+          "expr": "external_cost > 0",
+          "id": "MICRO.12_1.01.external_harm",
+          "interpretation": "contextual",
+          "role": "assumption",
+          "scope": "welfare-externality"
+        },
+        {
+          "chapter": "8 Perfect Competition",
+          "claim_id": "MICRO.8_4.01",
+          "concepts": [
+            "competition",
+            "efficiency",
+            "marginal",
+            "surplus",
+            "external"
+          ],
+          "expr": "implies(external_cost == 0,p == mc + external_cost)",
+          "id": "MICRO.8_4.01.scope",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "welfare-externality"
+        }
+      ],
+      "id": "q_68170093f02d3ac1",
+      "novelty": "unassessed",
+      "query": {
+        "case": "welfare-externality",
+        "chapters": [
+          "12 Environmental Protection and Negative Externalities",
+          "8 Perfect Competition"
+        ],
+        "concepts": [
+          "competition",
+          "cost",
+          "efficiency",
+          "external",
+          "marginal",
+          "price",
+          "profit",
+          "surplus"
+        ],
+        "id": "q_68170093f02d3ac1",
+        "kind": "entailment",
+        "premises": [
+          "MICRO.8_2.01.price_marginal_cost",
+          "MICRO.12_1.01.external_harm"
+        ],
+        "purpose": "repair",
+        "scope": "welfare-externality",
+        "target": "MICRO.8_4.01.scope"
+      },
+      "scope": "welfare-externality",
+      "solver": {
+        "activation_checks": [
+          {
+            "status": "unsat"
+          }
+        ],
+        "calls": 2,
+        "elapsed_s": 0.004511,
+        "id": "q_68170093f02d3ac1",
+        "status": "unsat"
+      },
+      "source_review": "Lean 的假设强制外部边际成本严格为正，而结论是外部成本为零时价格等于社会边际成本。结论的零成本前件在每个允许状态均为假，联合前提 SAT 无法消除这种嵌套的空洞蕴含。§8.4 原文已排除污染等其他因素，§12.1 把外部损害另计。该证书没有检验有污染时 P=私人 MC 是否推出社会最优。",
+      "status": "UNKNOWN",
+      "title": "蕴含的证书或前提相容性待核"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_23c990ddd24c48a3",
+      "claims": [
+        "MICRO.7_3.01",
+        "MICRO.7_3.02",
+        "MICRO.7_3.03"
+      ],
+      "cluster": "6453506b52e6",
+      "deletion_minimal": false,
+      "evidence": "E3",
+      "groups": [
+        {
+          "chapter": "7 Production, Costs, and Industry Structure",
+          "claim_id": "MICRO.7_3.01",
+          "concepts": [
+            "cost",
+            "marginal"
+          ],
+          "expr": "c1 >= c0",
+          "id": "MICRO.7_3.01.nonnegative_increment",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "first-unit-cost"
+        },
+        {
+          "chapter": "7 Production, Costs, and Industry Structure",
+          "claim_id": "MICRO.7_3.03",
+          "concepts": [
+            "cost",
+            "marginal"
+          ],
+          "expr": "c1 == c0 + variable_cost",
+          "id": "MICRO.7_3.03.fixed_plus_variable",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "first-unit-cost"
+        },
+        {
+          "chapter": "7 Production, Costs, and Industry Structure",
+          "claim_id": "MICRO.7_3.02",
+          "concepts": [
+            "cost",
+            "marginal"
+          ],
+          "expr": "c1 - c0 == c1",
+          "id": "MICRO.7_3.02.equality",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "first-unit-cost"
+        }
+      ],
+      "id": "q_23c990ddd24c48a3",
+      "novelty": "unassessed",
+      "query": {
+        "case": "first-unit-cost",
+        "chapters": [
+          "7 Production, Costs, and Industry Structure"
+        ],
+        "concepts": [
+          "cost",
+          "marginal"
+        ],
+        "id": "q_23c990ddd24c48a3",
+        "kind": "entailment",
+        "premises": [
+          "MICRO.7_3.01.nonnegative_increment",
+          "MICRO.7_3.03.fixed_plus_variable"
+        ],
+        "purpose": "",
+        "scope": "first-unit-cost",
+        "target": "MICRO.7_3.02.equality"
+      },
+      "scope": "first-unit-cost",
+      "solver": {
+        "assignment": {
+          "c0": 1,
+          "c1": 1,
+          "variable_cost": 0
+        },
+        "calls": 6,
+        "elapsed_s": 0.008093,
+        "id": "q_23c990ddd24c48a3",
+        "status": "sat"
+      },
+      "source_review": "OpenStax 3e §7.3 教材先定义 MC=ΔTC/ΔQ，widgets 表 7.8 后给出首件 MC 始终等于总成本，同节图 7.7 则明确零产量可保留固定成本。Lean 的见证 C(0)=C(1)=1、首件可变增量为 0，因而首件 MC=0 而总成本为 1。若另要求边际成本为正，C(0)=1、C(1)=2 给出同样的差别。按例题只计工资或以 C(0)=0 作局部归一化时表 7.8 可以成立，范围问题出在推广到各类短期总成本；不涉及对该 widgets 数表的否定。",
+      "status": "COUNTERMODEL",
+      "title": "首件边际成本等于首件总成本需要零产量成本为零"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_69f126bdf320b994",
+      "claims": [
+        "MICRO.5_1.01"
+      ],
+      "cluster": "3b5e1a6fe62d",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "5 Elasticity",
+          "claim_id": "MICRO.5_1.01",
+          "concepts": [
+            "demand",
+            "elasticity",
+            "price"
+          ],
+          "expr": "(q2 - q1) * (p2 - p1) < 0",
+          "id": "MICRO.5_1.01.negative",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "elasticity-sign"
+        }
+      ],
+      "id": "q_69f126bdf320b994",
+      "novelty": "unassessed",
+      "query": {
+        "case": "elasticity-sign",
+        "chapters": [
+          "5 Elasticity"
+        ],
+        "concepts": [
+          "demand",
+          "elasticity",
+          "price"
+        ],
+        "id": "q_69f126bdf320b994",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "elasticity-sign",
+        "target": "MICRO.5_1.01.negative"
+      },
+      "scope": "elasticity-sign",
+      "solver": {
+        "assignment": {
+          "p1": 1,
+          "p2": 2,
+          "q1": 1,
+          "q2": 1
+        },
+        "calls": 5,
+        "elapsed_s": 0.01061,
+        "id": "q_69f126bdf320b994",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F5",
+      "certificate": "certificates/BookLeanCertificates.lean#q_78ef554597d6875b",
+      "claims": [
+        "MICRO.5_1.01",
+        "MICRO.5_1.02",
+        "MICRO.5_2.01"
+      ],
+      "cluster": "b5ccfa518f75",
+      "deletion_minimal": false,
+      "evidence": "E3",
+      "groups": [
+        {
+          "chapter": "5 Elasticity",
+          "claim_id": "MICRO.5_1.02",
+          "concepts": [
+            "elasticity",
+            "price",
+            "demand",
+            "supply"
+          ],
+          "expr": "p2 > p1",
+          "id": "MICRO.5_1.02.positive_price_delta",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "elasticity-sign"
+        },
+        {
+          "chapter": "5 Elasticity",
+          "claim_id": "MICRO.5_2.01",
+          "concepts": [
+            "demand",
+            "elasticity",
+            "price"
+          ],
+          "expr": "q2 == q1",
+          "id": "MICRO.5_2.01.zero_quantity_change",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "elasticity-sign"
+        },
+        {
+          "chapter": "5 Elasticity",
+          "claim_id": "MICRO.5_1.01",
+          "concepts": [
+            "demand",
+            "elasticity",
+            "price"
+          ],
+          "expr": "(q2 - q1) * (p2 - p1) < 0",
+          "id": "MICRO.5_1.01.negative",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "elasticity-sign"
+        }
+      ],
+      "id": "q_78ef554597d6875b",
+      "novelty": "known",
+      "query": {
+        "case": "elasticity-sign",
+        "chapters": [
+          "5 Elasticity"
+        ],
+        "concepts": [
+          "demand",
+          "elasticity",
+          "price",
+          "supply"
+        ],
+        "id": "q_78ef554597d6875b",
+        "kind": "entailment",
+        "premises": [
+          "MICRO.5_1.02.positive_price_delta",
+          "MICRO.5_2.01.zero_quantity_change"
+        ],
+        "purpose": "",
+        "scope": "elasticity-sign",
+        "target": "MICRO.5_1.01.negative"
+      },
+      "scope": "elasticity-sign",
+      "solver": {
+        "assignment": {
+          "p1": 1,
+          "p2": 2,
+          "q1": 1,
+          "q2": 1
+        },
+        "calls": 5,
+        "elapsed_s": 0.013569,
+        "id": "q_78ef554597d6875b",
+        "status": "sat"
+      },
+      "source_review": "OpenStax 3e §5.1 在分类前用价格与数量反向变动说明有符号需求弹性始终为负，§5.2 图 5.5 明示垂直需求曲线和零弹性。Lean 见证用正价格 (1,2) 及同一正需求量 (1,1)；正的价格与数量中点、非零价格差保证按中点法的有符号弹性为 0。绝对值记号不改变这一点。若 §5.1 限于严格向下需求，前后两节相容，问题仅是文字缺少限定。",
+      "status": "COUNTERMODEL",
+      "title": "始终为负的需求价格弹性陈述需排除零弹性"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_e689a205f79ffd57",
+      "claims": [
+        "MICRO.6_1.03"
+      ],
+      "cluster": "58c25301fe0a",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "6 Consumer Choices",
+          "claim_id": "MICRO.6_1.03",
+          "concepts": [
+            "utility",
+            "choice",
+            "budget"
+          ],
+          "expr": "implies(chosen_a,u_a2 == u_b) and implies(not chosen_a,u_b2 == u_a)",
+          "id": "MICRO.6_1.03.ratio_equality",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "integer-consumption"
+        }
+      ],
+      "id": "q_e689a205f79ffd57",
+      "novelty": "unassessed",
+      "query": {
+        "case": "integer-consumption",
+        "chapters": [
+          "6 Consumer Choices"
+        ],
+        "concepts": [
+          "budget",
+          "choice",
+          "utility"
+        ],
+        "id": "q_e689a205f79ffd57",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "integer-consumption",
+        "target": "MICRO.6_1.03.ratio_equality"
+      },
+      "scope": "integer-consumption",
+      "solver": {
+        "assignment": {
+          "chosen_a": false,
+          "u_a": 1,
+          "u_a2": 1,
+          "u_b": 1,
+          "u_b2": 2
+        },
+        "calls": 7,
+        "elapsed_s": 0.008244,
+        "id": "q_e689a205f79ffd57",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F5",
+      "certificate": "certificates/BookLeanCertificates.lean#q_7ad4fb9578d78e49",
+      "claims": [
+        "MICRO.3_1.03",
+        "MICRO.3_2.01",
+        "MICRO.3_4.01"
+      ],
+      "cluster": "4b552feaae88",
+      "deletion_minimal": false,
+      "evidence": "E3",
+      "groups": [
+        {
+          "chapter": "3 Demand and Supply",
+          "claim_id": "MICRO.3_1.03",
+          "concepts": [
+            "equilibrium",
+            "demand",
+            "supply"
+          ],
+          "expr": "d0 == s0",
+          "id": "MICRO.3_1.03.equilibrium_def",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "binding-price-ceiling"
+        },
+        {
+          "chapter": "3 Demand and Supply",
+          "claim_id": "MICRO.3_2.01",
+          "concepts": [
+            "demand",
+            "supply",
+            "price"
+          ],
+          "expr": "implies(ceiling < eq,d1 > d0 and s1 <= s0)",
+          "id": "MICRO.3_2.01.monotone",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "binding-price-ceiling"
+        },
+        {
+          "chapter": "3 Demand and Supply",
+          "claim_id": "MICRO.3_4.01",
+          "concepts": [
+            "equilibrium",
+            "demand",
+            "supply",
+            "price"
+          ],
+          "expr": "implies(ceiling < eq,d1 > s1)",
+          "id": "MICRO.3_4.01.binding_excess_demand",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "binding-price-ceiling"
+        }
+      ],
+      "id": "q_7ad4fb9578d78e49",
+      "novelty": "known",
+      "query": {
+        "case": "binding-price-ceiling",
+        "chapters": [
+          "3 Demand and Supply"
+        ],
+        "concepts": [
+          "demand",
+          "equilibrium",
+          "price",
+          "supply"
+        ],
+        "id": "q_7ad4fb9578d78e49",
+        "kind": "entailment",
+        "premises": [
+          "MICRO.3_1.03.equilibrium_def",
+          "MICRO.3_2.01.monotone"
+        ],
+        "purpose": "",
+        "scope": "binding-price-ceiling",
+        "target": "MICRO.3_4.01.binding_excess_demand"
+      },
+      "scope": "binding-price-ceiling",
+      "solver": {
+        "activation_checks": [
+          {
+            "assignment": {
+              "ceiling": 1,
+              "d0": 1,
+              "d1": 2,
+              "eq": 2,
+              "s0": 1,
+              "s1": 0
+            },
+            "status": "sat"
+          }
+        ],
+        "calls": 10,
+        "elapsed_s": 0.012825,
+        "id": "q_7ad4fb9578d78e49",
+        "status": "unsat"
+      },
+      "source_review": "OpenStax 3e §3.1 定义出清点，§3.2 比较给定曲线上价格变动，§3.4 图 3.21 在需求发生变动后比较新的两条给定曲线。Lean 逆译为在均衡价供需相等时，若上限严格低于均衡价并在上限处需求严格较高、供给不高于均衡量，则有需求严格超过供给。严格变化在前提中可见，若供需在两价均平坦则严格结论不自动成立。其非价格配给、图示后续质量变化及政策福利需要另行建模。这是已知结论的适用条件控制。",
+      "status": "PROVED",
+      "title": "严格需求反应下有效价格上限导致超额需求"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_65f4579ab2f0fde1",
+      "claims": [
+        "MICRO.3_4.01"
+      ],
+      "cluster": "9275933db96d",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "3 Demand and Supply",
+          "claim_id": "MICRO.3_4.01",
+          "concepts": [
+            "equilibrium",
+            "demand",
+            "supply",
+            "price"
+          ],
+          "expr": "implies(ceiling < eq,d1 > s1)",
+          "id": "MICRO.3_4.01.binding_excess_demand",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "binding-price-ceiling"
+        }
+      ],
+      "id": "q_65f4579ab2f0fde1",
+      "novelty": "unassessed",
+      "query": {
+        "case": "binding-price-ceiling",
+        "chapters": [
+          "3 Demand and Supply"
+        ],
+        "concepts": [
+          "demand",
+          "equilibrium",
+          "price",
+          "supply"
+        ],
+        "id": "q_65f4579ab2f0fde1",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "binding-price-ceiling",
+        "target": "MICRO.3_4.01.binding_excess_demand"
+      },
+      "scope": "binding-price-ceiling",
+      "solver": {
+        "assignment": {
+          "ceiling": 1,
+          "d1": 1,
+          "eq": 2,
+          "s1": 1
+        },
+        "calls": 7,
+        "elapsed_s": 0.008369,
+        "id": "q_65f4579ab2f0fde1",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_f7dc9b5e5456ee90",
+      "claims": [
+        "MICRO.19_1.01"
+      ],
+      "cluster": "87e2b268a220",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "19 International Trade",
+          "claim_id": "MICRO.19_1.01",
+          "concepts": [
+            "opportunity",
+            "trade",
+            "technology"
+          ],
+          "expr": "a < c and b < d",
+          "id": "MICRO.19_1.01.all_absolute_advantages",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "absolute-vs-comparative"
+        },
+        {
+          "chapter": "19 International Trade",
+          "claim_id": "MICRO.19_1.01",
+          "concepts": [
+            "opportunity",
+            "trade",
+            "technology"
+          ],
+          "expr": "a*d < c*b and b*c < d*a",
+          "id": "MICRO.19_1.01.all_comparative_advantages",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "absolute-vs-comparative"
+        }
+      ],
+      "id": "q_f7dc9b5e5456ee90",
+      "novelty": "unassessed",
+      "query": {
+        "case": "absolute-vs-comparative",
+        "chapters": [
+          "19 International Trade"
+        ],
+        "concepts": [
+          "opportunity",
+          "technology",
+          "trade"
+        ],
+        "id": "q_f7dc9b5e5456ee90",
+        "kind": "entailment",
+        "premises": [
+          "MICRO.19_1.01.all_absolute_advantages"
+        ],
+        "purpose": "",
+        "scope": "absolute-vs-comparative",
+        "target": "MICRO.19_1.01.all_comparative_advantages"
+      },
+      "scope": "absolute-vs-comparative",
+      "solver": {
+        "assignment": {
+          "a": 1,
+          "b": 1,
+          "c": 2,
+          "d": 2
+        },
+        "calls": 7,
+        "elapsed_s": 0.035686,
+        "id": "q_f7dc9b5e5456ee90",
+        "status": "sat"
+      },
+      "source_review": "Lean 的平比例见证对绝对优势和比较优势的区分是正确的，但机会成本恰好相同，不能作有严格比较优势和贸易收益的教材例子的认证。此规则已在 §19.1 直接解释，单独入统计易与校准混淆。",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_7ef7e59f3ca4cafa",
+      "claims": [
+        "MICRO.9_2.02"
+      ],
+      "cluster": "eecaab95de81",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "9 Monopoly",
+          "claim_id": "MICRO.9_2.02",
+          "concepts": [
+            "monopoly",
+            "profit",
+            "price",
+            "marginal"
+          ],
+          "expr": "price_next * (quantity + 1) - price_first * quantity < price_next",
+          "id": "MICRO.9_2.02.additional_revenue_lower",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "monopoly-marginal-revenue"
+        }
+      ],
+      "id": "q_7ef7e59f3ca4cafa",
+      "novelty": "unassessed",
+      "query": {
+        "case": "monopoly-marginal-revenue",
+        "chapters": [
+          "9 Monopoly"
+        ],
+        "concepts": [
+          "marginal",
+          "monopoly",
+          "price",
+          "profit"
+        ],
+        "id": "q_7ef7e59f3ca4cafa",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "monopoly-marginal-revenue",
+        "target": "MICRO.9_2.02.additional_revenue_lower"
+      },
+      "scope": "monopoly-marginal-revenue",
+      "solver": {
+        "assignment": {
+          "price_first": 1,
+          "price_next": 1,
+          "quantity": 1
+        },
+        "calls": 4,
+        "elapsed_s": 0.013655,
+        "id": "q_7ef7e59f3ca4cafa",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F5",
+      "certificate": "certificates/BookLeanCertificates.lean#q_cd9455b30ae135ad",
+      "claims": [
+        "MICRO.9_2.01",
+        "MICRO.9_2.02"
+      ],
+      "cluster": "c4cf4b8f7a7f",
+      "deletion_minimal": false,
+      "evidence": "E3",
+      "groups": [
+        {
+          "chapter": "9 Monopoly",
+          "claim_id": "MICRO.9_2.01",
+          "concepts": [
+            "monopoly",
+            "competition",
+            "demand",
+            "price"
+          ],
+          "expr": "price_next < price_first",
+          "id": "MICRO.9_2.01.discount",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "monopoly-marginal-revenue"
+        },
+        {
+          "chapter": "9 Monopoly",
+          "claim_id": "MICRO.9_2.02",
+          "concepts": [
+            "monopoly",
+            "profit",
+            "price",
+            "marginal"
+          ],
+          "expr": "price_next * (quantity + 1) - price_first * quantity < price_next",
+          "id": "MICRO.9_2.02.additional_revenue_lower",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "monopoly-marginal-revenue"
+        }
+      ],
+      "id": "q_cd9455b30ae135ad",
+      "novelty": "known",
+      "query": {
+        "case": "monopoly-marginal-revenue",
+        "chapters": [
+          "9 Monopoly"
+        ],
+        "concepts": [
+          "competition",
+          "demand",
+          "marginal",
+          "monopoly",
+          "price",
+          "profit"
+        ],
+        "id": "q_cd9455b30ae135ad",
+        "kind": "entailment",
+        "premises": [
+          "MICRO.9_2.01.discount"
+        ],
+        "purpose": "",
+        "scope": "monopoly-marginal-revenue",
+        "target": "MICRO.9_2.02.additional_revenue_lower"
+      },
+      "scope": "monopoly-marginal-revenue",
+      "solver": {
+        "activation_checks": [
+          {
+            "assignment": {
+              "price_first": 2,
+              "price_next": 1
+            },
+            "status": "sat"
+          }
+        ],
+        "calls": 5,
+        "elapsed_s": 0.012246,
+        "id": "q_cd9455b30ae135ad",
+        "status": "unsat"
+      },
+      "source_review": "OpenStax 3e §9.2 的 HealthPill 例先分辨价格接受者与面对向下需求的垄断者，讨论降价增销时已有销量亦使用新价格。Lean 逆译为旧销量 q>0 且新单价 p₂<p₁、从 q 增至 q+1 时，统一定价给出新增收入 p₂(q+1)−p₁q<p₂。按不同购买人或既有合同保留原价、旧销量为零、或新旧单价相同均超出严格比较范围。它是已知算例机制的边界校验。",
+      "status": "PROVED",
+      "title": "统一降价且已有正销量时新增收入低于新价格"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_a88cce37139bc2ad",
+      "claims": [
+        "MICRO.12_1.01"
+      ],
+      "cluster": "86f0f876ef45",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "12 Environmental Protection and Negative Externalities",
+          "claim_id": "MICRO.12_1.01",
+          "concepts": [
+            "efficiency",
+            "marginal",
+            "cost",
+            "external"
+          ],
+          "expr": "p == mc + external_cost",
+          "id": "MICRO.12_1.01.not_enough",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "welfare-externality"
+        }
+      ],
+      "id": "q_a88cce37139bc2ad",
+      "novelty": "unassessed",
+      "query": {
+        "case": "welfare-externality",
+        "chapters": [
+          "12 Environmental Protection and Negative Externalities"
+        ],
+        "concepts": [
+          "cost",
+          "efficiency",
+          "external",
+          "marginal"
+        ],
+        "id": "q_a88cce37139bc2ad",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "welfare-externality",
+        "target": "MICRO.12_1.01.not_enough"
+      },
+      "scope": "welfare-externality",
+      "solver": {
+        "assignment": {
+          "external_cost": 0,
+          "mc": 1,
+          "p": 2
+        },
+        "calls": 5,
+        "elapsed_s": 0.003879,
+        "id": "q_a88cce37139bc2ad",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_da551004f2ea44cb",
+      "claims": [
+        "MICRO.2_1.01",
+        "MICRO.6_1.03"
+      ],
+      "cluster": "38d4d70ad474",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "2 Choice in a World of Scarcity",
+          "claim_id": "MICRO.2_1.01",
+          "concepts": [
+            "budget",
+            "opportunity"
+          ],
+          "expr": "implies(chosen_a,u_a >= u_b) and implies(not chosen_a,u_b >= u_a)",
+          "id": "MICRO.2_1.01.budget_one",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "integer-consumption"
+        },
+        {
+          "chapter": "6 Consumer Choices",
+          "claim_id": "MICRO.6_1.03",
+          "concepts": [
+            "utility",
+            "choice",
+            "budget"
+          ],
+          "expr": "implies(chosen_a,u_a2 == u_b) and implies(not chosen_a,u_b2 == u_a)",
+          "id": "MICRO.6_1.03.ratio_equality",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "integer-consumption"
+        }
+      ],
+      "id": "q_da551004f2ea44cb",
+      "novelty": "unassessed",
+      "query": {
+        "case": "integer-consumption",
+        "chapters": [
+          "2 Choice in a World of Scarcity",
+          "6 Consumer Choices"
+        ],
+        "concepts": [
+          "budget",
+          "choice",
+          "opportunity",
+          "utility"
+        ],
+        "id": "q_da551004f2ea44cb",
+        "kind": "entailment",
+        "premises": [
+          "MICRO.2_1.01.budget_one"
+        ],
+        "purpose": "",
+        "scope": "integer-consumption",
+        "target": "MICRO.6_1.03.ratio_equality"
+      },
+      "scope": "integer-consumption",
+      "solver": {
+        "assignment": {
+          "chosen_a": false,
+          "u_a": 1,
+          "u_a2": 1,
+          "u_b": 1,
+          "u_b2": 2
+        },
+        "calls": 7,
+        "elapsed_s": 0.012131,
+        "id": "q_da551004f2ea44cb",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_c1c80e08679f92c4",
+      "claims": [
+        "MICRO.5_1.01"
+      ],
+      "cluster": "ebd0ba074fd0",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "5 Elasticity",
+          "claim_id": "MICRO.5_1.01",
+          "concepts": [
+            "demand",
+            "elasticity",
+            "price"
+          ],
+          "expr": "implies(q2 < q1, (q2 - q1) * (p2 - p1) < 0)",
+          "id": "MICRO.5_1.01.negative_demand",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "elasticity-sign"
+        }
+      ],
+      "id": "q_c1c80e08679f92c4",
+      "novelty": "unassessed",
+      "query": {
+        "case": "elasticity-sign",
+        "chapters": [
+          "5 Elasticity"
+        ],
+        "concepts": [
+          "demand",
+          "elasticity",
+          "price"
+        ],
+        "id": "q_c1c80e08679f92c4",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "elasticity-sign",
+        "target": "MICRO.5_1.01.negative_demand"
+      },
+      "scope": "elasticity-sign",
+      "solver": {
+        "assignment": {
+          "p1": 2,
+          "p2": 2,
+          "q1": 2,
+          "q2": 1
+        },
+        "calls": 7,
+        "elapsed_s": 0.014852,
+        "id": "q_c1c80e08679f92c4",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_fe2213e049162391",
+      "claims": [
+        "MICRO.8_2.01",
+        "MICRO.8_4.01"
+      ],
+      "cluster": "ff5a6f3d79bd",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "8 Perfect Competition",
+          "claim_id": "MICRO.8_2.01",
+          "concepts": [
+            "competition",
+            "price",
+            "profit",
+            "marginal"
+          ],
+          "expr": "p == mc",
+          "id": "MICRO.8_2.01.price_marginal_cost",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "welfare-externality"
+        },
+        {
+          "chapter": "8 Perfect Competition",
+          "claim_id": "MICRO.8_4.01",
+          "concepts": [
+            "competition",
+            "efficiency",
+            "marginal",
+            "surplus",
+            "external"
+          ],
+          "expr": "implies(external_cost == 0,p == mc + external_cost)",
+          "id": "MICRO.8_4.01.scope",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "welfare-externality"
+        }
+      ],
+      "id": "q_fe2213e049162391",
+      "novelty": "unassessed",
+      "query": {
+        "case": "welfare-externality",
+        "chapters": [
+          "8 Perfect Competition"
+        ],
+        "concepts": [
+          "competition",
+          "efficiency",
+          "external",
+          "marginal",
+          "price",
+          "profit",
+          "surplus"
+        ],
+        "id": "q_fe2213e049162391",
+        "kind": "entailment",
+        "premises": [
+          "MICRO.8_2.01.price_marginal_cost"
+        ],
+        "purpose": "",
+        "scope": "welfare-externality",
+        "target": "MICRO.8_4.01.scope"
+      },
+      "scope": "welfare-externality",
+      "solver": {
+        "activation_checks": [
+          {
+            "assignment": {
+              "external_cost": 0,
+              "mc": 1,
+              "p": 1
+            },
+            "status": "sat"
+          }
+        ],
+        "calls": 5,
+        "elapsed_s": 0.015365,
+        "id": "q_fe2213e049162391",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "PROVED",
+      "title": "有限域内成立的非空洞蕴含"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_263684bdae8921f0",
+      "claims": [
+        "MICRO.8_4.01"
+      ],
+      "cluster": "65539c2e7cd4",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "8 Perfect Competition",
+          "claim_id": "MICRO.8_4.01",
+          "concepts": [
+            "competition",
+            "efficiency",
+            "marginal",
+            "surplus",
+            "external"
+          ],
+          "expr": "implies(external_cost == 0,p == mc + external_cost)",
+          "id": "MICRO.8_4.01.scope",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "welfare-externality"
+        }
+      ],
+      "id": "q_263684bdae8921f0",
+      "novelty": "unassessed",
+      "query": {
+        "case": "welfare-externality",
+        "chapters": [
+          "8 Perfect Competition"
+        ],
+        "concepts": [
+          "competition",
+          "efficiency",
+          "external",
+          "marginal",
+          "surplus"
+        ],
+        "id": "q_263684bdae8921f0",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "welfare-externality",
+        "target": "MICRO.8_4.01.scope"
+      },
+      "scope": "welfare-externality",
+      "solver": {
+        "assignment": {
+          "external_cost": 0,
+          "mc": 1,
+          "p": 2
+        },
+        "calls": 5,
+        "elapsed_s": 0.00905,
+        "id": "q_263684bdae8921f0",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_5263bc70968539f0",
+      "claims": [
+        "MICRO.7_3.02",
+        "MICRO.7_3.03"
+      ],
+      "cluster": "0825f4cb4840",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "7 Production, Costs, and Industry Structure",
+          "claim_id": "MICRO.7_3.03",
+          "concepts": [
+            "cost",
+            "marginal"
+          ],
+          "expr": "c1 == c0 + variable_cost",
+          "id": "MICRO.7_3.03.fixed_plus_variable",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "first-unit-cost"
+        },
+        {
+          "chapter": "7 Production, Costs, and Industry Structure",
+          "claim_id": "MICRO.7_3.02",
+          "concepts": [
+            "cost",
+            "marginal"
+          ],
+          "expr": "c1 - c0 == c1",
+          "id": "MICRO.7_3.02.equality",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "first-unit-cost"
+        }
+      ],
+      "id": "q_5263bc70968539f0",
+      "novelty": "unassessed",
+      "query": {
+        "case": "first-unit-cost",
+        "chapters": [
+          "7 Production, Costs, and Industry Structure"
+        ],
+        "concepts": [
+          "cost",
+          "marginal"
+        ],
+        "id": "q_5263bc70968539f0",
+        "kind": "entailment",
+        "premises": [
+          "MICRO.7_3.03.fixed_plus_variable"
+        ],
+        "purpose": "",
+        "scope": "first-unit-cost",
+        "target": "MICRO.7_3.02.equality"
+      },
+      "scope": "first-unit-cost",
+      "solver": {
+        "assignment": {
+          "c0": 1,
+          "c1": 1,
+          "variable_cost": 0
+        },
+        "calls": 6,
+        "elapsed_s": 0.006681,
+        "id": "q_5263bc70968539f0",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "",
+      "claims": [
+        "MICRO.5_1.01",
+        "MICRO.5_1.02",
+        "MICRO.5_2.01"
+      ],
+      "cluster": "5210ba32b1a7",
+      "deletion_minimal": false,
+      "evidence": "E0",
+      "groups": [
+        {
+          "chapter": "5 Elasticity",
+          "claim_id": "MICRO.5_1.02",
+          "concepts": [
+            "elasticity",
+            "price",
+            "demand",
+            "supply"
+          ],
+          "expr": "p2 > p1",
+          "id": "MICRO.5_1.02.positive_price_delta",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "elasticity-sign"
+        },
+        {
+          "chapter": "5 Elasticity",
+          "claim_id": "MICRO.5_2.01",
+          "concepts": [
+            "demand",
+            "elasticity",
+            "price"
+          ],
+          "expr": "q2 == q1",
+          "id": "MICRO.5_2.01.zero_quantity_change",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "elasticity-sign"
+        },
+        {
+          "chapter": "5 Elasticity",
+          "claim_id": "MICRO.5_1.01",
+          "concepts": [
+            "demand",
+            "elasticity",
+            "price"
+          ],
+          "expr": "implies(q2 < q1, (q2 - q1) * (p2 - p1) < 0)",
+          "id": "MICRO.5_1.01.negative_demand",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "elasticity-sign"
+        }
+      ],
+      "id": "q_7feb6caea512bd4a",
+      "novelty": "unassessed",
+      "query": {
+        "case": "elasticity-sign",
+        "chapters": [
+          "5 Elasticity"
+        ],
+        "concepts": [
+          "demand",
+          "elasticity",
+          "price",
+          "supply"
+        ],
+        "id": "q_7feb6caea512bd4a",
+        "kind": "entailment",
+        "premises": [
+          "MICRO.5_1.02.positive_price_delta",
+          "MICRO.5_2.01.zero_quantity_change"
+        ],
+        "purpose": "",
+        "scope": "elasticity-sign",
+        "target": "MICRO.5_1.01.negative_demand"
+      },
+      "scope": "elasticity-sign",
+      "solver": {
+        "activation_checks": [
+          {
+            "status": "unsat"
+          }
+        ],
+        "calls": 2,
+        "elapsed_s": 0.014613,
+        "id": "q_7feb6caea512bd4a",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "UNKNOWN",
+      "title": "蕴含的证书或前提相容性待核"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_3e8380a66de021c1",
+      "claims": [
+        "MICRO.3_2.01",
+        "MICRO.3_4.01"
+      ],
+      "cluster": "ec3dc21bf843",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "3 Demand and Supply",
+          "claim_id": "MICRO.3_2.01",
+          "concepts": [
+            "demand",
+            "supply",
+            "price"
+          ],
+          "expr": "implies(ceiling < eq,d1 > d0 and s1 <= s0)",
+          "id": "MICRO.3_2.01.monotone",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "binding-price-ceiling"
+        },
+        {
+          "chapter": "3 Demand and Supply",
+          "claim_id": "MICRO.3_4.01",
+          "concepts": [
+            "equilibrium",
+            "demand",
+            "supply",
+            "price"
+          ],
+          "expr": "implies(ceiling < eq,d1 > s1)",
+          "id": "MICRO.3_4.01.binding_excess_demand",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "binding-price-ceiling"
+        }
+      ],
+      "id": "q_3e8380a66de021c1",
+      "novelty": "unassessed",
+      "query": {
+        "case": "binding-price-ceiling",
+        "chapters": [
+          "3 Demand and Supply"
+        ],
+        "concepts": [
+          "demand",
+          "equilibrium",
+          "price",
+          "supply"
+        ],
+        "id": "q_3e8380a66de021c1",
+        "kind": "entailment",
+        "premises": [
+          "MICRO.3_2.01.monotone"
+        ],
+        "purpose": "",
+        "scope": "binding-price-ceiling",
+        "target": "MICRO.3_4.01.binding_excess_demand"
+      },
+      "scope": "binding-price-ceiling",
+      "solver": {
+        "assignment": {
+          "ceiling": 1,
+          "d0": 1,
+          "d1": 2,
+          "eq": 2,
+          "s0": 2,
+          "s1": 2
+        },
+        "calls": 12,
+        "elapsed_s": 0.009356,
+        "id": "q_3e8380a66de021c1",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_2740bf21116a6972",
+      "claims": [
+        "MICRO.6_1.02",
+        "MICRO.6_1.03"
+      ],
+      "cluster": "38d4d70ad474",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "6 Consumer Choices",
+          "claim_id": "MICRO.6_1.02",
+          "concepts": [
+            "utility",
+            "choice"
+          ],
+          "expr": "u_a > u_a2 and u_b > u_b2",
+          "id": "MICRO.6_1.02.diminishing",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "integer-consumption"
+        },
+        {
+          "chapter": "6 Consumer Choices",
+          "claim_id": "MICRO.6_1.03",
+          "concepts": [
+            "utility",
+            "choice",
+            "budget"
+          ],
+          "expr": "implies(chosen_a,u_a2 == u_b) and implies(not chosen_a,u_b2 == u_a)",
+          "id": "MICRO.6_1.03.ratio_equality",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "integer-consumption"
+        }
+      ],
+      "id": "q_2740bf21116a6972",
+      "novelty": "unassessed",
+      "query": {
+        "case": "integer-consumption",
+        "chapters": [
+          "6 Consumer Choices"
+        ],
+        "concepts": [
+          "budget",
+          "choice",
+          "utility"
+        ],
+        "id": "q_2740bf21116a6972",
+        "kind": "entailment",
+        "premises": [
+          "MICRO.6_1.02.diminishing"
+        ],
+        "purpose": "",
+        "scope": "integer-consumption",
+        "target": "MICRO.6_1.03.ratio_equality"
+      },
+      "scope": "integer-consumption",
+      "solver": {
+        "assignment": {
+          "chosen_a": false,
+          "u_a": 2,
+          "u_a2": 1,
+          "u_b": 2,
+          "u_b2": 1
+        },
+        "calls": 8,
+        "elapsed_s": 0.005915,
+        "id": "q_2740bf21116a6972",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_730e5595debf0d87",
+      "claims": [
+        "MICRO.7_3.01",
+        "MICRO.7_3.02"
+      ],
+      "cluster": "0825f4cb4840",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "7 Production, Costs, and Industry Structure",
+          "claim_id": "MICRO.7_3.01",
+          "concepts": [
+            "cost",
+            "marginal"
+          ],
+          "expr": "c1 >= c0",
+          "id": "MICRO.7_3.01.nonnegative_increment",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "first-unit-cost"
+        },
+        {
+          "chapter": "7 Production, Costs, and Industry Structure",
+          "claim_id": "MICRO.7_3.02",
+          "concepts": [
+            "cost",
+            "marginal"
+          ],
+          "expr": "c1 - c0 == c1",
+          "id": "MICRO.7_3.02.equality",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "first-unit-cost"
+        }
+      ],
+      "id": "q_730e5595debf0d87",
+      "novelty": "unassessed",
+      "query": {
+        "case": "first-unit-cost",
+        "chapters": [
+          "7 Production, Costs, and Industry Structure"
+        ],
+        "concepts": [
+          "cost",
+          "marginal"
+        ],
+        "id": "q_730e5595debf0d87",
+        "kind": "entailment",
+        "premises": [
+          "MICRO.7_3.01.nonnegative_increment"
+        ],
+        "purpose": "",
+        "scope": "first-unit-cost",
+        "target": "MICRO.7_3.02.equality"
+      },
+      "scope": "first-unit-cost",
+      "solver": {
+        "assignment": {
+          "c0": 1,
+          "c1": 1
+        },
+        "calls": 5,
+        "elapsed_s": 0.003578,
+        "id": "q_730e5595debf0d87",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "",
+      "claims": [
+        "MICRO.5_1.01",
+        "MICRO.5_2.01"
+      ],
+      "cluster": "5210ba32b1a7",
+      "deletion_minimal": false,
+      "evidence": "E0",
+      "groups": [
+        {
+          "chapter": "5 Elasticity",
+          "claim_id": "MICRO.5_2.01",
+          "concepts": [
+            "demand",
+            "elasticity",
+            "price"
+          ],
+          "expr": "q2 == q1",
+          "id": "MICRO.5_2.01.zero_quantity_change",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "elasticity-sign"
+        },
+        {
+          "chapter": "5 Elasticity",
+          "claim_id": "MICRO.5_1.01",
+          "concepts": [
+            "demand",
+            "elasticity",
+            "price"
+          ],
+          "expr": "implies(q2 < q1, (q2 - q1) * (p2 - p1) < 0)",
+          "id": "MICRO.5_1.01.negative_demand",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "elasticity-sign"
+        }
+      ],
+      "id": "q_a794585e4dfa3e08",
+      "novelty": "unassessed",
+      "query": {
+        "case": "elasticity-sign",
+        "chapters": [
+          "5 Elasticity"
+        ],
+        "concepts": [
+          "demand",
+          "elasticity",
+          "price"
+        ],
+        "id": "q_a794585e4dfa3e08",
+        "kind": "entailment",
+        "premises": [
+          "MICRO.5_2.01.zero_quantity_change"
+        ],
+        "purpose": "",
+        "scope": "elasticity-sign",
+        "target": "MICRO.5_1.01.negative_demand"
+      },
+      "scope": "elasticity-sign",
+      "solver": {
+        "activation_checks": [
+          {
+            "status": "unsat"
+          }
+        ],
+        "calls": 2,
+        "elapsed_s": 0.016163,
+        "id": "q_a794585e4dfa3e08",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "UNKNOWN",
+      "title": "蕴含的证书或前提相容性待核"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_9b6edd713f7072e6",
+      "claims": [
+        "MICRO.3_1.03",
+        "MICRO.3_4.01"
+      ],
+      "cluster": "ec3dc21bf843",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "3 Demand and Supply",
+          "claim_id": "MICRO.3_1.03",
+          "concepts": [
+            "equilibrium",
+            "demand",
+            "supply"
+          ],
+          "expr": "d0 == s0",
+          "id": "MICRO.3_1.03.equilibrium_def",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "binding-price-ceiling"
+        },
+        {
+          "chapter": "3 Demand and Supply",
+          "claim_id": "MICRO.3_4.01",
+          "concepts": [
+            "equilibrium",
+            "demand",
+            "supply",
+            "price"
+          ],
+          "expr": "implies(ceiling < eq,d1 > s1)",
+          "id": "MICRO.3_4.01.binding_excess_demand",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "binding-price-ceiling"
+        }
+      ],
+      "id": "q_9b6edd713f7072e6",
+      "novelty": "unassessed",
+      "query": {
+        "case": "binding-price-ceiling",
+        "chapters": [
+          "3 Demand and Supply"
+        ],
+        "concepts": [
+          "demand",
+          "equilibrium",
+          "price",
+          "supply"
+        ],
+        "id": "q_9b6edd713f7072e6",
+        "kind": "entailment",
+        "premises": [
+          "MICRO.3_1.03.equilibrium_def"
+        ],
+        "purpose": "",
+        "scope": "binding-price-ceiling",
+        "target": "MICRO.3_4.01.binding_excess_demand"
+      },
+      "scope": "binding-price-ceiling",
+      "solver": {
+        "assignment": {
+          "ceiling": 1,
+          "d0": 1,
+          "d1": 1,
+          "eq": 2,
+          "s0": 1,
+          "s1": 1
+        },
+        "calls": 9,
+        "elapsed_s": 0.008823,
+        "id": "q_9b6edd713f7072e6",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_ba6065536b2746d1",
+      "claims": [
+        "MICRO.5_1.01",
+        "MICRO.5_2.01"
+      ],
+      "cluster": "d9259a1862bc",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "5 Elasticity",
+          "claim_id": "MICRO.5_2.01",
+          "concepts": [
+            "demand",
+            "elasticity",
+            "price"
+          ],
+          "expr": "q2 == q1",
+          "id": "MICRO.5_2.01.zero_quantity_change",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "elasticity-sign"
+        },
+        {
+          "chapter": "5 Elasticity",
+          "claim_id": "MICRO.5_1.01",
+          "concepts": [
+            "demand",
+            "elasticity",
+            "price"
+          ],
+          "expr": "(q2 - q1) * (p2 - p1) < 0",
+          "id": "MICRO.5_1.01.negative",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "elasticity-sign"
+        }
+      ],
+      "id": "q_ba6065536b2746d1",
+      "novelty": "unassessed",
+      "query": {
+        "case": "elasticity-sign",
+        "chapters": [
+          "5 Elasticity"
+        ],
+        "concepts": [
+          "demand",
+          "elasticity",
+          "price"
+        ],
+        "id": "q_ba6065536b2746d1",
+        "kind": "entailment",
+        "premises": [
+          "MICRO.5_2.01.zero_quantity_change"
+        ],
+        "purpose": "",
+        "scope": "elasticity-sign",
+        "target": "MICRO.5_1.01.negative"
+      },
+      "scope": "elasticity-sign",
+      "solver": {
+        "assignment": {
+          "p1": 1,
+          "p2": 2,
+          "q1": 1,
+          "q2": 1
+        },
+        "calls": 5,
+        "elapsed_s": 0.013028,
+        "id": "q_ba6065536b2746d1",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_194fefca3f6dbfa1",
+      "claims": [
+        "MICRO.5_1.01",
+        "MICRO.5_1.02"
+      ],
+      "cluster": "90fc68bbc44d",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "5 Elasticity",
+          "claim_id": "MICRO.5_1.02",
+          "concepts": [
+            "elasticity",
+            "price",
+            "demand",
+            "supply"
+          ],
+          "expr": "p2 > p1",
+          "id": "MICRO.5_1.02.positive_price_delta",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "elasticity-sign"
+        },
+        {
+          "chapter": "5 Elasticity",
+          "claim_id": "MICRO.5_1.01",
+          "concepts": [
+            "demand",
+            "elasticity",
+            "price"
+          ],
+          "expr": "implies(q2 < q1, (q2 - q1) * (p2 - p1) < 0)",
+          "id": "MICRO.5_1.01.negative_demand",
+          "interpretation": "contextual",
+          "role": "target",
+          "scope": "elasticity-sign"
+        }
+      ],
+      "id": "q_194fefca3f6dbfa1",
+      "novelty": "unassessed",
+      "query": {
+        "case": "elasticity-sign",
+        "chapters": [
+          "5 Elasticity"
+        ],
+        "concepts": [
+          "demand",
+          "elasticity",
+          "price",
+          "supply"
+        ],
+        "id": "q_194fefca3f6dbfa1",
+        "kind": "entailment",
+        "premises": [
+          "MICRO.5_1.02.positive_price_delta"
+        ],
+        "purpose": "",
+        "scope": "elasticity-sign",
+        "target": "MICRO.5_1.01.negative_demand"
+      },
+      "scope": "elasticity-sign",
+      "solver": {
+        "activation_checks": [
+          {
+            "assignment": {
+              "p1": 1,
+              "p2": 2,
+              "q1": 2,
+              "q2": 1
+            },
+            "status": "sat"
+          }
+        ],
+        "calls": 7,
+        "elapsed_s": 0.017136,
+        "id": "q_194fefca3f6dbfa1",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "PROVED",
+      "title": "有限域内成立的非空洞蕴含"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_50e5c3baca62aeae",
+      "claims": [
+        "MICRO.5_1.01",
+        "MICRO.5_1.02"
+      ],
+      "cluster": "d9259a1862bc",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "5 Elasticity",
+          "claim_id": "MICRO.5_1.02",
+          "concepts": [
+            "elasticity",
+            "price",
+            "demand",
+            "supply"
+          ],
+          "expr": "p2 > p1",
+          "id": "MICRO.5_1.02.positive_price_delta",
+          "interpretation": "contextual",
+          "role": "premise",
+          "scope": "elasticity-sign"
+        },
+        {
+          "chapter": "5 Elasticity",
+          "claim_id": "MICRO.5_1.01",
+          "concepts": [
+            "demand",
+            "elasticity",
+            "price"
+          ],
+          "expr": "(q2 - q1) * (p2 - p1) < 0",
+          "id": "MICRO.5_1.01.negative",
+          "interpretation": "literal",
+          "role": "target",
+          "scope": "elasticity-sign"
+        }
+      ],
+      "id": "q_50e5c3baca62aeae",
+      "novelty": "unassessed",
+      "query": {
+        "case": "elasticity-sign",
+        "chapters": [
+          "5 Elasticity"
+        ],
+        "concepts": [
+          "demand",
+          "elasticity",
+          "price",
+          "supply"
+        ],
+        "id": "q_50e5c3baca62aeae",
+        "kind": "entailment",
+        "premises": [
+          "MICRO.5_1.02.positive_price_delta"
+        ],
+        "purpose": "",
+        "scope": "elasticity-sign",
+        "target": "MICRO.5_1.01.negative"
+      },
+      "scope": "elasticity-sign",
+      "solver": {
+        "assignment": {
+          "p1": 1,
+          "p2": 2,
+          "q1": 1,
+          "q2": 1
+        },
+        "calls": 5,
+        "elapsed_s": 0.01473,
+        "id": "q_50e5c3baca62aeae",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "MICRO.3_1.01"
+      ],
+      "cluster": "e8b5a6dfc3a9",
+      "evidence": "E0",
+      "id": "emp_e8b5a6dfc3a9",
+      "novelty": "unassessed",
+      "scope": "同一需求曲线；通常成立",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "MICRO.3_1.02"
+      ],
+      "cluster": "04b365a6f6f0",
+      "evidence": "E0",
+      "id": "emp_04b365a6f6f0",
+      "novelty": "unassessed",
+      "scope": "同一供给曲线；通常成立",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "MICRO.6_3.01"
+      ],
+      "cluster": "9b56f2029a34",
+      "evidence": "E0",
+      "id": "emp_9b56f2029a34",
+      "novelty": "unassessed",
+      "scope": "情境、受试者和经验研究",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "MICRO.15_2.01"
+      ],
+      "cluster": "0e0856978161",
+      "evidence": "E0",
+      "id": "emp_0e0856978161",
+      "novelty": "unassessed",
+      "scope": "计划资格规则及实际就业反应",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "MICRO.16_1.01"
+      ],
+      "cluster": "1d4e882059c3",
+      "evidence": "E0",
+      "id": "emp_1d4e882059c3",
+      "novelty": "unassessed",
+      "scope": "质量不可直接观测、没有足以改变估计的可靠信号",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    }
+  ],
+  "stats": {
+    "attempted_claims": 18,
+    "claim_types": {
+      "causal": 2,
+      "conditional": 16,
+      "definition": 19,
+      "empirical": 1,
+      "existential": 4,
+      "identity": 7,
+      "tendency": 2,
+      "universal": 3
+    },
+    "claims": 54,
+    "compiled_claims": 18,
+    "concepts": 28,
+    "coverage": {
+      "ancillary_pages_read": 143,
+      "basis": "章节介绍＋全部编号节逐页读取 HTML 正文文本块为广扫分母；摘要和图注表格另计；不声称图形细节经 OCR 或对全部段落完成人工语义验证。核心命题有单独证据定位。",
+      "body_characters": 1138266,
+      "body_sections_read": 96,
+      "body_sections_total": 96,
+      "indexed_figures": 201,
+      "indexed_tables": 174,
+      "read_chapters": 20,
+      "scanned_fraction": 1.0,
+      "total_chapters": 20
+    },
+    "eligible_claims": 43,
+    "enumerated_queries": 34,
+    "finding_clusters_by_evidence": {
+      "E0": 7,
+      "E2": 19,
+      "E3": 4
+    },
+    "formalization_errors": 2,
+    "known_disputes": 3,
+    "lean_issue_clusters": 10,
+    "lean_seconds": 2.532,
+    "new_inference_clusters": 0,
+    "novelty_candidates": 0,
+    "potential_issue_clusters": 10,
+    "query_count": 34,
+    "query_statuses": {
+      "COMPATIBLE": 4,
+      "COUNTERMODEL": 23,
+      "PROVED": 4,
+      "UNKNOWN": 3
+    },
+    "reviewed_issue_clusters": 4,
+    "solver_calls": 199,
+    "solver_seconds": 0.382,
+    "source_reviewed_claims": 11,
+    "unresolved": 17,
+    "verified_inference_clusters": 0,
+    "verified_queries": 31
+  }
+}

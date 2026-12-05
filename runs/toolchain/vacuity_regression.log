@@ -1,0 +1,4 @@
+['p'] implies(not p, q) ['unsat'] Premises or an asserted implication antecedent lack a feasible activation
+['p'] implies(p, p) ['sat'] 
+['p'] implies(p, implies(not p, q)) ['unsat'] Premises or an asserted implication antecedent lack a feasible activation
+[] implies(p, p) and implies(not p, not p) ['sat', 'sat'] 

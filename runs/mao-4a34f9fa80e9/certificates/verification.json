@@ -1,0 +1,486 @@
+{
+  "build": {
+    "command": [
+      "lake",
+      "build"
+    ],
+    "exit": 0,
+    "output": "ℹ [2/3] Replayed BookLeanCertificates\ninfo: BookLeanCertificates.lean:7:0: 'BookLeanCertificates.q_13a53f2aae43d2de' does not depend on any axioms\ninfo: BookLeanCertificates.lean:11:0: 'BookLeanCertificates.q_bff73751a6b89b20' does not depend on any axioms\ninfo: BookLeanCertificates.lean:15:0: 'BookLeanCertificates.q_4cc76ba218fa192b' does not depend on any axioms\ninfo: BookLeanCertificates.lean:19:0: 'BookLeanCertificates.q_2be960128ce7a5bc' does not depend on any axioms\ninfo: BookLeanCertificates.lean:23:0: 'BookLeanCertificates.q_f3269d1a9a8f8411' does not depend on any axioms\ninfo: BookLeanCertificates.lean:27:0: 'BookLeanCertificates.q_633ec2fb474e9677' does not depend on any axioms\ninfo: BookLeanCertificates.lean:31:0: 'BookLeanCertificates.q_16092358dc03c83a' does not depend on any axioms\ninfo: BookLeanCertificates.lean:35:0: 'BookLeanCertificates.q_8b8ec7f256622be3' does not depend on any axioms\ninfo: BookLeanCertificates.lean:39:0: 'BookLeanCertificates.q_09d954bf55cc41a3' does not depend on any axioms\ninfo: BookLeanCertificates.lean:43:0: 'BookLeanCertificates.q_78e1d65b37013b2f' does not depend on any axioms\ninfo: BookLeanCertificates.lean:47:0: 'BookLeanCertificates.q_b222f0f7d52e617f' does not depend on any axioms\ninfo: BookLeanCertificates.lean:51:0: 'BookLeanCertificates.q_7ca18d25748c6293' does not depend on any axioms\ninfo: BookLeanCertificates.lean:55:0: 'BookLeanCertificates.q_372f216a42478e61' does not depend on any axioms\ninfo: BookLeanCertificates.lean:59:0: 'BookLeanCertificates.q_535086e27039403c' does not depend on any axioms\ninfo: BookLeanCertificates.lean:63:0: 'BookLeanCertificates.q_959509453696dfe3' does not depend on any axioms\ninfo: BookLeanCertificates.lean:67:0: 'BookLeanCertificates.q_36b438d117256062' does not depend on any axioms\ninfo: BookLeanCertificates.lean:71:0: 'BookLeanCertificates.q_7026152826309b76' does not depend on any axioms\ninfo: BookLeanCertificates.lean:75:0: 'BookLeanCertificates.q_c5b7c9b2aa554697' does not depend on any axioms\ninfo: BookLeanCertificates.lean:79:0: 'BookLeanCertificates.q_a8ce2b5d31f0cb54' does not depend on any axioms\ninfo: BookLeanCertificates.lean:83:0: 'BookLeanCertificates.q_6e9a66554c661ac9' does not depend on any axioms\ninfo: BookLeanCertificates.lean:87:0: 'BookLeanCertificates.q_e5e08916e41f4721' does not depend on any axioms\ninfo: BookLeanCertificates.lean:91:0: 'BookLeanCertificates.q_91a3f86e7b84e7af' does not depend on any axioms\ninfo: BookLeanCertificates.lean:95:0: 'BookLeanCertificates.q_b2058f3a2cd9db88' does not depend on any axioms\ninfo: BookLeanCertificates.lean:99:0: 'BookLeanCertificates.q_300c7755481cb7b7' does not depend on any axioms\ninfo: BookLeanCertificates.lean:103:0: 'BookLeanCertificates.q_f32131aa497454c8' does not depend on any axioms\ninfo: BookLeanCertificates.lean:107:0: 'BookLeanCertificates.q_ce0d78bac057f860' does not depend on any axioms\ninfo: BookLeanCertificates.lean:111:0: 'BookLeanCertificates.q_d45f270ae3abd2b1' does not depend on any axioms\ninfo: BookLeanCertificates.lean:115:0: 'BookLeanCertificates.q_72cc0c5701489c1b' does not depend on any axioms\ninfo: BookLeanCertificates.lean:119:0: 'BookLeanCertificates.q_4d1efceec9690ca7' does not depend on any axioms\ninfo: BookLeanCertificates.lean:123:0: 'BookLeanCertificates.q_4db18342ed307715' does not depend on any axioms\ninfo: BookLeanCertificates.lean:127:0: 'BookLeanCertificates.q_ee721662503cd668' does not depend on any axioms\ninfo: BookLeanCertificates.lean:131:0: 'BookLeanCertificates.q_16239926b14ea18e' does not depend on any axioms\ninfo: BookLeanCertificates.lean:135:0: 'BookLeanCertificates.q_d2a065f0ae14df0b' does not depend on any axioms\ninfo: BookLeanCertificates.lean:139:0: 'BookLeanCertificates.q_8d9b9d09fd9205ac' does not depend on any axioms\ninfo: BookLeanCertificates.lean:143:0: 'BookLeanCertificates.q_7748921f6c0ffb70' does not depend on any axioms\ninfo: BookLeanCertificates.lean:147:0: 'BookLeanCertificates.q_723a900f82b0153b' does not depend on any axioms\ninfo: BookLeanCertificates.lean:151:0: 'BookLeanCertificates.q_b741b8e999295099' does not depend on any axioms\ninfo: BookLeanCertificates.lean:155:0: 'BookLeanCertificates.q_06fca41cfc6f085e' does not depend on any axioms\ninfo: BookLeanCertificates.lean:159:0: 'BookLeanCertificates.q_29c10904f694fc31' does not depend on any axioms\ninfo: BookLeanCertificates.lean:163:0: 'BookLeanCertificates.q_37589b0f566d3939' does not depend on any axioms\ninfo: BookLeanCertificates.lean:167:0: 'BookLeanCertificates.q_cba0d70cdc7c12e4' does not depend on any axioms\ninfo: BookLeanCertificates.lean:171:0: 'BookLeanCertificates.q_df2c1084ea0f8242' does not depend on any axioms\ninfo: BookLeanCertificates.lean:175:0: 'BookLeanCertificates.q_f2f3d7f834aaf536' does not depend on any axioms\ninfo: BookLeanCertificates.lean:179:0: 'BookLeanCertificates.q_9b9be7e63dab84fd' does not depend on any axioms\ninfo: BookLeanCertificates.lean:183:0: 'BookLeanCertificates.q_d2c58bc19cdeed12' does not depend on any axioms\ninfo: BookLeanCertificates.lean:187:0: 'BookLeanCertificates.q_5183ec898adc50d2' does not depend on any axioms\ninfo: BookLeanCertificates.lean:191:0: 'BookLeanCertificates.q_49f88e61ac599583' does not depend on any axioms\ninfo: BookLeanCertificates.lean:195:0: 'BookLeanCertificates.q_4a0e5ce64e9527cb' does not depend on any axioms\ninfo: BookLeanCertificates.lean:199:0: 'BookLeanCertificates.q_93796fed3aa69fef' does not depend on any axioms\ninfo: BookLeanCertificates.lean:203:0: 'BookLeanCertificates.q_0d62b7c6d976ae56' does not depend on any axioms\ninfo: BookLeanCertificates.lean:207:0: 'BookLeanCertificates.q_c761f2f3b51fe141' does not depend on any axioms\ninfo: BookLeanCertificates.lean:211:0: 'BookLeanCertificates.q_0153b38ff221a330' does not depend on any axioms\ninfo: BookLeanCertificates.lean:215:0: 'BookLeanCertificates.q_486615dbc8b3e22c' does not depend on any axioms\ninfo: BookLeanCertificates.lean:219:0: 'BookLeanCertificates.q_4ba69395ecaebdb0' does not depend on any axioms\ninfo: BookLeanCertificates.lean:223:0: 'BookLeanCertificates.q_d9c683d7cc7225b8' does not depend on any axioms\nBuild completed successfully (3 jobs).\n",
+    "seconds": 0.162
+  },
+  "initial": {
+    "command": [
+      "lean",
+      "E:\\leanreasearch\\BookLean\\runs\\mao-4a34f9fa80e9\\certificates\\Attempts.lean"
+    ],
+    "exit": 0,
+    "output": "'BookLeanCertificates.q_13a53f2aae43d2de' does not depend on any axioms\n'BookLeanCertificates.q_bff73751a6b89b20' does not depend on any axioms\n'BookLeanCertificates.q_4cc76ba218fa192b' does not depend on any axioms\n'BookLeanCertificates.q_2be960128ce7a5bc' does not depend on any axioms\n'BookLeanCertificates.q_f3269d1a9a8f8411' does not depend on any axioms\n'BookLeanCertificates.q_633ec2fb474e9677' does not depend on any axioms\n'BookLeanCertificates.q_16092358dc03c83a' does not depend on any axioms\n'BookLeanCertificates.q_8b8ec7f256622be3' does not depend on any axioms\n'BookLeanCertificates.q_09d954bf55cc41a3' does not depend on any axioms\n'BookLeanCertificates.q_78e1d65b37013b2f' does not depend on any axioms\n'BookLeanCertificates.q_b222f0f7d52e617f' does not depend on any axioms\n'BookLeanCertificates.q_7ca18d25748c6293' does not depend on any axioms\n'BookLeanCertificates.q_372f216a42478e61' does not depend on any axioms\n'BookLeanCertificates.q_535086e27039403c' does not depend on any axioms\n'BookLeanCertificates.q_959509453696dfe3' does not depend on any axioms\n'BookLeanCertificates.q_36b438d117256062' does not depend on any axioms\n'BookLeanCertificates.q_7026152826309b76' does not depend on any axioms\n'BookLeanCertificates.q_c5b7c9b2aa554697' does not depend on any axioms\n'BookLeanCertificates.q_a8ce2b5d31f0cb54' does not depend on any axioms\n'BookLeanCertificates.q_6e9a66554c661ac9' does not depend on any axioms\n'BookLeanCertificates.q_e5e08916e41f4721' does not depend on any axioms\n'BookLeanCertificates.q_91a3f86e7b84e7af' does not depend on any axioms\n'BookLeanCertificates.q_b2058f3a2cd9db88' does not depend on any axioms\n'BookLeanCertificates.q_300c7755481cb7b7' does not depend on any axioms\n'BookLeanCertificates.q_f32131aa497454c8' does not depend on any axioms\n'BookLeanCertificates.q_ce0d78bac057f860' does not depend on any axioms\n'BookLeanCertificates.q_d45f270ae3abd2b1' does not depend on any axioms\n'BookLeanCertificates.q_72cc0c5701489c1b' does not depend on any axioms\n'BookLeanCertificates.q_4d1efceec9690ca7' does not depend on any axioms\n'BookLeanCertificates.q_4db18342ed307715' does not depend on any axioms\n'BookLeanCertificates.q_ee721662503cd668' does not depend on any axioms\n'BookLeanCertificates.q_16239926b14ea18e' does not depend on any axioms\n'BookLeanCertificates.q_d2a065f0ae14df0b' does not depend on any axioms\n'BookLeanCertificates.q_8d9b9d09fd9205ac' does not depend on any axioms\n'BookLeanCertificates.q_7748921f6c0ffb70' does not depend on any axioms\n'BookLeanCertificates.q_723a900f82b0153b' does not depend on any axioms\n'BookLeanCertificates.q_b741b8e999295099' does not depend on any axioms\n'BookLeanCertificates.q_06fca41cfc6f085e' does not depend on any axioms\n'BookLeanCertificates.q_29c10904f694fc31' does not depend on any axioms\n'BookLeanCertificates.q_37589b0f566d3939' does not depend on any axioms\n'BookLeanCertificates.q_cba0d70cdc7c12e4' does not depend on any axioms\n'BookLeanCertificates.q_df2c1084ea0f8242' does not depend on any axioms\n'BookLeanCertificates.q_f2f3d7f834aaf536' does not depend on any axioms\n'BookLeanCertificates.q_9b9be7e63dab84fd' does not depend on any axioms\n'BookLeanCertificates.q_d2c58bc19cdeed12' does not depend on any axioms\n'BookLeanCertificates.q_5183ec898adc50d2' does not depend on any axioms\n'BookLeanCertificates.q_49f88e61ac599583' does not depend on any axioms\n'BookLeanCertificates.q_4a0e5ce64e9527cb' does not depend on any axioms\n'BookLeanCertificates.q_93796fed3aa69fef' does not depend on any axioms\n'BookLeanCertificates.q_0d62b7c6d976ae56' does not depend on any axioms\n'BookLeanCertificates.q_c761f2f3b51fe141' does not depend on any axioms\n'BookLeanCertificates.q_0153b38ff221a330' does not depend on any axioms\n'BookLeanCertificates.q_486615dbc8b3e22c' does not depend on any axioms\n'BookLeanCertificates.q_4ba69395ecaebdb0' does not depend on any axioms\n'BookLeanCertificates.q_d9c683d7cc7225b8' does not depend on any axioms\n",
+    "seconds": 1.533
+  },
+  "kernel_replay": {
+    "command": [
+      "lake",
+      "env",
+      "leanchecker",
+      "--fresh",
+      "BookLeanCertificates"
+    ],
+    "exit": 0,
+    "output": "",
+    "seconds": 84.154
+  },
+  "lean_sha256": "977e3b0aab015938d9103d6ce391b31cdc811668684755eba10848e677934e0c",
+  "queries_sha256": "0f1e9b2834f4032d7157fa4d48c0b30ed2bfd49293e430fef32690dfe6d4857e",
+  "rows": {
+    "q_0153b38ff221a330": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_0153b38ff221a330": []
+      },
+      "verified": true
+    },
+    "q_06fca41cfc6f085e": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_06fca41cfc6f085e": []
+      },
+      "verified": true
+    },
+    "q_09d954bf55cc41a3": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_09d954bf55cc41a3": []
+      },
+      "verified": true
+    },
+    "q_0d62b7c6d976ae56": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_0d62b7c6d976ae56": []
+      },
+      "verified": true
+    },
+    "q_13a53f2aae43d2de": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_13a53f2aae43d2de": []
+      },
+      "verified": true
+    },
+    "q_16092358dc03c83a": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_16092358dc03c83a": []
+      },
+      "verified": true
+    },
+    "q_16239926b14ea18e": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_16239926b14ea18e": []
+      },
+      "verified": true
+    },
+    "q_29c10904f694fc31": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_29c10904f694fc31": []
+      },
+      "verified": true
+    },
+    "q_2be960128ce7a5bc": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_2be960128ce7a5bc": []
+      },
+      "verified": true
+    },
+    "q_300c7755481cb7b7": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_300c7755481cb7b7": []
+      },
+      "verified": true
+    },
+    "q_36b438d117256062": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_36b438d117256062": []
+      },
+      "verified": true
+    },
+    "q_372f216a42478e61": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_372f216a42478e61": []
+      },
+      "verified": true
+    },
+    "q_37589b0f566d3939": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_37589b0f566d3939": []
+      },
+      "verified": true
+    },
+    "q_486615dbc8b3e22c": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_486615dbc8b3e22c": []
+      },
+      "verified": true
+    },
+    "q_49f88e61ac599583": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_49f88e61ac599583": []
+      },
+      "verified": true
+    },
+    "q_4a0e5ce64e9527cb": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_4a0e5ce64e9527cb": []
+      },
+      "verified": true
+    },
+    "q_4ba69395ecaebdb0": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_4ba69395ecaebdb0": []
+      },
+      "verified": true
+    },
+    "q_4cc76ba218fa192b": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_4cc76ba218fa192b": []
+      },
+      "verified": true
+    },
+    "q_4d1efceec9690ca7": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_4d1efceec9690ca7": []
+      },
+      "verified": true
+    },
+    "q_4db18342ed307715": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_4db18342ed307715": []
+      },
+      "verified": true
+    },
+    "q_5183ec898adc50d2": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_5183ec898adc50d2": []
+      },
+      "verified": true
+    },
+    "q_535086e27039403c": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_535086e27039403c": []
+      },
+      "verified": true
+    },
+    "q_633ec2fb474e9677": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_633ec2fb474e9677": []
+      },
+      "verified": true
+    },
+    "q_6e9a66554c661ac9": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_6e9a66554c661ac9": []
+      },
+      "verified": true
+    },
+    "q_7026152826309b76": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_7026152826309b76": []
+      },
+      "verified": true
+    },
+    "q_723a900f82b0153b": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_723a900f82b0153b": []
+      },
+      "verified": true
+    },
+    "q_72cc0c5701489c1b": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_72cc0c5701489c1b": []
+      },
+      "verified": true
+    },
+    "q_7748921f6c0ffb70": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_7748921f6c0ffb70": []
+      },
+      "verified": true
+    },
+    "q_78e1d65b37013b2f": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_78e1d65b37013b2f": []
+      },
+      "verified": true
+    },
+    "q_7ca18d25748c6293": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_7ca18d25748c6293": []
+      },
+      "verified": true
+    },
+    "q_8b8ec7f256622be3": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_8b8ec7f256622be3": []
+      },
+      "verified": true
+    },
+    "q_8d9b9d09fd9205ac": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_8d9b9d09fd9205ac": []
+      },
+      "verified": true
+    },
+    "q_91a3f86e7b84e7af": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_91a3f86e7b84e7af": []
+      },
+      "verified": true
+    },
+    "q_93796fed3aa69fef": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_93796fed3aa69fef": []
+      },
+      "verified": true
+    },
+    "q_959509453696dfe3": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_959509453696dfe3": []
+      },
+      "verified": true
+    },
+    "q_9b9be7e63dab84fd": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_9b9be7e63dab84fd": []
+      },
+      "verified": true
+    },
+    "q_a8ce2b5d31f0cb54": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_a8ce2b5d31f0cb54": []
+      },
+      "verified": true
+    },
+    "q_b2058f3a2cd9db88": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_b2058f3a2cd9db88": []
+      },
+      "verified": true
+    },
+    "q_b222f0f7d52e617f": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_b222f0f7d52e617f": []
+      },
+      "verified": true
+    },
+    "q_b741b8e999295099": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_b741b8e999295099": []
+      },
+      "verified": true
+    },
+    "q_bff73751a6b89b20": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_bff73751a6b89b20": []
+      },
+      "verified": true
+    },
+    "q_c5b7c9b2aa554697": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_c5b7c9b2aa554697": []
+      },
+      "verified": true
+    },
+    "q_c761f2f3b51fe141": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_c761f2f3b51fe141": []
+      },
+      "verified": true
+    },
+    "q_cba0d70cdc7c12e4": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_cba0d70cdc7c12e4": []
+      },
+      "verified": true
+    },
+    "q_ce0d78bac057f860": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_ce0d78bac057f860": []
+      },
+      "verified": true
+    },
+    "q_d2a065f0ae14df0b": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_d2a065f0ae14df0b": []
+      },
+      "verified": true
+    },
+    "q_d2c58bc19cdeed12": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_d2c58bc19cdeed12": []
+      },
+      "verified": true
+    },
+    "q_d45f270ae3abd2b1": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_d45f270ae3abd2b1": []
+      },
+      "verified": true
+    },
+    "q_d9c683d7cc7225b8": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_d9c683d7cc7225b8": []
+      },
+      "verified": true
+    },
+    "q_df2c1084ea0f8242": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_df2c1084ea0f8242": []
+      },
+      "verified": true
+    },
+    "q_e5e08916e41f4721": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_e5e08916e41f4721": []
+      },
+      "verified": true
+    },
+    "q_ee721662503cd668": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_ee721662503cd668": []
+      },
+      "verified": true
+    },
+    "q_f2f3d7f834aaf536": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_f2f3d7f834aaf536": []
+      },
+      "verified": true
+    },
+    "q_f32131aa497454c8": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_f32131aa497454c8": []
+      },
+      "verified": true
+    },
+    "q_f3269d1a9a8f8411": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_f3269d1a9a8f8411": []
+      },
+      "verified": true
+    }
+  },
+  "search_sha256": "bcd3af9b1d3f669afdb41a769b5c9d1353a8ff606ab11c009d93c50248083a06",
+  "version": {
+    "command": [
+      "lean",
+      "--version"
+    ],
+    "exit": 0,
+    "output": "Lean (version 4.29.0, x86_64-w64-windows-gnu, commit 98dc76e3c0a9b856c9b98726b713fb04fab16740, Release)\n",
+    "seconds": 0.048
+  }
+}

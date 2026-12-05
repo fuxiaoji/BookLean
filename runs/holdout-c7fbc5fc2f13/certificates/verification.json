@@ -1,0 +1,194 @@
+{
+  "build": {
+    "command": [
+      "lake",
+      "build"
+    ],
+    "exit": 0,
+    "output": "ℹ [2/3] Replayed BookLeanCertificates\ninfo: BookLeanCertificates.lean:7:0: 'BookLeanCertificates.q_41b16b033278bbc0' does not depend on any axioms\ninfo: BookLeanCertificates.lean:10:0: 'BookLeanCertificates.q_5f28a740319d9c0b' depends on axioms: [propext, Quot.sound]\ninfo: BookLeanCertificates.lean:14:0: 'BookLeanCertificates.q_5f28a740319d9c0b_feasible' does not depend on any axioms\ninfo: BookLeanCertificates.lean:17:0: 'BookLeanCertificates.q_2da6847efee1845b' depends on axioms: [propext, Quot.sound]\ninfo: BookLeanCertificates.lean:20:0: 'BookLeanCertificates.q_2da6847efee1845b_feasible' does not depend on any axioms\ninfo: BookLeanCertificates.lean:24:0: 'BookLeanCertificates.q_4e8d9eaa47b751ff' does not depend on any axioms\ninfo: BookLeanCertificates.lean:28:0: 'BookLeanCertificates.q_3671076ad997fade' does not depend on any axioms\ninfo: BookLeanCertificates.lean:32:0: 'BookLeanCertificates.q_40f8d87a9786f82d' does not depend on any axioms\ninfo: BookLeanCertificates.lean:36:0: 'BookLeanCertificates.q_e7db99018260e206' does not depend on any axioms\ninfo: BookLeanCertificates.lean:40:0: 'BookLeanCertificates.q_b0a50efc4152925c' does not depend on any axioms\ninfo: BookLeanCertificates.lean:44:0: 'BookLeanCertificates.q_9add6012a16594ac' does not depend on any axioms\ninfo: BookLeanCertificates.lean:48:0: 'BookLeanCertificates.q_0cade28c844f97f0' does not depend on any axioms\ninfo: BookLeanCertificates.lean:52:0: 'BookLeanCertificates.q_814103fd95954357' does not depend on any axioms\ninfo: BookLeanCertificates.lean:56:0: 'BookLeanCertificates.q_97558348b5e6f320' does not depend on any axioms\ninfo: BookLeanCertificates.lean:59:0: 'BookLeanCertificates.q_cbb790cbc15aee4a' depends on axioms: [propext, Quot.sound]\ninfo: BookLeanCertificates.lean:63:0: 'BookLeanCertificates.q_cbb790cbc15aee4a_feasible' does not depend on any axioms\ninfo: BookLeanCertificates.lean:67:0: 'BookLeanCertificates.q_9ca9764bcd5c47a4' does not depend on any axioms\ninfo: BookLeanCertificates.lean:70:0: 'BookLeanCertificates.q_826e357a4c61c4dc' depends on axioms: [propext, Quot.sound]\ninfo: BookLeanCertificates.lean:74:0: 'BookLeanCertificates.q_826e357a4c61c4dc_feasible' does not depend on any axioms\ninfo: BookLeanCertificates.lean:77:0: 'BookLeanCertificates.q_ec0ecfe29807411a' depends on axioms: [propext, Quot.sound]\ninfo: BookLeanCertificates.lean:81:0: 'BookLeanCertificates.q_ec0ecfe29807411a_feasible' does not depend on any axioms\nBuild completed successfully (3 jobs).\n",
+    "seconds": 0.155
+  },
+  "initial": {
+    "command": [
+      "lean",
+      "E:\\leanreasearch\\BookLean\\runs\\holdout-c7fbc5fc2f13\\certificates\\Attempts.lean"
+    ],
+    "exit": 0,
+    "output": "'BookLeanCertificates.q_41b16b033278bbc0' does not depend on any axioms\n'BookLeanCertificates.q_5f28a740319d9c0b' depends on axioms: [propext, Quot.sound]\n'BookLeanCertificates.q_5f28a740319d9c0b_feasible' does not depend on any axioms\n'BookLeanCertificates.q_2da6847efee1845b' depends on axioms: [propext, Quot.sound]\n'BookLeanCertificates.q_2da6847efee1845b_feasible' does not depend on any axioms\n'BookLeanCertificates.q_4e8d9eaa47b751ff' does not depend on any axioms\n'BookLeanCertificates.q_3671076ad997fade' does not depend on any axioms\n'BookLeanCertificates.q_40f8d87a9786f82d' does not depend on any axioms\n'BookLeanCertificates.q_e7db99018260e206' does not depend on any axioms\n'BookLeanCertificates.q_b0a50efc4152925c' does not depend on any axioms\n'BookLeanCertificates.q_9add6012a16594ac' does not depend on any axioms\n'BookLeanCertificates.q_0cade28c844f97f0' does not depend on any axioms\n'BookLeanCertificates.q_814103fd95954357' does not depend on any axioms\n'BookLeanCertificates.q_97558348b5e6f320' does not depend on any axioms\n'BookLeanCertificates.q_cbb790cbc15aee4a' depends on axioms: [propext, Quot.sound]\n'BookLeanCertificates.q_cbb790cbc15aee4a_feasible' does not depend on any axioms\n'BookLeanCertificates.q_9ca9764bcd5c47a4' does not depend on any axioms\n'BookLeanCertificates.q_826e357a4c61c4dc' depends on axioms: [propext, Quot.sound]\n'BookLeanCertificates.q_826e357a4c61c4dc_feasible' does not depend on any axioms\n'BookLeanCertificates.q_ec0ecfe29807411a' depends on axioms: [propext, Quot.sound]\n'BookLeanCertificates.q_ec0ecfe29807411a_feasible' does not depend on any axioms\n",
+    "seconds": 1.398
+  },
+  "kernel_replay": {
+    "command": [
+      "lake",
+      "env",
+      "leanchecker",
+      "--fresh",
+      "BookLeanCertificates"
+    ],
+    "exit": 0,
+    "output": "",
+    "seconds": 84.014
+  },
+  "lean_sha256": "72619de5877ce96592de09215c500052ba86cc635d8a5d90b5f8852aeb29e244",
+  "queries_sha256": "3fdc0fdd25ae534fb468fc0d6e16c1bf7125407658ac2141f510513435ab65cf",
+  "rows": {
+    "q_0cade28c844f97f0": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_0cade28c844f97f0": []
+      },
+      "verified": true
+    },
+    "q_2da6847efee1845b": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_2da6847efee1845b": [
+          "Quot.sound",
+          "propext"
+        ],
+        "q_2da6847efee1845b_feasible": []
+      },
+      "verified": true
+    },
+    "q_3671076ad997fade": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_3671076ad997fade": []
+      },
+      "verified": true
+    },
+    "q_40f8d87a9786f82d": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_40f8d87a9786f82d": []
+      },
+      "verified": true
+    },
+    "q_41b16b033278bbc0": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_41b16b033278bbc0": []
+      },
+      "verified": true
+    },
+    "q_4e8d9eaa47b751ff": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_4e8d9eaa47b751ff": []
+      },
+      "verified": true
+    },
+    "q_5f28a740319d9c0b": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_5f28a740319d9c0b": [
+          "Quot.sound",
+          "propext"
+        ],
+        "q_5f28a740319d9c0b_feasible": []
+      },
+      "verified": true
+    },
+    "q_814103fd95954357": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_814103fd95954357": []
+      },
+      "verified": true
+    },
+    "q_826e357a4c61c4dc": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_826e357a4c61c4dc": [
+          "Quot.sound",
+          "propext"
+        ],
+        "q_826e357a4c61c4dc_feasible": []
+      },
+      "verified": true
+    },
+    "q_97558348b5e6f320": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_97558348b5e6f320": []
+      },
+      "verified": true
+    },
+    "q_9add6012a16594ac": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_9add6012a16594ac": []
+      },
+      "verified": true
+    },
+    "q_9ca9764bcd5c47a4": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_9ca9764bcd5c47a4": []
+      },
+      "verified": true
+    },
+    "q_b0a50efc4152925c": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_b0a50efc4152925c": []
+      },
+      "verified": true
+    },
+    "q_cbb790cbc15aee4a": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_cbb790cbc15aee4a": [
+          "Quot.sound",
+          "propext"
+        ],
+        "q_cbb790cbc15aee4a_feasible": []
+      },
+      "verified": true
+    },
+    "q_e7db99018260e206": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_e7db99018260e206": []
+      },
+      "verified": true
+    },
+    "q_ec0ecfe29807411a": {
+      "deletion_minimal": false,
+      "reason": "",
+      "theorems": {
+        "q_ec0ecfe29807411a": [
+          "Quot.sound",
+          "propext"
+        ],
+        "q_ec0ecfe29807411a_feasible": []
+      },
+      "verified": true
+    }
+  },
+  "search_sha256": "6081d93d0b761c3fd50c2abf83faecc6a5568b8c5318b32845bebfbe56b20d2f",
+  "version": {
+    "command": [
+      "lean",
+      "--version"
+    ],
+    "exit": 0,
+    "output": "Lean (version 4.29.0, x86_64-w64-windows-gnu, commit 98dc76e3c0a9b856c9b98726b713fb04fab16740, Release)\n",
+    "seconds": 0.041
+  }
+}

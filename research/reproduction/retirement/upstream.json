@@ -1,0 +1,31 @@
+{
+  "repository": "https://github.com/lexifina/global-law",
+  "revision": "b4d1fe5a9cfb796d1daa43c01d5d9dc447c53a5e",
+  "license": "CC0-1.0",
+  "files": {
+    "USTax/Retirement/Rules.lean": {
+      "upstream_path": "lean-proofs/tax/archive/us-tax/USTax/Retirement/Rules.lean",
+      "sha256": "2712d20e5d733ee90d4e17f980c27ad4f612c00a58da2d80d2861a1f4a03dc69"
+    },
+    "USTax/Retirement/Theorems.lean": {
+      "upstream_path": "lean-proofs/tax/archive/us-tax/USTax/Retirement/Theorems.lean",
+      "sha256": "820b1f4de5f81ac674187fadf5e5c1887f68afcd5746b2a6e1d6eec7b756a352"
+    },
+    "USTax/Retirement/Found.lean": {
+      "upstream_path": "lean-proofs/tax/archive/us-tax/USTax/Retirement/Found.lean",
+      "sha256": "9d9f345bb936855dd34b047881b32a7568255c087482280f19fe21f19997a201"
+    },
+    "USTax/Retirement/Search.lean": {
+      "upstream_path": "lean-proofs/tax/archive/us-tax/USTax/Retirement/Search.lean",
+      "sha256": "d98f14c578026bcd9879006979adb51a743a2b9ebd66953432a6ea12eb2c7b83"
+    },
+    "LICENSE.lexifina.md": {
+      "upstream_path": "LICENSE.md",
+      "sha256": "daf7a533aed304b8e9de92f84af3851babb164316cd56fb14900392380a3c651"
+    },
+    "lean-toolchain": {
+      "upstream_path": "lean-proofs/lean-toolchain",
+      "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    }
+  }
+}

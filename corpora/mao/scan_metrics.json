@@ -1,0 +1,37 @@
+{
+  "source_pages_acquired": 19,
+  "numbered_chapters_in_scope": 19,
+  "indexed_chapters": 19,
+  "chapters_with_claims": 4,
+  "indexed_character_denominator": 267302,
+  "unique_registered_span_characters": 30316,
+  "registered_span_indexed_character_ratio": 0.113415,
+  "unique_registered_span_blocks": 123,
+  "indexed_blocks": 1502,
+  "primary_HTML_table_count": 0,
+  "primary_HTML_image_count": 0,
+  "primary_HTML_superscript_count": 640,
+  "replacement_characters": 0,
+  "claims": 41,
+  "eligible_claims": 25,
+  "modeled_claims": 19,
+  "formula_groups": 31,
+  "claim_types": {
+    "causal": 2,
+    "definition": 6,
+    "tendency": 4,
+    "conditional": 16,
+    "normative": 4,
+    "universal": 2,
+    "analogy": 2,
+    "existential": 3,
+    "empirical": 2
+  },
+  "claim_counts_by_source": {
+    "MAO.practice": 13,
+    "MAO.contradiction": 18,
+    "MAO.strategy": 5,
+    "MAO.protracted": 5
+  },
+  "registry_file_sha256": "07cd2c61526f6a91f5674c4e73b9527f6e35cbb88a9ad092560b52221fd1f0d6"
+}

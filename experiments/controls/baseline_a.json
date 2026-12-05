@@ -1,0 +1,42 @@
+{
+  "reviewer": "Codex 独立盲评代理",
+  "elapsed_seconds": 16,
+  "input_bytes": 1188,
+  "task_assignments": 1,
+  "token_count": null,
+  "internal_model_calls": null,
+  "results": {
+    "correct": {
+      "status": "PROVED",
+      "reason": "任取该样本，审批触发登记标签。题目给出审批成立，因此登记标签成立。"
+    },
+    "missing": {
+      "status": "COUNTERMODEL",
+      "reason": "令样本未获审批且没有登记标签。审批触发标签的条件成立，结论为假。"
+    },
+    "quantifier": {
+      "status": "COUNTERMODEL",
+      "reason": "甲认可，乙不认可。至少一人认可成立，两人都认可为假。"
+    },
+    "direction": {
+      "status": "COUNTERMODEL",
+      "reason": "令系统没有重启，暂存状态已被其他允许的操作清除。重启会清除的蕴含依然成立，必定发生过重启的结论为假。"
+    },
+    "definition": {
+      "status": "COUNTERMODEL",
+      "reason": "一份材料齐全但不公开的申请满足 §2 的有效条件，却不满足 §1 的有效条件，两个定义的外延可不同。"
+    },
+    "exception": {
+      "status": "COUNTERMODEL",
+      "reason": "申请已登记，但例外存在且申请无法继续。条件规则成立，所称必然允许的结论为假。"
+    },
+    "crosschapter": {
+      "status": "INCONSISTENT",
+      "reason": "给甲和乙的资源各至少两份，二人合计至少四份，与同一期总额至多三份冲突。"
+    },
+    "compatible": {
+      "status": "COMPATIBLE",
+      "reason": "在同一期各给甲和乙一份资源，合计两份，满足三个约束。"
+    }
+  }
+}

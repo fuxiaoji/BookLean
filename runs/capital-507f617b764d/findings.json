@@ -1,0 +1,4620 @@
+{
+  "clusters": [
+    "a02728addc6c",
+    "6b90337577dd",
+    "165fb5498167",
+    "526faeca16c3",
+    "19cb75474e63",
+    "c63e2cbfd3d5",
+    "5f54b78477f6",
+    "7ef441f4add6",
+    "5986990cdf0f",
+    "c764e10bbb6f",
+    "9d286f308358",
+    "89942db74651",
+    "a7f08cc9e8ec",
+    "9f403d943cad",
+    "641668737beb",
+    "086ffeac101b",
+    "44bea02caf58",
+    "c784e805bf24",
+    "a802dc66e438",
+    "60e1ca21c5ef",
+    "f64e7879ef96",
+    "e5cbebe4a65f",
+    "564c4589c8ce",
+    "2af39f797fbc",
+    "0d57c579aa8a",
+    "2609d66e8d05",
+    "5c1458178ef2",
+    "515e7efd3ce0",
+    "5848f1a49dfd",
+    "6dcd7a3e28ed",
+    "8c2632a6e039",
+    "3731a5b201fc",
+    "39778dc11f4f",
+    "5cfc93a9b2a4",
+    "a3922a1924d7",
+    "c9096e1bf2d7"
+  ],
+  "findings": [
+    {
+      "category": "F5",
+      "certificate": "certificates/BookLeanCertificates.lean#q_b4a64c1c39531edf",
+      "claims": [
+        "CAP.V3.C01.01",
+        "CAP.V3.C02.01"
+      ],
+      "cluster": "60e1ca21c5ef",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch01",
+          "claim_id": "CAP.V3.C01.01",
+          "concepts": [
+            "cost",
+            "constant",
+            "variable",
+            "value",
+            "surplus"
+          ],
+          "expr": "reference == consumed + variable",
+          "id": "cost_base",
+          "interpretation": "consumed_capital",
+          "role": "definition",
+          "scope": "Used capital and capital advanced, accounting period"
+        },
+        {
+          "chapter": "V3 Ch02",
+          "claim_id": "CAP.V3.C02.01",
+          "concepts": [
+            "profit",
+            "surplus",
+            "constant",
+            "variable"
+          ],
+          "expr": "reference == advanced + variable",
+          "id": "profit_base",
+          "interpretation": "advanced_capital",
+          "role": "definition",
+          "scope": "Used capital and capital advanced, accounting period"
+        }
+      ],
+      "id": "q_b4a64c1c39531edf",
+      "novelty": "unassessed",
+      "query": {
+        "case": "capital_bases",
+        "chapters": [
+          "V3 Ch01",
+          "V3 Ch02"
+        ],
+        "concepts": [
+          "constant",
+          "cost",
+          "profit",
+          "surplus",
+          "value",
+          "variable"
+        ],
+        "id": "q_b4a64c1c39531edf",
+        "kind": "equivalence",
+        "premises": [
+          "cost_base",
+          "profit_base"
+        ],
+        "purpose": "concept_drift",
+        "scope": "Used capital and capital advanced, accounting period",
+        "target": null
+      },
+      "scope": "Used capital and capital advanced, accounting period",
+      "solver": {
+        "assignment": {
+          "advanced": 0,
+          "consumed": 1,
+          "reference": 1,
+          "variable": 1
+        },
+        "calls": 6,
+        "elapsed_s": 0.010838,
+        "id": "q_b4a64c1c39531edf",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "两种定义可以分离"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_93d6e1b3c9d9eb6d",
+      "claims": [
+        "CAP.V1.C09.01",
+        "CAP.V1.C12.01",
+        "CAP.V1.C12.02"
+      ],
+      "cluster": "9d286f308358",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V1 Ch12",
+          "claim_id": "CAP.V1.C12.02",
+          "concepts": [
+            "productivity",
+            "labour_power",
+            "surplus"
+          ],
+          "expr": "necessary1 < necessary0",
+          "id": "cheaper_essentials",
+          "interpretation": "shorter_necessary",
+          "role": "premise",
+          "scope": "Relative surplus effort comparison"
+        },
+        {
+          "chapter": "V1 Ch09",
+          "claim_id": "CAP.V1.C09.01",
+          "concepts": [
+            "surplus",
+            "variable",
+            "workday"
+          ],
+          "expr": "length0 == necessary0 + surplus0 and length1 == necessary1 + surplus1",
+          "id": "day_split_before",
+          "interpretation": "time_parts",
+          "role": "premise",
+          "scope": "Relative surplus effort comparison"
+        },
+        {
+          "chapter": "V1 Ch12",
+          "claim_id": "CAP.V1.C12.01",
+          "concepts": [
+            "surplus",
+            "workday",
+            "productivity"
+          ],
+          "expr": "surplus1 > surplus0",
+          "id": "relative_target",
+          "interpretation": "unchanged_duration",
+          "role": "target",
+          "scope": "Relative surplus effort comparison"
+        }
+      ],
+      "id": "q_93d6e1b3c9d9eb6d",
+      "novelty": "unassessed",
+      "query": {
+        "case": "workday",
+        "chapters": [
+          "V1 Ch09",
+          "V1 Ch12"
+        ],
+        "concepts": [
+          "labour_power",
+          "productivity",
+          "surplus",
+          "variable",
+          "workday"
+        ],
+        "id": "q_93d6e1b3c9d9eb6d",
+        "kind": "entailment",
+        "premises": [
+          "cheaper_essentials",
+          "day_split_before"
+        ],
+        "purpose": "",
+        "scope": "Relative surplus effort comparison",
+        "target": "relative_target"
+      },
+      "scope": "Relative surplus effort comparison",
+      "solver": {
+        "assignment": {
+          "length0": 3,
+          "length1": 2,
+          "necessary0": 2,
+          "necessary1": 1,
+          "surplus0": 1,
+          "surplus1": 1
+        },
+        "calls": 11,
+        "elapsed_s": 0.006799,
+        "id": "q_93d6e1b3c9d9eb6d",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_46d29dd8eb4d4640",
+      "claims": [
+        "CAP.V1.C01.07"
+      ],
+      "cluster": "564c4589c8ce",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V1 Ch01",
+          "claim_id": "CAP.V1.C01.07",
+          "concepts": [
+            "commodity",
+            "labour"
+          ],
+          "expr": "implies(division, commodities)",
+          "id": "converse_probe",
+          "interpretation": "reversed_probe",
+          "role": "target",
+          "scope": "Division of labour and commodity production"
+        }
+      ],
+      "id": "q_46d29dd8eb4d4640",
+      "novelty": "unassessed",
+      "query": {
+        "case": "division",
+        "chapters": [
+          "V1 Ch01"
+        ],
+        "concepts": [
+          "commodity",
+          "labour"
+        ],
+        "id": "q_46d29dd8eb4d4640",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "Division of labour and commodity production",
+        "target": "converse_probe"
+      },
+      "scope": "Division of labour and commodity production",
+      "solver": {
+        "assignment": {
+          "commodities": false,
+          "division": true
+        },
+        "calls": 3,
+        "elapsed_s": 0.00193,
+        "id": "q_46d29dd8eb4d4640",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_a24519cb2d2cb2b3",
+      "claims": [
+        "CAP.V1.C09.01",
+        "CAP.V1.C12.01",
+        "CAP.V1.C12.02",
+        "CAP.V1.C17.01"
+      ],
+      "cluster": "a02728addc6c",
+      "deletion_minimal": false,
+      "evidence": "E3",
+      "groups": [
+        {
+          "chapter": "V1 Ch12",
+          "claim_id": "CAP.V1.C12.02",
+          "concepts": [
+            "productivity",
+            "labour_power",
+            "surplus"
+          ],
+          "expr": "necessary1 < necessary0",
+          "id": "cheaper_essentials",
+          "interpretation": "shorter_necessary",
+          "role": "premise",
+          "scope": "Relative surplus effort comparison"
+        },
+        {
+          "chapter": "V1 Ch09",
+          "claim_id": "CAP.V1.C09.01",
+          "concepts": [
+            "surplus",
+            "variable",
+            "workday"
+          ],
+          "expr": "length0 == necessary0 + surplus0 and length1 == necessary1 + surplus1",
+          "id": "day_split_before",
+          "interpretation": "time_parts",
+          "role": "premise",
+          "scope": "Relative surplus effort comparison"
+        },
+        {
+          "chapter": "V1 Ch17",
+          "claim_id": "CAP.V1.C17.01",
+          "concepts": [
+            "surplus",
+            "labour_power",
+            "productivity",
+            "workday"
+          ],
+          "expr": "length0 == length1",
+          "id": "fixed_length",
+          "interpretation": "fixed_time_comparison",
+          "role": "assumption",
+          "scope": "Relative surplus effort comparison"
+        },
+        {
+          "chapter": "V1 Ch12",
+          "claim_id": "CAP.V1.C12.01",
+          "concepts": [
+            "surplus",
+            "workday",
+            "productivity"
+          ],
+          "expr": "surplus1 > surplus0",
+          "id": "relative_target",
+          "interpretation": "unchanged_duration",
+          "role": "target",
+          "scope": "Relative surplus effort comparison"
+        }
+      ],
+      "id": "q_a24519cb2d2cb2b3",
+      "novelty": "unassessed",
+      "query": {
+        "case": "workday",
+        "chapters": [
+          "V1 Ch09",
+          "V1 Ch12",
+          "V1 Ch17"
+        ],
+        "concepts": [
+          "labour_power",
+          "productivity",
+          "surplus",
+          "variable",
+          "workday"
+        ],
+        "id": "q_a24519cb2d2cb2b3",
+        "kind": "entailment",
+        "premises": [
+          "cheaper_essentials",
+          "day_split_before",
+          "fixed_length"
+        ],
+        "purpose": "repair",
+        "scope": "Relative surplus effort comparison",
+        "target": "relative_target"
+      },
+      "scope": "Relative surplus effort comparison",
+      "solver": {
+        "calls": 10,
+        "elapsed_s": 0.007172,
+        "feasible_premises": {
+          "assignment": {
+            "length0": 2,
+            "length1": 2,
+            "necessary0": 2,
+            "necessary1": 1,
+            "surplus0": 0,
+            "surplus1": 1
+          },
+          "status": "sat"
+        },
+        "id": "q_a24519cb2d2cb2b3",
+        "status": "unsat"
+      },
+      "source_review": "反向释义：在两期各自满足总工作日等于必要劳动与剩余劳动之和、总工作日长度相同且第二期必要劳动较短时，剩余劳动时间必增长。Lean 的有限域证明同时有前提相容见证。第一卷第12章 0008–0011 明确在工作日给定时缩短必要劳动并相应改变两个工作日部分，第17章的对照还固定劳动强度。固定时长是原文已有的比较条件。有限证书针对时间分解和已实现的必要劳动下降，未证明任何生产率提高自动降低生活资料价值，也未检验工资和价值在现实中的传导。",
+      "status": "PROVED",
+      "title": "同工作日比较中必要劳动缩短会增加剩余劳动"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_19c6ea55f3a21d91",
+      "claims": [
+        "CAP.V3.C13.01",
+        "CAP.V3.C14.01"
+      ],
+      "cluster": "641668737beb",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch13",
+          "claim_id": "CAP.V3.C13.01",
+          "concepts": [
+            "composition",
+            "profit",
+            "surplus",
+            "constant",
+            "variable"
+          ],
+          "expr": "c1 > c0 and v1 == v0",
+          "id": "chap13_more_const",
+          "interpretation": "fixed_rate_comparison",
+          "role": "premise",
+          "scope": "Profit trend, two periods with positive advances"
+        },
+        {
+          "chapter": "V3 Ch14",
+          "claim_id": "CAP.V3.C14.01",
+          "concepts": [
+            "profit",
+            "surplus",
+            "productivity",
+            "constant"
+          ],
+          "expr": "s1 * v0 > s0 * v1",
+          "id": "rising_surplus",
+          "interpretation": "counteraction",
+          "role": "premise",
+          "scope": "Profit trend, two periods with positive advances"
+        },
+        {
+          "chapter": "V3 Ch13",
+          "claim_id": "CAP.V3.C13.01",
+          "concepts": [
+            "composition",
+            "profit",
+            "surplus",
+            "constant",
+            "variable"
+          ],
+          "expr": "s1 * (c0 + v0) < s0 * (c1 + v1)",
+          "id": "chap13_fall",
+          "interpretation": "fixed_rate_comparison",
+          "role": "target",
+          "scope": "Profit trend, two periods with positive advances"
+        }
+      ],
+      "id": "q_19c6ea55f3a21d91",
+      "novelty": "unassessed",
+      "query": {
+        "case": "profit_trend",
+        "chapters": [
+          "V3 Ch13",
+          "V3 Ch14"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "productivity",
+          "profit",
+          "surplus",
+          "variable"
+        ],
+        "id": "q_19c6ea55f3a21d91",
+        "kind": "entailment",
+        "premises": [
+          "chap13_more_const",
+          "rising_surplus"
+        ],
+        "purpose": "",
+        "scope": "Profit trend, two periods with positive advances",
+        "target": "chap13_fall"
+      },
+      "scope": "Profit trend, two periods with positive advances",
+      "solver": {
+        "assignment": {
+          "c0": 0,
+          "c1": 1,
+          "s0": 1,
+          "s1": 2,
+          "v0": 1,
+          "v1": 1
+        },
+        "calls": 9,
+        "elapsed_s": 0.011387,
+        "id": "q_19c6ea55f3a21d91",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_1b995ad40b1a9067",
+      "claims": [
+        "CAP.V3.C15.01"
+      ],
+      "cluster": "e5cbebe4a65f",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch15",
+          "claim_id": "CAP.V3.C15.01",
+          "concepts": [
+            "profit",
+            "surplus",
+            "composition"
+          ],
+          "expr": "s1 <= s0",
+          "id": "probe_unchanged_mass",
+          "interpretation": "distinct_rate_mass",
+          "role": "target",
+          "scope": "Profit trend, two periods with positive advances"
+        }
+      ],
+      "id": "q_1b995ad40b1a9067",
+      "novelty": "unassessed",
+      "query": {
+        "case": "profit_trend",
+        "chapters": [
+          "V3 Ch15"
+        ],
+        "concepts": [
+          "composition",
+          "profit",
+          "surplus"
+        ],
+        "id": "q_1b995ad40b1a9067",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "Profit trend, two periods with positive advances",
+        "target": "probe_unchanged_mass"
+      },
+      "scope": "Profit trend, two periods with positive advances",
+      "solver": {
+        "assignment": {
+          "s0": 1,
+          "s1": 2
+        },
+        "calls": 4,
+        "elapsed_s": 0.003797,
+        "id": "q_1b995ad40b1a9067",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F4",
+      "certificate": "certificates/BookLeanCertificates.lean#q_045397c88598f87e",
+      "claims": [
+        "CAP.V3.C01.01",
+        "CAP.V3.C09.02",
+        "CAP.V3.C09.03"
+      ],
+      "cluster": "19cb75474e63",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.02",
+          "concepts": [
+            "price",
+            "cost",
+            "profit",
+            "surplus"
+          ],
+          "expr": "p1 + p2 == s1 + s2",
+          "id": "redistributed",
+          "interpretation": "annual_totals",
+          "role": "premise",
+          "scope": "Two sectors, annual closed accounts"
+        },
+        {
+          "chapter": "V3 Ch01",
+          "claim_id": "CAP.V3.C01.01",
+          "concepts": [
+            "cost",
+            "constant",
+            "variable",
+            "value",
+            "surplus"
+          ],
+          "expr": "c1 >= 0 and c2 >= 0",
+          "id": "valuation_fixed",
+          "interpretation": "output_decomposition",
+          "role": "premise",
+          "scope": "Two sectors, annual closed accounts"
+        },
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.03",
+          "concepts": [
+            "price",
+            "cost",
+            "value",
+            "profit"
+          ],
+          "expr": "delta1 + delta2 == 0",
+          "id": "stable_cost",
+          "interpretation": "cost_conversion_probe",
+          "role": "assumption",
+          "scope": "Two sectors, annual closed accounts"
+        },
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.02",
+          "concepts": [
+            "price",
+            "cost",
+            "profit",
+            "surplus"
+          ],
+          "expr": "c1 + delta1 + p1 + c2 + delta2 + p2 == c1 + s1 + c2 + s2",
+          "id": "output_total",
+          "interpretation": "annual_totals",
+          "role": "target",
+          "scope": "Two sectors, annual closed accounts"
+        }
+      ],
+      "id": "q_045397c88598f87e",
+      "novelty": "unassessed",
+      "query": {
+        "case": "aggregation",
+        "chapters": [
+          "V3 Ch01",
+          "V3 Ch09"
+        ],
+        "concepts": [
+          "constant",
+          "cost",
+          "price",
+          "profit",
+          "surplus",
+          "value",
+          "variable"
+        ],
+        "id": "q_045397c88598f87e",
+        "kind": "entailment",
+        "premises": [
+          "redistributed",
+          "valuation_fixed",
+          "stable_cost"
+        ],
+        "purpose": "repair",
+        "scope": "Two sectors, annual closed accounts",
+        "target": "output_total"
+      },
+      "scope": "Two sectors, annual closed accounts",
+      "solver": {
+        "calls": 10,
+        "elapsed_s": 0.00773,
+        "feasible_premises": {
+          "assignment": {
+            "c1": 0,
+            "c2": 0,
+            "delta1": 0,
+            "delta2": 0,
+            "p1": 0,
+            "p2": 0,
+            "s1": 0,
+            "s2": 0
+          },
+          "status": "sat"
+        },
+        "id": "q_045397c88598f87e",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "PROVED",
+      "title": "附加条件下的非空洞蕴含"
+    },
+    {
+      "category": "F10",
+      "certificate": "",
+      "claims": [
+        "CAP.V2.C20.02",
+        "CAP.V3.C01.01",
+        "CAP.V3.C02.01",
+        "CAP.V3.C09.01"
+      ],
+      "cluster": "5848f1a49dfd",
+      "deletion_minimal": false,
+      "evidence": "E0",
+      "groups": [
+        {
+          "chapter": "V3 Ch01",
+          "claim_id": "CAP.V3.C01.01",
+          "concepts": [
+            "cost",
+            "constant",
+            "variable",
+            "value",
+            "surplus"
+          ],
+          "expr": "reference == consumed + variable",
+          "id": "cost_base",
+          "interpretation": "consumed_capital",
+          "role": "definition",
+          "scope": "Used capital and capital advanced, accounting period"
+        },
+        {
+          "chapter": "V2 Ch20",
+          "claim_id": "CAP.V2.C20.02",
+          "concepts": [
+            "departments",
+            "reproduction",
+            "value",
+            "constant",
+            "variable",
+            "surplus"
+          ],
+          "expr": "advanced > consumed",
+          "id": "fixed_positive",
+          "interpretation": "fixed_balance",
+          "role": "premise",
+          "scope": "Used capital and capital advanced, accounting period"
+        },
+        {
+          "chapter": "V3 Ch02",
+          "claim_id": "CAP.V3.C02.01",
+          "concepts": [
+            "profit",
+            "surplus",
+            "constant",
+            "variable"
+          ],
+          "expr": "reference == advanced + variable",
+          "id": "profit_base",
+          "interpretation": "advanced_capital",
+          "role": "definition",
+          "scope": "Used capital and capital advanced, accounting period"
+        },
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.01",
+          "concepts": [
+            "profit",
+            "composition",
+            "surplus",
+            "constant",
+            "cost"
+          ],
+          "expr": "advanced + variable == consumed + variable",
+          "id": "probe_same_base",
+          "interpretation": "consumed_vs_advanced",
+          "role": "target",
+          "scope": "Used capital and capital advanced, accounting period"
+        }
+      ],
+      "id": "q_23ab8c97e5e90f27",
+      "novelty": "unassessed",
+      "query": {
+        "case": "capital_bases",
+        "chapters": [
+          "V2 Ch20",
+          "V3 Ch01",
+          "V3 Ch02",
+          "V3 Ch09"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "cost",
+          "departments",
+          "profit",
+          "reproduction",
+          "surplus",
+          "value",
+          "variable"
+        ],
+        "id": "q_23ab8c97e5e90f27",
+        "kind": "entailment",
+        "premises": [
+          "cost_base",
+          "fixed_positive",
+          "profit_base"
+        ],
+        "purpose": "",
+        "scope": "Used capital and capital advanced, accounting period",
+        "target": "probe_same_base"
+      },
+      "scope": "Used capital and capital advanced, accounting period",
+      "solver": {
+        "calls": 2,
+        "elapsed_s": 0.003426,
+        "feasible_premises": {
+          "status": "unsat"
+        },
+        "id": "q_23ab8c97e5e90f27",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "UNKNOWN",
+      "title": "蕴含的证书或前提相容性待核"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_72d865001942e8cc",
+      "claims": [
+        "CAP.V1.C12.01"
+      ],
+      "cluster": "0d57c579aa8a",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V1 Ch12",
+          "claim_id": "CAP.V1.C12.01",
+          "concepts": [
+            "surplus",
+            "workday",
+            "productivity"
+          ],
+          "expr": "surplus1 > surplus0",
+          "id": "relative_target",
+          "interpretation": "unchanged_duration",
+          "role": "target",
+          "scope": "Relative surplus effort comparison"
+        }
+      ],
+      "id": "q_72d865001942e8cc",
+      "novelty": "unassessed",
+      "query": {
+        "case": "workday",
+        "chapters": [
+          "V1 Ch12"
+        ],
+        "concepts": [
+          "productivity",
+          "surplus",
+          "workday"
+        ],
+        "id": "q_72d865001942e8cc",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "Relative surplus effort comparison",
+        "target": "relative_target"
+      },
+      "scope": "Relative surplus effort comparison",
+      "solver": {
+        "assignment": {
+          "surplus0": 0,
+          "surplus1": 0
+        },
+        "calls": 3,
+        "elapsed_s": 0.003531,
+        "id": "q_72d865001942e8cc",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F10",
+      "certificate": "",
+      "claims": [
+        "CAP.V1.C09.01",
+        "CAP.V3.C13.01",
+        "CAP.V3.C14.01"
+      ],
+      "cluster": "8c2632a6e039",
+      "deletion_minimal": false,
+      "evidence": "E0",
+      "groups": [
+        {
+          "chapter": "V3 Ch13",
+          "claim_id": "CAP.V3.C13.01",
+          "concepts": [
+            "composition",
+            "profit",
+            "surplus",
+            "constant",
+            "variable"
+          ],
+          "expr": "c1 > c0 and v1 == v0",
+          "id": "chap13_more_const",
+          "interpretation": "fixed_rate_comparison",
+          "role": "premise",
+          "scope": "Profit trend, two periods with positive advances"
+        },
+        {
+          "chapter": "V3 Ch14",
+          "claim_id": "CAP.V3.C14.01",
+          "concepts": [
+            "profit",
+            "surplus",
+            "productivity",
+            "constant"
+          ],
+          "expr": "s1 * v0 > s0 * v1",
+          "id": "rising_surplus",
+          "interpretation": "counteraction",
+          "role": "premise",
+          "scope": "Profit trend, two periods with positive advances"
+        },
+        {
+          "chapter": "V1 Ch09",
+          "claim_id": "CAP.V1.C09.01",
+          "concepts": [
+            "surplus",
+            "variable",
+            "workday"
+          ],
+          "expr": "s1 * v0 == s0 * v1",
+          "id": "keep_surplus",
+          "interpretation": "preserve_exploitation",
+          "role": "assumption",
+          "scope": "Profit trend, two periods with positive advances"
+        },
+        {
+          "chapter": "V3 Ch13",
+          "claim_id": "CAP.V3.C13.01",
+          "concepts": [
+            "composition",
+            "profit",
+            "surplus",
+            "constant",
+            "variable"
+          ],
+          "expr": "s1 * (c0 + v0) < s0 * (c1 + v1)",
+          "id": "chap13_fall",
+          "interpretation": "fixed_rate_comparison",
+          "role": "target",
+          "scope": "Profit trend, two periods with positive advances"
+        }
+      ],
+      "id": "q_2373597f029bda37",
+      "novelty": "unassessed",
+      "query": {
+        "case": "profit_trend",
+        "chapters": [
+          "V1 Ch09",
+          "V3 Ch13",
+          "V3 Ch14"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "productivity",
+          "profit",
+          "surplus",
+          "variable",
+          "workday"
+        ],
+        "id": "q_2373597f029bda37",
+        "kind": "entailment",
+        "premises": [
+          "chap13_more_const",
+          "rising_surplus",
+          "keep_surplus"
+        ],
+        "purpose": "repair",
+        "scope": "Profit trend, two periods with positive advances",
+        "target": "chap13_fall"
+      },
+      "scope": "Profit trend, two periods with positive advances",
+      "solver": {
+        "calls": 2,
+        "elapsed_s": 0.013527,
+        "feasible_premises": {
+          "status": "unsat"
+        },
+        "id": "q_2373597f029bda37",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "UNKNOWN",
+      "title": "蕴含的证书或前提相容性待核"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_2dd6cf27d492c904",
+      "claims": [
+        "CAP.V3.C01.01",
+        "CAP.V3.C09.02"
+      ],
+      "cluster": "44bea02caf58",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.02",
+          "concepts": [
+            "price",
+            "cost",
+            "profit",
+            "surplus"
+          ],
+          "expr": "p1 + p2 == s1 + s2",
+          "id": "redistributed",
+          "interpretation": "annual_totals",
+          "role": "premise",
+          "scope": "Two sectors, annual closed accounts"
+        },
+        {
+          "chapter": "V3 Ch01",
+          "claim_id": "CAP.V3.C01.01",
+          "concepts": [
+            "cost",
+            "constant",
+            "variable",
+            "value",
+            "surplus"
+          ],
+          "expr": "c1 >= 0 and c2 >= 0",
+          "id": "valuation_fixed",
+          "interpretation": "output_decomposition",
+          "role": "premise",
+          "scope": "Two sectors, annual closed accounts"
+        },
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.02",
+          "concepts": [
+            "price",
+            "cost",
+            "profit",
+            "surplus"
+          ],
+          "expr": "c1 + delta1 + p1 + c2 + delta2 + p2 == c1 + s1 + c2 + s2",
+          "id": "output_total",
+          "interpretation": "annual_totals",
+          "role": "target",
+          "scope": "Two sectors, annual closed accounts"
+        }
+      ],
+      "id": "q_2dd6cf27d492c904",
+      "novelty": "unassessed",
+      "query": {
+        "case": "aggregation",
+        "chapters": [
+          "V3 Ch01",
+          "V3 Ch09"
+        ],
+        "concepts": [
+          "constant",
+          "cost",
+          "price",
+          "profit",
+          "surplus",
+          "value",
+          "variable"
+        ],
+        "id": "q_2dd6cf27d492c904",
+        "kind": "entailment",
+        "premises": [
+          "redistributed",
+          "valuation_fixed"
+        ],
+        "purpose": "",
+        "scope": "Two sectors, annual closed accounts",
+        "target": "output_total"
+      },
+      "scope": "Two sectors, annual closed accounts",
+      "solver": {
+        "assignment": {
+          "c1": 0,
+          "c2": 0,
+          "delta1": 0,
+          "delta2": -1,
+          "p1": 0,
+          "p2": 0,
+          "s1": 0,
+          "s2": 0
+        },
+        "calls": 10,
+        "elapsed_s": 0.005731,
+        "id": "q_2dd6cf27d492c904",
+        "status": "sat"
+      },
+      "source_review": "机械见证把两个基准成本及利润剩余价值全取 0，同时给第二部门净成本变化 −1，使其计值后成本和产出都是 −1。第三卷第9章 0033 容许投入计值偏离相应价值，同时讨论正的既有成本与产出的关系；证书的自由计值偏差缺少这种约束及投入产出闭合条件。该结果是实验域的设计瑕疵。",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_652142f0512e8812",
+      "claims": [
+        "CAP.V3.C09.02"
+      ],
+      "cluster": "2af39f797fbc",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.02",
+          "concepts": [
+            "price",
+            "cost",
+            "profit",
+            "surplus"
+          ],
+          "expr": "c1 + delta1 + p1 + c2 + delta2 + p2 == c1 + s1 + c2 + s2",
+          "id": "output_total",
+          "interpretation": "annual_totals",
+          "role": "target",
+          "scope": "Two sectors, annual closed accounts"
+        }
+      ],
+      "id": "q_652142f0512e8812",
+      "novelty": "unassessed",
+      "query": {
+        "case": "aggregation",
+        "chapters": [
+          "V3 Ch09"
+        ],
+        "concepts": [
+          "cost",
+          "price",
+          "profit",
+          "surplus"
+        ],
+        "id": "q_652142f0512e8812",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "Two sectors, annual closed accounts",
+        "target": "output_total"
+      },
+      "scope": "Two sectors, annual closed accounts",
+      "solver": {
+        "assignment": {
+          "c1": 0,
+          "c2": 0,
+          "delta1": 0,
+          "delta2": 0,
+          "p1": 0,
+          "p2": 0,
+          "s1": 0,
+          "s2": 1
+        },
+        "calls": 10,
+        "elapsed_s": 0.005017,
+        "id": "q_652142f0512e8812",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_72b4ed6d1f26e2df",
+      "claims": [
+        "CAP.V1.C12.01",
+        "CAP.V1.C12.02",
+        "CAP.V1.C17.01"
+      ],
+      "cluster": "5986990cdf0f",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V1 Ch12",
+          "claim_id": "CAP.V1.C12.02",
+          "concepts": [
+            "productivity",
+            "labour_power",
+            "surplus"
+          ],
+          "expr": "necessary1 < necessary0",
+          "id": "cheaper_essentials",
+          "interpretation": "shorter_necessary",
+          "role": "premise",
+          "scope": "Relative surplus effort comparison"
+        },
+        {
+          "chapter": "V1 Ch17",
+          "claim_id": "CAP.V1.C17.01",
+          "concepts": [
+            "surplus",
+            "labour_power",
+            "productivity",
+            "workday"
+          ],
+          "expr": "length0 == length1",
+          "id": "fixed_length",
+          "interpretation": "fixed_time_comparison",
+          "role": "assumption",
+          "scope": "Relative surplus effort comparison"
+        },
+        {
+          "chapter": "V1 Ch12",
+          "claim_id": "CAP.V1.C12.01",
+          "concepts": [
+            "surplus",
+            "workday",
+            "productivity"
+          ],
+          "expr": "surplus1 > surplus0",
+          "id": "relative_target",
+          "interpretation": "unchanged_duration",
+          "role": "target",
+          "scope": "Relative surplus effort comparison"
+        }
+      ],
+      "id": "q_72b4ed6d1f26e2df",
+      "novelty": "unassessed",
+      "query": {
+        "case": "workday",
+        "chapters": [
+          "V1 Ch12",
+          "V1 Ch17"
+        ],
+        "concepts": [
+          "labour_power",
+          "productivity",
+          "surplus",
+          "workday"
+        ],
+        "id": "q_72b4ed6d1f26e2df",
+        "kind": "entailment",
+        "premises": [
+          "cheaper_essentials",
+          "fixed_length"
+        ],
+        "purpose": "repair",
+        "scope": "Relative surplus effort comparison",
+        "target": "relative_target"
+      },
+      "scope": "Relative surplus effort comparison",
+      "solver": {
+        "assignment": {
+          "length0": 2,
+          "length1": 2,
+          "necessary0": 2,
+          "necessary1": 1,
+          "surplus0": 0,
+          "surplus1": 0
+        },
+        "calls": 8,
+        "elapsed_s": 0.00416,
+        "id": "q_72b4ed6d1f26e2df",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "试验附加条件仍容许反例"
+    },
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_3f0fdaed81767d68",
+      "claims": [
+        "CAP.V2.C16.01",
+        "CAP.V3.C02.01",
+        "CAP.V3.C09.01"
+      ],
+      "cluster": "6b90337577dd",
+      "deletion_minimal": false,
+      "evidence": "E3",
+      "groups": [
+        {
+          "chapter": "V2 Ch16",
+          "claim_id": "CAP.V2.C16.01",
+          "concepts": [
+            "surplus",
+            "variable",
+            "turnover"
+          ],
+          "expr": "na < nb and s > 0",
+          "id": "annual_rate_proj",
+          "interpretation": "constant_cycle_surplus",
+          "role": "premise",
+          "scope": "Different sector turnover with equal surplus per cycle"
+        },
+        {
+          "chapter": "V3 Ch02",
+          "claim_id": "CAP.V3.C02.01",
+          "concepts": [
+            "profit",
+            "surplus",
+            "constant",
+            "variable"
+          ],
+          "expr": "s * (cb + v) > s * (ca + v)",
+          "id": "one_cycle_order",
+          "interpretation": "one_cycle_order",
+          "role": "premise",
+          "scope": "Different sector turnover with equal surplus per cycle"
+        },
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.01",
+          "concepts": [
+            "profit",
+            "composition",
+            "surplus",
+            "constant",
+            "cost"
+          ],
+          "expr": "s * na * (cb + v) > s * nb * (ca + v)",
+          "id": "target_order",
+          "interpretation": "turnover_transfer_probe",
+          "role": "target",
+          "scope": "Different sector turnover with equal surplus per cycle"
+        }
+      ],
+      "id": "q_3f0fdaed81767d68",
+      "novelty": "unassessed",
+      "query": {
+        "case": "turnover",
+        "chapters": [
+          "V2 Ch16",
+          "V3 Ch02",
+          "V3 Ch09"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "cost",
+          "profit",
+          "surplus",
+          "turnover",
+          "variable"
+        ],
+        "id": "q_3f0fdaed81767d68",
+        "kind": "entailment",
+        "premises": [
+          "annual_rate_proj",
+          "one_cycle_order"
+        ],
+        "purpose": "",
+        "scope": "Different sector turnover with equal surplus per cycle",
+        "target": "target_order"
+      },
+      "scope": "Different sector turnover with equal surplus per cycle",
+      "solver": {
+        "assignment": {
+          "ca": 0,
+          "cb": 1,
+          "na": 1,
+          "nb": 2,
+          "s": 1,
+          "v": 1
+        },
+        "calls": 9,
+        "elapsed_s": 0.01232,
+        "id": "q_3f0fdaed81767d68",
+        "status": "sat"
+      },
+      "source_review": "反向释义：两部类同轮剩余价值均为 1、预付可变资本均为 1、不变资本分别为 0 与 1，先按预付总资本计算单轮率，得 A=1、B=1/2。年度周转分别为 1 和 2 次时，两者年度率均为 1。证书证明严格排序可以消失，这个具体见证达到平局。《资本论》第二卷第16章 0012–0018 按周转次数年化的是剩余价值量及相对预付可变资本的年率。将同一累计分子再除以第三卷第2章的预付总资本构成该审计的跨卷会计投影。第三卷第9章 0003 明确暂不考虑不同周转造成的率差，故该见证与章节边界相符。需要每轮同额、固定预付额、尚未按竞争均等化；无法直接描述现实部门利润。已有定义的跨卷适用边界，由这次有限见证演示。",
+      "status": "COUNTERMODEL",
+      "title": "不同周转可消除单轮利润率的严格排序"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_8a7299754e0cb521",
+      "claims": [
+        "CAP.V2.C20.01"
+      ],
+      "cluster": "2609d66e8d05",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V2 Ch20",
+          "claim_id": "CAP.V2.C20.01",
+          "concepts": [
+            "reproduction",
+            "exchange",
+            "value",
+            "use_value"
+          ],
+          "expr": "required_kind",
+          "id": "material_target",
+          "interpretation": "value_is_enough_probe",
+          "role": "target",
+          "scope": "Two-department annual replacement"
+        }
+      ],
+      "id": "q_8a7299754e0cb521",
+      "novelty": "unassessed",
+      "query": {
+        "case": "reproduction",
+        "chapters": [
+          "V2 Ch20"
+        ],
+        "concepts": [
+          "exchange",
+          "reproduction",
+          "use_value",
+          "value"
+        ],
+        "id": "q_8a7299754e0cb521",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "Two-department annual replacement",
+        "target": "material_target"
+      },
+      "scope": "Two-department annual replacement",
+      "solver": {
+        "assignment": {
+          "required_kind": false
+        },
+        "calls": 2,
+        "elapsed_s": 0.005994,
+        "id": "q_8a7299754e0cb521",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_0f945a0cf15ab1ff",
+      "claims": [
+        "CAP.V3.C01.01",
+        "CAP.V3.C09.02",
+        "CAP.V3.C09.03"
+      ],
+      "cluster": "c63e2cbfd3d5",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch01",
+          "claim_id": "CAP.V3.C01.01",
+          "concepts": [
+            "cost",
+            "constant",
+            "variable",
+            "value",
+            "surplus"
+          ],
+          "expr": "c1 >= 0 and c2 >= 0",
+          "id": "valuation_fixed",
+          "interpretation": "output_decomposition",
+          "role": "premise",
+          "scope": "Two sectors, annual closed accounts"
+        },
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.03",
+          "concepts": [
+            "price",
+            "cost",
+            "value",
+            "profit"
+          ],
+          "expr": "delta1 + delta2 == 0",
+          "id": "stable_cost",
+          "interpretation": "cost_conversion_probe",
+          "role": "assumption",
+          "scope": "Two sectors, annual closed accounts"
+        },
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.02",
+          "concepts": [
+            "price",
+            "cost",
+            "profit",
+            "surplus"
+          ],
+          "expr": "c1 + delta1 + p1 + c2 + delta2 + p2 == c1 + s1 + c2 + s2",
+          "id": "output_total",
+          "interpretation": "annual_totals",
+          "role": "target",
+          "scope": "Two sectors, annual closed accounts"
+        }
+      ],
+      "id": "q_0f945a0cf15ab1ff",
+      "novelty": "unassessed",
+      "query": {
+        "case": "aggregation",
+        "chapters": [
+          "V3 Ch01",
+          "V3 Ch09"
+        ],
+        "concepts": [
+          "constant",
+          "cost",
+          "price",
+          "profit",
+          "surplus",
+          "value",
+          "variable"
+        ],
+        "id": "q_0f945a0cf15ab1ff",
+        "kind": "entailment",
+        "premises": [
+          "valuation_fixed",
+          "stable_cost"
+        ],
+        "purpose": "repair",
+        "scope": "Two sectors, annual closed accounts",
+        "target": "output_total"
+      },
+      "scope": "Two sectors, annual closed accounts",
+      "solver": {
+        "assignment": {
+          "c1": 0,
+          "c2": 0,
+          "delta1": 0,
+          "delta2": 0,
+          "p1": 0,
+          "p2": 0,
+          "s1": 0,
+          "s2": 1
+        },
+        "calls": 10,
+        "elapsed_s": 0.008316,
+        "id": "q_0f945a0cf15ab1ff",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "试验附加条件仍容许反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_3bc4d333a2036544",
+      "claims": [
+        "CAP.V1.C01.06",
+        "CAP.V1.C01.07"
+      ],
+      "cluster": "c784e805bf24",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V1 Ch01",
+          "claim_id": "CAP.V1.C01.06",
+          "concepts": [
+            "labour",
+            "commodity",
+            "use_value",
+            "value"
+          ],
+          "expr": "internal_only and division and not commodities",
+          "id": "local_scope",
+          "interpretation": "isolated_enterprise",
+          "role": "premise",
+          "scope": "Division of labour and commodity production"
+        },
+        {
+          "chapter": "V1 Ch01",
+          "claim_id": "CAP.V1.C01.07",
+          "concepts": [
+            "commodity",
+            "labour"
+          ],
+          "expr": "implies(division, commodities)",
+          "id": "converse_probe",
+          "interpretation": "reversed_probe",
+          "role": "target",
+          "scope": "Division of labour and commodity production"
+        }
+      ],
+      "id": "q_3bc4d333a2036544",
+      "novelty": "unassessed",
+      "query": {
+        "case": "division",
+        "chapters": [
+          "V1 Ch01"
+        ],
+        "concepts": [
+          "commodity",
+          "labour",
+          "use_value",
+          "value"
+        ],
+        "id": "q_3bc4d333a2036544",
+        "kind": "entailment",
+        "premises": [
+          "local_scope"
+        ],
+        "purpose": "",
+        "scope": "Division of labour and commodity production",
+        "target": "converse_probe"
+      },
+      "scope": "Division of labour and commodity production",
+      "solver": {
+        "assignment": {
+          "commodities": false,
+          "division": true,
+          "internal_only": true
+        },
+        "calls": 4,
+        "elapsed_s": 0.001248,
+        "id": "q_3bc4d333a2036544",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_8b1cdf48df2cf215",
+      "claims": [
+        "CAP.V3.C09.01"
+      ],
+      "cluster": "5c1458178ef2",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.01",
+          "concepts": [
+            "profit",
+            "composition",
+            "surplus",
+            "constant",
+            "cost"
+          ],
+          "expr": "advanced + variable == consumed + variable",
+          "id": "probe_same_base",
+          "interpretation": "consumed_vs_advanced",
+          "role": "target",
+          "scope": "Used capital and capital advanced, accounting period"
+        }
+      ],
+      "id": "q_8b1cdf48df2cf215",
+      "novelty": "unassessed",
+      "query": {
+        "case": "capital_bases",
+        "chapters": [
+          "V3 Ch09"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "cost",
+          "profit",
+          "surplus"
+        ],
+        "id": "q_8b1cdf48df2cf215",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "Used capital and capital advanced, accounting period",
+        "target": "probe_same_base"
+      },
+      "scope": "Used capital and capital advanced, accounting period",
+      "solver": {
+        "assignment": {
+          "advanced": 0,
+          "consumed": 1,
+          "variable": 1
+        },
+        "calls": 5,
+        "elapsed_s": 0.004005,
+        "id": "q_8b1cdf48df2cf215",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F10",
+      "certificate": "",
+      "claims": [
+        "CAP.V1.C09.01",
+        "CAP.V3.C13.01",
+        "CAP.V3.C14.01",
+        "CAP.V3.C15.01"
+      ],
+      "cluster": "6dcd7a3e28ed",
+      "deletion_minimal": false,
+      "evidence": "E0",
+      "groups": [
+        {
+          "chapter": "V3 Ch13",
+          "claim_id": "CAP.V3.C13.01",
+          "concepts": [
+            "composition",
+            "profit",
+            "surplus",
+            "constant",
+            "variable"
+          ],
+          "expr": "c1 > c0 and v1 == v0",
+          "id": "chap13_more_const",
+          "interpretation": "fixed_rate_comparison",
+          "role": "premise",
+          "scope": "Profit trend, two periods with positive advances"
+        },
+        {
+          "chapter": "V3 Ch14",
+          "claim_id": "CAP.V3.C14.01",
+          "concepts": [
+            "profit",
+            "surplus",
+            "productivity",
+            "constant"
+          ],
+          "expr": "s1 * v0 > s0 * v1",
+          "id": "rising_surplus",
+          "interpretation": "counteraction",
+          "role": "premise",
+          "scope": "Profit trend, two periods with positive advances"
+        },
+        {
+          "chapter": "V1 Ch09",
+          "claim_id": "CAP.V1.C09.01",
+          "concepts": [
+            "surplus",
+            "variable",
+            "workday"
+          ],
+          "expr": "s1 * v0 == s0 * v1",
+          "id": "keep_surplus",
+          "interpretation": "preserve_exploitation",
+          "role": "assumption",
+          "scope": "Profit trend, two periods with positive advances"
+        },
+        {
+          "chapter": "V3 Ch15",
+          "claim_id": "CAP.V3.C15.01",
+          "concepts": [
+            "profit",
+            "surplus",
+            "composition"
+          ],
+          "expr": "s1 <= s0",
+          "id": "probe_unchanged_mass",
+          "interpretation": "distinct_rate_mass",
+          "role": "target",
+          "scope": "Profit trend, two periods with positive advances"
+        }
+      ],
+      "id": "q_a560552facbecaa9",
+      "novelty": "unassessed",
+      "query": {
+        "case": "profit_trend",
+        "chapters": [
+          "V1 Ch09",
+          "V3 Ch13",
+          "V3 Ch14",
+          "V3 Ch15"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "productivity",
+          "profit",
+          "surplus",
+          "variable",
+          "workday"
+        ],
+        "id": "q_a560552facbecaa9",
+        "kind": "entailment",
+        "premises": [
+          "chap13_more_const",
+          "rising_surplus",
+          "keep_surplus"
+        ],
+        "purpose": "repair",
+        "scope": "Profit trend, two periods with positive advances",
+        "target": "probe_unchanged_mass"
+      },
+      "scope": "Profit trend, two periods with positive advances",
+      "solver": {
+        "calls": 2,
+        "elapsed_s": 0.014894,
+        "feasible_premises": {
+          "status": "unsat"
+        },
+        "id": "q_a560552facbecaa9",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "UNKNOWN",
+      "title": "蕴含的证书或前提相容性待核"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_b99ed34cf2544c0b",
+      "claims": [
+        "CAP.V2.C20.01",
+        "CAP.V2.C20.02",
+        "CAP.V2.C20.03"
+      ],
+      "cluster": "a7f08cc9e8ec",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V2 Ch20",
+          "claim_id": "CAP.V2.C20.03",
+          "concepts": [
+            "departments",
+            "reproduction",
+            "constant",
+            "variable",
+            "surplus"
+          ],
+          "expr": "vi + si == cii",
+          "id": "interdept_balance",
+          "interpretation": "two_departments_same_values",
+          "role": "premise",
+          "scope": "Two-department annual replacement"
+        },
+        {
+          "chapter": "V2 Ch20",
+          "claim_id": "CAP.V2.C20.02",
+          "concepts": [
+            "departments",
+            "reproduction",
+            "value",
+            "constant",
+            "variable",
+            "surplus"
+          ],
+          "expr": "replacement == cii",
+          "id": "realized_amount",
+          "interpretation": "realized_capital_replacement",
+          "role": "premise",
+          "scope": "Two-department annual replacement"
+        },
+        {
+          "chapter": "V2 Ch20",
+          "claim_id": "CAP.V2.C20.01",
+          "concepts": [
+            "reproduction",
+            "exchange",
+            "value",
+            "use_value"
+          ],
+          "expr": "required_kind",
+          "id": "material_target",
+          "interpretation": "value_is_enough_probe",
+          "role": "target",
+          "scope": "Two-department annual replacement"
+        }
+      ],
+      "id": "q_b99ed34cf2544c0b",
+      "novelty": "unassessed",
+      "query": {
+        "case": "reproduction",
+        "chapters": [
+          "V2 Ch20"
+        ],
+        "concepts": [
+          "constant",
+          "departments",
+          "exchange",
+          "reproduction",
+          "surplus",
+          "use_value",
+          "value",
+          "variable"
+        ],
+        "id": "q_b99ed34cf2544c0b",
+        "kind": "entailment",
+        "premises": [
+          "interdept_balance",
+          "realized_amount"
+        ],
+        "purpose": "",
+        "scope": "Two-department annual replacement",
+        "target": "material_target"
+      },
+      "scope": "Two-department annual replacement",
+      "solver": {
+        "assignment": {
+          "cii": 1,
+          "replacement": 1,
+          "required_kind": false,
+          "si": 0,
+          "vi": 1
+        },
+        "calls": 7,
+        "elapsed_s": 0.006668,
+        "id": "q_b99ed34cf2544c0b",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_e0522c4d78b2163f",
+      "claims": [
+        "CAP.V3.C09.01"
+      ],
+      "cluster": "515e7efd3ce0",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.01",
+          "concepts": [
+            "profit",
+            "composition",
+            "surplus",
+            "constant",
+            "cost"
+          ],
+          "expr": "s * na * (cb + v) > s * nb * (ca + v)",
+          "id": "target_order",
+          "interpretation": "turnover_transfer_probe",
+          "role": "target",
+          "scope": "Different sector turnover with equal surplus per cycle"
+        }
+      ],
+      "id": "q_e0522c4d78b2163f",
+      "novelty": "unassessed",
+      "query": {
+        "case": "turnover",
+        "chapters": [
+          "V3 Ch09"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "cost",
+          "profit",
+          "surplus"
+        ],
+        "id": "q_e0522c4d78b2163f",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "Different sector turnover with equal surplus per cycle",
+        "target": "target_order"
+      },
+      "scope": "Different sector turnover with equal surplus per cycle",
+      "solver": {
+        "assignment": {
+          "ca": 0,
+          "cb": 0,
+          "na": 1,
+          "nb": 1,
+          "s": 1,
+          "v": 1
+        },
+        "calls": 7,
+        "elapsed_s": 0.012139,
+        "id": "q_e0522c4d78b2163f",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_70927bd71a7f7560",
+      "claims": [
+        "CAP.V1.C09.01",
+        "CAP.V1.C12.01",
+        "CAP.V1.C17.01"
+      ],
+      "cluster": "5986990cdf0f",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V1 Ch09",
+          "claim_id": "CAP.V1.C09.01",
+          "concepts": [
+            "surplus",
+            "variable",
+            "workday"
+          ],
+          "expr": "length0 == necessary0 + surplus0 and length1 == necessary1 + surplus1",
+          "id": "day_split_before",
+          "interpretation": "time_parts",
+          "role": "premise",
+          "scope": "Relative surplus effort comparison"
+        },
+        {
+          "chapter": "V1 Ch17",
+          "claim_id": "CAP.V1.C17.01",
+          "concepts": [
+            "surplus",
+            "labour_power",
+            "productivity",
+            "workday"
+          ],
+          "expr": "length0 == length1",
+          "id": "fixed_length",
+          "interpretation": "fixed_time_comparison",
+          "role": "assumption",
+          "scope": "Relative surplus effort comparison"
+        },
+        {
+          "chapter": "V1 Ch12",
+          "claim_id": "CAP.V1.C12.01",
+          "concepts": [
+            "surplus",
+            "workday",
+            "productivity"
+          ],
+          "expr": "surplus1 > surplus0",
+          "id": "relative_target",
+          "interpretation": "unchanged_duration",
+          "role": "target",
+          "scope": "Relative surplus effort comparison"
+        }
+      ],
+      "id": "q_70927bd71a7f7560",
+      "novelty": "unassessed",
+      "query": {
+        "case": "workday",
+        "chapters": [
+          "V1 Ch09",
+          "V1 Ch12",
+          "V1 Ch17"
+        ],
+        "concepts": [
+          "labour_power",
+          "productivity",
+          "surplus",
+          "variable",
+          "workday"
+        ],
+        "id": "q_70927bd71a7f7560",
+        "kind": "entailment",
+        "premises": [
+          "day_split_before",
+          "fixed_length"
+        ],
+        "purpose": "repair",
+        "scope": "Relative surplus effort comparison",
+        "target": "relative_target"
+      },
+      "scope": "Relative surplus effort comparison",
+      "solver": {
+        "assignment": {
+          "length0": 2,
+          "length1": 2,
+          "necessary0": 1,
+          "necessary1": 1,
+          "surplus0": 1,
+          "surplus1": 1
+        },
+        "calls": 9,
+        "elapsed_s": 0.006805,
+        "id": "q_70927bd71a7f7560",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "试验附加条件仍容许反例"
+    },
+    {
+      "category": "F1",
+      "certificate": "certificates/BookLeanCertificates.lean#q_d7ca180374739c1e",
+      "claims": [
+        "CAP.V2.C20.02",
+        "CAP.V3.C01.01",
+        "CAP.V3.C02.01"
+      ],
+      "cluster": "9f403d943cad",
+      "deletion_minimal": true,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch01",
+          "claim_id": "CAP.V3.C01.01",
+          "concepts": [
+            "cost",
+            "constant",
+            "variable",
+            "value",
+            "surplus"
+          ],
+          "expr": "reference == consumed + variable",
+          "id": "cost_base",
+          "interpretation": "consumed_capital",
+          "role": "definition",
+          "scope": "Used capital and capital advanced, accounting period"
+        },
+        {
+          "chapter": "V2 Ch20",
+          "claim_id": "CAP.V2.C20.02",
+          "concepts": [
+            "departments",
+            "reproduction",
+            "value",
+            "constant",
+            "variable",
+            "surplus"
+          ],
+          "expr": "advanced > consumed",
+          "id": "fixed_positive",
+          "interpretation": "fixed_balance",
+          "role": "premise",
+          "scope": "Used capital and capital advanced, accounting period"
+        },
+        {
+          "chapter": "V3 Ch02",
+          "claim_id": "CAP.V3.C02.01",
+          "concepts": [
+            "profit",
+            "surplus",
+            "constant",
+            "variable"
+          ],
+          "expr": "reference == advanced + variable",
+          "id": "profit_base",
+          "interpretation": "advanced_capital",
+          "role": "definition",
+          "scope": "Used capital and capital advanced, accounting period"
+        }
+      ],
+      "id": "q_d7ca180374739c1e",
+      "novelty": "unassessed",
+      "query": {
+        "case": "capital_bases",
+        "chapters": [
+          "V2 Ch20",
+          "V3 Ch01",
+          "V3 Ch02"
+        ],
+        "concepts": [
+          "constant",
+          "cost",
+          "departments",
+          "profit",
+          "reproduction",
+          "surplus",
+          "value",
+          "variable"
+        ],
+        "id": "q_d7ca180374739c1e",
+        "kind": "consistency",
+        "premises": [
+          "cost_base",
+          "fixed_positive",
+          "profit_base"
+        ],
+        "purpose": "",
+        "scope": "Used capital and capital advanced, accounting period",
+        "target": null
+      },
+      "scope": "Used capital and capital advanced, accounting period",
+      "solver": {
+        "calls": 37,
+        "core": [
+          "cost_base",
+          "fixed_positive",
+          "profit_base"
+        ],
+        "deletions": {
+          "cost_base": {
+            "assignment": {
+              "advanced": 1,
+              "consumed": 0,
+              "reference": 2,
+              "variable": 1
+            },
+            "status": "sat"
+          },
+          "fixed_positive": {
+            "assignment": {
+              "advanced": 0,
+              "consumed": 0,
+              "reference": 1,
+              "variable": 1
+            },
+            "status": "sat"
+          },
+          "profit_base": {
+            "assignment": {
+              "advanced": 1,
+              "consumed": 0,
+              "reference": 1,
+              "variable": 1
+            },
+            "status": "sat"
+          }
+        },
+        "elapsed_s": 0.02968,
+        "id": "q_d7ca180374739c1e",
+        "status": "unsat"
+      },
+      "source_review": "Lean 的最小性证书检查了三个形式条件：同一个 reference 既等于 consumed+variable 又等于 advanced+variable，且 advanced>consumed，删除任一个条件都会有模型。第三卷第1、2章分别定义成本与利润率分母，第9章 0008–0012 明确区分固定资本已转移量和预付投资总额。以同一 reference 作两个等式的左端预先强制了两个不同量恒等。独立复核确认冲突来自建模阶段，不能计为原著内部冲突。建议同一模型中的两个金额使用独立变量。",
+      "status": "INCONSISTENT",
+      "title": "有限域冲突候选"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_68d1a0f84b8b21e5",
+      "claims": [
+        "CAP.V1.C09.01",
+        "CAP.V1.C12.01"
+      ],
+      "cluster": "9d286f308358",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V1 Ch09",
+          "claim_id": "CAP.V1.C09.01",
+          "concepts": [
+            "surplus",
+            "variable",
+            "workday"
+          ],
+          "expr": "length0 == necessary0 + surplus0 and length1 == necessary1 + surplus1",
+          "id": "day_split_before",
+          "interpretation": "time_parts",
+          "role": "premise",
+          "scope": "Relative surplus effort comparison"
+        },
+        {
+          "chapter": "V1 Ch12",
+          "claim_id": "CAP.V1.C12.01",
+          "concepts": [
+            "surplus",
+            "workday",
+            "productivity"
+          ],
+          "expr": "surplus1 > surplus0",
+          "id": "relative_target",
+          "interpretation": "unchanged_duration",
+          "role": "target",
+          "scope": "Relative surplus effort comparison"
+        }
+      ],
+      "id": "q_68d1a0f84b8b21e5",
+      "novelty": "unassessed",
+      "query": {
+        "case": "workday",
+        "chapters": [
+          "V1 Ch09",
+          "V1 Ch12"
+        ],
+        "concepts": [
+          "productivity",
+          "surplus",
+          "variable",
+          "workday"
+        ],
+        "id": "q_68d1a0f84b8b21e5",
+        "kind": "entailment",
+        "premises": [
+          "day_split_before"
+        ],
+        "purpose": "",
+        "scope": "Relative surplus effort comparison",
+        "target": "relative_target"
+      },
+      "scope": "Relative surplus effort comparison",
+      "solver": {
+        "assignment": {
+          "length0": 2,
+          "length1": 2,
+          "necessary0": 1,
+          "necessary1": 1,
+          "surplus0": 1,
+          "surplus1": 1
+        },
+        "calls": 9,
+        "elapsed_s": 0.004148,
+        "id": "q_68d1a0f84b8b21e5",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "certificates/BookLeanCertificates.lean#q_088fd435778db606",
+      "claims": [
+        "CAP.V3.C13.01"
+      ],
+      "cluster": "f64e7879ef96",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch13",
+          "claim_id": "CAP.V3.C13.01",
+          "concepts": [
+            "composition",
+            "profit",
+            "surplus",
+            "constant",
+            "variable"
+          ],
+          "expr": "s1 * (c0 + v0) < s0 * (c1 + v1)",
+          "id": "chap13_fall",
+          "interpretation": "fixed_rate_comparison",
+          "role": "target",
+          "scope": "Profit trend, two periods with positive advances"
+        }
+      ],
+      "id": "q_088fd435778db606",
+      "novelty": "unassessed",
+      "query": {
+        "case": "profit_trend",
+        "chapters": [
+          "V3 Ch13"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "profit",
+          "surplus",
+          "variable"
+        ],
+        "id": "q_088fd435778db606",
+        "kind": "entailment",
+        "premises": [],
+        "purpose": "independence",
+        "scope": "Profit trend, two periods with positive advances",
+        "target": "chap13_fall"
+      },
+      "scope": "Profit trend, two periods with positive advances",
+      "solver": {
+        "assignment": {
+          "c0": 0,
+          "c1": 0,
+          "s0": 1,
+          "s1": 1,
+          "v0": 1,
+          "v1": 1
+        },
+        "calls": 7,
+        "elapsed_s": 0.009768,
+        "id": "q_088fd435778db606",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "无前提条件下的独立性见证"
+    },
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_6ddaf8c38a7c2dd9",
+      "claims": [
+        "CAP.V3.C09.02",
+        "CAP.V3.C09.03"
+      ],
+      "cluster": "526faeca16c3",
+      "deletion_minimal": false,
+      "evidence": "E3",
+      "groups": [
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.02",
+          "concepts": [
+            "price",
+            "cost",
+            "profit",
+            "surplus"
+          ],
+          "expr": "p1 + p2 == s1 + s2",
+          "id": "redistributed",
+          "interpretation": "annual_totals",
+          "role": "premise",
+          "scope": "Two sectors, annual closed accounts"
+        },
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.03",
+          "concepts": [
+            "price",
+            "cost",
+            "value",
+            "profit"
+          ],
+          "expr": "delta1 + delta2 == 0",
+          "id": "stable_cost",
+          "interpretation": "cost_conversion_probe",
+          "role": "assumption",
+          "scope": "Two sectors, annual closed accounts"
+        },
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.02",
+          "concepts": [
+            "price",
+            "cost",
+            "profit",
+            "surplus"
+          ],
+          "expr": "c1 + delta1 + p1 + c2 + delta2 + p2 == c1 + s1 + c2 + s2",
+          "id": "output_total",
+          "interpretation": "annual_totals",
+          "role": "target",
+          "scope": "Two sectors, annual closed accounts"
+        }
+      ],
+      "id": "q_6ddaf8c38a7c2dd9",
+      "novelty": "known-new-formalization",
+      "query": {
+        "case": "aggregation",
+        "chapters": [
+          "V3 Ch09"
+        ],
+        "concepts": [
+          "cost",
+          "price",
+          "profit",
+          "surplus",
+          "value"
+        ],
+        "id": "q_6ddaf8c38a7c2dd9",
+        "kind": "entailment",
+        "premises": [
+          "redistributed",
+          "stable_cost"
+        ],
+        "purpose": "repair",
+        "scope": "Two sectors, annual closed accounts",
+        "target": "output_total"
+      },
+      "scope": "Two sectors, annual closed accounts",
+      "solver": {
+        "calls": 8,
+        "elapsed_s": 0.008186,
+        "feasible_premises": {
+          "assignment": {
+            "delta1": 0,
+            "delta2": 0,
+            "p1": 0,
+            "p2": 0,
+            "s1": 0,
+            "s2": 0
+          },
+          "status": "sat"
+        },
+        "id": "q_6ddaf8c38a7c2dd9",
+        "status": "unsat"
+      },
+      "source_review": "反向释义：两个部类总利润与总剩余价值相等，并且两部类成本计值变化之和为零时，把各自成本及利润加总得到的产出合计与原基准价值合计相同。证书有相容前提见证。第三卷第9章 0013–0017 在给定成本计值的抽象下讨论再分配和总量相等，0033 随后明确修正个别成本与投入价值的对应，并承认它们可有偏差。净成本差为零是本有限双部类加总的显式桥接条件。从原文无法直接确认任意投入产出系统满足这个条件，模型没有解共同利润率、数量约束、同时定价或再生产。这是价值转形已知讨论的局部代数校准。",
+      "status": "PROVED",
+      "title": "净成本差抵消时保留双总量等式"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_6873e0f402a33090",
+      "claims": [
+        "CAP.V3.C13.01",
+        "CAP.V3.C14.01",
+        "CAP.V3.C15.01"
+      ],
+      "cluster": "7ef441f4add6",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch13",
+          "claim_id": "CAP.V3.C13.01",
+          "concepts": [
+            "composition",
+            "profit",
+            "surplus",
+            "constant",
+            "variable"
+          ],
+          "expr": "c1 > c0 and v1 == v0",
+          "id": "chap13_more_const",
+          "interpretation": "fixed_rate_comparison",
+          "role": "premise",
+          "scope": "Profit trend, two periods with positive advances"
+        },
+        {
+          "chapter": "V3 Ch14",
+          "claim_id": "CAP.V3.C14.01",
+          "concepts": [
+            "profit",
+            "surplus",
+            "productivity",
+            "constant"
+          ],
+          "expr": "s1 * v0 > s0 * v1",
+          "id": "rising_surplus",
+          "interpretation": "counteraction",
+          "role": "premise",
+          "scope": "Profit trend, two periods with positive advances"
+        },
+        {
+          "chapter": "V3 Ch15",
+          "claim_id": "CAP.V3.C15.01",
+          "concepts": [
+            "profit",
+            "surplus",
+            "composition"
+          ],
+          "expr": "s1 <= s0",
+          "id": "probe_unchanged_mass",
+          "interpretation": "distinct_rate_mass",
+          "role": "target",
+          "scope": "Profit trend, two periods with positive advances"
+        }
+      ],
+      "id": "q_6873e0f402a33090",
+      "novelty": "unassessed",
+      "query": {
+        "case": "profit_trend",
+        "chapters": [
+          "V3 Ch13",
+          "V3 Ch14",
+          "V3 Ch15"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "productivity",
+          "profit",
+          "surplus",
+          "variable"
+        ],
+        "id": "q_6873e0f402a33090",
+        "kind": "entailment",
+        "premises": [
+          "chap13_more_const",
+          "rising_surplus"
+        ],
+        "purpose": "",
+        "scope": "Profit trend, two periods with positive advances",
+        "target": "probe_unchanged_mass"
+      },
+      "scope": "Profit trend, two periods with positive advances",
+      "solver": {
+        "assignment": {
+          "c0": 0,
+          "c1": 1,
+          "s0": 1,
+          "s1": 2,
+          "v0": 1,
+          "v1": 1
+        },
+        "calls": 9,
+        "elapsed_s": 0.006584,
+        "id": "q_6873e0f402a33090",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_48ef87e193ee43d5",
+      "claims": [
+        "CAP.V1.C09.01",
+        "CAP.V3.C13.01"
+      ],
+      "cluster": "165fb5498167",
+      "deletion_minimal": false,
+      "evidence": "E3",
+      "groups": [
+        {
+          "chapter": "V3 Ch13",
+          "claim_id": "CAP.V3.C13.01",
+          "concepts": [
+            "composition",
+            "profit",
+            "surplus",
+            "constant",
+            "variable"
+          ],
+          "expr": "c1 > c0 and v1 == v0",
+          "id": "chap13_more_const",
+          "interpretation": "fixed_rate_comparison",
+          "role": "premise",
+          "scope": "Profit trend, two periods with positive advances"
+        },
+        {
+          "chapter": "V1 Ch09",
+          "claim_id": "CAP.V1.C09.01",
+          "concepts": [
+            "surplus",
+            "variable",
+            "workday"
+          ],
+          "expr": "s1 * v0 == s0 * v1",
+          "id": "keep_surplus",
+          "interpretation": "preserve_exploitation",
+          "role": "assumption",
+          "scope": "Profit trend, two periods with positive advances"
+        },
+        {
+          "chapter": "V3 Ch13",
+          "claim_id": "CAP.V3.C13.01",
+          "concepts": [
+            "composition",
+            "profit",
+            "surplus",
+            "constant",
+            "variable"
+          ],
+          "expr": "s1 * (c0 + v0) < s0 * (c1 + v1)",
+          "id": "chap13_fall",
+          "interpretation": "fixed_rate_comparison",
+          "role": "target",
+          "scope": "Profit trend, two periods with positive advances"
+        }
+      ],
+      "id": "q_48ef87e193ee43d5",
+      "novelty": "unassessed",
+      "query": {
+        "case": "profit_trend",
+        "chapters": [
+          "V1 Ch09",
+          "V3 Ch13"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "profit",
+          "surplus",
+          "variable",
+          "workday"
+        ],
+        "id": "q_48ef87e193ee43d5",
+        "kind": "entailment",
+        "premises": [
+          "chap13_more_const",
+          "keep_surplus"
+        ],
+        "purpose": "repair",
+        "scope": "Profit trend, two periods with positive advances",
+        "target": "chap13_fall"
+      },
+      "scope": "Profit trend, two periods with positive advances",
+      "solver": {
+        "calls": 9,
+        "elapsed_s": 0.014664,
+        "feasible_premises": {
+          "assignment": {
+            "c0": 0,
+            "c1": 1,
+            "s0": 1,
+            "s1": 1,
+            "v0": 1,
+            "v1": 1
+          },
+          "status": "sat"
+        },
+        "id": "q_48ef87e193ee43d5",
+        "status": "unsat"
+      },
+      "source_review": "反向释义：正可变资本在两期相同、正剩余价值率相同且预付不变资本增加，因此剩余价值额不变，正分母变大，短式利润率下降。三元证明另带前提相容见证。第三卷第13章 0004–0007 的数表和文字明确用固定剥削率的对照；第14章 0003–0008 补充提高剥削强度等反作用，第15章区分利润率、利润量和已实现利润。条件已在作者前提中。结论限于该比较，不外推实际历史时间序列或反作用强度。",
+      "status": "PROVED",
+      "title": "给定正剩余价值率的两期利润率比较"
+    },
+    {
+      "category": "F7",
+      "certificate": "certificates/BookLeanCertificates.lean#q_2f7b625b4ac42432",
+      "claims": [
+        "CAP.V3.C01.01",
+        "CAP.V3.C02.01",
+        "CAP.V3.C09.01"
+      ],
+      "cluster": "5f54b78477f6",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch01",
+          "claim_id": "CAP.V3.C01.01",
+          "concepts": [
+            "cost",
+            "constant",
+            "variable",
+            "value",
+            "surplus"
+          ],
+          "expr": "reference == consumed + variable",
+          "id": "cost_base",
+          "interpretation": "consumed_capital",
+          "role": "definition",
+          "scope": "Used capital and capital advanced, accounting period"
+        },
+        {
+          "chapter": "V3 Ch02",
+          "claim_id": "CAP.V3.C02.01",
+          "concepts": [
+            "profit",
+            "surplus",
+            "constant",
+            "variable"
+          ],
+          "expr": "reference == advanced + variable",
+          "id": "profit_base",
+          "interpretation": "advanced_capital",
+          "role": "definition",
+          "scope": "Used capital and capital advanced, accounting period"
+        },
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.01",
+          "concepts": [
+            "profit",
+            "composition",
+            "surplus",
+            "constant",
+            "cost"
+          ],
+          "expr": "advanced + variable == consumed + variable",
+          "id": "probe_same_base",
+          "interpretation": "consumed_vs_advanced",
+          "role": "target",
+          "scope": "Used capital and capital advanced, accounting period"
+        }
+      ],
+      "id": "q_2f7b625b4ac42432",
+      "novelty": "unassessed",
+      "query": {
+        "case": "capital_bases",
+        "chapters": [
+          "V3 Ch01",
+          "V3 Ch02",
+          "V3 Ch09"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "cost",
+          "profit",
+          "surplus",
+          "value",
+          "variable"
+        ],
+        "id": "q_2f7b625b4ac42432",
+        "kind": "entailment",
+        "premises": [
+          "cost_base",
+          "profit_base"
+        ],
+        "purpose": "",
+        "scope": "Used capital and capital advanced, accounting period",
+        "target": "probe_same_base"
+      },
+      "scope": "Used capital and capital advanced, accounting period",
+      "solver": {
+        "calls": 6,
+        "elapsed_s": 0.005702,
+        "feasible_premises": {
+          "assignment": {
+            "advanced": 0,
+            "consumed": 0,
+            "reference": 1,
+            "variable": 1
+          },
+          "status": "sat"
+        },
+        "id": "q_2f7b625b4ac42432",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "PROVED",
+      "title": "有限域内成立的非空洞蕴含"
+    },
+    {
+      "category": "F4",
+      "certificate": "certificates/BookLeanCertificates.lean#q_b3995f4156dcc827",
+      "claims": [
+        "CAP.V1.C09.01",
+        "CAP.V3.C13.01",
+        "CAP.V3.C15.01"
+      ],
+      "cluster": "89942db74651",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch13",
+          "claim_id": "CAP.V3.C13.01",
+          "concepts": [
+            "composition",
+            "profit",
+            "surplus",
+            "constant",
+            "variable"
+          ],
+          "expr": "c1 > c0 and v1 == v0",
+          "id": "chap13_more_const",
+          "interpretation": "fixed_rate_comparison",
+          "role": "premise",
+          "scope": "Profit trend, two periods with positive advances"
+        },
+        {
+          "chapter": "V1 Ch09",
+          "claim_id": "CAP.V1.C09.01",
+          "concepts": [
+            "surplus",
+            "variable",
+            "workday"
+          ],
+          "expr": "s1 * v0 == s0 * v1",
+          "id": "keep_surplus",
+          "interpretation": "preserve_exploitation",
+          "role": "assumption",
+          "scope": "Profit trend, two periods with positive advances"
+        },
+        {
+          "chapter": "V3 Ch15",
+          "claim_id": "CAP.V3.C15.01",
+          "concepts": [
+            "profit",
+            "surplus",
+            "composition"
+          ],
+          "expr": "s1 <= s0",
+          "id": "probe_unchanged_mass",
+          "interpretation": "distinct_rate_mass",
+          "role": "target",
+          "scope": "Profit trend, two periods with positive advances"
+        }
+      ],
+      "id": "q_b3995f4156dcc827",
+      "novelty": "unassessed",
+      "query": {
+        "case": "profit_trend",
+        "chapters": [
+          "V1 Ch09",
+          "V3 Ch13",
+          "V3 Ch15"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "profit",
+          "surplus",
+          "variable",
+          "workday"
+        ],
+        "id": "q_b3995f4156dcc827",
+        "kind": "entailment",
+        "premises": [
+          "chap13_more_const",
+          "keep_surplus"
+        ],
+        "purpose": "repair",
+        "scope": "Profit trend, two periods with positive advances",
+        "target": "probe_unchanged_mass"
+      },
+      "scope": "Profit trend, two periods with positive advances",
+      "solver": {
+        "calls": 9,
+        "elapsed_s": 0.012089,
+        "feasible_premises": {
+          "assignment": {
+            "c0": 0,
+            "c1": 1,
+            "s0": 1,
+            "s1": 1,
+            "v0": 1,
+            "v1": 1
+          },
+          "status": "sat"
+        },
+        "id": "q_b3995f4156dcc827",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "PROVED",
+      "title": "附加条件下的非空洞蕴含"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_7cc29ca638b24144",
+      "claims": [
+        "CAP.V3.C01.01",
+        "CAP.V3.C09.02"
+      ],
+      "cluster": "a802dc66e438",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch01",
+          "claim_id": "CAP.V3.C01.01",
+          "concepts": [
+            "cost",
+            "constant",
+            "variable",
+            "value",
+            "surplus"
+          ],
+          "expr": "c1 >= 0 and c2 >= 0",
+          "id": "valuation_fixed",
+          "interpretation": "output_decomposition",
+          "role": "premise",
+          "scope": "Two sectors, annual closed accounts"
+        },
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.02",
+          "concepts": [
+            "price",
+            "cost",
+            "profit",
+            "surplus"
+          ],
+          "expr": "c1 + delta1 + p1 + c2 + delta2 + p2 == c1 + s1 + c2 + s2",
+          "id": "output_total",
+          "interpretation": "annual_totals",
+          "role": "target",
+          "scope": "Two sectors, annual closed accounts"
+        }
+      ],
+      "id": "q_7cc29ca638b24144",
+      "novelty": "unassessed",
+      "query": {
+        "case": "aggregation",
+        "chapters": [
+          "V3 Ch01",
+          "V3 Ch09"
+        ],
+        "concepts": [
+          "constant",
+          "cost",
+          "price",
+          "profit",
+          "surplus",
+          "value",
+          "variable"
+        ],
+        "id": "q_7cc29ca638b24144",
+        "kind": "entailment",
+        "premises": [
+          "valuation_fixed"
+        ],
+        "purpose": "",
+        "scope": "Two sectors, annual closed accounts",
+        "target": "output_total"
+      },
+      "scope": "Two sectors, annual closed accounts",
+      "solver": {
+        "assignment": {
+          "c1": 0,
+          "c2": 0,
+          "delta1": 0,
+          "delta2": 0,
+          "p1": 0,
+          "p2": 0,
+          "s1": 0,
+          "s2": 1
+        },
+        "calls": 10,
+        "elapsed_s": 0.004949,
+        "id": "q_7cc29ca638b24144",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "",
+      "claims": [
+        "CAP.V1.C09.01",
+        "CAP.V3.C14.01",
+        "CAP.V3.C15.01"
+      ],
+      "cluster": "6dcd7a3e28ed",
+      "deletion_minimal": false,
+      "evidence": "E0",
+      "groups": [
+        {
+          "chapter": "V3 Ch14",
+          "claim_id": "CAP.V3.C14.01",
+          "concepts": [
+            "profit",
+            "surplus",
+            "productivity",
+            "constant"
+          ],
+          "expr": "s1 * v0 > s0 * v1",
+          "id": "rising_surplus",
+          "interpretation": "counteraction",
+          "role": "premise",
+          "scope": "Profit trend, two periods with positive advances"
+        },
+        {
+          "chapter": "V1 Ch09",
+          "claim_id": "CAP.V1.C09.01",
+          "concepts": [
+            "surplus",
+            "variable",
+            "workday"
+          ],
+          "expr": "s1 * v0 == s0 * v1",
+          "id": "keep_surplus",
+          "interpretation": "preserve_exploitation",
+          "role": "assumption",
+          "scope": "Profit trend, two periods with positive advances"
+        },
+        {
+          "chapter": "V3 Ch15",
+          "claim_id": "CAP.V3.C15.01",
+          "concepts": [
+            "profit",
+            "surplus",
+            "composition"
+          ],
+          "expr": "s1 <= s0",
+          "id": "probe_unchanged_mass",
+          "interpretation": "distinct_rate_mass",
+          "role": "target",
+          "scope": "Profit trend, two periods with positive advances"
+        }
+      ],
+      "id": "q_2307929637cb74c8",
+      "novelty": "unassessed",
+      "query": {
+        "case": "profit_trend",
+        "chapters": [
+          "V1 Ch09",
+          "V3 Ch14",
+          "V3 Ch15"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "productivity",
+          "profit",
+          "surplus",
+          "variable",
+          "workday"
+        ],
+        "id": "q_2307929637cb74c8",
+        "kind": "entailment",
+        "premises": [
+          "rising_surplus",
+          "keep_surplus"
+        ],
+        "purpose": "repair",
+        "scope": "Profit trend, two periods with positive advances",
+        "target": "probe_unchanged_mass"
+      },
+      "scope": "Profit trend, two periods with positive advances",
+      "solver": {
+        "calls": 2,
+        "elapsed_s": 0.009368,
+        "feasible_premises": {
+          "status": "unsat"
+        },
+        "id": "q_2307929637cb74c8",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "UNKNOWN",
+      "title": "蕴含的证书或前提相容性待核"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_2cff849861c8608d",
+      "claims": [
+        "CAP.V3.C02.01",
+        "CAP.V3.C09.01"
+      ],
+      "cluster": "086ffeac101b",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch02",
+          "claim_id": "CAP.V3.C02.01",
+          "concepts": [
+            "profit",
+            "surplus",
+            "constant",
+            "variable"
+          ],
+          "expr": "s * (cb + v) > s * (ca + v)",
+          "id": "one_cycle_order",
+          "interpretation": "one_cycle_order",
+          "role": "premise",
+          "scope": "Different sector turnover with equal surplus per cycle"
+        },
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.01",
+          "concepts": [
+            "profit",
+            "composition",
+            "surplus",
+            "constant",
+            "cost"
+          ],
+          "expr": "s * na * (cb + v) > s * nb * (ca + v)",
+          "id": "target_order",
+          "interpretation": "turnover_transfer_probe",
+          "role": "target",
+          "scope": "Different sector turnover with equal surplus per cycle"
+        }
+      ],
+      "id": "q_2cff849861c8608d",
+      "novelty": "unassessed",
+      "query": {
+        "case": "turnover",
+        "chapters": [
+          "V3 Ch02",
+          "V3 Ch09"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "cost",
+          "profit",
+          "surplus",
+          "variable"
+        ],
+        "id": "q_2cff849861c8608d",
+        "kind": "entailment",
+        "premises": [
+          "one_cycle_order"
+        ],
+        "purpose": "",
+        "scope": "Different sector turnover with equal surplus per cycle",
+        "target": "target_order"
+      },
+      "scope": "Different sector turnover with equal surplus per cycle",
+      "solver": {
+        "assignment": {
+          "ca": 0,
+          "cb": 1,
+          "na": 1,
+          "nb": 2,
+          "s": 1,
+          "v": 1
+        },
+        "calls": 9,
+        "elapsed_s": 0.01143,
+        "id": "q_2cff849861c8608d",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F10",
+      "certificate": "",
+      "claims": [
+        "CAP.V1.C09.01",
+        "CAP.V3.C13.01",
+        "CAP.V3.C14.01"
+      ],
+      "cluster": "8c2632a6e039",
+      "deletion_minimal": false,
+      "evidence": "E0",
+      "groups": [
+        {
+          "chapter": "V3 Ch14",
+          "claim_id": "CAP.V3.C14.01",
+          "concepts": [
+            "profit",
+            "surplus",
+            "productivity",
+            "constant"
+          ],
+          "expr": "s1 * v0 > s0 * v1",
+          "id": "rising_surplus",
+          "interpretation": "counteraction",
+          "role": "premise",
+          "scope": "Profit trend, two periods with positive advances"
+        },
+        {
+          "chapter": "V1 Ch09",
+          "claim_id": "CAP.V1.C09.01",
+          "concepts": [
+            "surplus",
+            "variable",
+            "workday"
+          ],
+          "expr": "s1 * v0 == s0 * v1",
+          "id": "keep_surplus",
+          "interpretation": "preserve_exploitation",
+          "role": "assumption",
+          "scope": "Profit trend, two periods with positive advances"
+        },
+        {
+          "chapter": "V3 Ch13",
+          "claim_id": "CAP.V3.C13.01",
+          "concepts": [
+            "composition",
+            "profit",
+            "surplus",
+            "constant",
+            "variable"
+          ],
+          "expr": "s1 * (c0 + v0) < s0 * (c1 + v1)",
+          "id": "chap13_fall",
+          "interpretation": "fixed_rate_comparison",
+          "role": "target",
+          "scope": "Profit trend, two periods with positive advances"
+        }
+      ],
+      "id": "q_5ff0c1d29982623d",
+      "novelty": "unassessed",
+      "query": {
+        "case": "profit_trend",
+        "chapters": [
+          "V1 Ch09",
+          "V3 Ch13",
+          "V3 Ch14"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "productivity",
+          "profit",
+          "surplus",
+          "variable",
+          "workday"
+        ],
+        "id": "q_5ff0c1d29982623d",
+        "kind": "entailment",
+        "premises": [
+          "rising_surplus",
+          "keep_surplus"
+        ],
+        "purpose": "repair",
+        "scope": "Profit trend, two periods with positive advances",
+        "target": "chap13_fall"
+      },
+      "scope": "Profit trend, two periods with positive advances",
+      "solver": {
+        "calls": 2,
+        "elapsed_s": 0.011896,
+        "feasible_premises": {
+          "status": "unsat"
+        },
+        "id": "q_5ff0c1d29982623d",
+        "status": "unsat"
+      },
+      "source_review": "",
+      "status": "UNKNOWN",
+      "title": "蕴含的证书或前提相容性待核"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_c14e44f53a299dfe",
+      "claims": [
+        "CAP.V2.C20.01",
+        "CAP.V2.C20.03"
+      ],
+      "cluster": "a7f08cc9e8ec",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V2 Ch20",
+          "claim_id": "CAP.V2.C20.03",
+          "concepts": [
+            "departments",
+            "reproduction",
+            "constant",
+            "variable",
+            "surplus"
+          ],
+          "expr": "vi + si == cii",
+          "id": "interdept_balance",
+          "interpretation": "two_departments_same_values",
+          "role": "premise",
+          "scope": "Two-department annual replacement"
+        },
+        {
+          "chapter": "V2 Ch20",
+          "claim_id": "CAP.V2.C20.01",
+          "concepts": [
+            "reproduction",
+            "exchange",
+            "value",
+            "use_value"
+          ],
+          "expr": "required_kind",
+          "id": "material_target",
+          "interpretation": "value_is_enough_probe",
+          "role": "target",
+          "scope": "Two-department annual replacement"
+        }
+      ],
+      "id": "q_c14e44f53a299dfe",
+      "novelty": "unassessed",
+      "query": {
+        "case": "reproduction",
+        "chapters": [
+          "V2 Ch20"
+        ],
+        "concepts": [
+          "constant",
+          "departments",
+          "exchange",
+          "reproduction",
+          "surplus",
+          "use_value",
+          "value",
+          "variable"
+        ],
+        "id": "q_c14e44f53a299dfe",
+        "kind": "entailment",
+        "premises": [
+          "interdept_balance"
+        ],
+        "purpose": "",
+        "scope": "Two-department annual replacement",
+        "target": "material_target"
+      },
+      "scope": "Two-department annual replacement",
+      "solver": {
+        "assignment": {
+          "cii": 1,
+          "required_kind": false,
+          "si": 0,
+          "vi": 1
+        },
+        "calls": 5,
+        "elapsed_s": 0.006025,
+        "id": "q_c14e44f53a299dfe",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_4c88f8c232f88186",
+      "claims": [
+        "CAP.V1.C12.01",
+        "CAP.V1.C12.02"
+      ],
+      "cluster": "9d286f308358",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V1 Ch12",
+          "claim_id": "CAP.V1.C12.02",
+          "concepts": [
+            "productivity",
+            "labour_power",
+            "surplus"
+          ],
+          "expr": "necessary1 < necessary0",
+          "id": "cheaper_essentials",
+          "interpretation": "shorter_necessary",
+          "role": "premise",
+          "scope": "Relative surplus effort comparison"
+        },
+        {
+          "chapter": "V1 Ch12",
+          "claim_id": "CAP.V1.C12.01",
+          "concepts": [
+            "surplus",
+            "workday",
+            "productivity"
+          ],
+          "expr": "surplus1 > surplus0",
+          "id": "relative_target",
+          "interpretation": "unchanged_duration",
+          "role": "target",
+          "scope": "Relative surplus effort comparison"
+        }
+      ],
+      "id": "q_4c88f8c232f88186",
+      "novelty": "unassessed",
+      "query": {
+        "case": "workday",
+        "chapters": [
+          "V1 Ch12"
+        ],
+        "concepts": [
+          "labour_power",
+          "productivity",
+          "surplus",
+          "workday"
+        ],
+        "id": "q_4c88f8c232f88186",
+        "kind": "entailment",
+        "premises": [
+          "cheaper_essentials"
+        ],
+        "purpose": "",
+        "scope": "Relative surplus effort comparison",
+        "target": "relative_target"
+      },
+      "scope": "Relative surplus effort comparison",
+      "solver": {
+        "assignment": {
+          "necessary0": 2,
+          "necessary1": 1,
+          "surplus0": 0,
+          "surplus1": 0
+        },
+        "calls": 6,
+        "elapsed_s": 0.004991,
+        "id": "q_4c88f8c232f88186",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_1f079f46160c0691",
+      "claims": [
+        "CAP.V3.C14.01",
+        "CAP.V3.C15.01"
+      ],
+      "cluster": "7ef441f4add6",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch14",
+          "claim_id": "CAP.V3.C14.01",
+          "concepts": [
+            "profit",
+            "surplus",
+            "productivity",
+            "constant"
+          ],
+          "expr": "s1 * v0 > s0 * v1",
+          "id": "rising_surplus",
+          "interpretation": "counteraction",
+          "role": "premise",
+          "scope": "Profit trend, two periods with positive advances"
+        },
+        {
+          "chapter": "V3 Ch15",
+          "claim_id": "CAP.V3.C15.01",
+          "concepts": [
+            "profit",
+            "surplus",
+            "composition"
+          ],
+          "expr": "s1 <= s0",
+          "id": "probe_unchanged_mass",
+          "interpretation": "distinct_rate_mass",
+          "role": "target",
+          "scope": "Profit trend, two periods with positive advances"
+        }
+      ],
+      "id": "q_1f079f46160c0691",
+      "novelty": "unassessed",
+      "query": {
+        "case": "profit_trend",
+        "chapters": [
+          "V3 Ch14",
+          "V3 Ch15"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "productivity",
+          "profit",
+          "surplus"
+        ],
+        "id": "q_1f079f46160c0691",
+        "kind": "entailment",
+        "premises": [
+          "rising_surplus"
+        ],
+        "purpose": "",
+        "scope": "Profit trend, two periods with positive advances",
+        "target": "probe_unchanged_mass"
+      },
+      "scope": "Profit trend, two periods with positive advances",
+      "solver": {
+        "assignment": {
+          "s0": 1,
+          "s1": 2,
+          "v0": 1,
+          "v1": 1
+        },
+        "calls": 6,
+        "elapsed_s": 0.00503,
+        "id": "q_1f079f46160c0691",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_47e2e957e7b7d9cd",
+      "claims": [
+        "CAP.V3.C02.01",
+        "CAP.V3.C09.01"
+      ],
+      "cluster": "c764e10bbb6f",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch02",
+          "claim_id": "CAP.V3.C02.01",
+          "concepts": [
+            "profit",
+            "surplus",
+            "constant",
+            "variable"
+          ],
+          "expr": "reference == advanced + variable",
+          "id": "profit_base",
+          "interpretation": "advanced_capital",
+          "role": "definition",
+          "scope": "Used capital and capital advanced, accounting period"
+        },
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.01",
+          "concepts": [
+            "profit",
+            "composition",
+            "surplus",
+            "constant",
+            "cost"
+          ],
+          "expr": "advanced + variable == consumed + variable",
+          "id": "probe_same_base",
+          "interpretation": "consumed_vs_advanced",
+          "role": "target",
+          "scope": "Used capital and capital advanced, accounting period"
+        }
+      ],
+      "id": "q_47e2e957e7b7d9cd",
+      "novelty": "unassessed",
+      "query": {
+        "case": "capital_bases",
+        "chapters": [
+          "V3 Ch02",
+          "V3 Ch09"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "cost",
+          "profit",
+          "surplus",
+          "variable"
+        ],
+        "id": "q_47e2e957e7b7d9cd",
+        "kind": "entailment",
+        "premises": [
+          "profit_base"
+        ],
+        "purpose": "",
+        "scope": "Used capital and capital advanced, accounting period",
+        "target": "probe_same_base"
+      },
+      "scope": "Used capital and capital advanced, accounting period",
+      "solver": {
+        "assignment": {
+          "advanced": 0,
+          "consumed": 1,
+          "reference": 1,
+          "variable": 1
+        },
+        "calls": 6,
+        "elapsed_s": 0.003984,
+        "id": "q_47e2e957e7b7d9cd",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_20177249bd161dc2",
+      "claims": [
+        "CAP.V3.C09.02"
+      ],
+      "cluster": "a802dc66e438",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.02",
+          "concepts": [
+            "price",
+            "cost",
+            "profit",
+            "surplus"
+          ],
+          "expr": "p1 + p2 == s1 + s2",
+          "id": "redistributed",
+          "interpretation": "annual_totals",
+          "role": "premise",
+          "scope": "Two sectors, annual closed accounts"
+        },
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.02",
+          "concepts": [
+            "price",
+            "cost",
+            "profit",
+            "surplus"
+          ],
+          "expr": "c1 + delta1 + p1 + c2 + delta2 + p2 == c1 + s1 + c2 + s2",
+          "id": "output_total",
+          "interpretation": "annual_totals",
+          "role": "target",
+          "scope": "Two sectors, annual closed accounts"
+        }
+      ],
+      "id": "q_20177249bd161dc2",
+      "novelty": "unassessed",
+      "query": {
+        "case": "aggregation",
+        "chapters": [
+          "V3 Ch09"
+        ],
+        "concepts": [
+          "cost",
+          "price",
+          "profit",
+          "surplus"
+        ],
+        "id": "q_20177249bd161dc2",
+        "kind": "entailment",
+        "premises": [
+          "redistributed"
+        ],
+        "purpose": "",
+        "scope": "Two sectors, annual closed accounts",
+        "target": "output_total"
+      },
+      "scope": "Two sectors, annual closed accounts",
+      "solver": {
+        "assignment": {
+          "c1": 0,
+          "c2": 0,
+          "delta1": 0,
+          "delta2": -1,
+          "p1": 0,
+          "p2": 0,
+          "s1": 0,
+          "s2": 0
+        },
+        "calls": 10,
+        "elapsed_s": 0.005009,
+        "id": "q_20177249bd161dc2",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_8022b9a00b9a893a",
+      "claims": [
+        "CAP.V2.C16.01",
+        "CAP.V3.C09.01"
+      ],
+      "cluster": "086ffeac101b",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V2 Ch16",
+          "claim_id": "CAP.V2.C16.01",
+          "concepts": [
+            "surplus",
+            "variable",
+            "turnover"
+          ],
+          "expr": "na < nb and s > 0",
+          "id": "annual_rate_proj",
+          "interpretation": "constant_cycle_surplus",
+          "role": "premise",
+          "scope": "Different sector turnover with equal surplus per cycle"
+        },
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.01",
+          "concepts": [
+            "profit",
+            "composition",
+            "surplus",
+            "constant",
+            "cost"
+          ],
+          "expr": "s * na * (cb + v) > s * nb * (ca + v)",
+          "id": "target_order",
+          "interpretation": "turnover_transfer_probe",
+          "role": "target",
+          "scope": "Different sector turnover with equal surplus per cycle"
+        }
+      ],
+      "id": "q_8022b9a00b9a893a",
+      "novelty": "unassessed",
+      "query": {
+        "case": "turnover",
+        "chapters": [
+          "V2 Ch16",
+          "V3 Ch09"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "cost",
+          "profit",
+          "surplus",
+          "turnover",
+          "variable"
+        ],
+        "id": "q_8022b9a00b9a893a",
+        "kind": "entailment",
+        "premises": [
+          "annual_rate_proj"
+        ],
+        "purpose": "",
+        "scope": "Different sector turnover with equal surplus per cycle",
+        "target": "target_order"
+      },
+      "scope": "Different sector turnover with equal surplus per cycle",
+      "solver": {
+        "assignment": {
+          "ca": 0,
+          "cb": 0,
+          "na": 1,
+          "nb": 2,
+          "s": 1,
+          "v": 1
+        },
+        "calls": 8,
+        "elapsed_s": 0.00794,
+        "id": "q_8022b9a00b9a893a",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_c714763fceca2273",
+      "claims": [
+        "CAP.V2.C20.01",
+        "CAP.V2.C20.02"
+      ],
+      "cluster": "a7f08cc9e8ec",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V2 Ch20",
+          "claim_id": "CAP.V2.C20.02",
+          "concepts": [
+            "departments",
+            "reproduction",
+            "value",
+            "constant",
+            "variable",
+            "surplus"
+          ],
+          "expr": "replacement == cii",
+          "id": "realized_amount",
+          "interpretation": "realized_capital_replacement",
+          "role": "premise",
+          "scope": "Two-department annual replacement"
+        },
+        {
+          "chapter": "V2 Ch20",
+          "claim_id": "CAP.V2.C20.01",
+          "concepts": [
+            "reproduction",
+            "exchange",
+            "value",
+            "use_value"
+          ],
+          "expr": "required_kind",
+          "id": "material_target",
+          "interpretation": "value_is_enough_probe",
+          "role": "target",
+          "scope": "Two-department annual replacement"
+        }
+      ],
+      "id": "q_c714763fceca2273",
+      "novelty": "unassessed",
+      "query": {
+        "case": "reproduction",
+        "chapters": [
+          "V2 Ch20"
+        ],
+        "concepts": [
+          "constant",
+          "departments",
+          "exchange",
+          "reproduction",
+          "surplus",
+          "use_value",
+          "value",
+          "variable"
+        ],
+        "id": "q_c714763fceca2273",
+        "kind": "entailment",
+        "premises": [
+          "realized_amount"
+        ],
+        "purpose": "",
+        "scope": "Two-department annual replacement",
+        "target": "material_target"
+      },
+      "scope": "Two-department annual replacement",
+      "solver": {
+        "assignment": {
+          "cii": 1,
+          "replacement": 1,
+          "required_kind": false
+        },
+        "calls": 5,
+        "elapsed_s": 0.003554,
+        "id": "q_c714763fceca2273",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_3e66e8938dc83f21",
+      "claims": [
+        "CAP.V3.C13.01",
+        "CAP.V3.C15.01"
+      ],
+      "cluster": "7ef441f4add6",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch13",
+          "claim_id": "CAP.V3.C13.01",
+          "concepts": [
+            "composition",
+            "profit",
+            "surplus",
+            "constant",
+            "variable"
+          ],
+          "expr": "c1 > c0 and v1 == v0",
+          "id": "chap13_more_const",
+          "interpretation": "fixed_rate_comparison",
+          "role": "premise",
+          "scope": "Profit trend, two periods with positive advances"
+        },
+        {
+          "chapter": "V3 Ch15",
+          "claim_id": "CAP.V3.C15.01",
+          "concepts": [
+            "profit",
+            "surplus",
+            "composition"
+          ],
+          "expr": "s1 <= s0",
+          "id": "probe_unchanged_mass",
+          "interpretation": "distinct_rate_mass",
+          "role": "target",
+          "scope": "Profit trend, two periods with positive advances"
+        }
+      ],
+      "id": "q_3e66e8938dc83f21",
+      "novelty": "unassessed",
+      "query": {
+        "case": "profit_trend",
+        "chapters": [
+          "V3 Ch13",
+          "V3 Ch15"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "profit",
+          "surplus",
+          "variable"
+        ],
+        "id": "q_3e66e8938dc83f21",
+        "kind": "entailment",
+        "premises": [
+          "chap13_more_const"
+        ],
+        "purpose": "",
+        "scope": "Profit trend, two periods with positive advances",
+        "target": "probe_unchanged_mass"
+      },
+      "scope": "Profit trend, two periods with positive advances",
+      "solver": {
+        "assignment": {
+          "c0": 0,
+          "c1": 1,
+          "s0": 1,
+          "s1": 2,
+          "v0": 1,
+          "v1": 1
+        },
+        "calls": 9,
+        "elapsed_s": 0.004737,
+        "id": "q_3e66e8938dc83f21",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_8fd1f622d8573233",
+      "claims": [
+        "CAP.V2.C20.02",
+        "CAP.V3.C01.01",
+        "CAP.V3.C09.01"
+      ],
+      "cluster": "c764e10bbb6f",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch01",
+          "claim_id": "CAP.V3.C01.01",
+          "concepts": [
+            "cost",
+            "constant",
+            "variable",
+            "value",
+            "surplus"
+          ],
+          "expr": "reference == consumed + variable",
+          "id": "cost_base",
+          "interpretation": "consumed_capital",
+          "role": "definition",
+          "scope": "Used capital and capital advanced, accounting period"
+        },
+        {
+          "chapter": "V2 Ch20",
+          "claim_id": "CAP.V2.C20.02",
+          "concepts": [
+            "departments",
+            "reproduction",
+            "value",
+            "constant",
+            "variable",
+            "surplus"
+          ],
+          "expr": "advanced > consumed",
+          "id": "fixed_positive",
+          "interpretation": "fixed_balance",
+          "role": "premise",
+          "scope": "Used capital and capital advanced, accounting period"
+        },
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.01",
+          "concepts": [
+            "profit",
+            "composition",
+            "surplus",
+            "constant",
+            "cost"
+          ],
+          "expr": "advanced + variable == consumed + variable",
+          "id": "probe_same_base",
+          "interpretation": "consumed_vs_advanced",
+          "role": "target",
+          "scope": "Used capital and capital advanced, accounting period"
+        }
+      ],
+      "id": "q_8fd1f622d8573233",
+      "novelty": "unassessed",
+      "query": {
+        "case": "capital_bases",
+        "chapters": [
+          "V2 Ch20",
+          "V3 Ch01",
+          "V3 Ch09"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "cost",
+          "departments",
+          "profit",
+          "reproduction",
+          "surplus",
+          "value",
+          "variable"
+        ],
+        "id": "q_8fd1f622d8573233",
+        "kind": "entailment",
+        "premises": [
+          "cost_base",
+          "fixed_positive"
+        ],
+        "purpose": "",
+        "scope": "Used capital and capital advanced, accounting period",
+        "target": "probe_same_base"
+      },
+      "scope": "Used capital and capital advanced, accounting period",
+      "solver": {
+        "assignment": {
+          "advanced": 1,
+          "consumed": 0,
+          "reference": 1,
+          "variable": 1
+        },
+        "calls": 6,
+        "elapsed_s": 0.003616,
+        "id": "q_8fd1f622d8573233",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_2f7e00c820c2133f",
+      "claims": [
+        "CAP.V3.C13.01",
+        "CAP.V3.C14.01"
+      ],
+      "cluster": "641668737beb",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch14",
+          "claim_id": "CAP.V3.C14.01",
+          "concepts": [
+            "profit",
+            "surplus",
+            "productivity",
+            "constant"
+          ],
+          "expr": "s1 * v0 > s0 * v1",
+          "id": "rising_surplus",
+          "interpretation": "counteraction",
+          "role": "premise",
+          "scope": "Profit trend, two periods with positive advances"
+        },
+        {
+          "chapter": "V3 Ch13",
+          "claim_id": "CAP.V3.C13.01",
+          "concepts": [
+            "composition",
+            "profit",
+            "surplus",
+            "constant",
+            "variable"
+          ],
+          "expr": "s1 * (c0 + v0) < s0 * (c1 + v1)",
+          "id": "chap13_fall",
+          "interpretation": "fixed_rate_comparison",
+          "role": "target",
+          "scope": "Profit trend, two periods with positive advances"
+        }
+      ],
+      "id": "q_2f7e00c820c2133f",
+      "novelty": "unassessed",
+      "query": {
+        "case": "profit_trend",
+        "chapters": [
+          "V3 Ch13",
+          "V3 Ch14"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "productivity",
+          "profit",
+          "surplus",
+          "variable"
+        ],
+        "id": "q_2f7e00c820c2133f",
+        "kind": "entailment",
+        "premises": [
+          "rising_surplus"
+        ],
+        "purpose": "",
+        "scope": "Profit trend, two periods with positive advances",
+        "target": "chap13_fall"
+      },
+      "scope": "Profit trend, two periods with positive advances",
+      "solver": {
+        "assignment": {
+          "c0": 0,
+          "c1": 0,
+          "s0": 1,
+          "s1": 1,
+          "v0": 2,
+          "v1": 1
+        },
+        "calls": 8,
+        "elapsed_s": 0.00865,
+        "id": "q_2f7e00c820c2133f",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_9840fc79fae2cb95",
+      "claims": [
+        "CAP.V2.C20.02",
+        "CAP.V3.C02.01",
+        "CAP.V3.C09.01"
+      ],
+      "cluster": "c764e10bbb6f",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V2 Ch20",
+          "claim_id": "CAP.V2.C20.02",
+          "concepts": [
+            "departments",
+            "reproduction",
+            "value",
+            "constant",
+            "variable",
+            "surplus"
+          ],
+          "expr": "advanced > consumed",
+          "id": "fixed_positive",
+          "interpretation": "fixed_balance",
+          "role": "premise",
+          "scope": "Used capital and capital advanced, accounting period"
+        },
+        {
+          "chapter": "V3 Ch02",
+          "claim_id": "CAP.V3.C02.01",
+          "concepts": [
+            "profit",
+            "surplus",
+            "constant",
+            "variable"
+          ],
+          "expr": "reference == advanced + variable",
+          "id": "profit_base",
+          "interpretation": "advanced_capital",
+          "role": "definition",
+          "scope": "Used capital and capital advanced, accounting period"
+        },
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.01",
+          "concepts": [
+            "profit",
+            "composition",
+            "surplus",
+            "constant",
+            "cost"
+          ],
+          "expr": "advanced + variable == consumed + variable",
+          "id": "probe_same_base",
+          "interpretation": "consumed_vs_advanced",
+          "role": "target",
+          "scope": "Used capital and capital advanced, accounting period"
+        }
+      ],
+      "id": "q_9840fc79fae2cb95",
+      "novelty": "unassessed",
+      "query": {
+        "case": "capital_bases",
+        "chapters": [
+          "V2 Ch20",
+          "V3 Ch02",
+          "V3 Ch09"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "cost",
+          "departments",
+          "profit",
+          "reproduction",
+          "surplus",
+          "value",
+          "variable"
+        ],
+        "id": "q_9840fc79fae2cb95",
+        "kind": "entailment",
+        "premises": [
+          "fixed_positive",
+          "profit_base"
+        ],
+        "purpose": "",
+        "scope": "Used capital and capital advanced, accounting period",
+        "target": "probe_same_base"
+      },
+      "scope": "Used capital and capital advanced, accounting period",
+      "solver": {
+        "assignment": {
+          "advanced": 1,
+          "consumed": 0,
+          "reference": 2,
+          "variable": 1
+        },
+        "calls": 7,
+        "elapsed_s": 0.006686,
+        "id": "q_9840fc79fae2cb95",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_1974de6900f71029",
+      "claims": [
+        "CAP.V3.C13.01"
+      ],
+      "cluster": "641668737beb",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch13",
+          "claim_id": "CAP.V3.C13.01",
+          "concepts": [
+            "composition",
+            "profit",
+            "surplus",
+            "constant",
+            "variable"
+          ],
+          "expr": "c1 > c0 and v1 == v0",
+          "id": "chap13_more_const",
+          "interpretation": "fixed_rate_comparison",
+          "role": "premise",
+          "scope": "Profit trend, two periods with positive advances"
+        },
+        {
+          "chapter": "V3 Ch13",
+          "claim_id": "CAP.V3.C13.01",
+          "concepts": [
+            "composition",
+            "profit",
+            "surplus",
+            "constant",
+            "variable"
+          ],
+          "expr": "s1 * (c0 + v0) < s0 * (c1 + v1)",
+          "id": "chap13_fall",
+          "interpretation": "fixed_rate_comparison",
+          "role": "target",
+          "scope": "Profit trend, two periods with positive advances"
+        }
+      ],
+      "id": "q_1974de6900f71029",
+      "novelty": "unassessed",
+      "query": {
+        "case": "profit_trend",
+        "chapters": [
+          "V3 Ch13"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "profit",
+          "surplus",
+          "variable"
+        ],
+        "id": "q_1974de6900f71029",
+        "kind": "entailment",
+        "premises": [
+          "chap13_more_const"
+        ],
+        "purpose": "",
+        "scope": "Profit trend, two periods with positive advances",
+        "target": "chap13_fall"
+      },
+      "scope": "Profit trend, two periods with positive advances",
+      "solver": {
+        "assignment": {
+          "c0": 0,
+          "c1": 1,
+          "s0": 1,
+          "s1": 2,
+          "v0": 1,
+          "v1": 1
+        },
+        "calls": 9,
+        "elapsed_s": 0.015294,
+        "id": "q_1974de6900f71029",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_9b5c2437c6da8536",
+      "claims": [
+        "CAP.V3.C01.01",
+        "CAP.V3.C09.01"
+      ],
+      "cluster": "c764e10bbb6f",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V3 Ch01",
+          "claim_id": "CAP.V3.C01.01",
+          "concepts": [
+            "cost",
+            "constant",
+            "variable",
+            "value",
+            "surplus"
+          ],
+          "expr": "reference == consumed + variable",
+          "id": "cost_base",
+          "interpretation": "consumed_capital",
+          "role": "definition",
+          "scope": "Used capital and capital advanced, accounting period"
+        },
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.01",
+          "concepts": [
+            "profit",
+            "composition",
+            "surplus",
+            "constant",
+            "cost"
+          ],
+          "expr": "advanced + variable == consumed + variable",
+          "id": "probe_same_base",
+          "interpretation": "consumed_vs_advanced",
+          "role": "target",
+          "scope": "Used capital and capital advanced, accounting period"
+        }
+      ],
+      "id": "q_9b5c2437c6da8536",
+      "novelty": "unassessed",
+      "query": {
+        "case": "capital_bases",
+        "chapters": [
+          "V3 Ch01",
+          "V3 Ch09"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "cost",
+          "profit",
+          "surplus",
+          "value",
+          "variable"
+        ],
+        "id": "q_9b5c2437c6da8536",
+        "kind": "entailment",
+        "premises": [
+          "cost_base"
+        ],
+        "purpose": "",
+        "scope": "Used capital and capital advanced, accounting period",
+        "target": "probe_same_base"
+      },
+      "scope": "Used capital and capital advanced, accounting period",
+      "solver": {
+        "assignment": {
+          "advanced": 0,
+          "consumed": 1,
+          "reference": 2,
+          "variable": 1
+        },
+        "calls": 7,
+        "elapsed_s": 0.006201,
+        "id": "q_9b5c2437c6da8536",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F3",
+      "certificate": "certificates/BookLeanCertificates.lean#q_7b21ebe32a9687f8",
+      "claims": [
+        "CAP.V2.C20.02",
+        "CAP.V3.C09.01"
+      ],
+      "cluster": "c764e10bbb6f",
+      "deletion_minimal": false,
+      "evidence": "E2",
+      "groups": [
+        {
+          "chapter": "V2 Ch20",
+          "claim_id": "CAP.V2.C20.02",
+          "concepts": [
+            "departments",
+            "reproduction",
+            "value",
+            "constant",
+            "variable",
+            "surplus"
+          ],
+          "expr": "advanced > consumed",
+          "id": "fixed_positive",
+          "interpretation": "fixed_balance",
+          "role": "premise",
+          "scope": "Used capital and capital advanced, accounting period"
+        },
+        {
+          "chapter": "V3 Ch09",
+          "claim_id": "CAP.V3.C09.01",
+          "concepts": [
+            "profit",
+            "composition",
+            "surplus",
+            "constant",
+            "cost"
+          ],
+          "expr": "advanced + variable == consumed + variable",
+          "id": "probe_same_base",
+          "interpretation": "consumed_vs_advanced",
+          "role": "target",
+          "scope": "Used capital and capital advanced, accounting period"
+        }
+      ],
+      "id": "q_7b21ebe32a9687f8",
+      "novelty": "unassessed",
+      "query": {
+        "case": "capital_bases",
+        "chapters": [
+          "V2 Ch20",
+          "V3 Ch09"
+        ],
+        "concepts": [
+          "composition",
+          "constant",
+          "cost",
+          "departments",
+          "profit",
+          "reproduction",
+          "surplus",
+          "value",
+          "variable"
+        ],
+        "id": "q_7b21ebe32a9687f8",
+        "kind": "entailment",
+        "premises": [
+          "fixed_positive"
+        ],
+        "purpose": "",
+        "scope": "Used capital and capital advanced, accounting period",
+        "target": "probe_same_base"
+      },
+      "scope": "Used capital and capital advanced, accounting period",
+      "solver": {
+        "assignment": {
+          "advanced": 1,
+          "consumed": 0,
+          "variable": 1
+        },
+        "calls": 5,
+        "elapsed_s": 0.005033,
+        "id": "q_7b21ebe32a9687f8",
+        "status": "sat"
+      },
+      "source_review": "",
+      "status": "COUNTERMODEL",
+      "title": "前提与结论之间存在有限域反例"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "CAP.V1.C01.05"
+      ],
+      "cluster": "39778dc11f4f",
+      "evidence": "E0",
+      "id": "emp_39778dc11f4f",
+      "novelty": "unassessed",
+      "scope": "单位商品社会必要劳动时间",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "CAP.V1.C25.02"
+      ],
+      "cluster": "5cfc93a9b2a4",
+      "evidence": "E0",
+      "id": "emp_5cfc93a9b2a4",
+      "novelty": "unassessed",
+      "scope": "资本主义积累与相对过剩人口",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "CAP.V1.C32.01"
+      ],
+      "cluster": "a3922a1924d7",
+      "evidence": "E0",
+      "id": "emp_a3922a1924d7",
+      "novelty": "unassessed",
+      "scope": "资本主义私有制的历史趋势",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "CAP.V3.C10.01"
+      ],
+      "cluster": "3731a5b201fc",
+      "evidence": "E0",
+      "id": "emp_3731a5b201fc",
+      "novelty": "unassessed",
+      "scope": "有部门间资本移动的竞争条件",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    },
+    {
+      "category": "F9",
+      "certificate": "",
+      "claims": [
+        "CAP.V3.C52.01"
+      ],
+      "cluster": "c9096e1bf2d7",
+      "evidence": "E0",
+      "id": "emp_c9096e1bf2d7",
+      "novelty": "unassessed",
+      "scope": "现代资本主义社会阶级结构",
+      "source_review": "",
+      "status": "EMPIRICAL_REQUIRED",
+      "title": "需外部经验材料"
+    }
+  ],
+  "stats": {
+    "attempted_claims": 18,
+    "claim_types": {
+      "causal": 2,
+      "conditional": 21,
+      "definition": 11,
+      "empirical": 1,
+      "existential": 1,
+      "identity": 9,
+      "tendency": 3
+    },
+    "claims": 48,
+    "compiled_claims": 18,
+    "concepts": 24,
+    "coverage": {
+      "basis": "106/106 目标目录章/篇的 HTML 已获取并建立 DOM 文本索引；33 章/篇至少一处正文进行了语义登记。部分 HTML 图片公式、排版及版本异本仅保留定位，覆盖率为章节索引比例。",
+      "read_chapters": 33,
+      "scanned_fraction": 1.0,
+      "total_chapters": 106
+    },
+    "eligible_claims": 29,
+    "enumerated_queries": 57,
+    "finding_clusters_by_evidence": {
+      "E0": 8,
+      "E2": 24,
+      "E3": 4
+    },
+    "formalization_errors": 0,
+    "known_disputes": 1,
+    "lean_issue_clusters": 13,
+    "lean_seconds": 25.535,
+    "new_inference_clusters": 4,
+    "novelty_candidates": 0,
+    "potential_issue_clusters": 13,
+    "query_count": 57,
+    "query_statuses": {
+      "COMPATIBLE": 9,
+      "COUNTERMODEL": 36,
+      "INCONSISTENT": 1,
+      "PROVED": 6,
+      "UNKNOWN": 5
+    },
+    "reviewed_issue_clusters": 0,
+    "solver_calls": 419,
+    "solver_seconds": 0.421,
+    "source_reviewed_claims": 10,
+    "unresolved": 18,
+    "verified_queries": 52
+  }
+}

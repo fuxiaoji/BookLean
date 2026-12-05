@@ -1,0 +1,680 @@
+{
+  "configuration": {
+    "activation_check_version": 1,
+    "queries_sha256": "3b82d04d228d2b73f8a001d28bbd00e476e176e323436df3bc4fe1f73263b506",
+    "timeout_ms": 1000,
+    "z3_version": "4.15.4"
+  },
+  "results": {
+    "q_00ec90c57e8a0b9e": {
+      "assignment": {
+        "central": true,
+        "exit_option": true,
+        "market": false,
+        "reachable_supplier": false,
+        "unique_control": true
+      },
+      "calls": 6,
+      "elapsed_s": 0.002251,
+      "id": "q_00ec90c57e8a0b9e",
+      "status": "sat"
+    },
+    "q_01d6098a8a7f8ee7": {
+      "activation_checks": [
+        {
+          "assignment": {
+            "central": true,
+            "discretion": true,
+            "exit_option": false,
+            "reachable_supplier": false,
+            "unique_control": true
+          },
+          "status": "sat"
+        }
+      ],
+      "calls": 7,
+      "elapsed_s": 0.003005,
+      "id": "q_01d6098a8a7f8ee7",
+      "status": "unsat"
+    },
+    "q_072a921b5008fd80": {
+      "assignment": {
+        "adequate_resources": true,
+        "basic_floor": true,
+        "central": false,
+        "exit_option": false,
+        "formal_spending": true,
+        "general_rule": false,
+        "market": true,
+        "private_choice": true,
+        "reachable_supplier": false,
+        "unique_control": false
+      },
+      "calls": 11,
+      "elapsed_s": 0.004083,
+      "id": "q_072a921b5008fd80",
+      "status": "sat"
+    },
+    "q_0d8fbf71c714e691": {
+      "activation_checks": [
+        {
+          "assignment": {
+            "central": true,
+            "exit_option": false,
+            "market": false,
+            "reachable_supplier": false,
+            "unique_control": true
+          },
+          "status": "sat"
+        }
+      ],
+      "calls": 7,
+      "elapsed_s": 0.002756,
+      "id": "q_0d8fbf71c714e691",
+      "status": "unsat"
+    },
+    "q_102b16c9780522d7": {
+      "assignment": {
+        "central": false,
+        "exit_option": false,
+        "market": false,
+        "reachable_supplier": false,
+        "unique_control": false
+      },
+      "calls": 6,
+      "elapsed_s": 0.002852,
+      "id": "q_102b16c9780522d7",
+      "status": "sat"
+    },
+    "q_1397e713e0b40e5e": {
+      "assignment": {
+        "industry_agrees": true,
+        "outsiders_agree": false
+      },
+      "calls": 3,
+      "elapsed_s": 0.001329,
+      "id": "q_1397e713e0b40e5e",
+      "status": "sat"
+    },
+    "q_13b400123421c1bb": {
+      "assignment": {
+        "adequate_resources": true,
+        "basic_floor": true,
+        "exit_option": false,
+        "formal_spending": true,
+        "general_rule": false,
+        "market": true,
+        "private_choice": true,
+        "reachable_supplier": true,
+        "unique_control": false
+      },
+      "calls": 10,
+      "elapsed_s": 0.001892,
+      "id": "q_13b400123421c1bb",
+      "status": "sat"
+    },
+    "q_1953ff4d393c8694": {
+      "assignment": {
+        "central": false,
+        "discretion": false,
+        "exit_option": false,
+        "formal_spending": true,
+        "general_rule": false,
+        "reachable_supplier": false,
+        "rule_of_law": false,
+        "unique_control": false
+      },
+      "calls": 9,
+      "elapsed_s": 0.002182,
+      "id": "q_1953ff4d393c8694",
+      "status": "sat"
+    },
+    "q_1b1dba5696d27fd4": {
+      "assignment": {
+        "central": false,
+        "exit_option": false,
+        "formal_spending": true,
+        "market": false,
+        "reachable_supplier": false,
+        "unique_control": false
+      },
+      "calls": 7,
+      "elapsed_s": 0.003275,
+      "id": "q_1b1dba5696d27fd4",
+      "status": "sat"
+    },
+    "q_201b9c08bd031e30": {
+      "assignment": {
+        "adequate_resources": true,
+        "basic_floor": true,
+        "exit_option": false,
+        "formal_spending": true,
+        "general_rule": false,
+        "market": true,
+        "private_choice": true,
+        "reachable_supplier": false,
+        "unique_control": false
+      },
+      "calls": 10,
+      "elapsed_s": 0.001882,
+      "id": "q_201b9c08bd031e30",
+      "status": "sat"
+    },
+    "q_20a5d2eaeedbb703": {
+      "assignment": {
+        "central": false,
+        "discretion": false,
+        "exit_option": false,
+        "formal_spending": true,
+        "general_rule": false,
+        "reachable_supplier": false,
+        "rule_of_law": false,
+        "unique_control": false
+      },
+      "calls": 9,
+      "elapsed_s": 0.001965,
+      "id": "q_20a5d2eaeedbb703",
+      "status": "sat"
+    },
+    "q_25b21498f9a96167": {
+      "activation_checks": [
+        {
+          "assignment": {
+            "central": true,
+            "exit_option": false,
+            "market": false,
+            "reachable_supplier": false,
+            "unique_control": true
+          },
+          "status": "sat"
+        }
+      ],
+      "calls": 7,
+      "elapsed_s": 0.00344,
+      "id": "q_25b21498f9a96167",
+      "status": "unsat"
+    },
+    "q_3251bd3e5bfeb112": {
+      "assignment": {
+        "agree_ends": true,
+        "industry_agrees": true,
+        "outsiders_agree": false
+      },
+      "calls": 4,
+      "elapsed_s": 0.002103,
+      "id": "q_3251bd3e5bfeb112",
+      "status": "sat"
+    },
+    "q_344adc68e87a5e3c": {
+      "activation_checks": [
+        {
+          "assignment": {
+            "central": true,
+            "exit_option": false,
+            "reachable_supplier": false,
+            "unique_control": true
+          },
+          "status": "sat"
+        }
+      ],
+      "calls": 6,
+      "elapsed_s": 0.003535,
+      "id": "q_344adc68e87a5e3c",
+      "status": "unsat"
+    },
+    "q_35c062850ce15d2b": {
+      "assignment": {
+        "adequate_resources": false,
+        "basic_floor": false,
+        "central": false,
+        "exit_option": false,
+        "general_rule": false,
+        "private_choice": false,
+        "reachable_supplier": false,
+        "unique_control": false
+      },
+      "calls": 9,
+      "elapsed_s": 0.004108,
+      "id": "q_35c062850ce15d2b",
+      "status": "sat"
+    },
+    "q_38b49a8e8b305a2f": {
+      "activation_checks": [
+        {
+          "assignment": {
+            "central": true,
+            "exit_option": false,
+            "market": false,
+            "reachable_supplier": false,
+            "unique_control": true
+          },
+          "status": "sat"
+        }
+      ],
+      "calls": 7,
+      "elapsed_s": 0.003542,
+      "id": "q_38b49a8e8b305a2f",
+      "status": "unsat"
+    },
+    "q_404b6d675e4e674c": {
+      "assignment": {
+        "adequate_resources": true,
+        "basic_floor": true,
+        "central": false,
+        "exit_option": false,
+        "formal_spending": true,
+        "market": true,
+        "reachable_supplier": false,
+        "unique_control": false
+      },
+      "calls": 9,
+      "elapsed_s": 0.004296,
+      "id": "q_404b6d675e4e674c",
+      "status": "sat"
+    },
+    "q_54d458d74740d366": {
+      "activation_checks": [
+        {
+          "assignment": {
+            "central": true,
+            "discretion": false,
+            "exit_option": false,
+            "general_rule": false,
+            "reachable_supplier": false,
+            "rule_of_law": false,
+            "unique_control": true
+          },
+          "status": "sat"
+        }
+      ],
+      "calls": 9,
+      "elapsed_s": 0.0041,
+      "id": "q_54d458d74740d366",
+      "status": "unsat"
+    },
+    "q_59c1aa6db30958d6": {
+      "assignment": {
+        "central": false,
+        "exit_option": false,
+        "reachable_supplier": false,
+        "unique_control": false
+      },
+      "calls": 5,
+      "elapsed_s": 0.002329,
+      "id": "q_59c1aa6db30958d6",
+      "status": "sat"
+    },
+    "q_6565a34636b9c3d0": {
+      "assignment": {
+        "central": false,
+        "exit_option": false,
+        "market": false,
+        "reachable_supplier": false,
+        "unique_control": false
+      },
+      "calls": 6,
+      "elapsed_s": 0.001857,
+      "id": "q_6565a34636b9c3d0",
+      "status": "sat"
+    },
+    "q_65f0da1d43a4d49c": {
+      "assignment": {
+        "central": false,
+        "exit_option": false,
+        "market": false,
+        "reachable_supplier": false,
+        "unique_control": false
+      },
+      "calls": 6,
+      "elapsed_s": 0.009388,
+      "id": "q_65f0da1d43a4d49c",
+      "status": "sat"
+    },
+    "q_68a06d8d8fccc996": {
+      "assignment": {
+        "central": false,
+        "discretion": false,
+        "exit_option": false,
+        "general_rule": false,
+        "market": false,
+        "reachable_supplier": false,
+        "rule_of_law": false,
+        "unique_control": false
+      },
+      "calls": 9,
+      "elapsed_s": 0.002426,
+      "id": "q_68a06d8d8fccc996",
+      "status": "sat"
+    },
+    "q_68ff26b6b309ecae": {
+      "assignment": {
+        "central": true,
+        "discretion": true,
+        "exit_option": true,
+        "general_rule": false,
+        "reachable_supplier": false,
+        "rule_of_law": false,
+        "unique_control": true
+      },
+      "calls": 8,
+      "elapsed_s": 0.003373,
+      "id": "q_68ff26b6b309ecae",
+      "status": "sat"
+    },
+    "q_6a10810788cdd229": {
+      "assignment": {
+        "central": false,
+        "discretion": false,
+        "exit_option": false,
+        "general_rule": false,
+        "reachable_supplier": false,
+        "rule_of_law": false,
+        "unique_control": false
+      },
+      "calls": 8,
+      "elapsed_s": 0.004073,
+      "id": "q_6a10810788cdd229",
+      "status": "sat"
+    },
+    "q_6af9266b71e47c91": {
+      "assignment": {
+        "central": false,
+        "discretion": false,
+        "general_rule": false,
+        "market": false,
+        "reachable_supplier": false,
+        "rule_of_law": false
+      },
+      "calls": 7,
+      "elapsed_s": 0.004201,
+      "id": "q_6af9266b71e47c91",
+      "status": "sat"
+    },
+    "q_6b3c21396a8a9aba": {
+      "assignment": {
+        "central": false,
+        "discretion": false,
+        "exit_option": false,
+        "general_rule": false,
+        "rule_of_law": false,
+        "unique_control": false
+      },
+      "calls": 7,
+      "elapsed_s": 0.003508,
+      "id": "q_6b3c21396a8a9aba",
+      "status": "sat"
+    },
+    "q_6e952155611cbd3f": {
+      "assignment": {
+        "legal_delegation": true,
+        "rule_of_law": false
+      },
+      "calls": 3,
+      "elapsed_s": 0.001168,
+      "id": "q_6e952155611cbd3f",
+      "status": "sat"
+    },
+    "q_6ee626c7648e2a4d": {
+      "activation_checks": [
+        {
+          "assignment": {
+            "adequate_resources": false,
+            "basic_floor": false,
+            "central": true,
+            "exit_option": false,
+            "general_rule": false,
+            "private_choice": false,
+            "reachable_supplier": false,
+            "unique_control": true
+          },
+          "status": "sat"
+        }
+      ],
+      "calls": 10,
+      "elapsed_s": 0.004694,
+      "id": "q_6ee626c7648e2a4d",
+      "status": "unsat"
+    },
+    "q_71a4295dd17601dc": {
+      "assignment": {
+        "central": false,
+        "exit_option": false,
+        "formal_spending": true,
+        "market": false,
+        "reachable_supplier": false,
+        "unique_control": false
+      },
+      "calls": 7,
+      "elapsed_s": 0.002864,
+      "id": "q_71a4295dd17601dc",
+      "status": "sat"
+    },
+    "q_7b1e5be1dfbd89b2": {
+      "assignment": {
+        "adequate_resources": true,
+        "basic_floor": true,
+        "central": false,
+        "exit_option": false,
+        "formal_spending": true,
+        "general_rule": false,
+        "market": true,
+        "private_choice": true,
+        "unique_control": false
+      },
+      "calls": 10,
+      "elapsed_s": 0.003694,
+      "id": "q_7b1e5be1dfbd89b2",
+      "status": "sat"
+    },
+    "q_7ed687859799e9dd": {
+      "assignment": {
+        "central": false,
+        "discretion": false,
+        "exit_option": false,
+        "general_rule": false,
+        "reachable_supplier": false,
+        "rule_of_law": false,
+        "unique_control": false
+      },
+      "calls": 8,
+      "elapsed_s": 0.002676,
+      "id": "q_7ed687859799e9dd",
+      "status": "sat"
+    },
+    "q_815c1fec6471d059": {
+      "activation_checks": [
+        {
+          "assignment": {
+            "fixed": 1,
+            "total": 2
+          },
+          "status": "sat"
+        }
+      ],
+      "calls": 4,
+      "elapsed_s": 0.004854,
+      "id": "q_815c1fec6471d059",
+      "status": "unsat"
+    },
+    "q_906f01870af8eaf3": {
+      "assignment": {
+        "central": false,
+        "discretion": false,
+        "exit_option": false,
+        "general_rule": false,
+        "reachable_supplier": false,
+        "rule_of_law": false,
+        "unique_control": false
+      },
+      "calls": 8,
+      "elapsed_s": 0.002873,
+      "id": "q_906f01870af8eaf3",
+      "status": "sat"
+    },
+    "q_972d1c61b201546d": {
+      "assignment": {
+        "central": false,
+        "exit_option": false,
+        "market": false,
+        "reachable_supplier": false,
+        "unique_control": false
+      },
+      "calls": 6,
+      "elapsed_s": 0.003287,
+      "id": "q_972d1c61b201546d",
+      "status": "sat"
+    },
+    "q_99be0407c6d22b3e": {
+      "activation_checks": [
+        {
+          "assignment": {
+            "adequate_resources": true,
+            "basic_floor": true,
+            "central": true,
+            "exit_option": false,
+            "market": true,
+            "reachable_supplier": false,
+            "unique_control": true
+          },
+          "status": "sat"
+        }
+      ],
+      "calls": 9,
+      "elapsed_s": 0.004268,
+      "id": "q_99be0407c6d22b3e",
+      "status": "unsat"
+    },
+    "q_9e27aaef95c422e3": {
+      "assignment": {
+        "central": true,
+        "exit_option": true
+      },
+      "calls": 3,
+      "elapsed_s": 0.000866,
+      "id": "q_9e27aaef95c422e3",
+      "status": "sat"
+    },
+    "q_a051f2d0716db873": {
+      "assignment": {
+        "central": false,
+        "exit_option": false,
+        "market": false,
+        "reachable_supplier": false,
+        "unique_control": false
+      },
+      "calls": 6,
+      "elapsed_s": 0.002377,
+      "id": "q_a051f2d0716db873",
+      "status": "sat"
+    },
+    "q_a5c3d85d24f99a66": {
+      "assignment": {
+        "adequate_resources": true,
+        "basic_floor": true,
+        "central": true,
+        "exit_option": true,
+        "general_rule": false,
+        "market": true,
+        "private_choice": true,
+        "reachable_supplier": false,
+        "unique_control": true
+      },
+      "calls": 10,
+      "elapsed_s": 0.002681,
+      "id": "q_a5c3d85d24f99a66",
+      "status": "sat"
+    },
+    "q_aa27daf131263a8e": {
+      "activation_checks": [
+        {
+          "assignment": {
+            "central": true,
+            "discretion": true,
+            "general_rule": false,
+            "legal_delegation": true,
+            "rule_of_law": false,
+            "unique_control": true
+          },
+          "status": "sat"
+        }
+      ],
+      "calls": 8,
+      "elapsed_s": 0.003242,
+      "id": "q_aa27daf131263a8e",
+      "status": "unsat"
+    },
+    "q_b09ef156b93f3e69": {
+      "activation_checks": [
+        {
+          "assignment": {},
+          "status": "sat"
+        }
+      ],
+      "calls": 2,
+      "elapsed_s": 0.002902,
+      "id": "q_b09ef156b93f3e69",
+      "status": "unsat"
+    },
+    "q_bec4ee1b900cbc80": {
+      "assignment": {
+        "exit_option": false,
+        "formal_spending": true
+      },
+      "calls": 3,
+      "elapsed_s": 0.001219,
+      "id": "q_bec4ee1b900cbc80",
+      "status": "sat"
+    },
+    "q_bf2923d5c85e9950": {
+      "assignment": {
+        "industry_agrees": true,
+        "outsiders_agree": false
+      },
+      "calls": 3,
+      "elapsed_s": 0.002481,
+      "id": "q_bf2923d5c85e9950",
+      "status": "sat"
+    },
+    "q_c9c9a03f057f0288": {
+      "assignment": {
+        "agree_details": false,
+        "agree_ends": true
+      },
+      "calls": 3,
+      "elapsed_s": 0.001248,
+      "id": "q_c9c9a03f057f0288",
+      "status": "sat"
+    },
+    "q_e4ff2b0a5fc4c511": {
+      "assignment": {
+        "agree_details": false,
+        "agree_ends": true
+      },
+      "calls": 3,
+      "elapsed_s": 0.00132,
+      "id": "q_e4ff2b0a5fc4c511",
+      "status": "sat"
+    },
+    "q_e96259fb75dffc16": {
+      "assignment": {
+        "central": true,
+        "rule_of_law": true
+      },
+      "calls": 3,
+      "elapsed_s": 0.001103,
+      "id": "q_e96259fb75dffc16",
+      "status": "sat"
+    },
+    "q_f337570c35734fb5": {
+      "assignment": {
+        "agree_details": false,
+        "agree_ends": true,
+        "industry_agrees": true
+      },
+      "calls": 4,
+      "elapsed_s": 0.000994,
+      "id": "q_f337570c35734fb5",
+      "status": "sat"
+    }
+  }
+}

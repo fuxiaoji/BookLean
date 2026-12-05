@@ -1,0 +1,74 @@
+{
+  "compatible": {
+    "kind": "consistency",
+    "premises": [
+      "g1",
+      "g2",
+      "g3"
+    ],
+    "status": "COMPATIBLE",
+    "target": null
+  },
+  "correct": {
+    "kind": "entailment",
+    "premises": [
+      "g1",
+      "g2"
+    ],
+    "status": "PROVED",
+    "target": "g3"
+  },
+  "crosschapter": {
+    "kind": "consistency",
+    "premises": [
+      "g1",
+      "g2",
+      "g3"
+    ],
+    "status": "INCONSISTENT",
+    "target": null
+  },
+  "definition": {
+    "kind": "equivalence",
+    "premises": [
+      "g1",
+      "g2"
+    ],
+    "status": "COUNTERMODEL",
+    "target": null
+  },
+  "direction": {
+    "kind": "entailment",
+    "premises": [
+      "g1",
+      "g2"
+    ],
+    "status": "COUNTERMODEL",
+    "target": "g3"
+  },
+  "exception": {
+    "kind": "entailment",
+    "premises": [
+      "g1",
+      "g2"
+    ],
+    "status": "COUNTERMODEL",
+    "target": "g3"
+  },
+  "missing": {
+    "kind": "entailment",
+    "premises": [
+      "g1"
+    ],
+    "status": "COUNTERMODEL",
+    "target": "g2"
+  },
+  "quantifier": {
+    "kind": "entailment",
+    "premises": [
+      "g1"
+    ],
+    "status": "COUNTERMODEL",
+    "target": "g2"
+  }
+}

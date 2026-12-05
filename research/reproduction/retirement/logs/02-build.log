@@ -1,0 +1,12 @@
+ℹ [5/6] Replayed Recheck
+info: Recheck.lean:28:0: 'Legal.USTax.Retirement.direct_blocked' depends on axioms: [propext, Quot.sound]
+info: Recheck.lean:29:0: 'Legal.USTax.Retirement.pretax_conservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Recheck.lean:30:0: 'Legal.USTax.Retirement.no_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Recheck.lean:31:0: 'Legal.USTax.Retirement.income_limit_void' depends on axioms: [propext, Quot.sound]
+info: Recheck.lean:32:0: 'Legal.USTax.Retirement.roth_ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Recheck.lean:33:0: 'Legal.USTax.Retirement.Found.best_works' does not depend on any axioms
+info: Recheck.lean:34:0: 'Legal.USTax.Retirement.Found.best_is_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Recheck.lean:35:0: 'Legal.USTax.Retirement.Found.without_roll_in' does not depend on any axioms
+info: Recheck.lean:36:0: 'BookLean.Retirement.concrete' does not depend on any axioms
+info: Recheck.lean:37:0: 'BookLean.Retirement.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (6 jobs).

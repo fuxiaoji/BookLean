@@ -1,0 +1,521 @@
+{
+  "corpus_sha256": "3f3dec71d26f858104023ba4888fb11d02599167a95e23763f37e0740f2def7b",
+  "enumerated": 29,
+  "limit": 120,
+  "mode": "deep",
+  "queries": [
+    {
+      "case": "definition",
+      "chapters": [
+        "1",
+        "2"
+      ],
+      "concepts": [
+        "definition"
+      ],
+      "id": "q_daa973dc537317ce",
+      "kind": "equivalence",
+      "premises": [
+        "g1",
+        "g2"
+      ],
+      "purpose": "concept_drift",
+      "scope": "definition",
+      "target": null
+    },
+    {
+      "case": "crosschapter",
+      "chapters": [
+        "1",
+        "3",
+        "9"
+      ],
+      "concepts": [
+        "crosschapter"
+      ],
+      "id": "q_1a51ec6b9eeae769",
+      "kind": "consistency",
+      "premises": [
+        "g1",
+        "g2",
+        "g3"
+      ],
+      "purpose": "",
+      "scope": "crosschapter",
+      "target": null
+    },
+    {
+      "case": "exception",
+      "chapters": [
+        "1"
+      ],
+      "concepts": [
+        "exception"
+      ],
+      "id": "q_a68ad11780ade2c2",
+      "kind": "entailment",
+      "premises": [
+        "g1",
+        "g2"
+      ],
+      "purpose": "",
+      "scope": "exception",
+      "target": "g3"
+    },
+    {
+      "case": "direction",
+      "chapters": [
+        "1"
+      ],
+      "concepts": [
+        "direction"
+      ],
+      "id": "q_2444888da24bb0c3",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "direction",
+      "target": "g3"
+    },
+    {
+      "case": "compatible",
+      "chapters": [
+        "1",
+        "3",
+        "9"
+      ],
+      "concepts": [
+        "compatible"
+      ],
+      "id": "q_e4aa5c7a954444c9",
+      "kind": "consistency",
+      "premises": [
+        "g1",
+        "g2",
+        "g3"
+      ],
+      "purpose": "",
+      "scope": "compatible",
+      "target": null
+    },
+    {
+      "case": "correct",
+      "chapters": [
+        "1"
+      ],
+      "concepts": [
+        "correct"
+      ],
+      "id": "q_ae38cc86d32e3220",
+      "kind": "entailment",
+      "premises": [
+        "g1",
+        "g2"
+      ],
+      "purpose": "",
+      "scope": "correct",
+      "target": "g3"
+    },
+    {
+      "case": "exception",
+      "chapters": [
+        "1"
+      ],
+      "concepts": [
+        "exception"
+      ],
+      "id": "q_2fb96ce823c84ac6",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "exception",
+      "target": "g3"
+    },
+    {
+      "case": "definition",
+      "chapters": [
+        "1",
+        "2"
+      ],
+      "concepts": [
+        "definition"
+      ],
+      "id": "q_de0144f45badba94",
+      "kind": "consistency",
+      "premises": [
+        "g1",
+        "g2"
+      ],
+      "purpose": "",
+      "scope": "definition",
+      "target": null
+    },
+    {
+      "case": "direction",
+      "chapters": [
+        "1"
+      ],
+      "concepts": [
+        "direction"
+      ],
+      "id": "q_f4a917a084686e1d",
+      "kind": "entailment",
+      "premises": [
+        "g1",
+        "g2"
+      ],
+      "purpose": "",
+      "scope": "direction",
+      "target": "g3"
+    },
+    {
+      "case": "missing",
+      "chapters": [
+        "1"
+      ],
+      "concepts": [
+        "missing"
+      ],
+      "id": "q_81f13bafbe481435",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "missing",
+      "target": "g2"
+    },
+    {
+      "case": "correct",
+      "chapters": [
+        "1"
+      ],
+      "concepts": [
+        "correct"
+      ],
+      "id": "q_06cccc4fd458c2a2",
+      "kind": "consistency",
+      "premises": [
+        "g1",
+        "g2"
+      ],
+      "purpose": "",
+      "scope": "correct",
+      "target": null
+    },
+    {
+      "case": "missing",
+      "chapters": [
+        "1"
+      ],
+      "concepts": [
+        "missing"
+      ],
+      "id": "q_73b9833378381998",
+      "kind": "entailment",
+      "premises": [
+        "g1"
+      ],
+      "purpose": "",
+      "scope": "missing",
+      "target": "g2"
+    },
+    {
+      "case": "quantifier",
+      "chapters": [
+        "1"
+      ],
+      "concepts": [
+        "quantifier"
+      ],
+      "id": "q_a33543ceccd052f3",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "quantifier",
+      "target": "g2"
+    },
+    {
+      "case": "exception",
+      "chapters": [
+        "1"
+      ],
+      "concepts": [
+        "exception"
+      ],
+      "id": "q_3dd9a3883bc89048",
+      "kind": "consistency",
+      "premises": [
+        "g1",
+        "g2"
+      ],
+      "purpose": "",
+      "scope": "exception",
+      "target": null
+    },
+    {
+      "case": "quantifier",
+      "chapters": [
+        "1"
+      ],
+      "concepts": [
+        "quantifier"
+      ],
+      "id": "q_d5326c1d35dab0a6",
+      "kind": "entailment",
+      "premises": [
+        "g1"
+      ],
+      "purpose": "",
+      "scope": "quantifier",
+      "target": "g2"
+    },
+    {
+      "case": "correct",
+      "chapters": [
+        "1"
+      ],
+      "concepts": [
+        "correct"
+      ],
+      "id": "q_f85bb7274a173339",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "correct",
+      "target": "g3"
+    },
+    {
+      "case": "direction",
+      "chapters": [
+        "1"
+      ],
+      "concepts": [
+        "direction"
+      ],
+      "id": "q_a3e2eeeea92e9039",
+      "kind": "consistency",
+      "premises": [
+        "g1",
+        "g2"
+      ],
+      "purpose": "",
+      "scope": "direction",
+      "target": null
+    },
+    {
+      "case": "exception",
+      "chapters": [
+        "1"
+      ],
+      "concepts": [
+        "exception"
+      ],
+      "id": "q_1250ba209cb6efc9",
+      "kind": "entailment",
+      "premises": [
+        "g1"
+      ],
+      "purpose": "",
+      "scope": "exception",
+      "target": "g3"
+    },
+    {
+      "case": "crosschapter",
+      "chapters": [
+        "1",
+        "9"
+      ],
+      "concepts": [
+        "crosschapter"
+      ],
+      "id": "q_324d3415da383e30",
+      "kind": "consistency",
+      "premises": [
+        "g1",
+        "g3"
+      ],
+      "purpose": "",
+      "scope": "crosschapter",
+      "target": null
+    },
+    {
+      "case": "correct",
+      "chapters": [
+        "1"
+      ],
+      "concepts": [
+        "correct"
+      ],
+      "id": "q_08f072104c24ca5b",
+      "kind": "entailment",
+      "premises": [
+        "g1"
+      ],
+      "purpose": "",
+      "scope": "correct",
+      "target": "g3"
+    },
+    {
+      "case": "compatible",
+      "chapters": [
+        "1",
+        "9"
+      ],
+      "concepts": [
+        "compatible"
+      ],
+      "id": "q_4c61ed7cb4d00cf3",
+      "kind": "consistency",
+      "premises": [
+        "g1",
+        "g3"
+      ],
+      "purpose": "",
+      "scope": "compatible",
+      "target": null
+    },
+    {
+      "case": "direction",
+      "chapters": [
+        "1"
+      ],
+      "concepts": [
+        "direction"
+      ],
+      "id": "q_0b5bb7546d2fd136",
+      "kind": "entailment",
+      "premises": [
+        "g2"
+      ],
+      "purpose": "",
+      "scope": "direction",
+      "target": "g3"
+    },
+    {
+      "case": "crosschapter",
+      "chapters": [
+        "1",
+        "3"
+      ],
+      "concepts": [
+        "crosschapter"
+      ],
+      "id": "q_8380d06cd2c5f6f1",
+      "kind": "consistency",
+      "premises": [
+        "g1",
+        "g2"
+      ],
+      "purpose": "",
+      "scope": "crosschapter",
+      "target": null
+    },
+    {
+      "case": "exception",
+      "chapters": [
+        "1"
+      ],
+      "concepts": [
+        "exception"
+      ],
+      "id": "q_949f6b77a34e174d",
+      "kind": "entailment",
+      "premises": [
+        "g2"
+      ],
+      "purpose": "",
+      "scope": "exception",
+      "target": "g3"
+    },
+    {
+      "case": "compatible",
+      "chapters": [
+        "1",
+        "3"
+      ],
+      "concepts": [
+        "compatible"
+      ],
+      "id": "q_c14186cd65162af0",
+      "kind": "consistency",
+      "premises": [
+        "g1",
+        "g2"
+      ],
+      "purpose": "",
+      "scope": "compatible",
+      "target": null
+    },
+    {
+      "case": "correct",
+      "chapters": [
+        "1"
+      ],
+      "concepts": [
+        "correct"
+      ],
+      "id": "q_cc673d3176590310",
+      "kind": "entailment",
+      "premises": [
+        "g2"
+      ],
+      "purpose": "",
+      "scope": "correct",
+      "target": "g3"
+    },
+    {
+      "case": "crosschapter",
+      "chapters": [
+        "3",
+        "9"
+      ],
+      "concepts": [
+        "crosschapter"
+      ],
+      "id": "q_b5a3e7f663b851fc",
+      "kind": "consistency",
+      "premises": [
+        "g2",
+        "g3"
+      ],
+      "purpose": "",
+      "scope": "crosschapter",
+      "target": null
+    },
+    {
+      "case": "direction",
+      "chapters": [
+        "1"
+      ],
+      "concepts": [
+        "direction"
+      ],
+      "id": "q_7f50dd241145e2a7",
+      "kind": "entailment",
+      "premises": [
+        "g1"
+      ],
+      "purpose": "",
+      "scope": "direction",
+      "target": "g3"
+    },
+    {
+      "case": "compatible",
+      "chapters": [
+        "3",
+        "9"
+      ],
+      "concepts": [
+        "compatible"
+      ],
+      "id": "q_ed7b2de0901ebd34",
+      "kind": "consistency",
+      "premises": [
+        "g2",
+        "g3"
+      ],
+      "purpose": "",
+      "scope": "compatible",
+      "target": null
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+d581aa812c15a0a6b257: 5 blocks (md)
+2 searchable chunks
+627a8e6854afb7190d2c: 4 blocks (txt)
+2 searchable chunks
+5228cada7e5869185f0d: 5 blocks (html)
+1 searchable chunks
+aad7c86d676714075ed9: 4 blocks (epub)
+2 searchable chunks
+Traceback (most recent call last):
+  File "E:\leanreasearch\BookLean\skills\booklean\scripts\ingest.py", line 153, in <module>
+    main()
+  File "E:\leanreasearch\BookLean\skills\booklean\scripts\ingest.py", line 143, in main
+    for position, (kind, locator, body, quality) in enumerate(extract(path, raw, fmt, args.selector), 1):
+  File "E:\leanreasearch\BookLean\skills\booklean\scripts\ingest.py", line 95, in extract
+    body = page.extract_text(extraction_mode="layout") or ""
+  File "C:\Users\fwj\AppData\Local\Programs\Python\Python310\lib\site-packages\pypdf\_page.py", line 2270, in extract_text
+    return self._layout_mode_text(
+  File "C:\Users\fwj\AppData\Local\Programs\Python\Python310\lib\site-packages\pypdf\_page.py", line 2161, in _layout_mode_text
+    ContentStream(self["/Contents"].get_object(), self.pdf, "bytes").operations
+  File "C:\Users\fwj\AppData\Local\Programs\Python\Python310\lib\site-packages\pypdf\generic\_data_structures.py", line 512, in __getitem__
+    return cast(PdfObject, dict.__getitem__(self, key).get_object())
+KeyError: '/Contents'
+Traceback (most recent call last):
+  File "E:\leanreasearch\BookLean\experiments\format_smoke.py", line 88, in <module>
+    main()
+  File "E:\leanreasearch\BookLean\experiments\format_smoke.py", line 73, in main
+    result = {kind: check(path, path / f"book.{kind}", kind)
+  File "E:\leanreasearch\BookLean\experiments\format_smoke.py", line 73, in <dictcomp>
+    result = {kind: check(path, path / f"book.{kind}", kind)
+  File "E:\leanreasearch\BookLean\experiments\format_smoke.py", line 44, in check
+    subprocess.run([sys.executable, str(SCRIPTS / "ingest.py"), str(source), str(output),
+  File "C:\Users\fwj\AppData\Local\Programs\Python\Python310\lib\subprocess.py", line 524, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['C:\\Users\\fwj\\AppData\\Local\\Programs\\Python\\Python310\\python.exe', 'E:\\leanreasearch\\BookLean\\skills\\booklean\\scripts\\ingest.py', 'C:\\Users\\fwj\\AppData\\Local\\Temp\\booklean-formats-jasfjj5r\\book.pdf', 'C:\\Users\\fwj\\AppData\\Local\\Temp\\booklean-formats-jasfjj5r\\indexed-pdf.json', '--title', 'Fixture', '--author', 'BookLean', '--edition', '1', '--language', 'en', '--rights', 'synthetic control']' returned non-zero exit status 1.
+d581aa812c15a0a6b257: 5 blocks (md)
+2 searchable chunks
+627a8e6854afb7190d2c: 4 blocks (txt)
+2 searchable chunks
+5228cada7e5869185f0d: 5 blocks (html)
+1 searchable chunks
+7c1a584cf92d97bbba3f: 4 blocks (epub)
+2 searchable chunks
+bdc4d5b3d93bc9607494: 1 blocks (pdf)
+1 searchable chunks
+127.0.0.1 - - [05/Dec/2026 19:54:58] "GET /book.html HTTP/1.1" 200 -
+6864481df875a55bf9df: 5 blocks (html)
+1 searchable chunks
+{
+  "md": {
+    "source_hash": "1b16725d525d2b3e4cebf9617748fcb335f330860299721720b7d81a45c97c12",
+    "blocks": 5,
+    "segments": 2
+  },
+  "txt": {
+    "source_hash": "92462e8723b5d12c27c86c4b20fde82906a5ba90f6afe40085f347a64a842094",
+    "blocks": 4,
+    "segments": 2
+  },
+  "html": {
+    "source_hash": "8c8b0bded4e8ac744384aa2ebcc55a3f1da72dc8df635ea1163124231bcb180b",
+    "blocks": 5,
+    "segments": 1
+  },
+  "epub": {
+    "source_hash": "3774d8d8a2f343560724cdac90d70f3d4bd9a7845ab68bef1350d0da6c28337b",
+    "blocks": 4,
+    "segments": 2
+  },
+  "pdf": {
+    "source_hash": "8cfddae2ffd8d38dbfcede1423d130f3e549bf5fb415183b46f2e0023fe2f2c4",
+    "blocks": 1,
+    "segments": 1
+  },
+  "url": {
+    "source_hash": "8c8b0bded4e8ac744384aa2ebcc55a3f1da72dc8df635ea1163124231bcb180b",
+    "blocks": 5,
+    "segments": 1
+  }
+}

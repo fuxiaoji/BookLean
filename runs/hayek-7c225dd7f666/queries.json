@@ -1,0 +1,1185 @@
+{
+  "corpus_sha256": "cdd637daa8e5a568145c5e04fe38153db046dd072e8eb1cc3442873e0cebc7f6",
+  "enumerated": 683,
+  "limit": 46,
+  "mode": "deep",
+  "queries": [
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "The liberal way of planning"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "market",
+        "monopoly",
+        "procompetition"
+      ],
+      "id": "q_65f0da1d43a4d49c",
+      "kind": "consistency",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Liberal.02.necessary_market_conditions",
+        "HAYEK.Power.02.central_control",
+        "HAYEK.Power.03.reachable_exit"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": null
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "The liberal way of planning"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "market",
+        "money",
+        "monopoly",
+        "procompetition"
+      ],
+      "id": "q_0d8fbf71c714e691",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Liberal.02.necessary_market_conditions",
+        "HAYEK.Power.02.central_control",
+        "HAYEK.Power.03.reachable_exit"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": "HAYEK.Choice.02.no_effective_exit"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Two kinds of security"
+      ],
+      "concepts": [
+        "risk",
+        "security_rank"
+      ],
+      "id": "q_b09ef156b93f3e69",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "fixed allocation",
+      "target": "HAYEK.Security.04.cross_multiplied"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "Two kinds of security"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "intervention",
+        "market",
+        "money",
+        "monopoly",
+        "security_floor"
+      ],
+      "id": "q_072a921b5008fd80",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Power.02.central_control",
+        "HAYEK.Power.03.reachable_exit",
+        "HAYEK.Security.02.floor_rules_probe",
+        "HAYEK.Security.02.adequacy_scope"
+      ],
+      "purpose": "repair",
+      "scope": "institutions",
+      "target": "HAYEK.Choice.02.spending_probe"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "The liberal way of planning"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "direction",
+        "market",
+        "monopoly",
+        "procompetition"
+      ],
+      "id": "q_102b16c9780522d7",
+      "kind": "consistency",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Liberal.04.coordination_modes",
+        "HAYEK.Power.02.central_control",
+        "HAYEK.Power.03.reachable_exit"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": null
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "The liberal way of planning"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "market",
+        "money",
+        "monopoly",
+        "procompetition"
+      ],
+      "id": "q_1b1dba5696d27fd4",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Liberal.02.necessary_market_conditions",
+        "HAYEK.Power.02.central_control",
+        "HAYEK.Power.03.reachable_exit"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": "HAYEK.Choice.02.spending_probe"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "6 Planning and the Rule of Law"
+      ],
+      "concepts": [
+        "central",
+        "intervention",
+        "priorities"
+      ],
+      "id": "q_bf2923d5c85e9950",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "collective agreement",
+      "target": "HAYEK.Ch06.03.representation_probe"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "6 Planning and the Rule of Law",
+        "The great utopia"
+      ],
+      "concepts": [
+        "central",
+        "democracy",
+        "intervention",
+        "priorities"
+      ],
+      "id": "q_3251bd3e5bfeb112",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Utopia.03.consensus_scope"
+      ],
+      "purpose": "repair",
+      "scope": "collective agreement",
+      "target": "HAYEK.Ch06.03.representation_probe"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "Two kinds of security"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "intervention",
+        "market",
+        "monopoly",
+        "security_floor"
+      ],
+      "id": "q_35c062850ce15d2b",
+      "kind": "consistency",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Power.02.central_control",
+        "HAYEK.Power.03.reachable_exit",
+        "HAYEK.Security.02.floor_rules_probe"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": null
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "The liberal way of planning"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "direction",
+        "market",
+        "money",
+        "monopoly",
+        "procompetition"
+      ],
+      "id": "q_00ec90c57e8a0b9e",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Liberal.02.necessary_market_conditions",
+        "HAYEK.Liberal.04.coordination_modes",
+        "HAYEK.Power.02.central_control",
+        "HAYEK.Power.03.reachable_exit"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": "HAYEK.Choice.02.no_effective_exit"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Planning vs. the Rule of Law"
+      ],
+      "concepts": [
+        "central",
+        "discretion",
+        "law"
+      ],
+      "id": "q_e96259fb75dffc16",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "institutions",
+      "target": "HAYEK.Law.02.law_boundary"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Two kinds of security"
+      ],
+      "concepts": [
+        "risk",
+        "security_rank"
+      ],
+      "id": "q_815c1fec6471d059",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Security.04.baseline"
+      ],
+      "purpose": "repair",
+      "scope": "fixed allocation",
+      "target": "HAYEK.Security.04.cross_multiplied"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "market",
+        "monopoly"
+      ],
+      "id": "q_59c1aa6db30958d6",
+      "kind": "consistency",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Power.02.central_control",
+        "HAYEK.Power.03.reachable_exit"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": null
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "Planning vs. the Rule of Law"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "discretion",
+        "law",
+        "market",
+        "money",
+        "monopoly"
+      ],
+      "id": "q_01d6098a8a7f8ee7",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Law.02.central_discretion",
+        "HAYEK.Power.02.central_control",
+        "HAYEK.Power.03.reachable_exit"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": "HAYEK.Choice.02.no_effective_exit"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "The great utopia"
+      ],
+      "concepts": [
+        "central",
+        "democracy",
+        "priorities"
+      ],
+      "id": "q_c9c9a03f057f0288",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "collective agreement",
+      "target": "HAYEK.Utopia.03.scope_probe"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "The liberal way of planning",
+        "Two kinds of security"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "intervention",
+        "market",
+        "money",
+        "monopoly",
+        "procompetition",
+        "security_floor"
+      ],
+      "id": "q_13b400123421c1bb",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Liberal.02.necessary_market_conditions",
+        "HAYEK.Security.02.floor_rules_probe",
+        "HAYEK.Security.02.adequacy_scope"
+      ],
+      "purpose": "repair",
+      "scope": "institutions",
+      "target": "HAYEK.Choice.02.spending_probe"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Planning and power",
+        "The liberal way of planning"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "direction",
+        "market",
+        "monopoly",
+        "procompetition"
+      ],
+      "id": "q_6565a34636b9c3d0",
+      "kind": "consistency",
+      "premises": [
+        "HAYEK.Liberal.02.necessary_market_conditions",
+        "HAYEK.Liberal.04.coordination_modes",
+        "HAYEK.Power.02.central_control",
+        "HAYEK.Power.03.reachable_exit"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": null
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "Planning vs. the Rule of Law"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "discretion",
+        "law",
+        "market",
+        "money",
+        "monopoly"
+      ],
+      "id": "q_1953ff4d393c8694",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Law.01.ideal_general_rules",
+        "HAYEK.Law.02.central_discretion",
+        "HAYEK.Power.03.reachable_exit"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": "HAYEK.Choice.02.spending_probe"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Planning vs. the Rule of Law"
+      ],
+      "concepts": [
+        "democracy",
+        "discretion",
+        "law",
+        "legality"
+      ],
+      "id": "q_6e952155611cbd3f",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "institutions",
+      "target": "HAYEK.Law.03.legal_vs_law"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "6 Planning and the Rule of Law",
+        "The great utopia"
+      ],
+      "concepts": [
+        "central",
+        "democracy",
+        "intervention",
+        "priorities"
+      ],
+      "id": "q_f337570c35734fb5",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Ch06.03.industry_scope"
+      ],
+      "purpose": "repair",
+      "scope": "collective agreement",
+      "target": "HAYEK.Utopia.03.scope_probe"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning vs. the Rule of Law",
+        "The liberal way of planning"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "discretion",
+        "law",
+        "market",
+        "monopoly",
+        "procompetition"
+      ],
+      "id": "q_68a06d8d8fccc996",
+      "kind": "consistency",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Law.01.ideal_general_rules",
+        "HAYEK.Law.02.central_discretion",
+        "HAYEK.Liberal.02.necessary_market_conditions"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": null
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "Planning vs. the Rule of Law"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "discretion",
+        "law",
+        "market",
+        "money",
+        "monopoly"
+      ],
+      "id": "q_20a5d2eaeedbb703",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Law.01.ideal_general_rules",
+        "HAYEK.Law.02.central_discretion",
+        "HAYEK.Power.02.central_control",
+        "HAYEK.Power.03.reachable_exit"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": "HAYEK.Choice.02.spending_probe"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "money",
+        "monopoly"
+      ],
+      "id": "q_9e27aaef95c422e3",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "institutions",
+      "target": "HAYEK.Choice.02.no_effective_exit"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "Two kinds of security"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "intervention",
+        "market",
+        "money",
+        "monopoly",
+        "security_floor"
+      ],
+      "id": "q_201b9c08bd031e30",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Power.03.reachable_exit",
+        "HAYEK.Security.02.floor_rules_probe",
+        "HAYEK.Security.02.adequacy_scope"
+      ],
+      "purpose": "repair",
+      "scope": "institutions",
+      "target": "HAYEK.Choice.02.spending_probe"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "Planning vs. the Rule of Law"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "discretion",
+        "law",
+        "market",
+        "monopoly"
+      ],
+      "id": "q_6a10810788cdd229",
+      "kind": "consistency",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Law.01.ideal_general_rules",
+        "HAYEK.Law.02.central_discretion",
+        "HAYEK.Power.03.reachable_exit"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": null
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "The liberal way of planning"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "direction",
+        "market",
+        "money",
+        "monopoly",
+        "procompetition"
+      ],
+      "id": "q_25b21498f9a96167",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Liberal.02.necessary_market_conditions",
+        "HAYEK.Liberal.04.coordination_modes",
+        "HAYEK.Power.02.central_control"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": "HAYEK.Choice.02.no_effective_exit"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "money",
+        "monopoly"
+      ],
+      "id": "q_bec4ee1b900cbc80",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "institutions",
+      "target": "HAYEK.Choice.02.spending_probe"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "6 Planning and the Rule of Law"
+      ],
+      "concepts": [
+        "central",
+        "intervention",
+        "priorities"
+      ],
+      "id": "q_1397e713e0b40e5e",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Ch06.03.industry_scope"
+      ],
+      "purpose": "repair",
+      "scope": "collective agreement",
+      "target": "HAYEK.Ch06.03.representation_probe"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Planning vs. the Rule of Law",
+        "The liberal way of planning"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "direction",
+        "discretion",
+        "law",
+        "market",
+        "procompetition"
+      ],
+      "id": "q_6af9266b71e47c91",
+      "kind": "consistency",
+      "premises": [
+        "HAYEK.Law.01.ideal_general_rules",
+        "HAYEK.Law.02.central_discretion",
+        "HAYEK.Liberal.02.necessary_market_conditions",
+        "HAYEK.Liberal.04.coordination_modes"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": null
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "market",
+        "money",
+        "monopoly"
+      ],
+      "id": "q_344adc68e87a5e3c",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Power.02.central_control",
+        "HAYEK.Power.03.reachable_exit"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": "HAYEK.Choice.02.no_effective_exit"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "Two kinds of security"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "intervention",
+        "market",
+        "money",
+        "monopoly",
+        "security_floor"
+      ],
+      "id": "q_404b6d675e4e674c",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Power.02.central_control",
+        "HAYEK.Power.03.reachable_exit",
+        "HAYEK.Security.02.adequacy_scope"
+      ],
+      "purpose": "repair",
+      "scope": "institutions",
+      "target": "HAYEK.Choice.02.spending_probe"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "Planning vs. the Rule of Law"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "discretion",
+        "law",
+        "market",
+        "monopoly"
+      ],
+      "id": "q_6b3c21396a8a9aba",
+      "kind": "consistency",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Law.01.ideal_general_rules",
+        "HAYEK.Law.02.central_discretion",
+        "HAYEK.Power.02.central_control"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": null
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "The liberal way of planning"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "direction",
+        "market",
+        "money",
+        "monopoly",
+        "procompetition"
+      ],
+      "id": "q_38b49a8e8b305a2f",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Liberal.04.coordination_modes",
+        "HAYEK.Power.02.central_control",
+        "HAYEK.Power.03.reachable_exit"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": "HAYEK.Choice.02.no_effective_exit"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "The great utopia"
+      ],
+      "concepts": [
+        "central",
+        "democracy",
+        "priorities"
+      ],
+      "id": "q_e4ff2b0a5fc4c511",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Utopia.03.consensus_scope"
+      ],
+      "purpose": "repair",
+      "scope": "collective agreement",
+      "target": "HAYEK.Utopia.03.scope_probe"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Planning and power",
+        "Planning vs. the Rule of Law"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "discretion",
+        "law",
+        "market",
+        "monopoly"
+      ],
+      "id": "q_7ed687859799e9dd",
+      "kind": "consistency",
+      "premises": [
+        "HAYEK.Law.01.ideal_general_rules",
+        "HAYEK.Law.02.central_discretion",
+        "HAYEK.Power.02.central_control",
+        "HAYEK.Power.03.reachable_exit"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": null
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "Planning vs. the Rule of Law"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "discretion",
+        "law",
+        "market",
+        "money",
+        "monopoly"
+      ],
+      "id": "q_54d458d74740d366",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Law.01.ideal_general_rules",
+        "HAYEK.Power.02.central_control",
+        "HAYEK.Power.03.reachable_exit"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": "HAYEK.Choice.02.no_effective_exit"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "Two kinds of security"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "intervention",
+        "market",
+        "money",
+        "monopoly",
+        "security_floor"
+      ],
+      "id": "q_7b1e5be1dfbd89b2",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Power.02.central_control",
+        "HAYEK.Security.02.floor_rules_probe",
+        "HAYEK.Security.02.adequacy_scope"
+      ],
+      "purpose": "repair",
+      "scope": "institutions",
+      "target": "HAYEK.Choice.02.spending_probe"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "Planning vs. the Rule of Law"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "discretion",
+        "law",
+        "market",
+        "monopoly"
+      ],
+      "id": "q_906f01870af8eaf3",
+      "kind": "consistency",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Law.01.ideal_general_rules",
+        "HAYEK.Power.02.central_control",
+        "HAYEK.Power.03.reachable_exit"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": null
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "Planning vs. the Rule of Law"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "discretion",
+        "law",
+        "market",
+        "money",
+        "monopoly"
+      ],
+      "id": "q_68ff26b6b309ecae",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Law.01.ideal_general_rules",
+        "HAYEK.Law.02.central_discretion",
+        "HAYEK.Power.02.central_control",
+        "HAYEK.Power.03.reachable_exit"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": "HAYEK.Choice.02.no_effective_exit"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "Two kinds of security"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "intervention",
+        "market",
+        "money",
+        "monopoly",
+        "security_floor"
+      ],
+      "id": "q_99be0407c6d22b3e",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Power.02.central_control",
+        "HAYEK.Power.03.reachable_exit",
+        "HAYEK.Security.02.adequacy_scope"
+      ],
+      "purpose": "repair",
+      "scope": "institutions",
+      "target": "HAYEK.Choice.02.no_effective_exit"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "The liberal way of planning"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "direction",
+        "market",
+        "monopoly",
+        "procompetition"
+      ],
+      "id": "q_972d1c61b201546d",
+      "kind": "consistency",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Liberal.02.necessary_market_conditions",
+        "HAYEK.Liberal.04.coordination_modes",
+        "HAYEK.Power.02.central_control"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": null
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "Two kinds of security"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "intervention",
+        "market",
+        "money",
+        "monopoly",
+        "security_floor"
+      ],
+      "id": "q_6ee626c7648e2a4d",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Power.02.central_control",
+        "HAYEK.Power.03.reachable_exit",
+        "HAYEK.Security.02.floor_rules_probe"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": "HAYEK.Choice.02.no_effective_exit"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "Two kinds of security"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "intervention",
+        "market",
+        "money",
+        "monopoly",
+        "security_floor"
+      ],
+      "id": "q_a5c3d85d24f99a66",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Power.02.central_control",
+        "HAYEK.Power.03.reachable_exit",
+        "HAYEK.Security.02.floor_rules_probe",
+        "HAYEK.Security.02.adequacy_scope"
+      ],
+      "purpose": "repair",
+      "scope": "institutions",
+      "target": "HAYEK.Choice.02.no_effective_exit"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "The liberal way of planning"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "direction",
+        "market",
+        "monopoly",
+        "procompetition"
+      ],
+      "id": "q_a051f2d0716db873",
+      "kind": "consistency",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Liberal.02.necessary_market_conditions",
+        "HAYEK.Liberal.04.coordination_modes",
+        "HAYEK.Power.03.reachable_exit"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": null
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Can planning free us from care?",
+        "Planning and power",
+        "The liberal way of planning"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "direction",
+        "market",
+        "money",
+        "monopoly",
+        "procompetition"
+      ],
+      "id": "q_71a4295dd17601dc",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Choice.03.unique_blocks_exit",
+        "HAYEK.Liberal.02.necessary_market_conditions",
+        "HAYEK.Liberal.04.coordination_modes",
+        "HAYEK.Power.02.central_control"
+      ],
+      "purpose": "",
+      "scope": "institutions",
+      "target": "HAYEK.Choice.02.spending_probe"
+    },
+    {
+      "case": "default",
+      "chapters": [
+        "Planning and power",
+        "Planning vs. the Rule of Law"
+      ],
+      "concepts": [
+        "central",
+        "choice",
+        "coercion",
+        "democracy",
+        "discretion",
+        "law",
+        "legality",
+        "monopoly"
+      ],
+      "id": "q_aa27daf131263a8e",
+      "kind": "entailment",
+      "premises": [
+        "HAYEK.Law.01.ideal_general_rules",
+        "HAYEK.Law.02.central_discretion",
+        "HAYEK.Power.02.central_control",
+        "HAYEK.Law.03.authorization_scenario"
+      ],
+      "purpose": "repair",
+      "scope": "institutions",
+      "target": "HAYEK.Law.02.law_boundary"
+    }
+  ]
+}

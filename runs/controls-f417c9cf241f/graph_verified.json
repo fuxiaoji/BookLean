@@ -1,0 +1,454 @@
+{
+  "argument_cycles": [],
+  "claims": [
+    "control.correct.c1",
+    "control.correct.c2",
+    "control.correct.c3",
+    "control.missing.c1",
+    "control.missing.c2",
+    "control.quantifier.c1",
+    "control.quantifier.c2",
+    "control.direction.c1",
+    "control.direction.c2",
+    "control.direction.c3",
+    "control.definition.c1",
+    "control.definition.c2",
+    "control.exception.c1",
+    "control.exception.c2",
+    "control.exception.c3",
+    "control.crosschapter.c1",
+    "control.crosschapter.c2",
+    "control.crosschapter.c3",
+    "control.compatible.c1",
+    "control.compatible.c2",
+    "control.compatible.c3"
+  ],
+  "concept_index": {
+    "compatible": [
+      "control.compatible.c1",
+      "control.compatible.c2",
+      "control.compatible.c3"
+    ],
+    "correct": [
+      "control.correct.c1",
+      "control.correct.c2",
+      "control.correct.c3"
+    ],
+    "crosschapter": [
+      "control.crosschapter.c1",
+      "control.crosschapter.c2",
+      "control.crosschapter.c3"
+    ],
+    "definition": [
+      "control.definition.c1",
+      "control.definition.c2"
+    ],
+    "direction": [
+      "control.direction.c1",
+      "control.direction.c2",
+      "control.direction.c3"
+    ],
+    "exception": [
+      "control.exception.c1",
+      "control.exception.c2",
+      "control.exception.c3"
+    ],
+    "missing": [
+      "control.missing.c1",
+      "control.missing.c2"
+    ],
+    "quantifier": [
+      "control.quantifier.c1",
+      "control.quantifier.c2"
+    ]
+  },
+  "edges": [],
+  "possible_definition_changes": [],
+  "verified_hyperedges": [
+    {
+      "from": [
+        "control.definition.c1",
+        "control.definition.c2"
+      ],
+      "to": null,
+      "relation": "distinguishable",
+      "status": "verified_model",
+      "scope": "definition",
+      "case": "definition",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_daa973dc537317ce",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "control.crosschapter.c1",
+        "control.crosschapter.c2",
+        "control.crosschapter.c3"
+      ],
+      "to": null,
+      "relation": "incompatible",
+      "status": "verified_model",
+      "scope": "crosschapter",
+      "case": "crosschapter",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_1a51ec6b9eeae769",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "control.exception.c1",
+        "control.exception.c2"
+      ],
+      "to": "control.exception.c3",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "exception",
+      "case": "exception",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_a68ad11780ade2c2",
+      "evidence": "E2"
+    },
+    {
+      "from": [],
+      "to": "control.direction.c3",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "direction",
+      "case": "direction",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_2444888da24bb0c3",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "control.compatible.c1",
+        "control.compatible.c2",
+        "control.compatible.c3"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "compatible",
+      "case": "compatible",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_e4aa5c7a954444c9",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "control.correct.c1",
+        "control.correct.c2"
+      ],
+      "to": "control.correct.c3",
+      "relation": "entails",
+      "status": "verified_model",
+      "scope": "correct",
+      "case": "correct",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_ae38cc86d32e3220",
+      "evidence": "E2"
+    },
+    {
+      "from": [],
+      "to": "control.exception.c3",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "exception",
+      "case": "exception",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_2fb96ce823c84ac6",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "control.definition.c1",
+        "control.definition.c2"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "definition",
+      "case": "definition",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_de0144f45badba94",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "control.direction.c1",
+        "control.direction.c2"
+      ],
+      "to": "control.direction.c3",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "direction",
+      "case": "direction",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_f4a917a084686e1d",
+      "evidence": "E2"
+    },
+    {
+      "from": [],
+      "to": "control.missing.c2",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "missing",
+      "case": "missing",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_81f13bafbe481435",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "control.correct.c1",
+        "control.correct.c2"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "correct",
+      "case": "correct",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_06cccc4fd458c2a2",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "control.missing.c1"
+      ],
+      "to": "control.missing.c2",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "missing",
+      "case": "missing",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_73b9833378381998",
+      "evidence": "E2"
+    },
+    {
+      "from": [],
+      "to": "control.quantifier.c2",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "quantifier",
+      "case": "quantifier",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_a33543ceccd052f3",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "control.exception.c1",
+        "control.exception.c2"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "exception",
+      "case": "exception",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_3dd9a3883bc89048",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "control.quantifier.c1"
+      ],
+      "to": "control.quantifier.c2",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "quantifier",
+      "case": "quantifier",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_d5326c1d35dab0a6",
+      "evidence": "E2"
+    },
+    {
+      "from": [],
+      "to": "control.correct.c3",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "correct",
+      "case": "correct",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_f85bb7274a173339",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "control.direction.c1",
+        "control.direction.c2"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "direction",
+      "case": "direction",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_a3e2eeeea92e9039",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "control.exception.c1"
+      ],
+      "to": "control.exception.c3",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "exception",
+      "case": "exception",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_1250ba209cb6efc9",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "control.crosschapter.c1",
+        "control.crosschapter.c3"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "crosschapter",
+      "case": "crosschapter",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_324d3415da383e30",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "control.correct.c1"
+      ],
+      "to": "control.correct.c3",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "correct",
+      "case": "correct",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_08f072104c24ca5b",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "control.compatible.c1",
+        "control.compatible.c3"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "compatible",
+      "case": "compatible",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_4c61ed7cb4d00cf3",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "control.direction.c2"
+      ],
+      "to": "control.direction.c3",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "direction",
+      "case": "direction",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_0b5bb7546d2fd136",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "control.crosschapter.c1",
+        "control.crosschapter.c2"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "crosschapter",
+      "case": "crosschapter",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_8380d06cd2c5f6f1",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "control.exception.c2"
+      ],
+      "to": "control.exception.c3",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "exception",
+      "case": "exception",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_949f6b77a34e174d",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "control.compatible.c1",
+        "control.compatible.c2"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "compatible",
+      "case": "compatible",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_c14186cd65162af0",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "control.correct.c2"
+      ],
+      "to": "control.correct.c3",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "correct",
+      "case": "correct",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_cc673d3176590310",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "control.crosschapter.c2",
+        "control.crosschapter.c3"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "crosschapter",
+      "case": "crosschapter",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_b5a3e7f663b851fc",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "control.direction.c1"
+      ],
+      "to": "control.direction.c3",
+      "relation": "countermodel",
+      "status": "verified_model",
+      "scope": "direction",
+      "case": "direction",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_7f50dd241145e2a7",
+      "evidence": "E2"
+    },
+    {
+      "from": [
+        "control.compatible.c2",
+        "control.compatible.c3"
+      ],
+      "to": null,
+      "relation": "compatible",
+      "status": "verified_model",
+      "scope": "compatible",
+      "case": "compatible",
+      "certificate": "certificates/BookLeanCertificates.lean",
+      "declaration": "q_ed7b2de0901ebd34",
+      "evidence": "E2"
+    }
+  ]
+}

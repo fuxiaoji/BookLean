@@ -1,0 +1,6 @@
+name = "MicroSupplement"
+version = "1.0.0"
+defaultTargets = ["MicroSupplement"]
+
+[[lean_lib]]
+name = "MicroSupplement"

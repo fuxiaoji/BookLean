@@ -1,0 +1,48 @@
+{
+  "lean_sha256": "6732927c5e3c828f1e8946855182b0d17aeb8763aa7edc2aed4cf0ec26d436d8",
+  "steps": [
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "--version"
+      ],
+      "elapsed_seconds": 0.109,
+      "exit_code": 0,
+      "output": "01-version.log"
+    },
+    {
+      "command": [
+        "lake",
+        "build"
+      ],
+      "elapsed_seconds": 0.719,
+      "exit_code": 0,
+      "output": "02-build.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "MicroSupplement.lean"
+      ],
+      "elapsed_seconds": 1.093,
+      "exit_code": 0,
+      "output": "03-axioms.log"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "--fresh",
+        "MicroSupplement"
+      ],
+      "elapsed_seconds": 45.594,
+      "exit_code": 0,
+      "output": "04-kernel-recheck.log"
+    }
+  ]
+}

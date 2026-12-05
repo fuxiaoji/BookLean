@@ -1,0 +1,30 @@
+{
+  "version": "1.0",
+  "purpose": "pre-holdout core freeze",
+  "files": {
+    "lean/BookLean/CostCalibration.lean": "9bc10e67900937632f99def60f50ec64af7822511854a3159074085c1a99cbbe",
+    "lean/BookLean/Model.lean": "05c15640dd434a7decb21b150d58c8079474565089a08b6598114c81d3e617c1",
+    "skills/booklean/assets/claim.schema.json": "48d32073ead44e86bbd19baa4649cefd38bfda16998fa6636546e4f34cd56f12",
+    "skills/booklean/assets/finding.schema.json": "47bf0166cc7a16f859a38d47efaccdbc0c78e278fa9c3a54d24dee9a181c6f31",
+    "skills/booklean/assets/report_template.md": "44ccd0f11b744bad6e8ecfe5f64f7dfcd17a3dcbd5bb99980a703fe6359d6ebb",
+    "skills/booklean/references/consistency-audit.md": "2e155ea0b142d301a492d50c0d5f34ea14dd4c2840665a459477cfb16efeba14",
+    "skills/booklean/references/countermodel-search.md": "a301633d6af96473dc923ffb88598ff29af962a959efe33feded25adbc4e3aec",
+    "skills/booklean/references/formalization.md": "cd077d74587033336a6444cef5e4023f1411f7f262a675712ff9bf5131c7c066",
+    "skills/booklean/references/interpretation.md": "4b17336a454c5d0b1a9d3bdb0550fd1372c46eb30262d8d484fd8caa60c23a79",
+    "skills/booklean/references/proof-validation.md": "c190c46f813513e6c8c03cf7e1af1c7060e4cb1ad91a6228fe93c00b31cb1a45",
+    "skills/booklean/references/report-format.md": "32d2be3ff65116982f83e7c06f90df812d2288ce943fa1223ad93be78246a843",
+    "skills/booklean/requirements.txt": "0e0107c20c0291f2c9a09942a17d553241c78f39f858de8edc83f057cf063731",
+    "skills/booklean/scripts/audit.py": "0ec0e34847eaef23f092a1003fc43ad7095f2da5063686f59a48726bf8f15c83",
+    "skills/booklean/scripts/build_graph.py": "59be9d5e46f4684acacb65d93c1e7d487d6d89ef8f053a03730b99986d008169",
+    "skills/booklean/scripts/common.py": "f788c38b436a8f1755c373f170547d5f0925e8d8d2d3b16a79f2acfa4639e0db",
+    "skills/booklean/scripts/generate_queries.py": "144ab768e60a7a5377fec47b39d7a3411b4cd5e011d2cc0330bbfb159652067b",
+    "skills/booklean/scripts/ingest.py": "668cb97d336ed03ac494557d711ccc5f2d0764b96be557367ec4e3044ac7416b",
+    "skills/booklean/scripts/logic.py": "7dad232b20204d87a915ab2cce86e3297b1f25e7652cbc2102703804b18de283",
+    "skills/booklean/scripts/search_countermodels.py": "101bc78f64b6e3f9727265b0ca9be114a8978d9f8cc65001cff31970a2604f49",
+    "skills/booklean/scripts/segment.py": "f11360e72aa6fc774882b0382fd1214fb87acc183c74a26f8cddcffe52abe692",
+    "skills/booklean/scripts/summarize_findings.py": "938f2a3a393a116fa58281b7843658311f0a5ddf4f048e99285df84d2cb1bced",
+    "skills/booklean/scripts/validate_registry.py": "ce3840ca9235c448810aa9f835726830a78b8ce25916f2ac730dbc17665c9a5f",
+    "skills/booklean/scripts/verify_certificates.py": "8a9089f613edbbd90847b2a22d62a8799b8cfa0ef9a249383f673e35fe3cdf14",
+    "skills/booklean/SKILL.md": "c882d39b1791a05787f334219865b6ac3694cb1d7dd28ba1a86fe055c97cdb01"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "revision": "b4d1fe5a9cfb796d1daa43c01d5d9dc447c53a5e",
+  "commands": [
+    {
+      "arguments": [
+        "lake.exe",
+        "env",
+        "lean",
+        "--version"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.219,
+      "log": "01-toolchain.log"
+    },
+    {
+      "arguments": [
+        "lake.exe",
+        "build"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.203,
+      "log": "02-build.log"
+    },
+    {
+      "arguments": [
+        "lake.exe",
+        "env",
+        "lean",
+        "Recheck.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 1.422,
+      "log": "03-axioms.log"
+    },
+    {
+      "arguments": [
+        "lake.exe",
+        "env",
+        "leanchecker",
+        "--fresh",
+        "Recheck"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 82.094,
+      "log": "04-kernel-recheck.log"
+    },
+    {
+      "arguments": [
+        "lake.exe",
+        "env",
+        "lean",
+        "USTax/Retirement/Search.lean"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 24.453,
+      "log": "05-search.log"
+    }
+  ],
+  "axioms": {
+    "Legal.USTax.Retirement.direct_blocked": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Legal.USTax.Retirement.pretax_conservation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Legal.USTax.Retirement.no_escape": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Legal.USTax.Retirement.income_limit_void": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Legal.USTax.Retirement.roth_ceiling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Legal.USTax.Retirement.Found.best_works": [],
+    "Legal.USTax.Retirement.Found.best_is_optimal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Legal.USTax.Retirement.Found.without_roll_in": [],
+    "BookLean.Retirement.concrete": [],
+    "BookLean.Retirement.ceiling": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "search_runs": [
+    {
+      "roth_gain": 77000,
+      "newly_taxable_income": 0
+    },
+    {
+      "roth_gain": 70000,
+      "newly_taxable_income": 0
+    },
+    {
+      "roth_gain": 7000,
+      "newly_taxable_income": 0
+    },
+    {
+      "roth_gain": 0,
+      "newly_taxable_income": 0
+    },
+    {
+      "roth_gain": 7000,
+      "newly_taxable_income": 0
+    }
+  ],
+  "exported_tree": {
+    "states_by_depth": [
+      14,
+      124,
+      868,
+      5880,
+      40766
+    ],
+    "total_including_root": 47653,
+    "sha256": "d2402fc87a98bca4cbd8401a9de0825dbca453a52642c72fcca92bdecf15d2cb"
+  }
+}

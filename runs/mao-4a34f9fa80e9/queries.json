@@ -1,0 +1,1157 @@
+{
+  "corpus_sha256": "c902433c046f4d6f9ed446eeab6dd5430d116d22e61d74fe60ab3e81a31c70a4",
+  "enumerated": 55,
+  "limit": 100,
+  "mode": "deep",
+  "queries": [
+    {
+      "case": "identity_conditions",
+      "chapters": [
+        "矛盾论"
+      ],
+      "concepts": [
+        "contradiction",
+        "identity"
+      ],
+      "id": "q_13a53f2aae43d2de",
+      "kind": "equivalence",
+      "premises": [
+        "coexist",
+        "transfer"
+      ],
+      "purpose": "concept_drift",
+      "scope": "Conditioned coexistence and transformation",
+      "target": null
+    },
+    {
+      "case": "local_global",
+      "chapters": [
+        "中国革命战争的战略问题",
+        "论持久战"
+      ],
+      "concepts": [
+        "general",
+        "objectivity",
+        "whole"
+      ],
+      "id": "q_bff73751a6b89b20",
+      "kind": "consistency",
+      "premises": [
+        "partial_not_whole",
+        "partial_observation"
+      ],
+      "purpose": "",
+      "scope": "Two parts of an abstract system",
+      "target": null
+    },
+    {
+      "case": "local_global",
+      "chapters": [
+        "中国革命战争的战略问题",
+        "论持久战"
+      ],
+      "concepts": [
+        "general",
+        "objectivity",
+        "possibility",
+        "whole"
+      ],
+      "id": "q_4cc76ba218fa192b",
+      "kind": "entailment",
+      "premises": [
+        "partial_not_whole",
+        "partial_observation"
+      ],
+      "purpose": "",
+      "scope": "Two parts of an abstract system",
+      "target": "bad_inference"
+    },
+    {
+      "case": "identity_conditions",
+      "chapters": [
+        "矛盾论"
+      ],
+      "concepts": [
+        "contradiction",
+        "identity"
+      ],
+      "id": "q_2be960128ce7a5bc",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "Conditioned coexistence and transformation",
+      "target": "not_equality"
+    },
+    {
+      "case": "local_global",
+      "chapters": [
+        "中国革命战争的战略问题",
+        "论持久战"
+      ],
+      "concepts": [
+        "general",
+        "objectivity",
+        "possibility",
+        "stage",
+        "whole"
+      ],
+      "id": "q_f3269d1a9a8f8411",
+      "kind": "entailment",
+      "premises": [
+        "partial_not_whole",
+        "partial_observation",
+        "global_requires_both"
+      ],
+      "purpose": "repair",
+      "scope": "Two parts of an abstract system",
+      "target": "bad_inference"
+    },
+    {
+      "case": "stage_principal",
+      "chapters": [
+        "矛盾论"
+      ],
+      "concepts": [
+        "contradiction",
+        "principal",
+        "stage"
+      ],
+      "id": "q_633ec2fb474e9677",
+      "kind": "equivalence",
+      "premises": [
+        "across_stages",
+        "per_stage"
+      ],
+      "purpose": "concept_drift",
+      "scope": "Two contradictions in two stages of one stable process",
+      "target": null
+    },
+    {
+      "case": "practice_theory",
+      "chapters": [
+        "实践论",
+        "矛盾论"
+      ],
+      "concepts": [
+        "aspect",
+        "practice",
+        "reason",
+        "sense",
+        "stage",
+        "truth"
+      ],
+      "id": "q_16092358dc03c83a",
+      "kind": "consistency",
+      "premises": [
+        "formative_practice",
+        "theory_case",
+        "usual_role"
+      ],
+      "purpose": "",
+      "scope": "Theory and practice, same study episode",
+      "target": null
+    },
+    {
+      "case": "revision",
+      "chapters": [
+        "中国革命战争的战略问题",
+        "实践论"
+      ],
+      "concepts": [
+        "objectivity",
+        "practice",
+        "reason",
+        "sense",
+        "stage",
+        "truth"
+      ],
+      "id": "q_8b8ec7f256622be3",
+      "kind": "entailment",
+      "premises": [
+        "first_stage",
+        "perception_first",
+        "review_action"
+      ],
+      "purpose": "",
+      "scope": "Knowledge revision across two times",
+      "target": "tested_later"
+    },
+    {
+      "case": "local_global",
+      "chapters": [
+        "论持久战"
+      ],
+      "concepts": [
+        "objectivity",
+        "possibility",
+        "whole"
+      ],
+      "id": "q_09d954bf55cc41a3",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "Two parts of an abstract system",
+      "target": "bad_inference"
+    },
+    {
+      "case": "historical",
+      "chapters": [
+        "中国革命战争的战略问题",
+        "论持久战"
+      ],
+      "concepts": [
+        "general",
+        "objectivity",
+        "possibility",
+        "stage"
+      ],
+      "id": "q_78e1d65b37013b2f",
+      "kind": "entailment",
+      "premises": [
+        "available_alternatives",
+        "distinct_contexts"
+      ],
+      "purpose": "repair",
+      "scope": "Conditional historical prediction from 1938",
+      "target": "false_conflict"
+    },
+    {
+      "case": "revision",
+      "chapters": [
+        "中国革命战争的战略问题",
+        "实践论"
+      ],
+      "concepts": [
+        "objectivity",
+        "practice",
+        "reason",
+        "sense",
+        "stage",
+        "truth"
+      ],
+      "id": "q_b222f0f7d52e617f",
+      "kind": "consistency",
+      "premises": [
+        "first_stage",
+        "perception_first",
+        "review_action"
+      ],
+      "purpose": "",
+      "scope": "Knowledge revision across two times",
+      "target": null
+    },
+    {
+      "case": "practice_theory",
+      "chapters": [
+        "实践论",
+        "矛盾论"
+      ],
+      "concepts": [
+        "aspect",
+        "practice",
+        "reason",
+        "sense",
+        "stage",
+        "truth"
+      ],
+      "id": "q_7ca18d25748c6293",
+      "kind": "entailment",
+      "premises": [
+        "formative_practice",
+        "theory_case"
+      ],
+      "purpose": "",
+      "scope": "Theory and practice, same study episode",
+      "target": "reductive_probe"
+    },
+    {
+      "case": "revision",
+      "chapters": [
+        "实践论"
+      ],
+      "concepts": [
+        "practice",
+        "reason",
+        "truth"
+      ],
+      "id": "q_372f216a42478e61",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "Knowledge revision across two times",
+      "target": "tested_later"
+    },
+    {
+      "case": "local_global",
+      "chapters": [
+        "中国革命战争的战略问题",
+        "论持久战"
+      ],
+      "concepts": [
+        "objectivity",
+        "possibility",
+        "stage",
+        "whole"
+      ],
+      "id": "q_535086e27039403c",
+      "kind": "entailment",
+      "premises": [
+        "partial_not_whole",
+        "global_requires_both"
+      ],
+      "purpose": "repair",
+      "scope": "Two parts of an abstract system",
+      "target": "bad_inference"
+    },
+    {
+      "case": "identity_conditions",
+      "chapters": [
+        "矛盾论"
+      ],
+      "concepts": [
+        "contradiction",
+        "identity"
+      ],
+      "id": "q_959509453696dfe3",
+      "kind": "consistency",
+      "premises": [
+        "coexist",
+        "transfer"
+      ],
+      "purpose": "",
+      "scope": "Conditioned coexistence and transformation",
+      "target": null
+    },
+    {
+      "case": "stage_principal",
+      "chapters": [
+        "矛盾论"
+      ],
+      "concepts": [
+        "contradiction",
+        "fundamental",
+        "principal",
+        "stage"
+      ],
+      "id": "q_36b438d117256062",
+      "kind": "entailment",
+      "premises": [
+        "fundamental_stable",
+        "per_stage"
+      ],
+      "purpose": "",
+      "scope": "Two contradictions in two stages of one stable process",
+      "target": "changed_principal"
+    },
+    {
+      "case": "trial",
+      "chapters": [
+        "实践论"
+      ],
+      "concepts": [
+        "objectivity",
+        "practice",
+        "truth"
+      ],
+      "id": "q_7026152826309b76",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "Practical test with an expected outcome",
+      "target": "reversal"
+    },
+    {
+      "case": "historical",
+      "chapters": [
+        "中国革命战争的战略问题",
+        "论持久战"
+      ],
+      "concepts": [
+        "general",
+        "objectivity",
+        "possibility",
+        "stage"
+      ],
+      "id": "q_c5b7c9b2aa554697",
+      "kind": "entailment",
+      "premises": [
+        "conditioned_prediction",
+        "distinct_contexts"
+      ],
+      "purpose": "repair",
+      "scope": "Conditional historical prediction from 1938",
+      "target": "false_conflict"
+    },
+    {
+      "case": "historical",
+      "chapters": [
+        "论持久战"
+      ],
+      "concepts": [
+        "objectivity",
+        "possibility",
+        "stage"
+      ],
+      "id": "q_a8ce2b5d31f0cb54",
+      "kind": "consistency",
+      "premises": [
+        "available_alternatives",
+        "conditioned_prediction"
+      ],
+      "purpose": "",
+      "scope": "Conditional historical prediction from 1938",
+      "target": null
+    },
+    {
+      "case": "identity_conditions",
+      "chapters": [
+        "矛盾论"
+      ],
+      "concepts": [
+        "contradiction",
+        "identity"
+      ],
+      "id": "q_6e9a66554c661ac9",
+      "kind": "entailment",
+      "premises": [
+        "transfer"
+      ],
+      "purpose": "",
+      "scope": "Conditioned coexistence and transformation",
+      "target": "not_equality"
+    },
+    {
+      "case": "stage_principal",
+      "chapters": [
+        "矛盾论"
+      ],
+      "concepts": [
+        "contradiction",
+        "principal",
+        "stage"
+      ],
+      "id": "q_e5e08916e41f4721",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "Two contradictions in two stages of one stable process",
+      "target": "changed_principal"
+    },
+    {
+      "case": "local_global",
+      "chapters": [
+        "中国革命战争的战略问题",
+        "论持久战"
+      ],
+      "concepts": [
+        "general",
+        "objectivity",
+        "possibility",
+        "stage",
+        "whole"
+      ],
+      "id": "q_91a3f86e7b84e7af",
+      "kind": "entailment",
+      "premises": [
+        "partial_observation",
+        "global_requires_both"
+      ],
+      "purpose": "repair",
+      "scope": "Two parts of an abstract system",
+      "target": "bad_inference"
+    },
+    {
+      "case": "stage_principal",
+      "chapters": [
+        "矛盾论"
+      ],
+      "concepts": [
+        "contradiction",
+        "fundamental",
+        "principal",
+        "stage"
+      ],
+      "id": "q_b2058f3a2cd9db88",
+      "kind": "consistency",
+      "premises": [
+        "fundamental_stable",
+        "per_stage"
+      ],
+      "purpose": "",
+      "scope": "Two contradictions in two stages of one stable process",
+      "target": null
+    },
+    {
+      "case": "historical",
+      "chapters": [
+        "论持久战"
+      ],
+      "concepts": [
+        "objectivity",
+        "possibility",
+        "stage"
+      ],
+      "id": "q_300c7755481cb7b7",
+      "kind": "entailment",
+      "premises": [
+        "available_alternatives"
+      ],
+      "purpose": "",
+      "scope": "Conditional historical prediction from 1938",
+      "target": "false_conflict"
+    },
+    {
+      "case": "historical",
+      "chapters": [
+        "论持久战"
+      ],
+      "concepts": [
+        "objectivity",
+        "possibility",
+        "stage"
+      ],
+      "id": "q_f32131aa497454c8",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "Conditional historical prediction from 1938",
+      "target": "false_conflict"
+    },
+    {
+      "case": "aspect_level",
+      "chapters": [
+        "矛盾论"
+      ],
+      "concepts": [
+        "aspect",
+        "contradiction",
+        "principal",
+        "stage"
+      ],
+      "id": "q_ce0d78bac057f860",
+      "kind": "consistency",
+      "premises": [
+        "aspect_order",
+        "contradiction_order"
+      ],
+      "purpose": "",
+      "scope": "Two contrasts each having two sides",
+      "target": null
+    },
+    {
+      "case": "aspect_level",
+      "chapters": [
+        "矛盾论"
+      ],
+      "concepts": [
+        "aspect",
+        "contradiction",
+        "principal",
+        "stage"
+      ],
+      "id": "q_d45f270ae3abd2b1",
+      "kind": "entailment",
+      "premises": [
+        "contradiction_order"
+      ],
+      "purpose": "",
+      "scope": "Two contrasts each having two sides",
+      "target": "probe_cross_order"
+    },
+    {
+      "case": "aspect_level",
+      "chapters": [
+        "矛盾论"
+      ],
+      "concepts": [
+        "aspect",
+        "contradiction",
+        "principal",
+        "stage"
+      ],
+      "id": "q_72cc0c5701489c1b",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "Two contrasts each having two sides",
+      "target": "probe_cross_order"
+    },
+    {
+      "case": "trial",
+      "chapters": [
+        "实践论"
+      ],
+      "concepts": [
+        "objectivity",
+        "practice",
+        "reason",
+        "sense",
+        "truth"
+      ],
+      "id": "q_4d1efceec9690ca7",
+      "kind": "consistency",
+      "premises": [
+        "evidence",
+        "evidence_quality"
+      ],
+      "purpose": "",
+      "scope": "Practical test with an expected outcome",
+      "target": null
+    },
+    {
+      "case": "trial",
+      "chapters": [
+        "实践论"
+      ],
+      "concepts": [
+        "objectivity",
+        "practice",
+        "reason",
+        "sense",
+        "truth"
+      ],
+      "id": "q_4db18342ed307715",
+      "kind": "entailment",
+      "premises": [
+        "evidence_quality"
+      ],
+      "purpose": "",
+      "scope": "Practical test with an expected outcome",
+      "target": "reversal"
+    },
+    {
+      "case": "practice_theory",
+      "chapters": [
+        "矛盾论"
+      ],
+      "concepts": [
+        "aspect",
+        "practice",
+        "reason",
+        "stage"
+      ],
+      "id": "q_ee721662503cd668",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "Theory and practice, same study episode",
+      "target": "reductive_probe"
+    },
+    {
+      "case": "practice_theory",
+      "chapters": [
+        "实践论",
+        "矛盾论"
+      ],
+      "concepts": [
+        "aspect",
+        "practice",
+        "reason",
+        "stage",
+        "truth"
+      ],
+      "id": "q_16239926b14ea18e",
+      "kind": "consistency",
+      "premises": [
+        "theory_case",
+        "usual_role"
+      ],
+      "purpose": "",
+      "scope": "Theory and practice, same study episode",
+      "target": null
+    },
+    {
+      "case": "local_global",
+      "chapters": [
+        "中国革命战争的战略问题",
+        "论持久战"
+      ],
+      "concepts": [
+        "objectivity",
+        "possibility",
+        "whole"
+      ],
+      "id": "q_d2a065f0ae14df0b",
+      "kind": "entailment",
+      "premises": [
+        "partial_not_whole"
+      ],
+      "purpose": "",
+      "scope": "Two parts of an abstract system",
+      "target": "bad_inference"
+    },
+    {
+      "case": "revision",
+      "chapters": [
+        "实践论"
+      ],
+      "concepts": [
+        "practice",
+        "stage",
+        "truth"
+      ],
+      "id": "q_8d9b9d09fd9205ac",
+      "kind": "entailment",
+      "premises": [],
+      "purpose": "independence",
+      "scope": "Knowledge revision across two times",
+      "target": "persistent_verification"
+    },
+    {
+      "case": "revision",
+      "chapters": [
+        "中国革命战争的战略问题",
+        "实践论"
+      ],
+      "concepts": [
+        "objectivity",
+        "practice",
+        "reason",
+        "stage",
+        "truth"
+      ],
+      "id": "q_7748921f6c0ffb70",
+      "kind": "consistency",
+      "premises": [
+        "first_stage",
+        "review_action"
+      ],
+      "purpose": "",
+      "scope": "Knowledge revision across two times",
+      "target": null
+    },
+    {
+      "case": "revision",
+      "chapters": [
+        "中国革命战争的战略问题",
+        "实践论"
+      ],
+      "concepts": [
+        "objectivity",
+        "practice",
+        "reason",
+        "stage",
+        "truth"
+      ],
+      "id": "q_723a900f82b0153b",
+      "kind": "entailment",
+      "premises": [
+        "first_stage",
+        "review_action"
+      ],
+      "purpose": "",
+      "scope": "Knowledge revision across two times",
+      "target": "tested_later"
+    },
+    {
+      "case": "stage_principal",
+      "chapters": [
+        "矛盾论"
+      ],
+      "concepts": [
+        "contradiction",
+        "fundamental",
+        "principal",
+        "stage"
+      ],
+      "id": "q_b741b8e999295099",
+      "kind": "consistency",
+      "premises": [
+        "across_stages",
+        "fundamental_stable"
+      ],
+      "purpose": "",
+      "scope": "Two contradictions in two stages of one stable process",
+      "target": null
+    },
+    {
+      "case": "practice_theory",
+      "chapters": [
+        "实践论",
+        "矛盾论"
+      ],
+      "concepts": [
+        "aspect",
+        "practice",
+        "reason",
+        "sense",
+        "stage"
+      ],
+      "id": "q_06fca41cfc6f085e",
+      "kind": "entailment",
+      "premises": [
+        "formative_practice"
+      ],
+      "purpose": "",
+      "scope": "Theory and practice, same study episode",
+      "target": "reductive_probe"
+    },
+    {
+      "case": "practice_theory",
+      "chapters": [
+        "实践论",
+        "矛盾论"
+      ],
+      "concepts": [
+        "aspect",
+        "practice",
+        "reason",
+        "sense",
+        "stage"
+      ],
+      "id": "q_29c10904f694fc31",
+      "kind": "consistency",
+      "premises": [
+        "formative_practice",
+        "usual_role"
+      ],
+      "purpose": "",
+      "scope": "Theory and practice, same study episode",
+      "target": null
+    },
+    {
+      "case": "stage_principal",
+      "chapters": [
+        "矛盾论"
+      ],
+      "concepts": [
+        "contradiction",
+        "principal",
+        "stage"
+      ],
+      "id": "q_37589b0f566d3939",
+      "kind": "entailment",
+      "premises": [
+        "per_stage"
+      ],
+      "purpose": "",
+      "scope": "Two contradictions in two stages of one stable process",
+      "target": "changed_principal"
+    },
+    {
+      "case": "revision",
+      "chapters": [
+        "中国革命战争的战略问题",
+        "实践论"
+      ],
+      "concepts": [
+        "objectivity",
+        "practice",
+        "reason",
+        "sense",
+        "stage",
+        "truth"
+      ],
+      "id": "q_cba0d70cdc7c12e4",
+      "kind": "consistency",
+      "premises": [
+        "perception_first",
+        "review_action"
+      ],
+      "purpose": "",
+      "scope": "Knowledge revision across two times",
+      "target": null
+    },
+    {
+      "case": "historical",
+      "chapters": [
+        "论持久战"
+      ],
+      "concepts": [
+        "objectivity",
+        "possibility",
+        "stage"
+      ],
+      "id": "q_df2c1084ea0f8242",
+      "kind": "entailment",
+      "premises": [
+        "conditioned_prediction"
+      ],
+      "purpose": "",
+      "scope": "Conditional historical prediction from 1938",
+      "target": "false_conflict"
+    },
+    {
+      "case": "practice_theory",
+      "chapters": [
+        "实践论"
+      ],
+      "concepts": [
+        "practice",
+        "reason",
+        "sense",
+        "stage",
+        "truth"
+      ],
+      "id": "q_f2f3d7f834aaf536",
+      "kind": "consistency",
+      "premises": [
+        "formative_practice",
+        "theory_case"
+      ],
+      "purpose": "",
+      "scope": "Theory and practice, same study episode",
+      "target": null
+    },
+    {
+      "case": "local_global",
+      "chapters": [
+        "论持久战"
+      ],
+      "concepts": [
+        "general",
+        "objectivity",
+        "possibility",
+        "whole"
+      ],
+      "id": "q_9b9be7e63dab84fd",
+      "kind": "entailment",
+      "premises": [
+        "partial_observation"
+      ],
+      "purpose": "",
+      "scope": "Two parts of an abstract system",
+      "target": "bad_inference"
+    },
+    {
+      "case": "revision",
+      "chapters": [
+        "实践论"
+      ],
+      "concepts": [
+        "practice",
+        "reason",
+        "sense",
+        "stage",
+        "truth"
+      ],
+      "id": "q_d2c58bc19cdeed12",
+      "kind": "consistency",
+      "premises": [
+        "first_stage",
+        "perception_first"
+      ],
+      "purpose": "",
+      "scope": "Knowledge revision across two times",
+      "target": null
+    },
+    {
+      "case": "revision",
+      "chapters": [
+        "中国革命战争的战略问题",
+        "实践论"
+      ],
+      "concepts": [
+        "objectivity",
+        "practice",
+        "reason",
+        "sense",
+        "stage",
+        "truth"
+      ],
+      "id": "q_5183ec898adc50d2",
+      "kind": "entailment",
+      "premises": [
+        "perception_first",
+        "review_action"
+      ],
+      "purpose": "",
+      "scope": "Knowledge revision across two times",
+      "target": "tested_later"
+    },
+    {
+      "case": "practice_theory",
+      "chapters": [
+        "实践论",
+        "矛盾论"
+      ],
+      "concepts": [
+        "aspect",
+        "practice",
+        "reason",
+        "stage",
+        "truth"
+      ],
+      "id": "q_49f88e61ac599583",
+      "kind": "entailment",
+      "premises": [
+        "theory_case"
+      ],
+      "purpose": "",
+      "scope": "Theory and practice, same study episode",
+      "target": "reductive_probe"
+    },
+    {
+      "case": "stage_principal",
+      "chapters": [
+        "矛盾论"
+      ],
+      "concepts": [
+        "contradiction",
+        "fundamental",
+        "principal",
+        "stage"
+      ],
+      "id": "q_4a0e5ce64e9527cb",
+      "kind": "entailment",
+      "premises": [
+        "fundamental_stable"
+      ],
+      "purpose": "",
+      "scope": "Two contradictions in two stages of one stable process",
+      "target": "changed_principal"
+    },
+    {
+      "case": "revision",
+      "chapters": [
+        "中国革命战争的战略问题",
+        "实践论"
+      ],
+      "concepts": [
+        "objectivity",
+        "practice",
+        "reason",
+        "sense",
+        "stage",
+        "truth"
+      ],
+      "id": "q_93796fed3aa69fef",
+      "kind": "entailment",
+      "premises": [
+        "perception_first",
+        "review_action"
+      ],
+      "purpose": "",
+      "scope": "Knowledge revision across two times",
+      "target": "persistent_verification"
+    },
+    {
+      "case": "revision",
+      "chapters": [
+        "中国革命战争的战略问题",
+        "实践论"
+      ],
+      "concepts": [
+        "objectivity",
+        "practice",
+        "reason",
+        "stage",
+        "truth"
+      ],
+      "id": "q_0d62b7c6d976ae56",
+      "kind": "entailment",
+      "premises": [
+        "review_action"
+      ],
+      "purpose": "",
+      "scope": "Knowledge revision across two times",
+      "target": "tested_later"
+    },
+    {
+      "case": "revision",
+      "chapters": [
+        "中国革命战争的战略问题",
+        "实践论"
+      ],
+      "concepts": [
+        "objectivity",
+        "practice",
+        "reason",
+        "stage",
+        "truth"
+      ],
+      "id": "q_c761f2f3b51fe141",
+      "kind": "entailment",
+      "premises": [
+        "review_action"
+      ],
+      "purpose": "",
+      "scope": "Knowledge revision across two times",
+      "target": "persistent_verification"
+    },
+    {
+      "case": "revision",
+      "chapters": [
+        "实践论"
+      ],
+      "concepts": [
+        "practice",
+        "reason",
+        "sense",
+        "stage",
+        "truth"
+      ],
+      "id": "q_0153b38ff221a330",
+      "kind": "entailment",
+      "premises": [
+        "first_stage",
+        "perception_first"
+      ],
+      "purpose": "",
+      "scope": "Knowledge revision across two times",
+      "target": "tested_later"
+    },
+    {
+      "case": "revision",
+      "chapters": [
+        "实践论"
+      ],
+      "concepts": [
+        "practice",
+        "reason",
+        "stage",
+        "truth"
+      ],
+      "id": "q_486615dbc8b3e22c",
+      "kind": "entailment",
+      "premises": [
+        "first_stage"
+      ],
+      "purpose": "",
+      "scope": "Knowledge revision across two times",
+      "target": "tested_later"
+    },
+    {
+      "case": "revision",
+      "chapters": [
+        "实践论"
+      ],
+      "concepts": [
+        "practice",
+        "reason",
+        "sense",
+        "stage",
+        "truth"
+      ],
+      "id": "q_4ba69395ecaebdb0",
+      "kind": "entailment",
+      "premises": [
+        "perception_first"
+      ],
+      "purpose": "",
+      "scope": "Knowledge revision across two times",
+      "target": "persistent_verification"
+    },
+    {
+      "case": "revision",
+      "chapters": [
+        "实践论"
+      ],
+      "concepts": [
+        "practice",
+        "reason",
+        "sense",
+        "stage",
+        "truth"
+      ],
+      "id": "q_d9c683d7cc7225b8",
+      "kind": "entailment",
+      "premises": [
+        "perception_first"
+      ],
+      "purpose": "",
+      "scope": "Knowledge revision across two times",
+      "target": "tested_later"
+    }
+  ]
+}

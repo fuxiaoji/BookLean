@@ -1,0 +1,103 @@
+{
+  "checks": {
+    "command": [
+      "lean",
+      "E:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineC.lean"
+    ],
+    "exit": 1,
+    "output": "E:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineC.lean:5:235: error: Tactic `decide` proved that the proposition\n  ¬∃ v_a v_b, ↑↑v_a + 0 ≥ 1 ∧ ↑↑v_b + 0 ≥ 1 ∧ ↑↑v_a + 0 + (↑↑v_b + 0) ≤ 3\nis false\n'BookLeanCertificates.q_compatible' depends on axioms: [sorryAx]\n'BookLeanCertificates.q_compatible_feasible' depends on axioms: [propext, Quot.sound]\n'BookLeanCertificates.q_correct' does not depend on any axioms\n'BookLeanCertificates.q_correct_feasible' does not depend on any axioms\n'BookLeanCertificates.q_crosschapter' depends on axioms: [propext, Quot.sound]\nE:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineC.lean:20:242: error: Tactic `decide` proved that the proposition\n  ∃ v_a v_b, ↑↑v_a + 0 ≥ 2 ∧ ↑↑v_b + 0 ≥ 2 ∧ ↑↑v_a + 0 + (↑↑v_b + 0) ≤ 3\nis false\n'BookLeanCertificates.q_crosschapter_feasible' depends on axioms: [sorryAx]\nE:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineC.lean:23:139: error: Tactic `decide` proved that the proposition\n  ¬∃ v_open v_specific, ¬(v_open = true ∧ v_specific = true ↔ v_specific = true)\nis false\n'BookLeanCertificates.q_definition' depends on axioms: [sorryAx]\nE:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineC.lean:26:128: error: Tactic `decide` proved that the proposition\n  ¬∃ v_e v_t, ((v_t = true → v_e = true) ∧ v_e = true) ∧ ¬v_t = true\nis false\n'BookLeanCertificates.q_direction' depends on axioms: [sorryAx]\n'BookLeanCertificates.q_direction_feasible' does not depend on any axioms\nE:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineC.lean:32:163: error: Tactic `decide` proved that the proposition\n  ¬∃ v_e v_p v_q, ((v_p = true ∧ ¬v_e = true → v_q = true) ∧ v_p = true) ∧ ¬v_q = true\nis false\n'BookLeanCertificates.q_exception' depends on axioms: [sorryAx]\n'BookLeanCertificates.q_exception_feasible' does not depend on any axioms\nE:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineC.lean:38:111: error: Tactic `decide` proved that the proposition\n  ¬∃ v_p v_q, (v_p = true → v_q = true) ∧ ¬v_q = true\nis false\n'BookLeanCertificates.q_missing' depends on axioms: [sorryAx]\n'BookLeanCertificates.q_missing_feasible' does not depend on any axioms\nE:\\leanreasearch\\BookLean\\experiments\\controls\\BaselineC.lean:44:131: error: Tactic `decide` proved that the proposition\n  ¬∃ v_a v_b, (v_a = true ∨ v_b = true) ∧ ¬(v_a = true ∧ v_b = true)\nis false\n'BookLeanCertificates.q_quantifier' depends on axioms: [sorryAx]\n'BookLeanCertificates.q_quantifier_feasible' does not depend on any axioms\n",
+    "seconds": 1.059
+  },
+  "exact_tokens": null,
+  "new_host_assignments": 0,
+  "results": {
+    "compatible": {
+      "checks": {
+        "q_compatible": "INCONSISTENT",
+        "q_compatible_feasible": "COMPATIBLE"
+      },
+      "retained_premises": [
+        "g1",
+        "g2",
+        "g3"
+      ],
+      "status": "COMPATIBLE"
+    },
+    "correct": {
+      "checks": {
+        "q_correct": "PROVED"
+      },
+      "guard": "q_correct_feasible",
+      "retained_premises": [
+        "g1",
+        "g2"
+      ],
+      "status": "PROVED"
+    },
+    "crosschapter": {
+      "checks": {
+        "q_crosschapter": "INCONSISTENT",
+        "q_crosschapter_feasible": "COMPATIBLE"
+      },
+      "retained_premises": [
+        "g1",
+        "g2",
+        "g3"
+      ],
+      "status": "INCONSISTENT"
+    },
+    "definition": {
+      "checks": {
+        "q_definition": "PROVED"
+      },
+      "retained_premises": [
+        "g1",
+        "g2"
+      ],
+      "status": "UNKNOWN"
+    },
+    "direction": {
+      "checks": {
+        "q_direction": "PROVED"
+      },
+      "guard": "q_direction_feasible",
+      "retained_premises": [
+        "g1",
+        "g2"
+      ],
+      "status": "UNKNOWN"
+    },
+    "exception": {
+      "checks": {
+        "q_exception": "PROVED"
+      },
+      "guard": "q_exception_feasible",
+      "retained_premises": [
+        "g1",
+        "g2"
+      ],
+      "status": "UNKNOWN"
+    },
+    "missing": {
+      "checks": {
+        "q_missing": "PROVED"
+      },
+      "guard": "q_missing_feasible",
+      "retained_premises": [
+        "g1"
+      ],
+      "status": "UNKNOWN"
+    },
+    "quantifier": {
+      "checks": {
+        "q_quantifier": "PROVED"
+      },
+      "guard": "q_quantifier_feasible",
+      "retained_premises": [
+        "g1"
+      ],
+      "status": "UNKNOWN"
+    }
+  },
+  "uses_frozen_theory_ir": true
+}

@@ -1,0 +1,76 @@
+{
+  "argument_cycles": [],
+  "claims": [
+    "BV.OPT.01",
+    "BV.OPT.02",
+    "BV.OPT.03",
+    "BV.OPT.04",
+    "BV.OPT.05",
+    "BV.OPT.06"
+  ],
+  "concept_index": {
+    "direction": [
+      "BV.OPT.01",
+      "BV.OPT.02",
+      "BV.OPT.03",
+      "BV.OPT.04",
+      "BV.OPT.05",
+      "BV.OPT.06"
+    ],
+    "feasible": [
+      "BV.OPT.02",
+      "BV.OPT.03",
+      "BV.OPT.05"
+    ],
+    "objective": [
+      "BV.OPT.01",
+      "BV.OPT.02",
+      "BV.OPT.04",
+      "BV.OPT.06"
+    ],
+    "open_domain": [
+      "BV.OPT.04",
+      "BV.OPT.05"
+    ],
+    "optimality": [
+      "BV.OPT.02",
+      "BV.OPT.03",
+      "BV.OPT.04",
+      "BV.OPT.05",
+      "BV.OPT.06"
+    ]
+  },
+  "edges": [
+    {
+      "from": "BV.OPT.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "BV.OPT.01"
+    },
+    {
+      "from": "BV.OPT.04",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "BV.OPT.02"
+    },
+    {
+      "from": "BV.OPT.04",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "BV.OPT.03"
+    },
+    {
+      "from": "BV.OPT.05",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "BV.OPT.02"
+    },
+    {
+      "from": "BV.OPT.06",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "BV.OPT.04"
+    }
+  ],
+  "possible_definition_changes": []
+}

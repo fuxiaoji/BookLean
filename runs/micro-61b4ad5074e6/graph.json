@@ -1,0 +1,1901 @@
+{
+  "argument_cycles": [],
+  "claims": [
+    "MICRO.1_2.01",
+    "MICRO.2_1.01",
+    "MICRO.2_1.02",
+    "MICRO.2_2.01",
+    "MICRO.3_1.01",
+    "MICRO.3_1.02",
+    "MICRO.3_1.03",
+    "MICRO.3_2.01",
+    "MICRO.3_4.01",
+    "MICRO.3_4.02",
+    "MICRO.3_5.01",
+    "MICRO.4_1.01",
+    "MICRO.5_1.01",
+    "MICRO.5_1.02",
+    "MICRO.5_2.01",
+    "MICRO.5_2.02",
+    "MICRO.5_4.01",
+    "MICRO.6_1.01",
+    "MICRO.6_1.02",
+    "MICRO.6_1.03",
+    "MICRO.6_1.04",
+    "MICRO.6_2.01",
+    "MICRO.6_2.02",
+    "MICRO.6_3.01",
+    "MICRO.7_1.01",
+    "MICRO.7_2.01",
+    "MICRO.7_3.01",
+    "MICRO.7_3.02",
+    "MICRO.7_3.03",
+    "MICRO.7_3.04",
+    "MICRO.7_4.01",
+    "MICRO.7_key_concepts_and_summary.01",
+    "MICRO.7_5.01",
+    "MICRO.8_1.01",
+    "MICRO.8_2.01",
+    "MICRO.8_2.02",
+    "MICRO.8_2.03",
+    "MICRO.8_3.01",
+    "MICRO.8_4.01",
+    "MICRO.9_1.01",
+    "MICRO.9_2.01",
+    "MICRO.9_2.02",
+    "MICRO.10_2.01",
+    "MICRO.11_3.01",
+    "MICRO.12_1.01",
+    "MICRO.13_3.01",
+    "MICRO.14_2.01",
+    "MICRO.15_2.01",
+    "MICRO.16_1.01",
+    "MICRO.17_1.01",
+    "MICRO.18_3.01",
+    "MICRO.19_1.01",
+    "MICRO.19_2.01",
+    "MICRO.20_1.01"
+  ],
+  "concept_index": {
+    "aggregation": [
+      "MICRO.1_2.01",
+      "MICRO.18_3.01"
+    ],
+    "budget": [
+      "MICRO.2_1.01",
+      "MICRO.2_1.02",
+      "MICRO.6_1.01",
+      "MICRO.6_1.03"
+    ],
+    "choice": [
+      "MICRO.6_1.02",
+      "MICRO.6_1.03",
+      "MICRO.6_1.04",
+      "MICRO.6_3.01"
+    ],
+    "competition": [
+      "MICRO.8_1.01",
+      "MICRO.8_2.01",
+      "MICRO.8_2.02",
+      "MICRO.8_2.03",
+      "MICRO.8_3.01",
+      "MICRO.8_4.01",
+      "MICRO.9_1.01",
+      "MICRO.9_2.01"
+    ],
+    "cost": [
+      "MICRO.7_1.01",
+      "MICRO.7_2.01",
+      "MICRO.7_3.01",
+      "MICRO.7_3.02",
+      "MICRO.7_3.03",
+      "MICRO.7_3.04",
+      "MICRO.7_4.01",
+      "MICRO.7_5.01",
+      "MICRO.8_2.03",
+      "MICRO.11_3.01",
+      "MICRO.12_1.01"
+    ],
+    "demand": [
+      "MICRO.3_1.01",
+      "MICRO.3_1.03",
+      "MICRO.3_2.01",
+      "MICRO.3_4.01",
+      "MICRO.3_4.02",
+      "MICRO.4_1.01",
+      "MICRO.5_1.01",
+      "MICRO.5_1.02",
+      "MICRO.5_2.01",
+      "MICRO.5_2.02",
+      "MICRO.5_4.01",
+      "MICRO.6_2.01",
+      "MICRO.6_2.02",
+      "MICRO.9_2.01"
+    ],
+    "efficiency": [
+      "MICRO.2_2.01",
+      "MICRO.3_5.01",
+      "MICRO.8_4.01",
+      "MICRO.11_3.01",
+      "MICRO.12_1.01",
+      "MICRO.13_3.01",
+      "MICRO.16_1.01"
+    ],
+    "elasticity": [
+      "MICRO.5_1.01",
+      "MICRO.5_1.02",
+      "MICRO.5_2.01",
+      "MICRO.5_2.02",
+      "MICRO.5_4.01"
+    ],
+    "equilibrium": [
+      "MICRO.3_1.03",
+      "MICRO.3_4.01",
+      "MICRO.3_4.02",
+      "MICRO.3_5.01",
+      "MICRO.8_3.01",
+      "MICRO.10_2.01"
+    ],
+    "external": [
+      "MICRO.8_4.01",
+      "MICRO.12_1.01",
+      "MICRO.13_3.01"
+    ],
+    "finance": [
+      "MICRO.17_1.01"
+    ],
+    "game": [
+      "MICRO.10_2.01",
+      "MICRO.13_3.01",
+      "MICRO.18_3.01"
+    ],
+    "incentive": [
+      "MICRO.15_2.01"
+    ],
+    "income": [
+      "MICRO.5_4.01",
+      "MICRO.6_2.01",
+      "MICRO.6_2.02",
+      "MICRO.15_2.01"
+    ],
+    "information": [
+      "MICRO.16_1.01"
+    ],
+    "labor": [
+      "MICRO.4_1.01",
+      "MICRO.7_2.01",
+      "MICRO.7_4.01",
+      "MICRO.7_key_concepts_and_summary.01",
+      "MICRO.14_2.01"
+    ],
+    "marginal": [
+      "MICRO.7_3.01",
+      "MICRO.7_3.02",
+      "MICRO.7_3.03",
+      "MICRO.7_3.04",
+      "MICRO.7_key_concepts_and_summary.01",
+      "MICRO.8_2.01",
+      "MICRO.8_2.02",
+      "MICRO.8_4.01",
+      "MICRO.9_2.02",
+      "MICRO.12_1.01",
+      "MICRO.14_2.01"
+    ],
+    "monopoly": [
+      "MICRO.9_1.01",
+      "MICRO.9_2.01",
+      "MICRO.9_2.02",
+      "MICRO.11_3.01",
+      "MICRO.14_2.01"
+    ],
+    "opportunity": [
+      "MICRO.2_1.01",
+      "MICRO.2_1.02",
+      "MICRO.7_1.01",
+      "MICRO.19_1.01",
+      "MICRO.19_2.01"
+    ],
+    "preference": [
+      "MICRO.6_1.01",
+      "MICRO.6_1.04",
+      "MICRO.6_2.01",
+      "MICRO.6_3.01",
+      "MICRO.10_2.01",
+      "MICRO.18_3.01"
+    ],
+    "price": [
+      "MICRO.3_1.01",
+      "MICRO.3_1.02",
+      "MICRO.3_2.01",
+      "MICRO.3_4.01",
+      "MICRO.3_4.02",
+      "MICRO.5_1.01",
+      "MICRO.5_1.02",
+      "MICRO.5_2.01",
+      "MICRO.5_2.02",
+      "MICRO.6_2.02",
+      "MICRO.8_1.01",
+      "MICRO.8_2.01",
+      "MICRO.9_2.01",
+      "MICRO.9_2.02",
+      "MICRO.16_1.01",
+      "MICRO.17_1.01",
+      "MICRO.20_1.01"
+    ],
+    "profit": [
+      "MICRO.7_1.01",
+      "MICRO.8_2.01",
+      "MICRO.8_2.02",
+      "MICRO.8_2.03",
+      "MICRO.8_3.01",
+      "MICRO.9_2.02"
+    ],
+    "scale": [
+      "MICRO.7_5.01",
+      "MICRO.9_1.01",
+      "MICRO.11_3.01"
+    ],
+    "supply": [
+      "MICRO.3_1.02",
+      "MICRO.3_1.03",
+      "MICRO.3_2.01",
+      "MICRO.3_4.01",
+      "MICRO.3_4.02",
+      "MICRO.4_1.01",
+      "MICRO.5_1.02",
+      "MICRO.5_2.02",
+      "MICRO.14_2.01",
+      "MICRO.20_1.01"
+    ],
+    "surplus": [
+      "MICRO.3_5.01",
+      "MICRO.8_4.01"
+    ],
+    "technology": [
+      "MICRO.2_2.01",
+      "MICRO.7_2.01",
+      "MICRO.7_4.01",
+      "MICRO.7_key_concepts_and_summary.01",
+      "MICRO.7_5.01",
+      "MICRO.19_1.01",
+      "MICRO.19_2.01"
+    ],
+    "trade": [
+      "MICRO.19_1.01",
+      "MICRO.19_2.01",
+      "MICRO.20_1.01"
+    ],
+    "utility": [
+      "MICRO.6_1.01",
+      "MICRO.6_1.02",
+      "MICRO.6_1.03",
+      "MICRO.6_1.04",
+      "MICRO.6_2.02"
+    ]
+  },
+  "edges": [
+    {
+      "from": "MICRO.2_1.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.2_1.01"
+    },
+    {
+      "from": "MICRO.3_2.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.3_1.01"
+    },
+    {
+      "from": "MICRO.3_2.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.3_1.02"
+    },
+    {
+      "from": "MICRO.3_4.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.3_1.03"
+    },
+    {
+      "from": "MICRO.3_4.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.3_1.03"
+    },
+    {
+      "from": "MICRO.5_2.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.5_1.02"
+    },
+    {
+      "from": "MICRO.6_1.03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.2_1.01"
+    },
+    {
+      "from": "MICRO.6_1.03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.6_1.01"
+    },
+    {
+      "from": "MICRO.6_1.03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.6_1.02"
+    },
+    {
+      "from": "MICRO.6_1.04",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.6_1.01"
+    },
+    {
+      "from": "MICRO.6_2.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.3_2.01"
+    },
+    {
+      "from": "MICRO.6_2.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.6_2.01"
+    },
+    {
+      "from": "MICRO.7_3.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.7_3.01"
+    },
+    {
+      "from": "MICRO.7_3.03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.7_2.01"
+    },
+    {
+      "from": "MICRO.7_3.04",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.7_3.03"
+    },
+    {
+      "from": "MICRO.7_4.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.7_2.01"
+    },
+    {
+      "from": "MICRO.7_key_concepts_and_summary.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.7_4.01"
+    },
+    {
+      "from": "MICRO.8_2.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.8_1.01"
+    },
+    {
+      "from": "MICRO.8_2.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.8_2.01"
+    },
+    {
+      "from": "MICRO.8_2.03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.7_3.03"
+    },
+    {
+      "from": "MICRO.8_2.03",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.8_2.01"
+    },
+    {
+      "from": "MICRO.8_3.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.7_1.01"
+    },
+    {
+      "from": "MICRO.8_3.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.8_1.01"
+    },
+    {
+      "from": "MICRO.8_4.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.3_5.01"
+    },
+    {
+      "from": "MICRO.8_4.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.8_2.01"
+    },
+    {
+      "from": "MICRO.9_1.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.7_5.01"
+    },
+    {
+      "from": "MICRO.9_2.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.8_1.01"
+    },
+    {
+      "from": "MICRO.9_2.02",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.9_2.01"
+    },
+    {
+      "from": "MICRO.11_3.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.7_5.01"
+    },
+    {
+      "from": "MICRO.11_3.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.9_1.01"
+    },
+    {
+      "from": "MICRO.12_1.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.8_4.01"
+    },
+    {
+      "from": "MICRO.14_2.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.4_1.01"
+    },
+    {
+      "from": "MICRO.14_2.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.9_2.02"
+    },
+    {
+      "from": "MICRO.19_1.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.2_1.02"
+    },
+    {
+      "from": "MICRO.19_2.01",
+      "relation": "derives",
+      "status": "candidate",
+      "to": "MICRO.19_1.01"
+    }
+  ],
+  "possible_definition_changes": [
+    {
+      "concept": "aggregation",
+      "definition_a": {
+        "level": "分析层次",
+        "meaning": "微观分析通常研究个体、企业与产业；宏观关注整体经济。",
+        "source_id": "MICRO.OS.1-2-microeconomics-and-macroeconomics",
+        "source_span": "§1.2 Microeconomics and Macroeconomics",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "三决策者、三选项成对多数规则",
+        "meaning": "个体排序都可传递，但对至少三个选项逐对表决可能产生多数循环。",
+        "source_id": "MICRO.OS.18-3-flaws-in-the-democratic-system-of-government",
+        "source_span": "§18.3，图18.2，三家庭的成对表决〔HTML #fs-idm18491056〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "budget",
+      "definition_a": {
+        "level": "两种商品、固定正价格与支出上限",
+        "meaning": "可负担的组合总支出不超过预算。全额支出的边界斜率由相对价格决定。",
+        "source_id": "MICRO.OS.2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+        "source_span": "§2.1，Alphonso 预算约束与图2.2",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "约束下将资源从一个用途移给另一个用途",
+        "meaning": "机会成本是放弃的最有价值备选方案；在固定预算的两种商品例中，可以另一商品单位表达转换。",
+        "source_id": "MICRO.OS.2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+        "source_span": "§2.1，The Concept of Opportunity Cost",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "budget",
+      "definition_a": {
+        "level": "两种商品、固定正价格与支出上限",
+        "meaning": "可负担的组合总支出不超过预算。全额支出的边界斜率由相对价格决定。",
+        "source_id": "MICRO.OS.2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+        "source_span": "§2.1，Alphonso 预算约束与图2.2",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "个人内比较和效用表示",
+        "meaning": "教材以效用值表示同一个人的选择满意度，提醒不能直接用不同个人的效用单位比较。",
+        "source_id": "MICRO.OS.6-1-consumption-choices",
+        "source_span": "§6.1，Total Utility and Diminishing Marginal Utility〔HTML #fs-idp3152848〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "budget",
+      "definition_a": {
+        "level": "约束下将资源从一个用途移给另一个用途",
+        "meaning": "机会成本是放弃的最有价值备选方案；在固定预算的两种商品例中，可以另一商品单位表达转换。",
+        "source_id": "MICRO.OS.2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+        "source_span": "§2.1，The Concept of Opportunity Cost",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "个人内比较和效用表示",
+        "meaning": "教材以效用值表示同一个人的选择满意度，提醒不能直接用不同个人的效用单位比较。",
+        "source_id": "MICRO.OS.6-1-consumption-choices",
+        "source_span": "§6.1，Total Utility and Diminishing Marginal Utility〔HTML #fs-idp3152848〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "opportunity",
+      "definition_a": {
+        "level": "两种商品、固定正价格与支出上限",
+        "meaning": "可负担的组合总支出不超过预算。全额支出的边界斜率由相对价格决定。",
+        "source_id": "MICRO.OS.2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+        "source_span": "§2.1，Alphonso 预算约束与图2.2",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "约束下将资源从一个用途移给另一个用途",
+        "meaning": "机会成本是放弃的最有价值备选方案；在固定预算的两种商品例中，可以另一商品单位表达转换。",
+        "source_id": "MICRO.OS.2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+        "source_span": "§2.1，The Concept of Opportunity Cost",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "opportunity",
+      "definition_a": {
+        "level": "两种商品、固定正价格与支出上限",
+        "meaning": "可负担的组合总支出不超过预算。全额支出的边界斜率由相对价格决定。",
+        "source_id": "MICRO.OS.2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+        "source_span": "§2.1，Alphonso 预算约束与图2.2",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "同一企业、同期同一收益，且分别汇总显性隐性成本",
+        "meaning": "会计利润扣除显性成本；经济利润还扣除隐性机会成本。",
+        "source_id": "MICRO.OS.7-1-explicit-and-implicit-costs-and-accounting-and-economic-profit",
+        "source_span": "§7.1，会计利润与经济利润的定义〔HTML #fs-idm45004656〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "opportunity",
+      "definition_a": {
+        "level": "约束下将资源从一个用途移给另一个用途",
+        "meaning": "机会成本是放弃的最有价值备选方案；在固定预算的两种商品例中，可以另一商品单位表达转换。",
+        "source_id": "MICRO.OS.2-1-how-individuals-make-choices-based-on-their-budget-constraint",
+        "source_span": "§2.1，The Concept of Opportunity Cost",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "同一企业、同期同一收益，且分别汇总显性隐性成本",
+        "meaning": "会计利润扣除显性成本；经济利润还扣除隐性机会成本。",
+        "source_id": "MICRO.OS.7-1-explicit-and-implicit-costs-and-accounting-and-economic-profit",
+        "source_span": "§7.1，会计利润与经济利润的定义〔HTML #fs-idm45004656〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "efficiency",
+      "definition_a": {
+        "level": "社会生产",
+        "meaning": "生产可行集的边界与边界中何点受偏好是不同条件",
+        "source_id": "MICRO.OS.2-2-the-production-possibilities-frontier-and-social-choices",
+        "source_span": "§2.2，Productive Efficiency and Allocative Efficiency",
+        "unit": "产量和福利"
+      },
+      "definition_b": {
+        "level": "竞争基准",
+        "meaning": "以私人愿付和边际社会成本比较界定配置效率特例",
+        "source_id": "MICRO.OS.8-4-efficiency-in-perfectly-competitive-markets",
+        "source_span": "§8.4，配置效率与外部问题的范围说明〔HTML #ch08mod04_p09〕",
+        "unit": "货币/单位产出"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "efficiency",
+      "definition_a": {
+        "level": "社会生产",
+        "meaning": "生产可行集的边界与边界中何点受偏好是不同条件",
+        "source_id": "MICRO.OS.2-2-the-production-possibilities-frontier-and-social-choices",
+        "source_span": "§2.2，Productive Efficiency and Allocative Efficiency",
+        "unit": "产量和福利"
+      },
+      "definition_b": {
+        "level": "存在外部性",
+        "meaning": "外部损害要求从私人成本转向社会成本口径",
+        "source_id": "MICRO.OS.12-1-the-economics-of-pollution",
+        "source_span": "§12.1，社会成本定义与图12.2〔HTML #fs-idm6243184〕",
+        "unit": "货币/单位产出"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "efficiency",
+      "definition_a": {
+        "level": "竞争基准",
+        "meaning": "以私人愿付和边际社会成本比较界定配置效率特例",
+        "source_id": "MICRO.OS.8-4-efficiency-in-perfectly-competitive-markets",
+        "source_span": "§8.4，配置效率与外部问题的范围说明〔HTML #ch08mod04_p09〕",
+        "unit": "货币/单位产出"
+      },
+      "definition_b": {
+        "level": "存在外部性",
+        "meaning": "外部损害要求从私人成本转向社会成本口径",
+        "source_id": "MICRO.OS.12-1-the-economics-of-pollution",
+        "source_span": "§12.1，社会成本定义与图12.2〔HTML #fs-idm6243184〕",
+        "unit": "货币/单位产出"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "technology",
+      "definition_a": {
+        "level": "给定资源和技术的生产集合",
+        "meaning": "生产可能性边界上的点具有生产效率；选择一个社会偏好的边界点另涉及配置效率。",
+        "source_id": "MICRO.OS.2-2-the-production-possibilities-frontier-and-social-choices",
+        "source_span": "§2.2，Productive Efficiency and Allocative Efficiency",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "给定短期和固定资本",
+        "meaning": "短期内某些投入固定，指定可变投入的增量对应其边际产量。",
+        "source_id": "MICRO.OS.7-2-production-in-the-short-run",
+        "source_span": "§7.2，Fixed and Variable Inputs〔HTML #eip-687〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "technology",
+      "definition_a": {
+        "level": "给定资源和技术的生产集合",
+        "meaning": "生产可能性边界上的点具有生产效率；选择一个社会偏好的边界点另涉及配置效率。",
+        "source_id": "MICRO.OS.2-2-the-production-possibilities-frontier-and-social-choices",
+        "source_span": "§2.2，Productive Efficiency and Allocative Efficiency",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "生产集合中的长期可调性",
+        "meaning": "长期生产分析将所有生产要素置为可调整，企业可利用这一余地寻求更有效的投入组合。",
+        "source_id": "MICRO.OS.7-4-production-in-the-long-run",
+        "source_span": "§7.4，长短期生产函数对照〔HTML #eip-552〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "technology",
+      "definition_a": {
+        "level": "给定短期和固定资本",
+        "meaning": "短期内某些投入固定，指定可变投入的增量对应其边际产量。",
+        "source_id": "MICRO.OS.7-2-production-in-the-short-run",
+        "source_span": "§7.2，Fixed and Variable Inputs〔HTML #eip-687〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "生产集合中的长期可调性",
+        "meaning": "长期生产分析将所有生产要素置为可调整，企业可利用这一余地寻求更有效的投入组合。",
+        "source_id": "MICRO.OS.7-4-production-in-the-long-run",
+        "source_span": "§7.4，长短期生产函数对照〔HTML #eip-552〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "demand",
+      "definition_a": {
+        "level": "单市场",
+        "meaning": "同一需求曲线上的价格和数量",
+        "source_id": "MICRO.OS.3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+        "source_span": "§3.1, Demand for Goods and Services〔HTML #fs-idp162371840〕",
+        "unit": "数量/时段"
+      },
+      "definition_b": {
+        "level": "单市场比较静态",
+        "meaning": "其他变量移动整条需求曲线",
+        "source_id": "MICRO.OS.3-2-shifts-in-demand-and-supply-for-goods-and-services",
+        "source_span": "§3.2, The Ceteris Paribus Assumption〔HTML #fs-idm144923824〕",
+        "unit": "数量/时段"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "demand",
+      "definition_a": {
+        "level": "单市场",
+        "meaning": "同一需求曲线上的价格和数量",
+        "source_id": "MICRO.OS.3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+        "source_span": "§3.1, Demand for Goods and Services〔HTML #fs-idp162371840〕",
+        "unit": "数量/时段"
+      },
+      "definition_b": {
+        "level": "个体消费者",
+        "meaning": "按收入效应与替代效应分解",
+        "source_id": "MICRO.OS.6-2-how-changes-in-income-and-prices-affect-consumption-choices",
+        "source_span": "§6.2，Substitution and Income Effects〔HTML #fs-idp2339568〕",
+        "unit": "数量/个人"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "demand",
+      "definition_a": {
+        "level": "单市场",
+        "meaning": "同一需求曲线上的价格和数量",
+        "source_id": "MICRO.OS.3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+        "source_span": "§3.1, Demand for Goods and Services〔HTML #fs-idp162371840〕",
+        "unit": "数量/时段"
+      },
+      "definition_b": {
+        "level": "企业和市场",
+        "meaning": "企业感知需求与市场需求是不同层次",
+        "source_id": "MICRO.OS.9-2-how-a-profit-maximizing-monopoly-chooses-output-and-price",
+        "source_span": "§9.2，Demand Curves Perceived by a Perfectly Competitive Firm and by a Monopoly〔HTML #fs-idm34638752〕",
+        "unit": "数量/企业或市场"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "demand",
+      "definition_a": {
+        "level": "单市场比较静态",
+        "meaning": "其他变量移动整条需求曲线",
+        "source_id": "MICRO.OS.3-2-shifts-in-demand-and-supply-for-goods-and-services",
+        "source_span": "§3.2, The Ceteris Paribus Assumption〔HTML #fs-idm144923824〕",
+        "unit": "数量/时段"
+      },
+      "definition_b": {
+        "level": "个体消费者",
+        "meaning": "按收入效应与替代效应分解",
+        "source_id": "MICRO.OS.6-2-how-changes-in-income-and-prices-affect-consumption-choices",
+        "source_span": "§6.2，Substitution and Income Effects〔HTML #fs-idp2339568〕",
+        "unit": "数量/个人"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "demand",
+      "definition_a": {
+        "level": "单市场比较静态",
+        "meaning": "其他变量移动整条需求曲线",
+        "source_id": "MICRO.OS.3-2-shifts-in-demand-and-supply-for-goods-and-services",
+        "source_span": "§3.2, The Ceteris Paribus Assumption〔HTML #fs-idm144923824〕",
+        "unit": "数量/时段"
+      },
+      "definition_b": {
+        "level": "企业和市场",
+        "meaning": "企业感知需求与市场需求是不同层次",
+        "source_id": "MICRO.OS.9-2-how-a-profit-maximizing-monopoly-chooses-output-and-price",
+        "source_span": "§9.2，Demand Curves Perceived by a Perfectly Competitive Firm and by a Monopoly〔HTML #fs-idm34638752〕",
+        "unit": "数量/企业或市场"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "demand",
+      "definition_a": {
+        "level": "个体消费者",
+        "meaning": "按收入效应与替代效应分解",
+        "source_id": "MICRO.OS.6-2-how-changes-in-income-and-prices-affect-consumption-choices",
+        "source_span": "§6.2，Substitution and Income Effects〔HTML #fs-idp2339568〕",
+        "unit": "数量/个人"
+      },
+      "definition_b": {
+        "level": "企业和市场",
+        "meaning": "企业感知需求与市场需求是不同层次",
+        "source_id": "MICRO.OS.9-2-how-a-profit-maximizing-monopoly-chooses-output-and-price",
+        "source_span": "§9.2，Demand Curves Perceived by a Perfectly Competitive Firm and by a Monopoly〔HTML #fs-idm34638752〕",
+        "unit": "数量/企业或市场"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "price",
+      "definition_a": {
+        "level": "同一需求曲线；通常成立",
+        "meaning": "其他相关因素不变时，多数商品价格提高会降低需求量。",
+        "source_id": "MICRO.OS.3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+        "source_span": "§3.1, Demand for Goods and Services〔HTML #fs-idp162371840〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "同一供给曲线；通常成立",
+        "meaning": "其他相关因素不变时，较高售价通常伴随较高供给量。",
+        "source_id": "MICRO.OS.3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+        "source_span": "§3.1, Supply of Goods and Services〔HTML #fs-idp102318432〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "price",
+      "definition_a": {
+        "level": "同一需求曲线；通常成立",
+        "meaning": "其他相关因素不变时，多数商品价格提高会降低需求量。",
+        "source_id": "MICRO.OS.3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+        "source_span": "§3.1, Demand for Goods and Services〔HTML #fs-idp162371840〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "单一市场比较静态",
+        "meaning": "改变同一曲线中标示的价格产生沿曲线的数量变化；收入等其他决定因素变化可使整条曲线移动。",
+        "source_id": "MICRO.OS.3-2-shifts-in-demand-and-supply-for-goods-and-services",
+        "source_span": "§3.2, The Ceteris Paribus Assumption〔HTML #fs-idm144923824〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "price",
+      "definition_a": {
+        "level": "同一供给曲线；通常成立",
+        "meaning": "其他相关因素不变时，较高售价通常伴随较高供给量。",
+        "source_id": "MICRO.OS.3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+        "source_span": "§3.1, Supply of Goods and Services〔HTML #fs-idp102318432〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "单一市场比较静态",
+        "meaning": "改变同一曲线中标示的价格产生沿曲线的数量变化；收入等其他决定因素变化可使整条曲线移动。",
+        "source_id": "MICRO.OS.3-2-shifts-in-demand-and-supply-for-goods-and-services",
+        "source_span": "§3.2, The Ceteris Paribus Assumption〔HTML #fs-idm144923824〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "supply",
+      "definition_a": {
+        "level": "同一供给曲线；通常成立",
+        "meaning": "其他相关因素不变时，较高售价通常伴随较高供给量。",
+        "source_id": "MICRO.OS.3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+        "source_span": "§3.1, Supply of Goods and Services〔HTML #fs-idp102318432〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "单市场且有交点",
+        "meaning": "局部市场的均衡价格是供给量和需求量相等的价格，其对应数量为均衡数量。",
+        "source_id": "MICRO.OS.3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+        "source_span": "§3.1，Equilibrium—Where Demand and Supply Intersect",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "supply",
+      "definition_a": {
+        "level": "同一供给曲线；通常成立",
+        "meaning": "其他相关因素不变时，较高售价通常伴随较高供给量。",
+        "source_id": "MICRO.OS.3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+        "source_span": "§3.1, Supply of Goods and Services〔HTML #fs-idp102318432〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "单一市场比较静态",
+        "meaning": "改变同一曲线中标示的价格产生沿曲线的数量变化；收入等其他决定因素变化可使整条曲线移动。",
+        "source_id": "MICRO.OS.3-2-shifts-in-demand-and-supply-for-goods-and-services",
+        "source_span": "§3.2, The Ceteris Paribus Assumption〔HTML #fs-idm144923824〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "supply",
+      "definition_a": {
+        "level": "单市场且有交点",
+        "meaning": "局部市场的均衡价格是供给量和需求量相等的价格，其对应数量为均衡数量。",
+        "source_id": "MICRO.OS.3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+        "source_span": "§3.1，Equilibrium—Where Demand and Supply Intersect",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "单一市场比较静态",
+        "meaning": "改变同一曲线中标示的价格产生沿曲线的数量变化；收入等其他决定因素变化可使整条曲线移动。",
+        "source_id": "MICRO.OS.3-2-shifts-in-demand-and-supply-for-goods-and-services",
+        "source_span": "§3.2, The Ceteris Paribus Assumption〔HTML #fs-idm144923824〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "equilibrium",
+      "definition_a": {
+        "level": "单市场且有交点",
+        "meaning": "局部市场的均衡价格是供给量和需求量相等的价格，其对应数量为均衡数量。",
+        "source_id": "MICRO.OS.3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+        "source_span": "§3.1，Equilibrium—Where Demand and Supply Intersect",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "静态竞争市场、斜率和价格管制具约束力",
+        "meaning": "有效价格上限低于出清价格时，在教材需求向下与供给向上的模型中，需求量大于供给量。",
+        "source_id": "MICRO.OS.3-4-price-ceilings-and-price-floors",
+        "source_span": "§3.4，Price Ceilings、图3.21〔HTML #fs-idm61612032〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "equilibrium",
+      "definition_a": {
+        "level": "单市场且有交点",
+        "meaning": "局部市场的均衡价格是供给量和需求量相等的价格，其对应数量为均衡数量。",
+        "source_id": "MICRO.OS.3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services",
+        "source_span": "§3.1，Equilibrium—Where Demand and Supply Intersect",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "有效价格下限和单调曲线",
+        "meaning": "价格下限高于未管制均衡价格时，典型向上供给和向下需求的市场出现供给过剩。",
+        "source_id": "MICRO.OS.3-4-price-ceilings-and-price-floors",
+        "source_span": "§3.4，Price Floors、图3.22〔HTML #fs-idm54900352〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "equilibrium",
+      "definition_a": {
+        "level": "静态竞争市场、斜率和价格管制具约束力",
+        "meaning": "有效价格上限低于出清价格时，在教材需求向下与供给向上的模型中，需求量大于供给量。",
+        "source_id": "MICRO.OS.3-4-price-ceilings-and-price-floors",
+        "source_span": "§3.4，Price Ceilings、图3.21〔HTML #fs-idm61612032〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "有效价格下限和单调曲线",
+        "meaning": "价格下限高于未管制均衡价格时，典型向上供给和向下需求的市场出现供给过剩。",
+        "source_id": "MICRO.OS.3-4-price-ceilings-and-price-floors",
+        "source_span": "§3.4，Price Floors、图3.22〔HTML #fs-idm54900352〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "surplus",
+      "definition_a": {
+        "level": "私人成本反映相关社会成本的局部市场模型",
+        "meaning": "教材的交易框架把消费者剩余与生产者剩余之和称为社会剩余。",
+        "source_id": "MICRO.OS.3-5-demand-supply-and-efficiency",
+        "source_span": "§3.5，Consumer and Producer Surplus、图3.23〔HTML #fs-idm16695504〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "无外部效果并使用边际愿付和边际社会成本的简化竞争模型",
+        "meaning": "给定教材基准条件，竞争的价格等于企业边际成本用作配置效率基准；原节明确把污染等因素排除。",
+        "source_id": "MICRO.OS.8-4-efficiency-in-perfectly-competitive-markets",
+        "source_span": "§8.4，配置效率与外部问题的范围说明〔HTML #ch08mod04_p09〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "labor",
+      "definition_a": {
+        "level": "工资和劳动数量的口径",
+        "meaning": "劳动市场中家庭主要供给劳动，企业需求劳动。劳动量可以按人数也可按时长；价格单位须对应。",
+        "source_id": "MICRO.OS.4-1-demand-and-supply-at-work-in-labor-markets",
+        "source_span": "§4.1 Demand and Supply at Work in Labor Markets",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "给定短期和固定资本",
+        "meaning": "短期内某些投入固定，指定可变投入的增量对应其边际产量。",
+        "source_id": "MICRO.OS.7-2-production-in-the-short-run",
+        "source_span": "§7.2，Fixed and Variable Inputs〔HTML #eip-687〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "labor",
+      "definition_a": {
+        "level": "工资和劳动数量的口径",
+        "meaning": "劳动市场中家庭主要供给劳动，企业需求劳动。劳动量可以按人数也可按时长；价格单位须对应。",
+        "source_id": "MICRO.OS.4-1-demand-and-supply-at-work-in-labor-markets",
+        "source_span": "§4.1 Demand and Supply at Work in Labor Markets",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "生产集合中的长期可调性",
+        "meaning": "长期生产分析将所有生产要素置为可调整，企业可利用这一余地寻求更有效的投入组合。",
+        "source_id": "MICRO.OS.7-4-production-in-the-long-run",
+        "source_span": "§7.4，长短期生产函数对照〔HTML #eip-552〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "labor",
+      "definition_a": {
+        "level": "给定短期和固定资本",
+        "meaning": "短期内某些投入固定，指定可变投入的增量对应其边际产量。",
+        "source_id": "MICRO.OS.7-2-production-in-the-short-run",
+        "source_span": "§7.2，Fixed and Variable Inputs〔HTML #eip-687〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "生产集合中的长期可调性",
+        "meaning": "长期生产分析将所有生产要素置为可调整，企业可利用这一余地寻求更有效的投入组合。",
+        "source_id": "MICRO.OS.7-4-production-in-the-long-run",
+        "source_span": "§7.4，长短期生产函数对照〔HTML #eip-552〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "elasticity",
+      "definition_a": {
+        "level": "两点比较",
+        "meaning": "价格与数量的无量纲比，反向取同一中点",
+        "source_id": "MICRO.OS.5-1-price-elasticity-of-demand-and-price-elasticity-of-supply",
+        "source_span": "§5.1，The Midpoint Method〔HTML #fs-idm24209232〕",
+        "unit": "无量纲"
+      },
+      "definition_b": {
+        "level": "极端比较",
+        "meaning": "垂直需求的响应为零，需价格分母非零",
+        "source_id": "MICRO.OS.5-2-polar-cases-of-elasticity-and-constant-elasticity",
+        "source_span": "§5.2，极端弹性开头及图5.5",
+        "unit": "无量纲"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "elasticity",
+      "definition_a": {
+        "level": "两点比较",
+        "meaning": "价格与数量的无量纲比，反向取同一中点",
+        "source_id": "MICRO.OS.5-1-price-elasticity-of-demand-and-price-elasticity-of-supply",
+        "source_span": "§5.1，The Midpoint Method〔HTML #fs-idm24209232〕",
+        "unit": "无量纲"
+      },
+      "definition_b": {
+        "level": "个体或市场",
+        "meaning": "在其他条件固定时对收入变化的响应",
+        "source_id": "MICRO.OS.5-4-elasticity-in-areas-other-than-price",
+        "source_span": "§5.4，Income Elasticity of Demand",
+        "unit": "无量纲"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "elasticity",
+      "definition_a": {
+        "level": "极端比较",
+        "meaning": "垂直需求的响应为零，需价格分母非零",
+        "source_id": "MICRO.OS.5-2-polar-cases-of-elasticity-and-constant-elasticity",
+        "source_span": "§5.2，极端弹性开头及图5.5",
+        "unit": "无量纲"
+      },
+      "definition_b": {
+        "level": "个体或市场",
+        "meaning": "在其他条件固定时对收入变化的响应",
+        "source_id": "MICRO.OS.5-4-elasticity-in-areas-other-than-price",
+        "source_span": "§5.4，Income Elasticity of Demand",
+        "unit": "无量纲"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "income",
+      "definition_a": {
+        "level": "其他决定条件固定、基数和收入变化非零",
+        "meaning": "收入弹性以收入的相对变化为分母、需求量的相对变化为分子。",
+        "source_id": "MICRO.OS.5-4-elasticity-in-areas-other-than-price",
+        "source_span": "§5.4，Income Elasticity of Demand",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "固定价格与偏好、收入变化区间",
+        "meaning": "收入上升而较少消费的商品按教材定义为低档品；是否低档取决于消费者及区间。",
+        "source_id": "MICRO.OS.6-2-how-changes-in-income-and-prices-affect-consumption-choices",
+        "source_span": "§6.2，How Changes in Income Affect Consumer Choices〔HTML #fs-idp24498848〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "income",
+      "definition_a": {
+        "level": "其他决定条件固定、基数和收入变化非零",
+        "meaning": "收入弹性以收入的相对变化为分母、需求量的相对变化为分子。",
+        "source_id": "MICRO.OS.5-4-elasticity-in-areas-other-than-price",
+        "source_span": "§5.4，Income Elasticity of Demand",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "固定偏好、相对价格与实际购买力区分",
+        "meaning": "价格变化带来相对价格即替代机制，也改变购买力；对低档品这两种方向可对抗。",
+        "source_id": "MICRO.OS.6-2-how-changes-in-income-and-prices-affect-consumption-choices",
+        "source_span": "§6.2，Substitution and Income Effects〔HTML #fs-idp2339568〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "income",
+      "definition_a": {
+        "level": "固定价格与偏好、收入变化区间",
+        "meaning": "收入上升而较少消费的商品按教材定义为低档品；是否低档取决于消费者及区间。",
+        "source_id": "MICRO.OS.6-2-how-changes-in-income-and-prices-affect-consumption-choices",
+        "source_span": "§6.2，How Changes in Income Affect Consumer Choices〔HTML #fs-idp24498848〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "固定偏好、相对价格与实际购买力区分",
+        "meaning": "价格变化带来相对价格即替代机制，也改变购买力；对低档品这两种方向可对抗。",
+        "source_id": "MICRO.OS.6-2-how-changes-in-income-and-prices-affect-consumption-choices",
+        "source_span": "§6.2，Substitution and Income Effects〔HTML #fs-idp2339568〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "utility",
+      "definition_a": {
+        "level": "个体",
+        "meaning": "个人内的偏好和满意度，可数值化说明",
+        "source_id": "MICRO.OS.6-1-consumption-choices",
+        "source_span": "§6.1，Total Utility and Diminishing Marginal Utility〔HTML #fs-idp3152848〕",
+        "unit": "个人效用单位"
+      },
+      "definition_b": {
+        "level": "个体预算",
+        "meaning": "边际效用相等条件的量纲是效用/货币",
+        "source_id": "MICRO.OS.6-1-consumption-choices",
+        "source_span": "§6.1，Finding the Utility-Maximizing Choice，表6.4、一般规则〔HTML #fs-idp25912608〕",
+        "unit": "效用/货币"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "utility",
+      "definition_a": {
+        "level": "个体",
+        "meaning": "个人内的偏好和满意度，可数值化说明",
+        "source_id": "MICRO.OS.6-1-consumption-choices",
+        "source_span": "§6.1，Total Utility and Diminishing Marginal Utility〔HTML #fs-idp3152848〕",
+        "unit": "个人效用单位"
+      },
+      "definition_b": {
+        "level": "个体选择",
+        "meaning": "仅序数比较与边际数字不同",
+        "source_id": "MICRO.OS.6-1-consumption-choices",
+        "source_span": "§6.1，Measuring Utility with Numbers〔HTML #fs-idp3152848〕",
+        "unit": "序排序"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "utility",
+      "definition_a": {
+        "level": "个体预算",
+        "meaning": "边际效用相等条件的量纲是效用/货币",
+        "source_id": "MICRO.OS.6-1-consumption-choices",
+        "source_span": "§6.1，Finding the Utility-Maximizing Choice，表6.4、一般规则〔HTML #fs-idp25912608〕",
+        "unit": "效用/货币"
+      },
+      "definition_b": {
+        "level": "个体选择",
+        "meaning": "仅序数比较与边际数字不同",
+        "source_id": "MICRO.OS.6-1-consumption-choices",
+        "source_span": "§6.1，Measuring Utility with Numbers〔HTML #fs-idp3152848〕",
+        "unit": "序排序"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "preference",
+      "definition_a": {
+        "level": "个人内比较和效用表示",
+        "meaning": "教材以效用值表示同一个人的选择满意度，提醒不能直接用不同个人的效用单位比较。",
+        "source_id": "MICRO.OS.6-1-consumption-choices",
+        "source_span": "§6.1，Total Utility and Diminishing Marginal Utility〔HTML #fs-idp3152848〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "可比较的备选方案；固定个人",
+        "meaning": "比较备选方案的偏好排序是这一选择论证的关键，数值只是说明方式。",
+        "source_id": "MICRO.OS.6-1-consumption-choices",
+        "source_span": "§6.1，Measuring Utility with Numbers〔HTML #fs-idp3152848〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "preference",
+      "definition_a": {
+        "level": "个人内比较和效用表示",
+        "meaning": "教材以效用值表示同一个人的选择满意度，提醒不能直接用不同个人的效用单位比较。",
+        "source_id": "MICRO.OS.6-1-consumption-choices",
+        "source_span": "§6.1，Total Utility and Diminishing Marginal Utility〔HTML #fs-idp3152848〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "固定价格与偏好、收入变化区间",
+        "meaning": "收入上升而较少消费的商品按教材定义为低档品；是否低档取决于消费者及区间。",
+        "source_id": "MICRO.OS.6-2-how-changes-in-income-and-prices-affect-consumption-choices",
+        "source_span": "§6.2，How Changes in Income Affect Consumer Choices〔HTML #fs-idp24498848〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "preference",
+      "definition_a": {
+        "level": "可比较的备选方案；固定个人",
+        "meaning": "比较备选方案的偏好排序是这一选择论证的关键，数值只是说明方式。",
+        "source_id": "MICRO.OS.6-1-consumption-choices",
+        "source_span": "§6.1，Measuring Utility with Numbers〔HTML #fs-idp3152848〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "固定价格与偏好、收入变化区间",
+        "meaning": "收入上升而较少消费的商品按教材定义为低档品；是否低档取决于消费者及区间。",
+        "source_id": "MICRO.OS.6-2-how-changes-in-income-and-prices-affect-consumption-choices",
+        "source_span": "§6.2，How Changes in Income Affect Consumer Choices〔HTML #fs-idp24498848〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "choice",
+      "definition_a": {
+        "level": "个人、其他消费量不变、指定递减效用表",
+        "meaning": "在该商品效用递减例中，每增加一单位得到的新增效用下降。",
+        "source_id": "MICRO.OS.6-1-consumption-choices",
+        "source_span": "§6.1，José 效用表及边际效用递减段〔HTML #fs-idm111185456〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "两个正价格商品；按连续内点、角点和离散情形分开解读",
+        "meaning": "该段把效用最优点表述为两商品边际效用之比等于价格之比。José 例含离散交换，碰巧在其最优点满足边际比等式。",
+        "source_id": "MICRO.OS.6-1-consumption-choices",
+        "source_span": "§6.1，Finding the Utility-Maximizing Choice，表6.4、一般规则〔HTML #fs-idp25912608〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "choice",
+      "definition_a": {
+        "level": "个人、其他消费量不变、指定递减效用表",
+        "meaning": "在该商品效用递减例中，每增加一单位得到的新增效用下降。",
+        "source_id": "MICRO.OS.6-1-consumption-choices",
+        "source_span": "§6.1，José 效用表及边际效用递减段〔HTML #fs-idm111185456〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "可比较的备选方案；固定个人",
+        "meaning": "比较备选方案的偏好排序是这一选择论证的关键，数值只是说明方式。",
+        "source_id": "MICRO.OS.6-1-consumption-choices",
+        "source_span": "§6.1，Measuring Utility with Numbers〔HTML #fs-idp3152848〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "choice",
+      "definition_a": {
+        "level": "两个正价格商品；按连续内点、角点和离散情形分开解读",
+        "meaning": "该段把效用最优点表述为两商品边际效用之比等于价格之比。José 例含离散交换，碰巧在其最优点满足边际比等式。",
+        "source_id": "MICRO.OS.6-1-consumption-choices",
+        "source_span": "§6.1，Finding the Utility-Maximizing Choice，表6.4、一般规则〔HTML #fs-idp25912608〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "可比较的备选方案；固定个人",
+        "meaning": "比较备选方案的偏好排序是这一选择论证的关键，数值只是说明方式。",
+        "source_id": "MICRO.OS.6-1-consumption-choices",
+        "source_span": "§6.1，Measuring Utility with Numbers〔HTML #fs-idp3152848〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "profit",
+      "definition_a": {
+        "level": "企业",
+        "meaning": "会计利润与经济利润因隐性成本定义不同",
+        "source_id": "MICRO.OS.7-1-explicit-and-implicit-costs-and-accounting-and-economic-profit",
+        "source_span": "§7.1，会计利润与经济利润的定义〔HTML #fs-idm45004656〕",
+        "unit": "货币/时段"
+      },
+      "definition_b": {
+        "level": "产业",
+        "meaning": "自由进入退出基准里的长期零利润指经济利润",
+        "source_id": "MICRO.OS.8-3-entry-and-exit-decisions-in-the-long-run",
+        "source_span": "§8.3，long-run equilibrium 的进入退出叙述〔HTML #ch08mod03_p08〕",
+        "unit": "货币/时段"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "cost",
+      "definition_a": {
+        "level": "同一企业、同期同一收益，且分别汇总显性隐性成本",
+        "meaning": "会计利润扣除显性成本；经济利润还扣除隐性机会成本。",
+        "source_id": "MICRO.OS.7-1-explicit-and-implicit-costs-and-accounting-and-economic-profit",
+        "source_span": "§7.1，会计利润与经济利润的定义〔HTML #fs-idm45004656〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "给定短期和固定资本",
+        "meaning": "短期内某些投入固定，指定可变投入的增量对应其边际产量。",
+        "source_id": "MICRO.OS.7-2-production-in-the-short-run",
+        "source_span": "§7.2，Fixed and Variable Inputs〔HTML #eip-687〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "cost",
+      "definition_a": {
+        "level": "同一企业、同期同一收益，且分别汇总显性隐性成本",
+        "meaning": "会计利润扣除显性成本；经济利润还扣除隐性机会成本。",
+        "source_id": "MICRO.OS.7-1-explicit-and-implicit-costs-and-accounting-and-economic-profit",
+        "source_span": "§7.1，会计利润与经济利润的定义〔HTML #fs-idm45004656〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "总成本量纲与产量正增量",
+        "meaning": "相邻产量之间的边际成本等于总成本增量与产量增量之比。",
+        "source_id": "MICRO.OS.7-3-costs-in-the-short-run",
+        "source_span": "§7.3，平均成本、边际成本定义和组件表〔HTML #eip-343〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "cost",
+      "definition_a": {
+        "level": "给定短期和固定资本",
+        "meaning": "短期内某些投入固定，指定可变投入的增量对应其边际产量。",
+        "source_id": "MICRO.OS.7-2-production-in-the-short-run",
+        "source_span": "§7.2，Fixed and Variable Inputs〔HTML #eip-687〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "总成本量纲与产量正增量",
+        "meaning": "相邻产量之间的边际成本等于总成本增量与产量增量之比。",
+        "source_id": "MICRO.OS.7-3-costs-in-the-short-run",
+        "source_span": "§7.3，平均成本、边际成本定义和组件表〔HTML #eip-343〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "marginal",
+      "definition_a": {
+        "level": "企业",
+        "meaning": "总成本增量除以产量增量",
+        "source_id": "MICRO.OS.7-3-costs-in-the-short-run",
+        "source_span": "§7.3，平均成本、边际成本定义和组件表〔HTML #eip-343〕",
+        "unit": "货币/产出"
+      },
+      "definition_b": {
+        "level": "短期企业",
+        "meaning": "局部边际相等与全局利润选择之间依赖曲线和可行集合",
+        "source_id": "MICRO.OS.8-2-how-perfectly-competitive-firms-make-output-decisions",
+        "source_span": "§8.2，图8.3、表8.3及正文中MR=MC结论〔HTML #ch08mod02_p15〕",
+        "unit": "货币/产出"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "marginal",
+      "definition_a": {
+        "level": "企业",
+        "meaning": "总成本增量除以产量增量",
+        "source_id": "MICRO.OS.7-3-costs-in-the-short-run",
+        "source_span": "§7.3，平均成本、边际成本定义和组件表〔HTML #eip-343〕",
+        "unit": "货币/产出"
+      },
+      "definition_b": {
+        "level": "社会",
+        "meaning": "社会边际成本需计外部损失",
+        "source_id": "MICRO.OS.12-1-the-economics-of-pollution",
+        "source_span": "§12.1，社会成本定义与图12.2〔HTML #fs-idm6243184〕",
+        "unit": "货币/产出"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "marginal",
+      "definition_a": {
+        "level": "短期企业",
+        "meaning": "局部边际相等与全局利润选择之间依赖曲线和可行集合",
+        "source_id": "MICRO.OS.8-2-how-perfectly-competitive-firms-make-output-decisions",
+        "source_span": "§8.2，图8.3、表8.3及正文中MR=MC结论〔HTML #ch08mod02_p15〕",
+        "unit": "货币/产出"
+      },
+      "definition_b": {
+        "level": "社会",
+        "meaning": "社会边际成本需计外部损失",
+        "source_id": "MICRO.OS.12-1-the-economics-of-pollution",
+        "source_span": "§12.1，社会成本定义与图12.2〔HTML #fs-idm6243184〕",
+        "unit": "货币/产出"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "scale",
+      "definition_a": {
+        "level": "投入可调整后的最小平均成本；与单要素边际产量有别",
+        "meaning": "随产量扩大，长期平均成本下降称规模经济；上升称规模不经济。",
+        "source_id": "MICRO.OS.7-5-costs-in-the-long-run",
+        "source_span": "§7.5，Economies of Scale〔HTML #fs-idm25136992〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "给定市场边界与产业规模",
+        "meaning": "进入壁垒使单一企业可以维持市场地位；规模经济是形成自然垄断的一种机制。",
+        "source_id": "MICRO.OS.9-1-how-monopolies-form-barriers-to-entry",
+        "source_span": "§9.1 How Monopolies Form: Barriers to Entry",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "scale",
+      "definition_a": {
+        "level": "投入可调整后的最小平均成本；与单要素边际产量有别",
+        "meaning": "随产量扩大，长期平均成本下降称规模经济；上升称规模不经济。",
+        "source_id": "MICRO.OS.7-5-costs-in-the-long-run",
+        "source_span": "§7.5，Economies of Scale〔HTML #fs-idm25136992〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "自然垄断、给定需求和成本曲线",
+        "meaning": "自然垄断的定价选择可以有不同成本覆盖和产量效果，边际成本定价可能无法覆盖平均成本。",
+        "source_id": "MICRO.OS.11-3-regulating-natural-monopolies",
+        "source_span": "§11.3 Regulating Natural Monopolies",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "scale",
+      "definition_a": {
+        "level": "给定市场边界与产业规模",
+        "meaning": "进入壁垒使单一企业可以维持市场地位；规模经济是形成自然垄断的一种机制。",
+        "source_id": "MICRO.OS.9-1-how-monopolies-form-barriers-to-entry",
+        "source_span": "§9.1 How Monopolies Form: Barriers to Entry",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "自然垄断、给定需求和成本曲线",
+        "meaning": "自然垄断的定价选择可以有不同成本覆盖和产量效果，边际成本定价可能无法覆盖平均成本。",
+        "source_id": "MICRO.OS.11-3-regulating-natural-monopolies",
+        "source_span": "§11.3 Regulating Natural Monopolies",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "competition",
+      "definition_a": {
+        "level": "同质产品、众多参与者、企业产量变化不改给定价格",
+        "meaning": "完全竞争企业是价格接受者，企业规模相对市场很小。",
+        "source_id": "MICRO.OS.8-1-perfect-competition-and-why-it-matters",
+        "source_span": "§8.1 Perfect Competition and Why It Matters",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "企业价格接受且出售数量增加",
+        "meaning": "在固定市场价格下，企业出售的每个新增单位带来的收入等于市场价格。",
+        "source_id": "MICRO.OS.8-2-how-perfectly-competitive-firms-make-output-decisions",
+        "source_span": "§8.2，边际收入和边际成本讨论〔HTML #ch08mod02_p10〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "competition",
+      "definition_a": {
+        "level": "同质产品、众多参与者、企业产量变化不改给定价格",
+        "meaning": "完全竞争企业是价格接受者，企业规模相对市场很小。",
+        "source_id": "MICRO.OS.8-1-perfect-competition-and-why-it-matters",
+        "source_span": "§8.1 Perfect Competition and Why It Matters",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "离散数据及上穿交点，保留停产选择和全局比较",
+        "meaning": "教材以边际收入和边际成本相等或邻近交点说明覆盆子农场最优产量。书中离散数据的70、80单位利润相同，80对应边际相等。",
+        "source_id": "MICRO.OS.8-2-how-perfectly-competitive-firms-make-output-decisions",
+        "source_span": "§8.2，图8.3、表8.3及正文中MR=MC结论〔HTML #ch08mod02_p15〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "competition",
+      "definition_a": {
+        "level": "企业价格接受且出售数量增加",
+        "meaning": "在固定市场价格下，企业出售的每个新增单位带来的收入等于市场价格。",
+        "source_id": "MICRO.OS.8-2-how-perfectly-competitive-firms-make-output-decisions",
+        "source_span": "§8.2，边际收入和边际成本讨论〔HTML #ch08mod02_p10〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "离散数据及上穿交点，保留停产选择和全局比较",
+        "meaning": "教材以边际收入和边际成本相等或邻近交点说明覆盆子农场最优产量。书中离散数据的70、80单位利润相同，80对应边际相等。",
+        "source_id": "MICRO.OS.8-2-how-perfectly-competitive-firms-make-output-decisions",
+        "source_span": "§8.2，图8.3、表8.3及正文中MR=MC结论〔HTML #ch08mod02_p15〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "monopoly",
+      "definition_a": {
+        "level": "产品卖方",
+        "meaning": "产品卖方对整个市场需求进行决策",
+        "source_id": "MICRO.OS.9-2-how-a-profit-maximizing-monopoly-chooses-output-and-price",
+        "source_span": "§9.2，Demand Curves Perceived by a Perfectly Competitive Firm and by a Monopoly〔HTML #fs-idm34638752〕",
+        "unit": "商品价格/数量"
+      },
+      "definition_b": {
+        "level": "要素买方",
+        "meaning": "产品卖方的对偶是劳动买方，面临劳动供给",
+        "source_id": "MICRO.OS.14-2-wages-and-employment-in-an-imperfectly-competitive-labor-market",
+        "source_span": "§14.2，monopsony 与劳动边际支出",
+        "unit": "工资与劳动数量"
+      },
+      "dimensions": [
+        "unit",
+        "level"
+      ]
+    },
+    {
+      "concept": "external",
+      "definition_a": {
+        "level": "无外部效果并使用边际愿付和边际社会成本的简化竞争模型",
+        "meaning": "给定教材基准条件，竞争的价格等于企业边际成本用作配置效率基准；原节明确把污染等因素排除。",
+        "source_id": "MICRO.OS.8-4-efficiency-in-perfectly-competitive-markets",
+        "source_span": "§8.4，配置效率与外部问题的范围说明〔HTML #ch08mod04_p09〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "单位污染损害可正则地货币化并计入",
+        "meaning": "有污染时，社会成本还包括私人生产者未支付的外部成本；边际社会成本可高于边际私人成本。",
+        "source_id": "MICRO.OS.12-1-the-economics-of-pollution",
+        "source_span": "§12.1，社会成本定义与图12.2〔HTML #fs-idm6243184〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "external",
+      "definition_a": {
+        "level": "无外部效果并使用边际愿付和边际社会成本的简化竞争模型",
+        "meaning": "给定教材基准条件，竞争的价格等于企业边际成本用作配置效率基准；原节明确把污染等因素排除。",
+        "source_id": "MICRO.OS.8-4-efficiency-in-perfectly-competitive-markets",
+        "source_span": "§8.4，配置效率与外部问题的范围说明〔HTML #ch08mod04_p09〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "公共品与指定收益结构，非普遍行为预测",
+        "meaning": "公共品通常按非排他与非竞争界定，在他人付费也能使用时可出现搭便车激励。",
+        "source_id": "MICRO.OS.13-3-public-goods",
+        "source_span": "§13.3，Public Goods、free rider 段〔HTML #fs-idp69829808〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "external",
+      "definition_a": {
+        "level": "单位污染损害可正则地货币化并计入",
+        "meaning": "有污染时，社会成本还包括私人生产者未支付的外部成本；边际社会成本可高于边际私人成本。",
+        "source_id": "MICRO.OS.12-1-the-economics-of-pollution",
+        "source_span": "§12.1，社会成本定义与图12.2〔HTML #fs-idm6243184〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "公共品与指定收益结构，非普遍行为预测",
+        "meaning": "公共品通常按非排他与非竞争界定，在他人付费也能使用时可出现搭便车激励。",
+        "source_id": "MICRO.OS.13-3-public-goods",
+        "source_span": "§13.3，Public Goods、free rider 段〔HTML #fs-idp69829808〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "game",
+      "definition_a": {
+        "level": "二人一次博弈、指定收益序",
+        "meaning": "两个玩家都选单方支配策略时，可达双方都较差但没有单方改进激励的结果。",
+        "source_id": "MICRO.OS.10-2-oligopoly",
+        "source_span": "§10.2，Prisoner’s Dilemma 与表10.2〔HTML #fs-idm65658480〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "公共品与指定收益结构，非普遍行为预测",
+        "meaning": "公共品通常按非排他与非竞争界定，在他人付费也能使用时可出现搭便车激励。",
+        "source_id": "MICRO.OS.13-3-public-goods",
+        "source_span": "§13.3，Public Goods、free rider 段〔HTML #fs-idp69829808〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "game",
+      "definition_a": {
+        "level": "二人一次博弈、指定收益序",
+        "meaning": "两个玩家都选单方支配策略时，可达双方都较差但没有单方改进激励的结果。",
+        "source_id": "MICRO.OS.10-2-oligopoly",
+        "source_span": "§10.2，Prisoner’s Dilemma 与表10.2〔HTML #fs-idm65658480〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "三决策者、三选项成对多数规则",
+        "meaning": "个体排序都可传递，但对至少三个选项逐对表决可能产生多数循环。",
+        "source_id": "MICRO.OS.18-3-flaws-in-the-democratic-system-of-government",
+        "source_span": "§18.3，图18.2，三家庭的成对表决〔HTML #fs-idm18491056〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "game",
+      "definition_a": {
+        "level": "公共品与指定收益结构，非普遍行为预测",
+        "meaning": "公共品通常按非排他与非竞争界定，在他人付费也能使用时可出现搭便车激励。",
+        "source_id": "MICRO.OS.13-3-public-goods",
+        "source_span": "§13.3，Public Goods、free rider 段〔HTML #fs-idp69829808〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "三决策者、三选项成对多数规则",
+        "meaning": "个体排序都可传递，但对至少三个选项逐对表决可能产生多数循环。",
+        "source_id": "MICRO.OS.18-3-flaws-in-the-democratic-system-of-government",
+        "source_span": "§18.3，图18.2，三家庭的成对表决〔HTML #fs-idm18491056〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "trade",
+      "definition_a": {
+        "level": "给定国家、产品和投入计量",
+        "meaning": "比较优势用机会成本衡量；绝对优势用给定资源产出的生产率衡量。",
+        "source_id": "MICRO.OS.19-1-absolute-and-comparative-advantage",
+        "source_span": "§19.1，Comparative Advantage〔HTML #fs-idp36463776〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "两国两品，机会成本区分、成交比例在有效区间、无交易成本",
+        "meaning": "一国即使两种产品都有绝对优势，在机会成本不同且贸易条件适当时也可存在双方获益的交换。",
+        "source_id": "MICRO.OS.19-2-what-happens-when-a-country-has-an-absolute-advantage-in-all-goods",
+        "source_span": "§19.2，PPF 斜率和能获益的贸易范围〔HTML #fs-idm104434272〕",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "trade",
+      "definition_a": {
+        "level": "给定国家、产品和投入计量",
+        "meaning": "比较优势用机会成本衡量；绝对优势用给定资源产出的生产率衡量。",
+        "source_id": "MICRO.OS.19-1-absolute-and-comparative-advantage",
+        "source_span": "§19.1，Comparative Advantage〔HTML #fs-idp36463776〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "教材的对外贸易政策分类",
+        "meaning": "限制进口的政策工具包括关税、进口配额与非关税壁垒，制度工具的纳入方式不同。",
+        "source_id": "MICRO.OS.20-1-protectionism-an-indirect-subsidy-from-consumers-to-producers",
+        "source_span": "§20.1，Tariffs、Import Quotas、Nontariff Barriers",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    },
+    {
+      "concept": "trade",
+      "definition_a": {
+        "level": "两国两品，机会成本区分、成交比例在有效区间、无交易成本",
+        "meaning": "一国即使两种产品都有绝对优势，在机会成本不同且贸易条件适当时也可存在双方获益的交换。",
+        "source_id": "MICRO.OS.19-2-what-happens-when-a-country-has-an-absolute-advantage-in-all-goods",
+        "source_span": "§19.2，PPF 斜率和能获益的贸易范围〔HTML #fs-idm104434272〕",
+        "unit": "随命题口径"
+      },
+      "definition_b": {
+        "level": "教材的对外贸易政策分类",
+        "meaning": "限制进口的政策工具包括关税、进口配额与非关税壁垒，制度工具的纳入方式不同。",
+        "source_id": "MICRO.OS.20-1-protectionism-an-indirect-subsidy-from-consumers-to-producers",
+        "source_span": "§20.1，Tariffs、Import Quotas、Nontariff Barriers",
+        "unit": "随命题口径"
+      },
+      "dimensions": [
+        "level"
+      ]
+    }
+  ]
+}

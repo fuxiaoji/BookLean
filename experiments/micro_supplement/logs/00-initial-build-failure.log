@@ -1,0 +1,18 @@
+✖ [2/3] Building MicroSupplement (1.2s)
+trace: .> LEAN_PATH=E:\leanreasearch\BookLean\experiments\micro_supplement\.lake\build\lib\lean e:\leanreasearch\BookLean\.local\toolchain\lean-4.29.0-windows\bin\lean.exe E:\leanreasearch\BookLean\experiments\micro_supplement\MicroSupplement.lean -o E:\leanreasearch\BookLean\experiments\micro_supplement\.lake\build\lib\lean\MicroSupplement.olean -i E:\leanreasearch\BookLean\experiments\micro_supplement\.lake\build\lib\lean\MicroSupplement.ilean -c E:\leanreasearch\BookLean\experiments\micro_supplement\.lake\build\ir\MicroSupplement.c --setup E:\leanreasearch\BookLean\experiments\micro_supplement\.lake\build\ir\MicroSupplement.setup.json --json
+error: MicroSupplement.lean:55:34: Type mismatch
+  affordable
+has type
+  cost a b ≤ budget
+but is expected to have type
+  2 * a + b ≤ 4
+info: MicroSupplement.lean:86:0: 'BookLean.MicroSupplement.diminishingMarginalUtility' does not depend on any axioms
+info: MicroSupplement.lean:87:0: 'BookLean.MicroSupplement.greedyChoosesBBA' does not depend on any axioms
+info: MicroSupplement.lean:88:0: 'BookLean.MicroSupplement.discreteOptimalInterior' depends on axioms: [propext, sorryAx, Quot.sound]
+info: MicroSupplement.lean:89:0: 'BookLean.MicroSupplement.lastUnitRatiosDiffer' does not depend on any axioms
+info: MicroSupplement.lean:90:0: 'BookLean.MicroSupplement.barbershopFirstBatch' does not depend on any axioms
+info: MicroSupplement.lean:91:0: 'BookLean.MicroSupplement.positiveVariableCostWitness' does not depend on any axioms
+error: Lean exited with code 1
+Some required targets logged failures:
+- MicroSupplement
+error: build failed

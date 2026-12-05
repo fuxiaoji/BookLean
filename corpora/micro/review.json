@@ -1,0 +1,65 @@
+{
+  "corpus_sha256": "b4c890acbecaccfb5abcb943ca6521bf1c9e64e2f89f0080fda40dfb1dbe8f45",
+  "queries_sha256": "37647a47149d41aa920ada9bc0fc2a2b9fe1614cba4f1fa908e8845624f1ac1e",
+  "lean_sha256": "1636062980559539c839b18b193897cf5ceca385f143704166e47e15a24c9e31",
+  "reviewer": "independent Codex source-review agent",
+  "independent": true,
+  "queries": {
+    "q_23c990ddd24c48a3": {
+      "accepted": true,
+      "category": "F3",
+      "title": "首件边际成本等于首件总成本需要零产量成本为零",
+      "root_cause": "MICRO-short-run-fixed-cost-baseline",
+      "novelty": "unassessed",
+      "notes": "OpenStax 3e §7.3 教材先定义 MC=ΔTC/ΔQ，widgets 表 7.8 后给出首件 MC 始终等于总成本，同节图 7.7 则明确零产量可保留固定成本。Lean 的见证 C(0)=C(1)=1、首件可变增量为 0，因而首件 MC=0 而总成本为 1。若另要求边际成本为正，C(0)=1、C(1)=2 给出同样的差别。按例题只计工资或以 C(0)=0 作局部归一化时表 7.8 可以成立，范围问题出在推广到各类短期总成本；不涉及对该 widgets 数表的否定。"
+    },
+    "q_78ef554597d6875b": {
+      "accepted": true,
+      "category": "F5",
+      "title": "始终为负的需求价格弹性陈述需排除零弹性",
+      "root_cause": "MICRO-strict-demand-elasticity-sign",
+      "novelty": "known",
+      "notes": "OpenStax 3e §5.1 在分类前用价格与数量反向变动说明有符号需求弹性始终为负，§5.2 图 5.5 明示垂直需求曲线和零弹性。Lean 见证用正价格 (1,2) 及同一正需求量 (1,1)；正的价格与数量中点、非零价格差保证按中点法的有符号弹性为 0。绝对值记号不改变这一点。若 §5.1 限于严格向下需求，前后两节相容，问题仅是文字缺少限定。"
+    },
+    "q_a6869906b88ed0bc": {
+      "accepted": false,
+      "category": "F8",
+      "notes": "§6.1 表 6.5 及下一段明确比较两种商品各自最后一件已经购买的边际效用，并在 Work It Out 中区分不可分交易。当前冻结见证预算只能购一件，且检测的是已购商品的下一件与未购商品第一件，另一个商品的最后已购单位根本不存在。这能检验一个额外的角点边际比较设定，不能作为教材该等式的直接反例。独立补充证书另取两种商品均购、2:1 价格和预算耗尽的例子。"
+    },
+    "q_68170093f02d3ac1": {
+      "accepted": false,
+      "category": "F8",
+      "notes": "Lean 的假设强制外部边际成本严格为正，而结论是外部成本为零时价格等于社会边际成本。结论的零成本前件在每个允许状态均为假，联合前提 SAT 无法消除这种嵌套的空洞蕴含。§8.4 原文已排除污染等其他因素，§12.1 把外部损害另计。该证书没有检验有污染时 P=私人 MC 是否推出社会最优。"
+    },
+    "q_7ad4fb9578d78e49": {
+      "accepted": true,
+      "category": "F5",
+      "title": "严格需求反应下有效价格上限导致超额需求",
+      "root_cause": "MICRO-binding-ceiling-strict-assumptions",
+      "novelty": "known",
+      "notes": "OpenStax 3e §3.1 定义出清点，§3.2 比较给定曲线上价格变动，§3.4 图 3.21 在需求发生变动后比较新的两条给定曲线。Lean 逆译为在均衡价供需相等时，若上限严格低于均衡价并在上限处需求严格较高、供给不高于均衡量，则有需求严格超过供给。严格变化在前提中可见，若供需在两价均平坦则严格结论不自动成立。其非价格配给、图示后续质量变化及政策福利需要另行建模。这是已知结论的适用条件控制。"
+    },
+    "q_cd9455b30ae135ad": {
+      "accepted": true,
+      "category": "F5",
+      "title": "统一降价且已有正销量时新增收入低于新价格",
+      "root_cause": "MICRO-monopoly-single-price-inframarginal",
+      "novelty": "known",
+      "notes": "OpenStax 3e §9.2 的 HealthPill 例先分辨价格接受者与面对向下需求的垄断者，讨论降价增销时已有销量亦使用新价格。Lean 逆译为旧销量 q>0 且新单价 p₂<p₁、从 q 增至 q+1 时，统一定价给出新增收入 p₂(q+1)−p₁q<p₂。按不同购买人或既有合同保留原价、旧销量为零、或新旧单价相同均超出严格比较范围。它是已知算例机制的边界校验。"
+    },
+    "q_f7dc9b5e5456ee90": {
+      "accepted": false,
+      "notes": "Lean 的平比例见证对绝对优势和比较优势的区分是正确的，但机会成本恰好相同，不能作有严格比较优势和贸易收益的教材例子的认证。此规则已在 §19.1 直接解释，单独入统计易与校准混淆。"
+    }
+  },
+  "carry_forward": {
+    "from": "micro-61b4ad5074e6",
+    "identical_main_statements": [
+      "q_23c990ddd24c48a3",
+      "q_78ef554597d6875b",
+      "q_7ad4fb9578d78e49",
+      "q_cd9455b30ae135ad"
+    ],
+    "removed": []
+  }
+}

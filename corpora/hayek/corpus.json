@@ -1,0 +1,2300 @@
+{
+  "id": "hayek",
+  "title": "The Road to Serfdom",
+  "author": "F. A. Hayek",
+  "edition": "Reader’s Digest (April 1945), IEA combined edition 2005; Aspen excerpt from UChicago 1944 Chapter 6 kept separate",
+  "language": "en",
+  "translation": "未使用译本；中文均为研究转述",
+  "rights": "IEA PDF 载明获 Reader’s Digest 和 Routledge 许可的节本公开发布；Aspen 转载自芝加哥大学出版社，经 CCC 授权；分发包仅含原创转述、定位和复核数据。",
+  "sources": [
+    {
+      "id": "HAYEK.RD.Intro",
+      "url": "https://iea.org.uk/wp-content/uploads/2016/07/upldbook351pdf.pdf#page=20",
+      "sha256": "ea14ec319b8653a8a1afb4490c85205bccb8403140789b2da32fd13d19f4ff0e",
+      "chapter": "Opening",
+      "locator": "IEA 2005 印页 pp. 39–40；相邻小节共享边界页",
+      "extraction": "PDF 双页扫描版的原生嵌入文本，按列和印页核读，无 OCR；连字和断词需人工核对"
+    },
+    {
+      "id": "HAYEK.RD.Power",
+      "url": "https://iea.org.uk/wp-content/uploads/2016/07/upldbook351pdf.pdf#page=21",
+      "sha256": "ea14ec319b8653a8a1afb4490c85205bccb8403140789b2da32fd13d19f4ff0e",
+      "chapter": "Planning and power",
+      "locator": "IEA 2005 印页 pp. 40–42；相邻小节共享边界页",
+      "extraction": "PDF 双页扫描版的原生嵌入文本，按列和印页核读，无 OCR；连字和断词需人工核对"
+    },
+    {
+      "id": "HAYEK.RD.Background",
+      "url": "https://iea.org.uk/wp-content/uploads/2016/07/upldbook351pdf.pdf#page=22",
+      "sha256": "ea14ec319b8653a8a1afb4490c85205bccb8403140789b2da32fd13d19f4ff0e",
+      "chapter": "Background to danger",
+      "locator": "IEA 2005 印页 pp. 42–45；相邻小节共享边界页",
+      "extraction": "PDF 双页扫描版的原生嵌入文本，按列和印页核读，无 OCR；连字和断词需人工核对"
+    },
+    {
+      "id": "HAYEK.RD.Liberal",
+      "url": "https://iea.org.uk/wp-content/uploads/2016/07/upldbook351pdf.pdf#page=23",
+      "sha256": "ea14ec319b8653a8a1afb4490c85205bccb8403140789b2da32fd13d19f4ff0e",
+      "chapter": "The liberal way of planning",
+      "locator": "IEA 2005 印页 pp. 45–47；相邻小节共享边界页",
+      "extraction": "PDF 双页扫描版的原生嵌入文本，按列和印页核读，无 OCR；连字和断词需人工核对"
+    },
+    {
+      "id": "HAYEK.RD.Utopia",
+      "url": "https://iea.org.uk/wp-content/uploads/2016/07/upldbook351pdf.pdf#page=24",
+      "sha256": "ea14ec319b8653a8a1afb4490c85205bccb8403140789b2da32fd13d19f4ff0e",
+      "chapter": "The great utopia",
+      "locator": "IEA 2005 印页 pp. 47–51；相邻小节共享边界页",
+      "extraction": "PDF 双页扫描版的原生嵌入文本，按列和印页核读，无 OCR；连字和断词需人工核对"
+    },
+    {
+      "id": "HAYEK.RD.Selection",
+      "url": "https://iea.org.uk/wp-content/uploads/2016/07/upldbook351pdf.pdf#page=26",
+      "sha256": "ea14ec319b8653a8a1afb4490c85205bccb8403140789b2da32fd13d19f4ff0e",
+      "chapter": "Why the worst get on top",
+      "locator": "IEA 2005 印页 pp. 51–57；相邻小节共享边界页",
+      "extraction": "PDF 双页扫描版的原生嵌入文本，按列和印页核读，无 OCR；连字和断词需人工核对"
+    },
+    {
+      "id": "HAYEK.RD.Law",
+      "url": "https://iea.org.uk/wp-content/uploads/2016/07/upldbook351pdf.pdf#page=29",
+      "sha256": "ea14ec319b8653a8a1afb4490c85205bccb8403140789b2da32fd13d19f4ff0e",
+      "chapter": "Planning vs. the Rule of Law",
+      "locator": "IEA 2005 印页 pp. 57–59；相邻小节共享边界页",
+      "extraction": "PDF 双页扫描版的原生嵌入文本，按列和印页核读，无 OCR；连字和断词需人工核对"
+    },
+    {
+      "id": "HAYEK.RD.Inevitability",
+      "url": "https://iea.org.uk/wp-content/uploads/2016/07/upldbook351pdf.pdf#page=30",
+      "sha256": "ea14ec319b8653a8a1afb4490c85205bccb8403140789b2da32fd13d19f4ff0e",
+      "chapter": "Is planning inevitable?",
+      "locator": "IEA 2005 印页 pp. 59–61；相邻小节共享边界页",
+      "extraction": "PDF 双页扫描版的原生嵌入文本，按列和印页核读，无 OCR；连字和断词需人工核对"
+    },
+    {
+      "id": "HAYEK.RD.Choice",
+      "url": "https://iea.org.uk/wp-content/uploads/2016/07/upldbook351pdf.pdf#page=31",
+      "sha256": "ea14ec319b8653a8a1afb4490c85205bccb8403140789b2da32fd13d19f4ff0e",
+      "chapter": "Can planning free us from care?",
+      "locator": "IEA 2005 印页 pp. 61–66；相邻小节共享边界页",
+      "extraction": "PDF 双页扫描版的原生嵌入文本，按列和印页核读，无 OCR；连字和断词需人工核对"
+    },
+    {
+      "id": "HAYEK.RD.Security",
+      "url": "https://iea.org.uk/wp-content/uploads/2016/07/upldbook351pdf.pdf#page=34",
+      "sha256": "ea14ec319b8653a8a1afb4490c85205bccb8403140789b2da32fd13d19f4ff0e",
+      "chapter": "Two kinds of security",
+      "locator": "IEA 2005 印页 pp. 66–70；相邻小节共享边界页",
+      "extraction": "PDF 双页扫描版的原生嵌入文本，按列和印页核读，无 OCR；连字和断词需人工核对"
+    },
+    {
+      "id": "HAYEK.RD.Better",
+      "url": "https://iea.org.uk/wp-content/uploads/2016/07/upldbook351pdf.pdf#page=36",
+      "sha256": "ea14ec319b8653a8a1afb4490c85205bccb8403140789b2da32fd13d19f4ff0e",
+      "chapter": "Toward a better world",
+      "locator": "IEA 2005 印页 pp. 70–70；相邻小节共享边界页",
+      "extraction": "PDF 双页扫描版的原生嵌入文本，按列和印页核读，无 OCR；连字和断词需人工核对"
+    },
+    {
+      "id": "HAYEK.ASPEN.06",
+      "url": "https://www.aspeninstitute.org/wp-content/uploads/files/content/docs/HAYEK_ROAD_TO_SERFDOM_CH._6_%28AS08%29.PDF",
+      "chapter": "6 Planning and the Rule of Law",
+      "locator": "Aspen 转载页码 1–8；出处标为 UChicago Press 1944, pp. 80–92；正文末尾省略号由转载保留",
+      "extraction": "浏览工具的发布方 PDF 文本层；HTTP 本地访问 403，文件哈希未测，定位以转载页码和印刷行号为准"
+    }
+  ],
+  "coverage": {
+    "total_chapters": 16,
+    "read_chapters": 1,
+    "scanned_fraction": null,
+    "basis": "定本目录为 16 章，只有第 6 章有判明获许可的原书选载（带尾部省略号，完整原书正文比例未知）；另独立扫描 2005 IEA 版 Reader’s Digest 节本完整正文印页 39–70，10/10 标题节及开篇，版权材料和后附漫画单列。单章有文本层核读，节本双页按列检读。",
+    "abridgment_total_sections": 10,
+    "abridgment_read_sections": 10,
+    "abridgment_scanned_fraction": 1.0
+  },
+  "concepts": [
+    {
+      "id": "history",
+      "label": "历史类比的适用范围",
+      "definitions": [
+        {
+          "source_id": "HAYEK.RD.Intro",
+          "source_span": "印页 39，开头第一至三段",
+          "meaning": "由具体历史对照推及英美风险",
+          "unit": "比较案例",
+          "level": "国家与时期"
+        }
+      ]
+    },
+    {
+      "id": "central",
+      "label": "全面中央计划",
+      "definitions": [
+        {
+          "source_id": "HAYEK.RD.Liberal",
+          "source_span": "印页 45，第1段",
+          "meaning": "一个中央权威按统一计划具体决定经济资源的配置",
+          "unit": "制度类别",
+          "level": "经济整体"
+        },
+        {
+          "source_id": "HAYEK.RD.Law",
+          "source_span": "印页 57–58，资源分配与规则对比诸段",
+          "meaning": "不断按具体情境选择受益者和资源用途的指挥权",
+          "unit": "制度类别",
+          "level": "法律行政"
+        },
+        {
+          "source_id": "HAYEK.RD.Choice",
+          "source_span": "印页 63，nominally free to spend 段和随后两段",
+          "meaning": "用既有权威控制整个可供商品和条件",
+          "unit": "制度类别",
+          "level": "供给侧"
+        }
+      ]
+    },
+    {
+      "id": "direction",
+      "label": "计划与指挥",
+      "definitions": [
+        {
+          "source_id": "HAYEK.RD.Liberal",
+          "source_span": "印页 45，第1段",
+          "meaning": "有前瞻性的制度安排与全面结果指挥是不同用法",
+          "unit": "制度类别",
+          "level": "制度设计"
+        },
+        {
+          "source_id": "HAYEK.RD.Better",
+          "source_span": "印页 70，Toward a better world 全节",
+          "meaning": "创造能自发进步的条件与指定进步路径",
+          "unit": "政策类别",
+          "level": "规范政策"
+        }
+      ]
+    },
+    {
+      "id": "democracy",
+      "label": "民主",
+      "definitions": [
+        {
+          "source_id": "HAYEK.RD.Power",
+          "source_span": "印页 40，Planning and power 第1段",
+          "meaning": "对计划者扩权过程形成限制的程序",
+          "unit": "制度属性",
+          "level": "政治程序"
+        },
+        {
+          "source_id": "HAYEK.RD.Law",
+          "source_span": "印页 58，授权规划机构讨论",
+          "meaning": "可以投票或依法授权的程序来源，不保证授权后权力仍受限",
+          "unit": "制度属性",
+          "level": "政治授权"
+        }
+      ]
+    },
+    {
+      "id": "coercion",
+      "label": "胁迫",
+      "definitions": [
+        {
+          "source_id": "HAYEK.RD.Utopia",
+          "source_span": "印页 47 末至 48 首，“new freedom”语义讨论",
+          "meaning": "由他人的任意权力限制选择",
+          "unit": "自由维度",
+          "level": "个人"
+        },
+        {
+          "source_id": "HAYEK.RD.Law",
+          "source_span": "印页 57，Planning vs. the Rule of Law 首段",
+          "meaning": "行政机关动用政府权力的行为及边界",
+          "unit": "制度属性",
+          "level": "政府"
+        }
+      ]
+    },
+    {
+      "id": "monopoly",
+      "label": "独一控制方",
+      "definitions": [
+        {
+          "source_id": "HAYEK.RD.Power",
+          "source_span": "印页 40 段尾–41 第2段",
+          "meaning": "权力兼具集中和广覆盖",
+          "unit": "制度类别",
+          "level": "整体经济"
+        },
+        {
+          "source_id": "HAYEK.RD.Choice",
+          "source_span": "印页 63，Our freedom of choice 段",
+          "meaning": "特定选择问题不存在同类竞争提供者",
+          "unit": "数量／可达性",
+          "level": "个体交易"
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "label": "竞争协调",
+      "definitions": [
+        {
+          "source_id": "HAYEK.RD.Liberal",
+          "source_span": "印页 45 中段至 46 首段",
+          "meaning": "具有适用前提的分散协调机制",
+          "unit": "制度类别",
+          "level": "市场"
+        },
+        {
+          "source_id": "HAYEK.RD.Choice",
+          "source_span": "印页 63，Our freedom of choice 段",
+          "meaning": "存在可用替代供给方的局部退出条件",
+          "unit": "供给者可达性",
+          "level": "交易"
+        }
+      ]
+    },
+    {
+      "id": "choice",
+      "label": "有效个人选择",
+      "definitions": [
+        {
+          "source_id": "HAYEK.RD.Power",
+          "source_span": "印页 41，谈私有财产段至 42 开头",
+          "meaning": "可以拒绝某个经济控制者而选择另一方",
+          "unit": "选项可达性",
+          "level": "个人"
+        },
+        {
+          "source_id": "HAYEK.RD.Choice",
+          "source_span": "印页 63，nominally free to spend 段和随后两段",
+          "meaning": "即使形式权利存在，商品和交易条件也可能受单一方控制",
+          "unit": "选项可达性",
+          "level": "消费者"
+        },
+        {
+          "source_id": "HAYEK.ASPEN.06",
+          "source_span": "Aspen 转载 pp. 1–2，开头两段",
+          "meaning": "能够把可预期政府行为纳入私人计划",
+          "unit": "制度条件",
+          "level": "个人与政府"
+        }
+      ]
+    },
+    {
+      "id": "individual",
+      "label": "个体主义",
+      "definitions": [
+        {
+          "source_id": "HAYEK.RD.Background",
+          "source_span": "印页 42，Background to danger 首段",
+          "meaning": "重视个人、容许个人禀赋的发展",
+          "unit": "价值取向",
+          "level": "政治哲学"
+        }
+      ]
+    },
+    {
+      "id": "procompetition",
+      "label": "竞争框架设计",
+      "definitions": [
+        {
+          "source_id": "HAYEK.RD.Liberal",
+          "source_span": "印页 45，第1段",
+          "meaning": "以制度安排支持分散竞争",
+          "unit": "制度类别",
+          "level": "制度设计"
+        }
+      ]
+    },
+    {
+      "id": "intervention",
+      "label": "特定干预",
+      "definitions": [
+        {
+          "source_id": "HAYEK.RD.Liberal",
+          "source_span": "印页 46，The successful use of competition 段",
+          "meaning": "可符合竞争条件的劳工、卫生及服务政策等",
+          "unit": "政策类别",
+          "level": "行业与社会政策"
+        },
+        {
+          "source_id": "HAYEK.ASPEN.06",
+          "source_span": "Aspen 转载 p. 6，weights and measures、factory laws 和后段短期影响",
+          "meaning": "一般规则型公权力行动与指挥性行动不同",
+          "unit": "政策类别",
+          "level": "法治"
+        }
+      ]
+    },
+    {
+      "id": "necessity",
+      "label": "免于匮乏的自由",
+      "definitions": [
+        {
+          "source_id": "HAYEK.RD.Utopia",
+          "source_span": "印页 47 末至 48 首，“new freedom”语义讨论",
+          "meaning": "不受资源匮乏和自然处境约束的能力，与免受他人胁迫不同",
+          "unit": "自由维度",
+          "level": "个人"
+        }
+      ]
+    },
+    {
+      "id": "priorities",
+      "label": "具体价值排序",
+      "definitions": [
+        {
+          "source_id": "HAYEK.RD.Utopia",
+          "source_span": "印页 49，general welfare 段",
+          "meaning": "对不同社会目的的相对优先次序，从一般口号无法推得",
+          "unit": "排序",
+          "level": "集体协商"
+        },
+        {
+          "source_id": "HAYEK.ASPEN.06",
+          "source_span": "Aspen 转载 p. 4，行业内对公平的意见和资本劳动例",
+          "meaning": "行业内部的排序可能遗漏行业外的利益",
+          "unit": "排序",
+          "level": "跨行业"
+        }
+      ]
+    },
+    {
+      "id": "discretion",
+      "label": "可自由裁量",
+      "definitions": [
+        {
+          "source_id": "HAYEK.ASPEN.06",
+          "source_span": "Aspen 转载 pp. 1–2，开头两段",
+          "meaning": "执行强制权时未被事前一般性规则限制的空间",
+          "unit": "制度属性",
+          "level": "行政"
+        }
+      ]
+    },
+    {
+      "id": "selection",
+      "label": "组织选拔机制",
+      "definitions": [
+        {
+          "source_id": "HAYEK.RD.Selection",
+          "source_span": "印页 53–54，不择手段与组织晋升讨论",
+          "meaning": "制度给予能执行特定任务者更大晋升空间的机制",
+          "unit": "机制",
+          "level": "组织与集权政治"
+        }
+      ]
+    },
+    {
+      "id": "information",
+      "label": "分散信息及其流通",
+      "definitions": [
+        {
+          "source_id": "HAYEK.RD.Inevitability",
+          "source_span": "印页 59，现代复杂性和价格信号论证",
+          "meaning": "快速变化的局部生产和需求知识由价格信号传递",
+          "unit": "机制",
+          "level": "经济协调"
+        },
+        {
+          "source_id": "HAYEK.RD.Selection",
+          "source_span": "印页 54–56，信息控制与自由研究讨论",
+          "meaning": "公众接触的政治和公共信息可能受一方控制",
+          "unit": "机制",
+          "level": "公共讨论"
+        }
+      ]
+    },
+    {
+      "id": "law",
+      "label": "法治",
+      "definitions": [
+        {
+          "source_id": "HAYEK.RD.Law",
+          "source_span": "印页 57，Planning vs. the Rule of Law 首段",
+          "meaning": "公共强制限于可预见的一般规则",
+          "unit": "制度属性",
+          "level": "政府与个人"
+        },
+        {
+          "source_id": "HAYEK.ASPEN.06",
+          "source_span": "Aspen 转载 pp. 1–2，开头两段",
+          "meaning": "行政裁量尽量压缩且实际实现可有不完美",
+          "unit": "制度理型",
+          "level": "行政"
+        },
+        {
+          "source_id": "HAYEK.ASPEN.06",
+          "source_span": "Aspen 转载 p. 7 及 p. 8 注 3，legal 与 Rule of Law 区分",
+          "meaning": "区别于命令经程序成立的法律效力",
+          "unit": "制度属性",
+          "level": "政治程序"
+        }
+      ]
+    },
+    {
+      "id": "legality",
+      "label": "程序合法性",
+      "definitions": [
+        {
+          "source_id": "HAYEK.RD.Law",
+          "source_span": "印页 58，授权规划机构讨论",
+          "meaning": "权威行为能由授予广泛权力的法律授权",
+          "unit": "制度属性",
+          "level": "政治程序"
+        }
+      ]
+    },
+    {
+      "id": "money",
+      "label": "报酬及支配形式",
+      "definitions": [
+        {
+          "source_id": "HAYEK.RD.Choice",
+          "source_span": "印页 62，金钱与非现金奖励讨论",
+          "meaning": "货币报酬分开收入取得和开支用途的决定",
+          "unit": "报酬类型",
+          "level": "个体预算"
+        }
+      ]
+    },
+    {
+      "id": "security_floor",
+      "label": "普遍最低保障",
+      "definitions": [
+        {
+          "source_id": "HAYEK.RD.Security",
+          "source_span": "印页 66 末至 67 上半，Two kinds of security 首段",
+          "meaning": "人人都有的最低维生水准保障",
+          "unit": "下限",
+          "level": "社会政策"
+        }
+      ]
+    },
+    {
+      "id": "security_rank",
+      "label": "特定相对地位保障",
+      "definitions": [
+        {
+          "source_id": "HAYEK.RD.Security",
+          "source_span": "印页 66 末至 67 上半，Two kinds of security 首段",
+          "meaning": "保障个别群体的既有生活、所得或相对地位",
+          "unit": "相对位置／固定分配",
+          "level": "群体政策"
+        }
+      ]
+    },
+    {
+      "id": "risk",
+      "label": "剩余波动暴露",
+      "definitions": [
+        {
+          "source_id": "HAYEK.RD.Security",
+          "source_span": "印页 68，variable cake 类比段",
+          "meaning": "保障固定份额时剩余方承担的总量波动",
+          "unit": "比例",
+          "level": "两类群体"
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "HAYEK.Intro.01",
+      "source_id": "HAYEK.RD.Intro",
+      "source_span": "印页 39，开头第一至三段",
+      "author": "F. A. Hayek",
+      "paraphrase": "作者以德国为先例，认为导致自由消失的某些力量也可能在英美发挥作用。",
+      "claim_type": "empirical",
+      "concepts": [
+        "history",
+        "direction"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "比较样本与替代机制需要史料，且风险不能直接写成必然结果"
+      ],
+      "conclusion": "作者以德国为先例，认为导致自由消失的某些力量也可能在英美发挥作用。",
+      "quantifiers": [],
+      "scope": "1940 年代英美与战前德国",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "历史或经验判断",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [],
+          "omissions": [
+            "不把历史材料、价值判断或比较程度改成无条件的真值命题"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "deferred"
+    },
+    {
+      "claim_id": "HAYEK.Intro.02",
+      "source_id": "HAYEK.RD.Intro",
+      "source_span": "印页 39 末至 40 首",
+      "author": "F. A. Hayek",
+      "paraphrase": "作者认为一部分追求善意目标的社会主义政策为后来掌握权力的政治力量创造了条件。",
+      "claim_type": "causal",
+      "concepts": [
+        "history",
+        "direction",
+        "coercion"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "与共同原因、战争和制度差异等机制区分"
+      ],
+      "conclusion": "作者认为一部分追求善意目标的社会主义政策为后来掌握权力的政治力量创造了条件。",
+      "quantifiers": [],
+      "scope": "战前德国的历史机制",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "因果机制假说",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [],
+          "omissions": [
+            "不把历史材料、价值判断或比较程度改成无条件的真值命题"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "deferred"
+    },
+    {
+      "claim_id": "HAYEK.Power.01",
+      "source_id": "HAYEK.RD.Power",
+      "source_span": "印页 40，Planning and power 第1段",
+      "author": "F. A. Hayek",
+      "paraphrase": "以单一意志统摄经济目标需要扩张集中权力，民主程序在这一机制中会构成阻力。",
+      "claim_type": "causal",
+      "concepts": [
+        "central",
+        "democracy",
+        "coercion"
+      ],
+      "explicit_premises": [
+        "规划者希望成功实行全国经济方向"
+      ],
+      "implicit_premise_candidates": [
+        "制度设计可否在不改变计划含义的情况下保留制衡"
+      ],
+      "conclusion": "以单一意志统摄经济目标需要扩张集中权力，民主程序在这一机制中会构成阻力。",
+      "quantifiers": [],
+      "scope": "全面中央计划与民主程序",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "因果机制假说",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [],
+          "omissions": [
+            "不把历史材料、价值判断或比较程度改成无条件的真值命题"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "deferred"
+    },
+    {
+      "claim_id": "HAYEK.Power.02",
+      "source_id": "HAYEK.RD.Power",
+      "source_span": "印页 40 段尾–41 第2段",
+      "author": "F. A. Hayek",
+      "paraphrase": "把原分散于多个决策者的经济权力集中到一个机构会产生不同量级和覆盖面的控制能力。",
+      "claim_type": "conditional",
+      "concepts": [
+        "central",
+        "monopoly",
+        "coercion"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "用是否唯一控制者粗略表达控制覆盖面"
+      ],
+      "conclusion": "把原分散于多个决策者的经济权力集中到一个机构会产生不同量级和覆盖面的控制能力。",
+      "quantifiers": [
+        "给定全面中央计划的制度"
+      ],
+      "scope": "控制遍及整个经济，且没有独立的替代供给渠道",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "条件推导",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [
+            "用是否唯一控制者粗略表达控制覆盖面"
+          ],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Power.03",
+      "source_id": "HAYEK.RD.Power",
+      "source_span": "印页 41，谈私有财产段至 42 开头",
+      "author": "F. A. Hayek",
+      "paraphrase": "分散的独立控制中心允许人拒绝某个雇主或供给者，控制的集中则会损害这种退出机会。",
+      "claim_type": "causal",
+      "concepts": [
+        "market",
+        "choice",
+        "coercion"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "将存在一个可达替代者作为退出的充分条件；具体摩擦未计"
+      ],
+      "conclusion": "分散的独立控制中心允许人拒绝某个雇主或供给者，控制的集中则会损害这种退出机会。",
+      "quantifiers": [
+        "对模型内的某个购买者或劳动者"
+      ],
+      "scope": "分散所有权与有实际可用的退出渠道",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "因果机制假说",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [
+            "将存在一个可达替代者作为退出的充分条件；具体摩擦未计"
+          ],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Power.04",
+      "source_id": "HAYEK.RD.Power",
+      "source_span": "印页 41，工人、雇主与工程师比较段",
+      "author": "F. A. Hayek",
+      "paraphrase": "作者用英国低薪工人与德俄处境较体面的职业者作比较，认为收入高低和人生选择范围不能等同。",
+      "claim_type": "empirical",
+      "concepts": [
+        "choice",
+        "history"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "需要收入之外的流动与选择证据"
+      ],
+      "conclusion": "作者用英国低薪工人与德俄处境较体面的职业者作比较，认为收入高低和人生选择范围不能等同。",
+      "quantifiers": [],
+      "scope": "所举时期与制度对照例",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "历史或经验判断",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [],
+          "omissions": [
+            "不把历史材料、价值判断或比较程度改成无条件的真值命题"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "deferred"
+    },
+    {
+      "claim_id": "HAYEK.Background.01",
+      "source_id": "HAYEK.RD.Background",
+      "source_span": "印页 42，Background to danger 首段",
+      "author": "F. A. Hayek",
+      "paraphrase": "个体主义在此指重视个人并允许人发展自身禀赋的取向。",
+      "claim_type": "definition",
+      "concepts": [
+        "individual",
+        "choice"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [],
+      "conclusion": "个体主义在此指重视个人并允许人发展自身禀赋的取向。",
+      "quantifiers": [],
+      "scope": "历史语境下的思想概念",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "概念界定",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Background.02",
+      "source_id": "HAYEK.RD.Background",
+      "source_span": "印页 42–43，科学增长与十九世纪经济发展段",
+      "author": "F. A. Hayek",
+      "paraphrase": "作者把试验机会和自担风险的支持与科学和工业的迅速发展联系起来。",
+      "claim_type": "causal",
+      "concepts": [
+        "choice",
+        "history",
+        "information"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "需识别开放试验对创新的独立因果作用"
+      ],
+      "conclusion": "作者把试验机会和自担风险的支持与科学和工业的迅速发展联系起来。",
+      "quantifiers": [],
+      "scope": "近代以来的欧洲与工业发展",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "因果机制假说",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [],
+          "omissions": [
+            "不把历史材料、价值判断或比较程度改成无条件的真值命题"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "deferred"
+    },
+    {
+      "claim_id": "HAYEK.Background.03",
+      "source_id": "HAYEK.RD.Background",
+      "source_span": "印页 43–44，德国发展与政党组织段",
+      "author": "F. A. Hayek",
+      "paraphrase": "作者指出德国在战前若干十年更早放弃若干自由主义制度并采用有组织的方向控制。",
+      "claim_type": "empirical",
+      "concepts": [
+        "history",
+        "direction"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "只能依据明确制度指标做时期比较"
+      ],
+      "conclusion": "作者指出德国在战前若干十年更早放弃若干自由主义制度并采用有组织的方向控制。",
+      "quantifiers": [],
+      "scope": "十九世纪晚期至二十世纪早期德国",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "历史或经验判断",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [],
+          "omissions": [
+            "不把历史材料、价值判断或比较程度改成无条件的真值命题"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "deferred"
+    },
+    {
+      "claim_id": "HAYEK.Liberal.01",
+      "source_id": "HAYEK.RD.Liberal",
+      "source_span": "印页 45，第1段",
+      "author": "F. A. Hayek",
+      "paraphrase": "作者把以规则促成个人分散协调与用一套统一蓝图指挥所有资源区别开来。",
+      "claim_type": "definition",
+      "concepts": [
+        "central",
+        "procompetition",
+        "direction"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [],
+      "conclusion": "作者把以规则促成个人分散协调与用一套统一蓝图指挥所有资源区别开来。",
+      "quantifiers": [
+        "对两种协调制度作区分"
+      ],
+      "scope": "规划概念以及经济协调方式",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "概念界定",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Liberal.02",
+      "source_id": "HAYEK.RD.Liberal",
+      "source_span": "印页 45 中段至 46 首段",
+      "author": "F. A. Hayek",
+      "paraphrase": "有效竞争依赖特定制度条件。竞争在这些条件缺失的领域不能直接被假定有效。",
+      "claim_type": "conditional",
+      "concepts": [
+        "market",
+        "choice",
+        "procompetition"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "将必要制度条件缩写为布尔变量，不作充分性假设"
+      ],
+      "conclusion": "有效竞争依赖特定制度条件。竞争在这些条件缺失的领域不能直接被假定有效。",
+      "quantifiers": [],
+      "scope": "竞争制度的运行条件",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "条件推导",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [
+            "将必要制度条件缩写为布尔变量，不作充分性假设"
+          ],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Liberal.03",
+      "source_id": "HAYEK.RD.Liberal",
+      "source_span": "印页 46，The successful use of competition 段",
+      "author": "F. A. Hayek",
+      "paraphrase": "工时限制、卫生要求和社会服务等若干干预可以与竞争并存，某些服务也难由竞争提供。",
+      "claim_type": "existential",
+      "concepts": [
+        "market",
+        "intervention",
+        "procompetition"
+      ],
+      "explicit_premises": [
+        "干预可通过一般规则实施并留存竞争"
+      ],
+      "implicit_premise_candidates": [
+        "在模型中只给一个允许的政策组合，现实适用度另需证据"
+      ],
+      "conclusion": "工时限制、卫生要求和社会服务等若干干预可以与竞争并存，某些服务也难由竞争提供。",
+      "quantifiers": [
+        "存在至少某些类型的干预"
+      ],
+      "scope": "特定干预；并非每一种干预",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "相容性或可能性主张",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [
+            "在模型中只给一个允许的政策组合，现实适用度另需证据"
+          ],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Liberal.04",
+      "source_id": "HAYEK.RD.Liberal",
+      "source_span": "印页 46，This does not mean 段及末段",
+      "author": "F. A. Hayek",
+      "paraphrase": "只有维持竞争的框架性规划可以和竞争结合；以总体中央指挥取代竞争属于所批判的关系。",
+      "claim_type": "conditional",
+      "concepts": [
+        "central",
+        "market",
+        "procompetition",
+        "direction"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "动词 planning 必须按具体段落区分，不把统一指挥与一般制度设计混写"
+      ],
+      "conclusion": "只有维持竞争的框架性规划可以和竞争结合；以总体中央指挥取代竞争属于所批判的关系。",
+      "quantifiers": [],
+      "scope": "竞争协调及其替代机制",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "条件推导",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [
+            "动词 planning 必须按具体段落区分，不把统一指挥与一般制度设计混写"
+          ],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [
+        "HAYEK.Liberal.01"
+      ],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Utopia.01",
+      "source_id": "HAYEK.RD.Utopia",
+      "source_span": "印页 47 末至 48 首，“new freedom”语义讨论",
+      "author": "F. A. Hayek",
+      "paraphrase": "该段区分免于他人任意胁迫与免于匮乏或约束两种自由，并质疑将两者互换。",
+      "claim_type": "definition",
+      "concepts": [
+        "choice",
+        "coercion",
+        "necessity"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "两个维度的政治和物质指标在有限模型可独立取值"
+      ],
+      "conclusion": "该段区分免于他人任意胁迫与免于匮乏或约束两种自由，并质疑将两者互换。",
+      "quantifiers": [],
+      "scope": "同名术语在特定论辩中的不同含义",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "概念界定",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [
+            "两个维度的政治和物质指标在有限模型可独立取值"
+          ],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Utopia.02",
+      "source_id": "HAYEK.RD.Utopia",
+      "source_span": "印页 48 中段，产出比较讨论",
+      "author": "F. A. Hayek",
+      "paraphrase": "作者对全面计划可显著提高总产量的主张提出经验性怀疑。",
+      "claim_type": "empirical",
+      "concepts": [
+        "central",
+        "market",
+        "history"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [],
+      "conclusion": "作者对全面计划可显著提高总产量的主张提出经验性怀疑。",
+      "quantifiers": [],
+      "scope": "当时讨论的竞争和计划经济产量比较",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "历史或经验判断",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [],
+          "omissions": [
+            "不把历史材料、价值判断或比较程度改成无条件的真值命题"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "deferred"
+    },
+    {
+      "claim_id": "HAYEK.Utopia.03",
+      "source_id": "HAYEK.RD.Utopia",
+      "source_span": "印页 49，general welfare 段",
+      "author": "F. A. Hayek",
+      "paraphrase": "能够同意抽象目标，不推出同意实现目标所需的具体资源排序。",
+      "claim_type": "conditional",
+      "concepts": [
+        "central",
+        "democracy",
+        "priorities"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "把两个不同政策排序压缩为是否形成一个共同的详细排序"
+      ],
+      "conclusion": "能够同意抽象目标，不推出同意实现目标所需的具体资源排序。",
+      "quantifiers": [
+        "一般目标一致并不保证具体排序一致"
+      ],
+      "scope": "全面计划和民主协商；目标有多个可行方案",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "条件推导",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [
+            "把两个不同政策排序压缩为是否形成一个共同的详细排序"
+          ],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Utopia.04",
+      "source_id": "HAYEK.RD.Utopia",
+      "source_span": "印页 49–50，民主议会、专家分工和授权段",
+      "author": "F. A. Hayek",
+      "paraphrase": "作者认为，无法逐项维持一致的民主机关仍可能授权专家实施综合计划，权力约束由此面临问题。",
+      "claim_type": "conditional",
+      "concepts": [
+        "central",
+        "democracy",
+        "discretion",
+        "priorities"
+      ],
+      "explicit_premises": [
+        "需要形成一致而具体的资源分配"
+      ],
+      "implicit_premise_candidates": [
+        "全面不受约束的授权与技术委托必须分开"
+      ],
+      "conclusion": "作者认为，无法逐项维持一致的民主机关仍可能授权专家实施综合计划，权力约束由此面临问题。",
+      "quantifiers": [],
+      "scope": "全国资源综合计划；事件层次的大规模授权",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "条件推导",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [
+            "全面不受约束的授权与技术委托必须分开"
+          ],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [
+        "HAYEK.Utopia.03"
+      ],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Selection.01",
+      "source_id": "HAYEK.RD.Selection",
+      "source_span": "印页 51–52，三个选拔机制的引入段",
+      "author": "F. A. Hayek",
+      "paraphrase": "作者提出，当领袖要统一安排众多人的行动时，能否动员一批服从共同目标者会影响组织选择。",
+      "claim_type": "tendency",
+      "concepts": [
+        "central",
+        "selection",
+        "priorities"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "仅作制度选择机制候选，强度和发生概率由史料评估"
+      ],
+      "conclusion": "作者提出，当领袖要统一安排众多人的行动时，能否动员一批服从共同目标者会影响组织选择。",
+      "quantifiers": [],
+      "scope": "已朝集权方向发展的组织",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "风险或机制趋势",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [],
+          "omissions": [
+            "不把历史材料、价值判断或比较程度改成无条件的真值命题"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "deferred"
+    },
+    {
+      "claim_id": "HAYEK.Selection.02",
+      "source_id": "HAYEK.RD.Selection",
+      "source_span": "印页 53–54，不择手段与组织晋升讨论",
+      "author": "F. A. Hayek",
+      "paraphrase": "在组织把目标达成放在其他规范之上时，不受通常道德限制的执行者更易获得特定职位。",
+      "claim_type": "tendency",
+      "concepts": [
+        "selection",
+        "coercion",
+        "priorities"
+      ],
+      "explicit_premises": [
+        "制度对手段限制弱且集中追责"
+      ],
+      "implicit_premise_candidates": [
+        "避免自动把职位激励写成每名参与者的特征"
+      ],
+      "conclusion": "在组织把目标达成放在其他规范之上时，不受通常道德限制的执行者更易获得特定职位。",
+      "quantifiers": [],
+      "scope": "作者所述的集权型组织与晋升机制",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "风险或机制趋势",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [],
+          "omissions": [
+            "不把历史材料、价值判断或比较程度改成无条件的真值命题"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "deferred"
+    },
+    {
+      "claim_id": "HAYEK.Selection.03",
+      "source_id": "HAYEK.RD.Selection",
+      "source_span": "印页 54–56，信息控制与自由研究讨论",
+      "author": "F. A. Hayek",
+      "paraphrase": "集中控制信息被提出为促使公众接受单一目标并收窄反证机会的机制。",
+      "claim_type": "causal",
+      "concepts": [
+        "selection",
+        "information",
+        "central"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "需要度量信息多样性、认同与胁迫各自变化"
+      ],
+      "conclusion": "集中控制信息被提出为促使公众接受单一目标并收窄反证机会的机制。",
+      "quantifiers": [],
+      "scope": "政治制度中文化与信息控制的历史论证",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "因果机制假说",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [],
+          "omissions": [
+            "不把历史材料、价值判断或比较程度改成无条件的真值命题"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "deferred"
+    },
+    {
+      "claim_id": "HAYEK.Law.01",
+      "source_id": "HAYEK.RD.Law",
+      "source_span": "印页 57，Planning vs. the Rule of Law 首段",
+      "author": "F. A. Hayek",
+      "paraphrase": "法治通过事前公布并约束行政强制行为的规则，使个人能以合理确定性安排自身事务。",
+      "claim_type": "definition",
+      "concepts": [
+        "law",
+        "discretion",
+        "choice"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "用事前规则约束行政裁量这个单一维度代理法治理型"
+      ],
+      "conclusion": "法治通过事前公布并约束行政强制行为的规则，使个人能以合理确定性安排自身事务。",
+      "quantifiers": [],
+      "scope": "制度理型；不是说实际预测完美",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "概念界定",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [
+            "用事前规则约束行政裁量这个单一维度代理法治理型"
+          ],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Law.02",
+      "source_id": "HAYEK.RD.Law",
+      "source_span": "印页 57–58，资源分配与规则对比诸段",
+      "author": "F. A. Hayek",
+      "paraphrase": "结论针对按具体目标不断决策的全面规划。作者认为在这类规划中事前一般规则不足以约束所有强制决策。",
+      "claim_type": "conditional",
+      "concepts": [
+        "central",
+        "law",
+        "discretion"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "对集中指挥与裁量作狭义机制抽象，不作历史必然性测试"
+      ],
+      "conclusion": "结论针对按具体目标不断决策的全面规划。作者认为在这类规划中事前一般规则不足以约束所有强制决策。",
+      "quantifiers": [],
+      "scope": "全面的具体结果指挥；非部门政策",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "条件推导",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [
+            "对集中指挥与裁量作狭义机制抽象，不作历史必然性测试"
+          ],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [
+        "HAYEK.Law.01"
+      ],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Law.03",
+      "source_id": "HAYEK.RD.Law",
+      "source_span": "印页 58，授权规划机构讨论",
+      "author": "F. A. Hayek",
+      "paraphrase": "民主程序可以合法授予自由裁量权。按程序作出的授权与受一般规则约束这两项性质可以分离。",
+      "claim_type": "existential",
+      "concepts": [
+        "legality",
+        "law",
+        "discretion",
+        "democracy"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "用单个布尔制度状态代表可分离的属性"
+      ],
+      "conclusion": "民主程序可以合法授予自由裁量权。按程序作出的授权与受一般规则约束这两项性质可以分离。",
+      "quantifiers": [
+        "存在合法性与法治要求分离的制度表示"
+      ],
+      "scope": "程序合法性及实质行政裁量",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "相容性或可能性主张",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [
+            "用单个布尔制度状态代表可分离的属性"
+          ],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [
+        "HAYEK.Law.01"
+      ],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Inevitability.01",
+      "source_id": "HAYEK.RD.Inevitability",
+      "source_span": "印页 59，现代复杂性和价格信号论证",
+      "author": "F. A. Hayek",
+      "paraphrase": "作者提出分散信息随时变化，价格信号可帮助分散决策者协调，因此复杂性并不自动支持中央指挥。",
+      "claim_type": "causal",
+      "concepts": [
+        "central",
+        "information",
+        "market"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "信息传递准确性、市场外部性、成本和时滞都需另检验"
+      ],
+      "conclusion": "作者提出分散信息随时变化，价格信号可帮助分散决策者协调，因此复杂性并不自动支持中央指挥。",
+      "quantifiers": [],
+      "scope": "分散市场信息与调整机制",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "因果机制假说",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [],
+          "omissions": [
+            "不把历史材料、价值判断或比较程度改成无条件的真值命题"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "deferred"
+    },
+    {
+      "claim_id": "HAYEK.Inevitability.02",
+      "source_id": "HAYEK.RD.Inevitability",
+      "source_span": "印页 60–61，规模、垄断与政策论证",
+      "author": "F. A. Hayek",
+      "paraphrase": "作者认为部分历史垄断来自贸易保护和政策促进，规模经济不总是通往垄断的充分解释。",
+      "claim_type": "empirical",
+      "concepts": [
+        "monopoly",
+        "intervention",
+        "history"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "规模优势与政策的因果识别需产业级证据"
+      ],
+      "conclusion": "作者认为部分历史垄断来自贸易保护和政策促进，规模经济不总是通往垄断的充分解释。",
+      "quantifiers": [],
+      "scope": "举例的美德历史与若干具体产业",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "历史或经验判断",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [],
+          "omissions": [
+            "不把历史材料、价值判断或比较程度改成无条件的真值命题"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "deferred"
+    },
+    {
+      "claim_id": "HAYEK.Choice.01",
+      "source_id": "HAYEK.RD.Choice",
+      "source_span": "印页 62，金钱与非现金奖励讨论",
+      "author": "F. A. Hayek",
+      "paraphrase": "选择用途的金钱收入能使获得报酬与决定其用途分开；用途指定的奖励会缩小这方面的选择权。",
+      "claim_type": "conditional",
+      "concepts": [
+        "choice",
+        "money",
+        "necessity"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "分别表达名义支付自由和可购买的资源集合"
+      ],
+      "conclusion": "选择用途的金钱收入能使获得报酬与决定其用途分开；用途指定的奖励会缩小这方面的选择权。",
+      "quantifiers": [],
+      "scope": "抽象支付制度；货币购买对象现实可得",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "条件推导",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [
+            "分别表达名义支付自由和可购买的资源集合"
+          ],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Choice.02",
+      "source_id": "HAYEK.RD.Choice",
+      "source_span": "印页 63，nominally free to spend 段和随后两段",
+      "author": "F. A. Hayek",
+      "paraphrase": "即使顾客名义上可按意愿消费，全面控制供给的一方也能限制真实可选择的商品和条件。",
+      "claim_type": "conditional",
+      "concepts": [
+        "central",
+        "monopoly",
+        "choice",
+        "money"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "二元退出表征不写偏好强度和供给弹性"
+      ],
+      "conclusion": "即使顾客名义上可按意愿消费，全面控制供给的一方也能限制真实可选择的商品和条件。",
+      "quantifiers": [],
+      "scope": "全面供给控制下的有效退出可用性",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "条件推导",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [
+            "二元退出表征不写偏好强度和供给弹性"
+          ],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [
+        "HAYEK.Choice.01",
+        "HAYEK.Power.02"
+      ],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Choice.03",
+      "source_id": "HAYEK.RD.Choice",
+      "source_span": "印页 63，Our freedom of choice 段",
+      "author": "F. A. Hayek",
+      "paraphrase": "若有另一供给者可达，买方可拒绝第一家；若所有供给都由单一方控制，就没有同类退出选项。",
+      "claim_type": "conditional",
+      "concepts": [
+        "market",
+        "choice",
+        "monopoly"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "排除无法负担或合同禁止等实际不可达渠道"
+      ],
+      "conclusion": "若有另一供给者可达，买方可拒绝第一家；若所有供给都由单一方控制，就没有同类退出选项。",
+      "quantifiers": [],
+      "scope": "所需商品的供应者可替代性",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "条件推导",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [
+            "排除无法负担或合同禁止等实际不可达渠道"
+          ],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [
+        "HAYEK.Power.03"
+      ],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Choice.04",
+      "source_id": "HAYEK.RD.Choice",
+      "source_span": "印页 65–66，political freedom 与 economic freedom 对照",
+      "author": "F. A. Hayek",
+      "paraphrase": "作者视个人能作经济选择并承担相应取舍为其他自由的前提；把经济自由理解成免除一切经济操心会改变论证。",
+      "claim_type": "conditional",
+      "concepts": [
+        "choice",
+        "coercion",
+        "necessity"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "必要条件命题的推导方向是从其他自由到经济选择能力"
+      ],
+      "conclusion": "作者视个人能作经济选择并承担相应取舍为其他自由的前提；把经济自由理解成免除一切经济操心会改变论证。",
+      "quantifiers": [],
+      "scope": "同一制度中政治自由与经济选择能力",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "条件推导",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [
+            "必要条件命题的推导方向是从其他自由到经济选择能力"
+          ],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [
+        "HAYEK.Utopia.01"
+      ],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Security.01",
+      "source_id": "HAYEK.RD.Security",
+      "source_span": "印页 66 末至 67 上半，Two kinds of security 首段",
+      "author": "F. A. Hayek",
+      "paraphrase": "一种保障以最低生存水平为对象，另一种保障以群体或个人相对所得地位为对象。",
+      "claim_type": "definition",
+      "concepts": [
+        "security_floor",
+        "security_rank",
+        "choice"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [],
+      "conclusion": "一种保障以最低生存水平为对象，另一种保障以群体或个人相对所得地位为对象。",
+      "quantifiers": [],
+      "scope": "不同保障目标和机制",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "概念界定",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Security.02",
+      "source_id": "HAYEK.RD.Security",
+      "source_span": "印页 66 段尾–67 第1段，最低生活与社会保险",
+      "author": "F. A. Hayek",
+      "paraphrase": "在富裕程度足够的社会中，普遍最低生活保障和常见风险保险可以与一般自由相容。",
+      "claim_type": "existential",
+      "concepts": [
+        "security_floor",
+        "intervention",
+        "choice",
+        "market"
+      ],
+      "explicit_premises": [
+        "社会总体财富足以支持最低生活线"
+      ],
+      "implicit_premise_candidates": [
+        "有限模型仅表示相容性，不能估计财政或行政条件"
+      ],
+      "conclusion": "在富裕程度足够的社会中，普遍最低生活保障和常见风险保险可以与一般自由相容。",
+      "quantifiers": [],
+      "scope": "足够富裕且保障针对普遍下限",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "相容性或可能性主张",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [
+            "有限模型仅表示相容性，不能估计财政或行政条件"
+          ],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [
+        "HAYEK.Security.01",
+        "HAYEK.Liberal.03"
+      ],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Security.03",
+      "source_id": "HAYEK.RD.Security",
+      "source_span": "印页 67 中段，排他保护职业收入段",
+      "author": "F. A. Hayek",
+      "paraphrase": "以排他性进入限额保护原成员收入时，受其他行业需求下滑冲击者的职业替代机会减少。",
+      "claim_type": "conditional",
+      "concepts": [
+        "security_rank",
+        "choice",
+        "market"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "只在保护通过限制进入机制实现时推导"
+      ],
+      "conclusion": "以排他性进入限额保护原成员收入时，受其他行业需求下滑冲击者的职业替代机会减少。",
+      "quantifiers": [],
+      "scope": "保护具体既有群体收入并限制行业进入",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "条件推导",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [
+            "只在保护通过限制进入机制实现时推导"
+          ],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [
+        "HAYEK.Security.01"
+      ],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Security.04",
+      "source_id": "HAYEK.RD.Security",
+      "source_span": "印页 68，variable cake 类比段",
+      "author": "F. A. Hayek",
+      "paraphrase": "总量波动时若固定受保护一方所得，剩余一方承担更大比例的变动。",
+      "claim_type": "conditional",
+      "concepts": [
+        "security_rank",
+        "risk"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "剩余基期份额为正；不允许跨期借贷、征税或外部补贴"
+      ],
+      "conclusion": "总量波动时若固定受保护一方所得，剩余一方承担更大比例的变动。",
+      "quantifiers": [
+        "对满足预算和正分母限制的两期总量"
+      ],
+      "scope": "两个份额的纯分配模型；固定部分严格为正，比较同一基期",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "条件推导",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [
+            "剩余基期份额为正；不允许跨期借贷、征税或外部补贴"
+          ],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Security.05",
+      "source_id": "HAYEK.RD.Security",
+      "source_span": "印页 69，最低标准、特权保障与政策目标诸段",
+      "author": "F. A. Hayek",
+      "paraphrase": "作者主张以防止严重贫困为政策目标，并认为以给予特定群体特权来保障所得水平会削弱竞争与自由。",
+      "claim_type": "normative",
+      "concepts": [
+        "security_floor",
+        "security_rank",
+        "market"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [],
+      "conclusion": "作者主张以防止严重贫困为政策目标，并认为以给予特定群体特权来保障所得水平会削弱竞争与自由。",
+      "quantifiers": [],
+      "scope": "所述政策价值与制度机制",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "价值或政策评价",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [],
+          "omissions": [
+            "不把历史材料、价值判断或比较程度改成无条件的真值命题"
+          ]
+        }
+      ],
+      "dependencies": [
+        "HAYEK.Security.02",
+        "HAYEK.Security.03"
+      ],
+      "lean_declaration": "",
+      "formalization_status": "deferred"
+    },
+    {
+      "claim_id": "HAYEK.Better.01",
+      "source_id": "HAYEK.RD.Better",
+      "source_span": "印页 70，Toward a better world 全节",
+      "author": "F. A. Hayek",
+      "paraphrase": "作者主张制度应创造促成进步的条件，并为个体实验与主动性留出空间。",
+      "claim_type": "normative",
+      "concepts": [
+        "individual",
+        "direction",
+        "choice"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [],
+      "conclusion": "作者主张制度应创造促成进步的条件，并为个体实验与主动性留出空间。",
+      "quantifiers": [],
+      "scope": "未来制度安排的规范性主张",
+      "time_context": "原作1944、Reader’s Digest 节本1945、IEA 重刊2005；仅按所列来源",
+      "modality": "价值或政策评价",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [],
+          "omissions": [
+            "不把历史材料、价值判断或比较程度改成无条件的真值命题"
+          ]
+        }
+      ],
+      "dependencies": [
+        "HAYEK.Background.01",
+        "HAYEK.Liberal.01"
+      ],
+      "lean_declaration": "",
+      "formalization_status": "deferred"
+    },
+    {
+      "claim_id": "HAYEK.Ch06.01",
+      "source_id": "HAYEK.ASPEN.06",
+      "source_span": "Aspen 转载 pp. 1–2，开头两段",
+      "author": "F. A. Hayek",
+      "paraphrase": "法治要求政府遵守事前制定并公布的规则、减少强制机构的可自由裁量范围，作者明确说无法完美达到。",
+      "claim_type": "definition",
+      "concepts": [
+        "law",
+        "discretion",
+        "choice"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [],
+      "conclusion": "法治要求政府遵守事前制定并公布的规则、减少强制机构的可自由裁量范围，作者明确说无法完美达到。",
+      "quantifiers": [],
+      "scope": "1944 节选中的制度理型",
+      "time_context": "1944 芝加哥版第6章，经许可转载",
+      "modality": "概念界定",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Ch06.02",
+      "source_id": "HAYEK.ASPEN.06",
+      "source_span": "Aspen 转载 pp. 2–3，对典型规则与具体结果规则的辨析",
+      "author": "F. A. Hayek",
+      "paraphrase": "规则所限定的是典型情境下政府将如何行动；具体指令所限定的是特定的人须实现什么结果。",
+      "claim_type": "definition",
+      "concepts": [
+        "law",
+        "discretion",
+        "central"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [],
+      "conclusion": "规则所限定的是典型情境下政府将如何行动；具体指令所限定的是特定的人须实现什么结果。",
+      "quantifiers": [],
+      "scope": "区分一般规则与有特定目标的指令",
+      "time_context": "1944 芝加哥版第6章，经许可转载",
+      "modality": "概念界定",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Ch06.03",
+      "source_id": "HAYEK.ASPEN.06",
+      "source_span": "Aspen 转载 p. 4，行业内对公平的意见和资本劳动例",
+      "author": "F. A. Hayek",
+      "paraphrase": "行业内利益相关者的同意不足以代表受政策影响的全体，包括消费者的利益。",
+      "claim_type": "conditional",
+      "concepts": [
+        "priorities",
+        "intervention",
+        "central"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "简模必须保留业外受影响者"
+      ],
+      "conclusion": "行业内利益相关者的同意不足以代表受政策影响的全体，包括消费者的利益。",
+      "quantifiers": [
+        "存在行业一致和社会整体不同意的配置"
+      ],
+      "scope": "只包含直接行业利益方的协商",
+      "time_context": "1944 芝加哥版第6章，经许可转载",
+      "modality": "条件推导",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [
+            "简模必须保留业外受影响者"
+          ],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Ch06.04",
+      "source_id": "HAYEK.ASPEN.06",
+      "source_span": "Aspen 转载 p. 6，weights and measures、factory laws 和后段短期影响",
+      "author": "F. A. Hayek",
+      "paraphrase": "执行度量衡或长期普遍厂规可与作者的法治理型相容；明知短期影响不必然使规则变成按人分配。",
+      "claim_type": "existential",
+      "concepts": [
+        "intervention",
+        "law",
+        "discretion"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [
+        "将法律一般性与个体短期效果可预期性单列变量"
+      ],
+      "conclusion": "执行度量衡或长期普遍厂规可与作者的法治理型相容；明知短期影响不必然使规则变成按人分配。",
+      "quantifiers": [],
+      "scope": "规则目的、普遍性和用途决定，个别短效应不充分",
+      "time_context": "1944 芝加哥版第6章，经许可转载",
+      "modality": "相容性或可能性主张",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [
+            "将法律一般性与个体短期效果可预期性单列变量"
+          ],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    },
+    {
+      "claim_id": "HAYEK.Ch06.05",
+      "source_id": "HAYEK.ASPEN.06",
+      "source_span": "Aspen 转载 p. 7 及 p. 8 注 3，legal 与 Rule of Law 区分",
+      "author": "F. A. Hayek",
+      "paraphrase": "被合法授权的任意行政裁量可以在形式程序内出现；同一状态未必符合法治的实质要求。",
+      "claim_type": "existential",
+      "concepts": [
+        "legality",
+        "law",
+        "discretion",
+        "democracy"
+      ],
+      "explicit_premises": [],
+      "implicit_premise_candidates": [],
+      "conclusion": "被合法授权的任意行政裁量可以在形式程序内出现；同一状态未必符合法治的实质要求。",
+      "quantifiers": [],
+      "scope": "法律效力和事前规则所限制的强制权",
+      "time_context": "1944 芝加哥版第6章，经许可转载",
+      "modality": "相容性或可能性主张",
+      "interpretations": [
+        {
+          "id": "contextual",
+          "description": "保留该段的对象、时间、语气和制度适用范围。",
+          "assumptions": [],
+          "omissions": [
+            "有限命题抽象略去多国史实、强度、时序和可执行性"
+          ]
+        }
+      ],
+      "dependencies": [
+        "HAYEK.Ch06.01"
+      ],
+      "lean_declaration": "",
+      "formalization_status": "eligible"
+    }
+  ],
+  "model": {
+    "variables": {
+      "central": "bool",
+      "unique_control": "bool",
+      "exit_option": "bool",
+      "market": "bool",
+      "reachable_supplier": "bool",
+      "general_rule": "bool",
+      "discretion": "bool",
+      "rule_of_law": "bool",
+      "legal_delegation": "bool",
+      "basic_floor": "bool",
+      "adequate_resources": "bool",
+      "private_choice": "bool",
+      "formal_spending": "bool",
+      "agree_ends": "bool",
+      "agree_details": "bool",
+      "industry_agrees": "bool",
+      "outsiders_agree": "bool",
+      "total": [
+        2,
+        7
+      ],
+      "fixed": [
+        1,
+        4
+      ],
+      "shock": [
+        1,
+        3
+      ]
+    },
+    "groups": [
+      {
+        "id": "HAYEK.Power.02.central_control",
+        "claim_id": "HAYEK.Power.02",
+        "interpretation": "contextual",
+        "scope": "institutions",
+        "chapter": "Planning and power",
+        "concepts": [
+          "central",
+          "monopoly",
+          "coercion"
+        ],
+        "role": "premise",
+        "expr": "implies(central,unique_control)"
+      },
+      {
+        "id": "HAYEK.Power.03.reachable_exit",
+        "claim_id": "HAYEK.Power.03",
+        "interpretation": "contextual",
+        "scope": "institutions",
+        "chapter": "Planning and power",
+        "concepts": [
+          "market",
+          "choice",
+          "coercion"
+        ],
+        "role": "premise",
+        "expr": "implies(reachable_supplier,exit_option)"
+      },
+      {
+        "id": "HAYEK.Liberal.02.necessary_market_conditions",
+        "claim_id": "HAYEK.Liberal.02",
+        "interpretation": "contextual",
+        "scope": "institutions",
+        "chapter": "The liberal way of planning",
+        "concepts": [
+          "market",
+          "choice",
+          "procompetition"
+        ],
+        "role": "premise",
+        "expr": "implies(market,reachable_supplier)"
+      },
+      {
+        "id": "HAYEK.Liberal.04.coordination_modes",
+        "claim_id": "HAYEK.Liberal.04",
+        "interpretation": "contextual",
+        "scope": "institutions",
+        "chapter": "The liberal way of planning",
+        "concepts": [
+          "central",
+          "market",
+          "procompetition",
+          "direction"
+        ],
+        "role": "premise",
+        "expr": "implies(central,not market)"
+      },
+      {
+        "id": "HAYEK.Choice.02.no_effective_exit",
+        "claim_id": "HAYEK.Choice.02",
+        "interpretation": "contextual",
+        "scope": "institutions",
+        "chapter": "Can planning free us from care?",
+        "concepts": [
+          "central",
+          "monopoly",
+          "choice",
+          "money"
+        ],
+        "role": "target",
+        "expr": "implies(central, not exit_option)"
+      },
+      {
+        "id": "HAYEK.Choice.02.spending_probe",
+        "claim_id": "HAYEK.Choice.02",
+        "interpretation": "contextual",
+        "scope": "institutions",
+        "chapter": "Can planning free us from care?",
+        "concepts": [
+          "central",
+          "monopoly",
+          "choice",
+          "money"
+        ],
+        "role": "target",
+        "expr": "implies(formal_spending, exit_option)"
+      },
+      {
+        "id": "HAYEK.Choice.03.unique_blocks_exit",
+        "claim_id": "HAYEK.Choice.03",
+        "interpretation": "contextual",
+        "scope": "institutions",
+        "chapter": "Can planning free us from care?",
+        "concepts": [
+          "market",
+          "choice",
+          "monopoly"
+        ],
+        "role": "premise",
+        "expr": "implies(unique_control,not exit_option)"
+      },
+      {
+        "id": "HAYEK.Law.01.ideal_general_rules",
+        "claim_id": "HAYEK.Law.01",
+        "interpretation": "contextual",
+        "scope": "institutions",
+        "chapter": "Planning vs. the Rule of Law",
+        "concepts": [
+          "law",
+          "discretion",
+          "choice"
+        ],
+        "role": "definition",
+        "expr": "implies(rule_of_law,general_rule and not discretion)"
+      },
+      {
+        "id": "HAYEK.Law.02.central_discretion",
+        "claim_id": "HAYEK.Law.02",
+        "interpretation": "contextual",
+        "scope": "institutions",
+        "chapter": "Planning vs. the Rule of Law",
+        "concepts": [
+          "central",
+          "law",
+          "discretion"
+        ],
+        "role": "premise",
+        "expr": "implies(central,discretion)"
+      },
+      {
+        "id": "HAYEK.Law.02.law_boundary",
+        "claim_id": "HAYEK.Law.02",
+        "interpretation": "contextual",
+        "scope": "institutions",
+        "chapter": "Planning vs. the Rule of Law",
+        "concepts": [
+          "central",
+          "law",
+          "discretion"
+        ],
+        "role": "target",
+        "expr": "implies(central,not rule_of_law)"
+      },
+      {
+        "id": "HAYEK.Law.03.legal_vs_law",
+        "claim_id": "HAYEK.Law.03",
+        "interpretation": "contextual",
+        "scope": "institutions",
+        "chapter": "Planning vs. the Rule of Law",
+        "concepts": [
+          "legality",
+          "law",
+          "discretion",
+          "democracy"
+        ],
+        "role": "target",
+        "expr": "implies(legal_delegation,rule_of_law)"
+      },
+      {
+        "id": "HAYEK.Law.03.authorization_scenario",
+        "claim_id": "HAYEK.Law.03",
+        "interpretation": "contextual",
+        "scope": "institutions",
+        "chapter": "Planning vs. the Rule of Law",
+        "concepts": [
+          "legality",
+          "law",
+          "discretion",
+          "democracy"
+        ],
+        "role": "assumption",
+        "expr": "legal_delegation and discretion"
+      },
+      {
+        "id": "HAYEK.Security.02.adequacy_scope",
+        "claim_id": "HAYEK.Security.02",
+        "interpretation": "contextual",
+        "scope": "institutions",
+        "chapter": "Two kinds of security",
+        "concepts": [
+          "security_floor",
+          "intervention",
+          "choice",
+          "market"
+        ],
+        "role": "assumption",
+        "expr": "adequate_resources and basic_floor and market"
+      },
+      {
+        "id": "HAYEK.Security.02.floor_rules_probe",
+        "claim_id": "HAYEK.Security.02",
+        "interpretation": "contextual",
+        "scope": "institutions",
+        "chapter": "Two kinds of security",
+        "concepts": [
+          "security_floor",
+          "intervention",
+          "choice",
+          "market"
+        ],
+        "role": "premise",
+        "expr": "implies(basic_floor and adequate_resources,general_rule or private_choice)"
+      },
+      {
+        "id": "HAYEK.Utopia.03.consensus_scope",
+        "claim_id": "HAYEK.Utopia.03",
+        "interpretation": "contextual",
+        "scope": "collective agreement",
+        "chapter": "The great utopia",
+        "concepts": [
+          "central",
+          "democracy",
+          "priorities"
+        ],
+        "role": "assumption",
+        "expr": "agree_ends"
+      },
+      {
+        "id": "HAYEK.Utopia.03.scope_probe",
+        "claim_id": "HAYEK.Utopia.03",
+        "interpretation": "contextual",
+        "scope": "collective agreement",
+        "chapter": "The great utopia",
+        "concepts": [
+          "central",
+          "democracy",
+          "priorities"
+        ],
+        "role": "target",
+        "expr": "implies(agree_ends,agree_details)"
+      },
+      {
+        "id": "HAYEK.Ch06.03.industry_scope",
+        "claim_id": "HAYEK.Ch06.03",
+        "interpretation": "contextual",
+        "scope": "collective agreement",
+        "chapter": "6 Planning and the Rule of Law",
+        "concepts": [
+          "priorities",
+          "intervention",
+          "central"
+        ],
+        "role": "assumption",
+        "expr": "industry_agrees"
+      },
+      {
+        "id": "HAYEK.Ch06.03.representation_probe",
+        "claim_id": "HAYEK.Ch06.03",
+        "interpretation": "contextual",
+        "scope": "collective agreement",
+        "chapter": "6 Planning and the Rule of Law",
+        "concepts": [
+          "priorities",
+          "intervention",
+          "central"
+        ],
+        "role": "target",
+        "expr": "implies(industry_agrees,outsiders_agree)"
+      },
+      {
+        "id": "HAYEK.Security.04.baseline",
+        "claim_id": "HAYEK.Security.04",
+        "interpretation": "contextual",
+        "scope": "fixed allocation",
+        "chapter": "Two kinds of security",
+        "concepts": [
+          "security_rank",
+          "risk"
+        ],
+        "role": "assumption",
+        "expr": "total > fixed"
+      },
+      {
+        "id": "HAYEK.Security.04.cross_multiplied",
+        "claim_id": "HAYEK.Security.04",
+        "interpretation": "contextual",
+        "scope": "fixed allocation",
+        "chapter": "Two kinds of security",
+        "concepts": [
+          "security_rank",
+          "risk"
+        ],
+        "role": "target",
+        "expr": "shock * total > shock * (total - fixed)"
+      }
+    ]
+  }
+}

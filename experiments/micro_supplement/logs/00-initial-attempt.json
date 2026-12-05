@@ -1,0 +1,25 @@
+{
+  "lean_sha256": "231f2eb7d1fcd8f12f8d72d78e8996ef364100d8cf5d582790583130d3700fb0",
+  "steps": [
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "--version"
+      ],
+      "elapsed_seconds": 0.125,
+      "exit_code": 0,
+      "output": "01-version.log"
+    },
+    {
+      "command": [
+        "lake",
+        "build"
+      ],
+      "elapsed_seconds": 1.375,
+      "exit_code": 1,
+      "output": "02-build.log"
+    }
+  ]
+}

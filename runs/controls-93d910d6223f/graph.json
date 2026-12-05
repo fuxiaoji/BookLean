@@ -1,0 +1,67 @@
+{
+  "argument_cycles": [],
+  "claims": [
+    "control.correct.c1",
+    "control.correct.c2",
+    "control.correct.c3",
+    "control.missing.c1",
+    "control.missing.c2",
+    "control.quantifier.c1",
+    "control.quantifier.c2",
+    "control.direction.c1",
+    "control.direction.c2",
+    "control.direction.c3",
+    "control.definition.c1",
+    "control.definition.c2",
+    "control.exception.c1",
+    "control.exception.c2",
+    "control.exception.c3",
+    "control.crosschapter.c1",
+    "control.crosschapter.c2",
+    "control.crosschapter.c3",
+    "control.compatible.c1",
+    "control.compatible.c2",
+    "control.compatible.c3"
+  ],
+  "concept_index": {
+    "compatible": [
+      "control.compatible.c1",
+      "control.compatible.c2",
+      "control.compatible.c3"
+    ],
+    "correct": [
+      "control.correct.c1",
+      "control.correct.c2",
+      "control.correct.c3"
+    ],
+    "crosschapter": [
+      "control.crosschapter.c1",
+      "control.crosschapter.c2",
+      "control.crosschapter.c3"
+    ],
+    "definition": [
+      "control.definition.c1",
+      "control.definition.c2"
+    ],
+    "direction": [
+      "control.direction.c1",
+      "control.direction.c2",
+      "control.direction.c3"
+    ],
+    "exception": [
+      "control.exception.c1",
+      "control.exception.c2",
+      "control.exception.c3"
+    ],
+    "missing": [
+      "control.missing.c1",
+      "control.missing.c2"
+    ],
+    "quantifier": [
+      "control.quantifier.c1",
+      "control.quantifier.c2"
+    ]
+  },
+  "edges": [],
+  "possible_definition_changes": []
+}
